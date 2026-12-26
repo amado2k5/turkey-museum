@@ -124,6 +124,8 @@ def one(uri, sv, kept, skipped):
                    "image_url": img, "image_license": lic, "image_open": open_img,
                    "license": f"metadata CC0 1.0; image {lic or 'none'}", **extra}
         sv.meta(objnum, obj, harvest, uri)
+        if open_img and museum_cfg(COUNTRY).get("rijksmuseum_images") is False:   # iiif.micr.io's robots.txt names ClaudeBot
+            skipped["image-not-fetched-robots-names-claudebot"] = skipped.get("image-not-fetched-robots-names-claudebot", 0) + 1; return
         if open_img: kept.append((year_of(date[:4]), objnum, img, lic))
 
 
