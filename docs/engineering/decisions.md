@@ -91,13 +91,13 @@ editorial method's (section 4).
 
 ## D8 · Names of armed parties
 
-**Decided.** The armed Kurdish group is "an armed Kurdish group" and is not named. Whether it may be named is one
-question to the founder. Pages on the armed part of the Kurdish question wait for his answer.
+**Decided.** The armed Kurdish group is "an armed Kurdish group" and is not named. The founder decided this on 26
+December 2026.
 
-**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). A name that the frames
-put to the founder stays out until he answers.
+**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). The founder decided the
+open names on 26 December 2026; `05-editorial-frames.md` records each one.
 
-**To reverse.** The founder's answer; then one line in `05-editorial-frames.md`.
+**To reverse.** A decision of the founder; then one line in `05-editorial-frames.md`.
 
 ## D9 · Pictures of human remains
 
