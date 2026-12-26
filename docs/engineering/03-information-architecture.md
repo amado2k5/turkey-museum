@@ -201,7 +201,7 @@ the store.
 - **For:** showing the idea at once. One section through all levels, and a field to find a place.
 - **Blocks:**
   1. The name of the museum (`<h1>`) and one sentence: "The newest level is on top. Go down to go back in time."
-  2. "Find a place": the field, its button "Find", and the link "All places, A to Z".
+  2. "Dig for a place or a name": the field, its button "Find", and the link "All places, A to Z".
   3. The section: an ordered list of bands, the newest level first. Each band is one link to `/level/<slug>/` and
      holds the name of the level, its years, one small picture, one sentence and the number "<n> records".
   4. "Start with a story": one row for each story chosen for the start, as text with a small picture.
@@ -211,7 +211,7 @@ the store.
   every band can be tapped. It does not depend on what the museum holds. The count stands in the band as a number.
 - **Fields:** `periods.json`: `id`, `label`, `start`, `end`, `shown_start`, `deep`. `period` record: `desc`, `img`.
 - **Without scripts:** complete. The form leads to `/find/`.
-- **Three states:** the answers of "Find a place" under the field use the states and the words of section 2.21.
+- **Three states:** the answers of "Dig for a place or a name" under the field use the states and the words of section 2.21.
 - **A missing part:** a level with no picture shows none, and its band keeps its text. No grey box stands in its
   place.
 - **Title and description:** the name of the museum; the tagline.
@@ -224,7 +224,7 @@ the store.
 - **For:** the header word Dig: choosing a place to stand in.
 - **Blocks:**
   1. Title "Dig" and one sentence: "Choose a place. Its page is a section through its own levels."
-  2. "Find a place", as on the home page.
+  2. "Dig for a place or a name", as on the home page.
   3. "By region": each region with a still map, its number of places and its provinces as links.
   4. "Places with many levels": the places with records at the most levels.
   5. Links: "All places, A to Z" (`/list/place/`) and "The map" (`/map/`).
@@ -831,7 +831,7 @@ Pages under the frames of kinds D, E, F and G are not quiet pages. They keep the
 - **Blocks:**
   1. Title "Nothing is recorded at this address".
   2. "The page may have moved, or the address has a mistake in it."
-  3. "Find a place", with its field.
+  3. "Dig for a place or a name", with its field.
   4. Links: Dig, Levels, "All places, A to Z".
 - **Data:** none.
 - **Fields:** none.
@@ -855,18 +855,18 @@ In this order:
 | 5 | People | `/person/` |
 | 6 | Scripts | `/script/` |
 | 7 | Stories | `/story/` |
-| 8 | Find a place (field) | `/find/` |
+| 8 | Dig for a place or a name (field) | `/find/` |
 
 - The word of the current page has `aria-current="page"`. On a record page, the word of its class has
   `aria-current="true"`: Dig for places, regions and monuments; Levels for levels, states and events; Finds for
   objects and holders; People for people and groups; Scripts for scripts; Stories for stories. A route, a work, a
   subject or a source marks no word.
-- The field is always labelled "Find a place" in full, so that nobody confuses it with the word Finds. It also finds
+- The field is always labelled "Dig for a place or a name" in full, so that nobody confuses it with the word Finds. It also finds
   people and things, and `/find/` says so.
 - **The field in the header is a plain form** that leads to `/find/`. It gives no answers of its own, so no script
   fills the header. The fields that answer while the visitor types stand in the main part of the home page, Dig, Find
-  and the page for a wrong address. On those four pages the header has the link "Find a place" and no second field.
-- **On a phone upright,** the name and "Find a place" stand in the first row. The field becomes a link with the same
+  and the page for a wrong address. On those four pages the header has the link "Dig for a place or a name" and no second field.
+- **On a phone upright,** the name and "Dig for a place or a name" stand in the first row. The field becomes a link with the same
   words to `/find/`. The six words stand in the rows below it and wrap. There is no menu button, so nothing is hidden
   and no script is needed.
 - **On a phone on its side,** all stands in one row where it fits, and wraps where it does not.

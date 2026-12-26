@@ -33,7 +33,7 @@ instrument: where you are on it is when you are.
 
 | Part | Address | What it is |
 |---|---|---|
-| The country's section (home) | `/` | One section through all levels, the newest on top. Each band is as thick as the length of time of its level, on a compressed scale, with a least thickness so that every level can be tapped. What the museum holds from it stands in the band as a number. Beside it: "Find a place". |
+| The country's section (home) | `/` | One section through all levels, the newest on top. Each band is as thick as the length of time of its level, on a compressed scale, with a least thickness so that every level can be tapped. What the museum holds from it stands in the band as a number. Beside it: "Dig for a place or a name". |
 | A place | `/place/<slug>/` | The section of that place. One band for each level that left something there. A level with nothing known is drawn as an empty band, only as thick as its time, and says "nothing is recorded here for this level". |
 | A level | `/level/<slug>/` | The whole country at one level: its states, its peoples, its written languages, its places by region. |
 | Across | `/across/<level>/<region>/` | One level in one region, when the list of a level page grows long. |
@@ -117,7 +117,7 @@ direction, and isolated.
    level in view and "Down" and "Up" step one level.
 2. **Across.** A link at the foot of each level of a place: "Across the country at this level". It leads to the level
    page, at the region of the place.
-3. **Find a place.** The search field accepts today's name, an old name, and any of the scripts. It answers with the
+3. **Dig for a place or a name.** The search field accepts today's name, an old name, and any of the scripts. It answers with the
    place and the level at which that name was used. Three states are designed; the thin slice tests them: results, no
    result ("No place by that name yet. These are the nearest spellings."), and search not loaded (a link to the list
    of places A to Z).
