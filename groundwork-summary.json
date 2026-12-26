@@ -1,0 +1,787 @@
+{
+ "written": "2026-12-26T04:28:24+00:00",
+ "manifest_lines": 34753,
+ "manifest_counted_from": "manifests/harvest_manifest.classified.jsonl",
+ "manifest_by_source": {
+  "met": 5362,
+  "syriaca": 4742,
+  "cleveland": 2760,
+  "ans": 2367,
+  "rijksmuseum": 2268,
+  "wikimedia-commons": 2174,
+  "princeton": 1812,
+  "mendeley": 1554,
+  "edh": 1329,
+  "berlin-muenzkabinett": 1286,
+  "aco": 1205,
+  "wikisource": 1021,
+  "frus": 874,
+  "walters": 847,
+  "archive-org": 818,
+  "wellcome": 660,
+  "wikidata": 617,
+  "usgs": 580,
+  "smithsonian": 361,
+  "aic": 346,
+  "nasa": 305,
+  "mia": 292,
+  "zenodo": 208,
+  "pcl-maps": 182,
+  "copernicus-dem": 143,
+  "pmc": 107,
+  "huggingface": 63,
+  "noaa-ghcn": 60,
+  "gertrude-bell": 55,
+  "nga": 55,
+  "dvids": 40,
+  "github": 34,
+  "esa-worldcover": 27,
+  "icgc": 26,
+  "esa": 18,
+  "cldf-wals": 14,
+  "sefaria": 14,
+  "tbmm": 13,
+  "mevzuat": 12,
+  "unicode": 11,
+  "cldf-grambank": 10,
+  "google-fonts": 10,
+  "cldf-phoible": 9,
+  "cldf-glottolog": 8,
+  "cldf-asjp": 7,
+  "dergipark": 6,
+  "natural-earth": 6,
+  "pleiades": 4,
+  "izmir-opendata": 3,
+  "itiner-e": 3,
+  "iaph2007": 2,
+  "oracc-ecut": 2,
+  "mdpi": 2,
+  "historyatstate": 2,
+  "penn-museum": 2,
+  "geoboundaries": 2,
+  "resmigazete": 2,
+  "tbmm-acikerisim": 2,
+  "edak": 1,
+  "official-docs": 1,
+  "periodo": 1,
+  "al-thurayya": 1,
+  "awmc": 1,
+  "openfootball": 1,
+  "world-bank": 1,
+  "constituteproject": 1,
+  "un-treaties": 1
+ },
+ "manifest_by_license_class": {
+  "cc0": 13514,
+  "cc-by": 6964,
+  "pd": 5888,
+  "cc-by-sa": 2694,
+  "odbl": 2368,
+  "pdm": 1632,
+  "read-only": 849,
+  "us-gov": 484,
+  "withdrawn": 226,
+  "nkcr": 89,
+  "official": 24,
+  "unicode": 11,
+  "ofl": 10
+ },
+ "folders": {
+  "articles": {
+   "files": 108,
+   "gb": 0.242,
+   "images": 0,
+   "pdf": 35,
+   "top_ext": {
+    ".json": 37,
+    ".xml": 36,
+    ".pdf": 35
+   },
+   "sub": {
+    "pmc": {
+     "files": 108,
+     "gb": 0.242,
+     "images": 0
+    }
+   }
+  },
+  "books-public-domain": {
+   "files": 2029,
+   "gb": 85.627,
+   "images": 0,
+   "pdf": 678,
+   "top_ext": {
+    ".pdf": 678,
+    ".json": 654,
+    ".xml": 401,
+    ".txt": 295,
+    ".jsonl": 1
+   },
+   "sub": {
+    "aco": {
+     "files": 1206,
+     "gb": 76.428,
+     "images": 0
+    },
+    "archive-org": {
+     "files": 823,
+     "gb": 9.199,
+     "images": 0
+    }
+   }
+  },
+  "catalogue": {
+   "files": 1,
+   "gb": 0.0,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".jsonl": 1
+   }
+  },
+  "cleveland-open-access": {
+   "files": 2761,
+   "gb": 0.416,
+   "images": 1376,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 1384,
+    ".jpg": 1376,
+    ".jsonl": 1
+   },
+   "sub": {
+    "images": {
+     "files": 1376,
+     "gb": 0.405,
+     "images": 1376
+    },
+    "metadata": {
+     "files": 1384,
+     "gb": 0.011,
+     "images": 0
+    }
+   }
+  },
+  "datasets": {
+   "files": 8258,
+   "gb": 9.975,
+   "images": 1774,
+   "pdf": 9,
+   "top_ext": {
+    ".xml": 6099,
+    ".jpg": 1561,
+    ".tif": 190,
+    ".csv": 135,
+    ".json": 98,
+    ".md": 24
+   },
+   "sub": {
+    "cldf": {
+     "files": 48,
+     "gb": 0.014,
+     "images": 0
+    },
+    "edh": {
+     "files": 1329,
+     "gb": 0.008,
+     "images": 0
+    },
+    "elevation": {
+     "files": 143,
+     "gb": 4.552,
+     "images": 143
+    },
+    "github": {
+     "files": 34,
+     "gb": 0.038,
+     "images": 0
+    },
+    "huggingface": {
+     "files": 64,
+     "gb": 1.031,
+     "images": 16
+    },
+    "inscriptions": {
+     "files": 5,
+     "gb": 0.047,
+     "images": 0
+    },
+    "itiner-e": {
+     "files": 3,
+     "gb": 0.026,
+     "images": 0
+    },
+    "izmir-open-data": {
+     "files": 3,
+     "gb": 0.0,
+     "images": 0
+    },
+    "landcover": {
+     "files": 27,
+     "gb": 1.587,
+     "images": 27
+    },
+    "mendeley": {
+     "files": 1554,
+     "gb": 0.601,
+     "images": 1545
+    },
+    "nga": {
+     "files": 5,
+     "gb": 0.0,
+     "images": 0
+    },
+    "noaa-ghcn": {
+     "files": 60,
+     "gb": 0.108,
+     "images": 0
+    },
+    "syriaca": {
+     "files": 4772,
+     "gb": 0.067,
+     "images": 0
+    },
+    "zenodo": {
+     "files": 211,
+     "gb": 1.895,
+     "images": 43
+    }
+   }
+  },
+  "docs": {
+   "files": 85,
+   "gb": 0.0,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".md": 83,
+    ".html": 1,
+    ".js": 1
+   },
+   "sub": {
+    "kickoff": {
+     "files": 81,
+     "gb": 0.0,
+     "images": 0
+    },
+    "making-of": {
+     "files": 3,
+     "gb": 0.0,
+     "images": 0
+    }
+   }
+  },
+  "existing-museum": {
+   "files": 1,
+   "gb": 0.002,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".jsonl": 1
+   }
+  },
+  "images": {
+   "files": 6124,
+   "gb": 7.554,
+   "images": 2961,
+   "pdf": 48,
+   "top_ext": {
+    ".json": 2766,
+    ".jpg": 2720,
+    ".jsonld": 328,
+    ".png": 162,
+    ".tif": 54,
+    ".pdf": 48
+   },
+   "sub": {
+    "berlin-muenzkabinett": {
+     "files": 1295,
+     "gb": 0.228,
+     "images": 639
+    },
+    "commons": {
+     "files": 4366,
+     "gb": 6.684,
+     "images": 2114
+    },
+    "dvids": {
+     "files": 40,
+     "gb": 0.021,
+     "images": 20
+    },
+    "esa": {
+     "files": 18,
+     "gb": 0.122,
+     "images": 9
+    },
+    "gertrude-bell": {
+     "files": 55,
+     "gb": 0.01,
+     "images": 54
+    },
+    "nasa": {
+     "files": 305,
+     "gb": 0.387,
+     "images": 78
+    },
+    "nga": {
+     "files": 50,
+     "gb": 0.112,
+     "images": 50
+    }
+   }
+  },
+  "index": {
+   "files": 16,
+   "gb": 0.311,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 13,
+    ".sqlite": 1,
+    ".jsonl": 1,
+    ".gz": 1
+   },
+   "sub": {
+    "gazetteer": {
+     "files": 3,
+     "gb": 0.014,
+     "images": 0
+    },
+    "must-not-miss": {
+     "files": 9,
+     "gb": 0.005,
+     "images": 0
+    },
+    "wikidata": {
+     "files": 2,
+     "gb": 0.029,
+     "images": 0
+    }
+   }
+  },
+  "manifests": {
+   "files": 47,
+   "gb": 0.043,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".jsonl": 47
+   }
+  },
+  "maps": {
+   "files": 221,
+   "gb": 1.529,
+   "images": 190,
+   "pdf": 5,
+   "top_ext": {
+    ".jpg": 189,
+    ".json": 26,
+    ".pdf": 5,
+    ".gif": 1
+   },
+   "sub": {
+    "icgc": {
+     "files": 39,
+     "gb": 0.088,
+     "images": 13
+    },
+    "pcl": {
+     "files": 182,
+     "gb": 1.441,
+     "images": 177
+    }
+   }
+  },
+  "met-open-access": {
+   "files": 4937,
+   "gb": 2.901,
+   "images": 2467,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 2468,
+    ".jpg": 2467,
+    ".txt": 1,
+    ".jsonl": 1
+   },
+   "sub": {
+    "images": {
+     "files": 2467,
+     "gb": 2.895,
+     "images": 2467
+    },
+    "metadata": {
+     "files": 2467,
+     "gb": 0.005,
+     "images": 0
+    }
+   }
+  },
+  "modern": {
+   "files": 1488,
+   "gb": 2.844,
+   "images": 165,
+   "pdf": 57,
+   "top_ext": {
+    ".xml": 952,
+    ".png": 84,
+    ".json": 72,
+    ".covjson": 60,
+    ".kmz": 59,
+    ".pdf": 57
+   },
+   "sub": {
+    "frus": {
+     "files": 874,
+     "gb": 0.854,
+     "images": 0
+    },
+    "historyatstate": {
+     "files": 2,
+     "gb": 0.0,
+     "images": 0
+    },
+    "law": {
+     "files": 30,
+     "gb": 0.029,
+     "images": 0
+    },
+    "sport": {
+     "files": 1,
+     "gb": 0.001,
+     "images": 0
+    },
+    "usgs": {
+     "files": 580,
+     "gb": 1.959,
+     "images": 165
+    },
+    "world-bank": {
+     "files": 1,
+     "gb": 0.001,
+     "images": 0
+    }
+   }
+  },
+  "museums": {
+   "files": 8968,
+   "gb": 2.053,
+   "images": 1912,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 7028,
+    ".jpg": 1912,
+    ".jsonl": 24,
+    ".csv": 4
+   },
+   "sub": {
+    "aic": {
+     "files": 337,
+     "gb": 0.014,
+     "images": 0
+    },
+    "ans": {
+     "files": 2388,
+     "gb": 0.02,
+     "images": 0
+    },
+    "mia": {
+     "files": 272,
+     "gb": 0.0,
+     "images": 0
+    },
+    "nga": {
+     "files": 1,
+     "gb": 0.0,
+     "images": 0
+    },
+    "penn": {
+     "files": 3,
+     "gb": 0.153,
+     "images": 0
+    },
+    "princeton": {
+     "files": 1814,
+     "gb": 0.219,
+     "images": 537
+    },
+    "rijksmuseum": {
+     "files": 2284,
+     "gb": 0.988,
+     "images": 696
+    },
+    "smithsonian": {
+     "files": 366,
+     "gb": 0.292,
+     "images": 350
+    },
+    "walters": {
+     "files": 846,
+     "gb": 0.037,
+     "images": 0
+    },
+    "wellcome": {
+     "files": 661,
+     "gb": 0.332,
+     "images": 330
+    }
+   }
+  },
+  "ocr": {
+   "files": 0,
+   "gb": 0.0,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {}
+  },
+  "official": {
+   "files": 3,
+   "gb": 0.297,
+   "images": 0,
+   "pdf": 1,
+   "top_ext": {
+    ".json": 1,
+    ".part": 1,
+    ".pdf": 1
+   },
+   "sub": {
+    "tbmm": {
+     "files": 3,
+     "gb": 0.297,
+     "images": 0
+    }
+   }
+  },
+  "periods": {
+   "files": 1,
+   "gb": 0.008,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".json": 1
+   },
+   "sub": {
+    "periodo": {
+     "files": 1,
+     "gb": 0.008,
+     "images": 0
+    }
+   }
+  },
+  "places": {
+   "files": 14,
+   "gb": 0.503,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".zip": 8,
+    ".gz": 6
+   },
+   "sub": {
+    "admin-divisions": {
+     "files": 2,
+     "gb": 0.025,
+     "images": 0
+    },
+    "al-thurayya": {
+     "files": 1,
+     "gb": 0.093,
+     "images": 0
+    },
+    "awmc": {
+     "files": 1,
+     "gb": 0.168,
+     "images": 0
+    },
+    "natural-earth": {
+     "files": 6,
+     "gb": 0.028,
+     "images": 0
+    },
+    "pleiades": {
+     "files": 4,
+     "gb": 0.188,
+     "images": 0
+    }
+   }
+  },
+  "scripts": {
+   "files": 76,
+   "gb": 0.001,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".py": 54,
+    ".json": 13,
+    ".txt": 6,
+    ".sh": 3
+   },
+   "sub": {
+    "countries": {
+     "files": 19,
+     "gb": 0.0,
+     "images": 0
+    }
+   }
+  },
+  "scripts-and-languages": {
+   "files": 21,
+   "gb": 0.006,
+   "images": 0,
+   "pdf": 9,
+   "top_ext": {
+    ".pdf": 9,
+    ".txt": 7,
+    ".ttf": 5
+   },
+   "sub": {
+    "fonts": {
+     "files": 10,
+     "gb": 0.001,
+     "images": 0
+    },
+    "unicode": {
+     "files": 11,
+     "gb": 0.005,
+     "images": 0
+    }
+   }
+  },
+  "sources-raw": {
+   "files": 16,
+   "gb": 0.001,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".jsonl": 8,
+    ".md": 6,
+    ".py": 1,
+    ".txt": 1
+   }
+  },
+  "texts": {
+   "files": 982,
+   "gb": 0.076,
+   "images": 0,
+   "pdf": 8,
+   "top_ext": {
+    ".wiki": 480,
+    ".html": 480,
+    ".json": 14,
+    ".pdf": 8
+   },
+   "sub": {
+    "articles": {
+     "files": 8,
+     "gb": 0.004,
+     "images": 0
+    },
+    "sefaria": {
+     "files": 14,
+     "gb": 0.033,
+     "images": 0
+    },
+    "wikisource": {
+     "files": 960,
+     "gb": 0.039,
+     "images": 0
+    }
+   }
+  },
+  "wikidata": {
+   "files": 647,
+   "gb": 0.563,
+   "images": 0,
+   "pdf": 0,
+   "top_ext": {
+    ".gz": 617,
+    ".json": 28,
+    ".txt": 2
+   },
+   "sub": {
+    "entities": {
+     "files": 602,
+     "gb": 0.502,
+     "images": 0
+    },
+    "entities-extra": {
+     "files": 15,
+     "gb": 0.043,
+     "images": 0
+    },
+    "queries": {
+     "files": 12,
+     "gb": 0.014,
+     "images": 0
+    },
+    "queries-extra": {
+     "files": 16,
+     "gb": 0.0,
+     "images": 0
+    }
+   }
+  }
+ },
+ "index/gazetteer/turkey-summary.json": {
+  "places": 52796,
+  "divisions": {},
+  "with_wikidata": 52796,
+  "with_geonames": 0,
+  "with_osm": 0,
+  "with_arabic_name": 1464,
+  "with_coordinates": 45761,
+  "coord_order": "lat, lon",
+  "osm_place_kinds": {},
+  "built": "2026-12-26T02:10:18Z",
+  "licences": {
+   "wikidata": "CC0",
+   "geonames": "CC BY 4.0",
+   "osm": "ODbL 1.0 (credit OpenStreetMap contributors; share-alike on derived databases)",
+   "divisions": "CC BY 4.0 (openadmindata.org)"
+  }
+ },
+ "index/wikidata/compact-summary.json": {
+  "items": 307989,
+  "labels_by_language": {
+   "en": 272649,
+   "tr": 243825,
+   "de": 92015,
+   "es": 89848,
+   "fr": 78554,
+   "id": 27557,
+   "ar": 24053,
+   "hy": 21839,
+   "fa": 18045,
+   "el": 17391,
+   "ur": 13640,
+   "ku": 11405,
+   "he": 10989,
+   "ka": 7354,
+   "diq": 7049,
+   "hyw": 2996,
+   "ckb": 2815,
+   "kab": 957,
+   "lad": 709,
+   "ary": 455,
+   "ota": 360,
+   "lzz": 299,
+   "rif": 287,
+   "zgh": 141,
+   "shi": 110,
+   "tzm": 1
+  },
+  "source": "Wikidata (CC0), fetched by scripts/wikidata.py",
+  "file": "index/wikidata/compact.jsonl.gz",
+  "dates": "Wikidata time values kept as given, with precision and calendar (julian or gregorian)"
+ },
+ "index/must-not-miss/summary.json": {
+  "states_and_dynasties": 228,
+  "state_keys_with_rulers": 86,
+  "ruler_rows": 10351,
+  "people-top-1500.json": 1500,
+  "places-top-1000.json": 1000,
+  "buildings-and-sites-top-800.json": 800,
+  "events-top-800.json": 800,
+  "works-top-500.json": 500
+ }
+}

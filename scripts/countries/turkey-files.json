@@ -1,0 +1,296 @@
+[
+ [
+  "periodo",
+  "d.json",
+  "https://data.perio.do/d.json",
+  "periods/periodo/periodo-dataset.json",
+  "CC0 1.0 (PeriodO)"
+ ],
+ [
+  "pleiades",
+  "places-csv",
+  "https://atlantides.org/downloads/pleiades/dumps/pleiades-places-latest.csv.gz",
+  "places/pleiades/pleiades-places-latest.csv.gz",
+  "CC BY 3.0 (Pleiades)"
+ ],
+ [
+  "pleiades",
+  "places-json",
+  "https://atlantides.org/downloads/pleiades/json/pleiades-places-latest.json.gz",
+  "places/pleiades/pleiades-places-latest.json.gz",
+  "CC BY 3.0 (Pleiades)"
+ ],
+ [
+  "pleiades",
+  "names-csv",
+  "https://atlantides.org/downloads/pleiades/dumps/pleiades-names-latest.csv.gz",
+  "places/pleiades/pleiades-names-latest.csv.gz",
+  "CC BY 3.0 (Pleiades)"
+ ],
+ [
+  "pleiades",
+  "locations-csv",
+  "https://atlantides.org/downloads/pleiades/dumps/pleiades-locations-latest.csv.gz",
+  "places/pleiades/pleiades-locations-latest.csv.gz",
+  "CC BY 3.0 (Pleiades)"
+ ],
+ [
+  "natural-earth",
+  "admin0",
+  "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries.zip",
+  "places/natural-earth/ne_10m_admin_0_countries.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "admin0-disputed",
+  "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_disputed_areas.zip",
+  "places/natural-earth/ne_10m_admin_0_disputed_areas.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "admin1",
+  "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_1_states_provinces.zip",
+  "places/natural-earth/ne_10m_admin_1_states_provinces.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "rivers",
+  "https://naciscdn.org/naturalearth/10m/physical/ne_10m_rivers_lake_centerlines.zip",
+  "places/natural-earth/ne_10m_rivers_lake_centerlines.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "populated",
+  "https://naciscdn.org/naturalearth/10m/cultural/ne_10m_populated_places.zip",
+  "places/natural-earth/ne_10m_populated_places.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "natural-earth",
+  "coast",
+  "https://naciscdn.org/naturalearth/10m/physical/ne_10m_coastline.zip",
+  "places/natural-earth/ne_10m_coastline.zip",
+  "Public domain (Natural Earth)"
+ ],
+ [
+  "al-thurayya",
+  "master",
+  "https://codeload.github.com/althurayya/althurayya.github.io/tar.gz/refs/heads/master",
+  "places/al-thurayya/althurayya-master.tar.gz",
+  "CC BY 4.0 (al-Thurayya, Masoumeh Seydi and Maxim Romanov)"
+ ],
+ [
+  "awmc",
+  "geodata",
+  "https://codeload.github.com/AWMC/geodata/tar.gz/refs/heads/master",
+  "places/awmc/awmc-geodata-master.tar.gz",
+  "ODbL 1.0 (Ancient World Mapping Center)"
+ ],
+ [
+  "openfootball",
+  "world",
+  "https://codeload.github.com/openfootball/world/tar.gz/refs/heads/master",
+  "modern/sport/openfootball-world-master.tar.gz",
+  "CC0 1.0 (openfootball)"
+ ],
+ [
+  "historyatstate",
+  "visits",
+  "https://codeload.github.com/HistoryAtState/visits/tar.gz/refs/heads/master",
+  "modern/historyatstate/visits-master.tar.gz",
+  "CC0 1.0 (Office of the Historian)"
+ ],
+ [
+  "historyatstate",
+  "travels",
+  "https://codeload.github.com/HistoryAtState/travels/tar.gz/refs/heads/master",
+  "modern/historyatstate/travels-master.tar.gz",
+  "CC0 1.0 (Office of the Historian)"
+ ],
+ [
+  "penn-museum",
+  "collections-csv",
+  "https://collections.penn.museum/collections/assets/data/Penn_Museum_Collections_Data.csv",
+  "museums/penn/Penn_Museum_Collections_Data.csv",
+  "CC BY 4.0 (Penn Museum)"
+ ],
+ [
+  "geoboundaries",
+  "TUR-ADM1",
+  "https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbOpen/TUR/ADM1/geoBoundaries-TUR-ADM1-all.zip",
+  "places/admin-divisions/geoBoundaries-TUR-ADM1-all.zip",
+  "CC BY 4.0 / ODbL as per geoBoundaries metadata"
+ ],
+ [
+  "geoboundaries",
+  "TUR-ADM2",
+  "https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbOpen/TUR/ADM2/geoBoundaries-TUR-ADM2-all.zip",
+  "places/admin-divisions/geoBoundaries-TUR-ADM2-all.zip",
+  "CC BY 4.0 / ODbL as per geoBoundaries metadata"
+ ],
+ [
+  "world-bank",
+  "wdi-tur",
+  "https://api.worldbank.org/v2/en/country/TUR?downloadformat=csv",
+  "modern/world-bank/wdi-turkey-all-indicators.zip",
+  "CC BY 4.0 (World Bank)"
+ ],
+ [
+  "constituteproject",
+  "constitution-2017-en",
+  "https://www.constituteproject.org/constitution/Turkey_2017.pdf",
+  "modern/law/constitutions/constitution-1982-as-amended-2017-en-constituteproject.pdf",
+  "CC BY-NC 3.0 text (Constitute); constitution text itself is an official text: read and cite"
+ ],
+ [
+  "unicode",
+  "U10C00",
+  "https://www.unicode.org/charts/PDF/U10C00.pdf",
+  "scripts-and-languages/unicode/U10C00-old-turkic.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U14400",
+  "https://www.unicode.org/charts/PDF/U14400.pdf",
+  "scripts-and-languages/unicode/U14400-anatolian-hieroglyphs.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U10280",
+  "https://www.unicode.org/charts/PDF/U10280.pdf",
+  "scripts-and-languages/unicode/U10280-lycian.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U102A0",
+  "https://www.unicode.org/charts/PDF/U102A0.pdf",
+  "scripts-and-languages/unicode/U102A0-carian.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U10920",
+  "https://www.unicode.org/charts/PDF/U10920.pdf",
+  "scripts-and-languages/unicode/U10920-lydian.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U0600",
+  "https://www.unicode.org/charts/PDF/U0600.pdf",
+  "scripts-and-languages/unicode/U0600-arabic.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U0530",
+  "https://www.unicode.org/charts/PDF/U0530.pdf",
+  "scripts-and-languages/unicode/U0530-armenian.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U0370",
+  "https://www.unicode.org/charts/PDF/U0370.pdf",
+  "scripts-and-languages/unicode/U0370-greek.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "U12000",
+  "https://www.unicode.org/charts/PDF/U12000.pdf",
+  "scripts-and-languages/unicode/U12000-cuneiform.pdf",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "UnicodeData.txt",
+  "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt",
+  "scripts-and-languages/unicode/UnicodeData.txt",
+  "Unicode License v3"
+ ],
+ [
+  "unicode",
+  "ScriptExtensions.txt",
+  "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt",
+  "scripts-and-languages/unicode/ScriptExtensions.txt",
+  "Unicode License v3"
+ ],
+ [
+  "google-fonts",
+  "NotoSansOldTurkic-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosansoldturkic/NotoSansOldTurkic-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansOldTurkic-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosansoldturkic",
+  "https://github.com/google/fonts/raw/main/ofl/notosansoldturkic/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosansoldturkic.txt",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "NotoSansAnatolianHieroglyphs-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosansanatolianhieroglyphs/NotoSansAnatolianHieroglyphs-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansAnatolianHieroglyphs-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosansanatolianhieroglyphs",
+  "https://github.com/google/fonts/raw/main/ofl/notosansanatolianhieroglyphs/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosansanatolianhieroglyphs.txt",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "NotoSansLycian-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosanslycian/NotoSansLycian-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansLycian-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosanslycian",
+  "https://github.com/google/fonts/raw/main/ofl/notosanslycian/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosanslycian.txt",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "NotoSansCarian-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosanscarian/NotoSansCarian-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansCarian-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosanscarian",
+  "https://github.com/google/fonts/raw/main/ofl/notosanscarian/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosanscarian.txt",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "NotoSansLydian-Regular.ttf",
+  "https://github.com/google/fonts/raw/main/ofl/notosanslydian/NotoSansLydian-Regular.ttf",
+  "scripts-and-languages/fonts/NotoSansLydian-Regular.ttf",
+  "OFL 1.1"
+ ],
+ [
+  "google-fonts",
+  "OFL-notosanslydian",
+  "https://github.com/google/fonts/raw/main/ofl/notosanslydian/OFL.txt",
+  "scripts-and-languages/fonts/OFL-notosanslydian.txt",
+  "OFL 1.1"
+ ]
+]

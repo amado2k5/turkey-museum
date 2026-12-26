@@ -1,0 +1,93 @@
+[
+ [
+  "edak",
+  "edak_beta_2025.2.csmc",
+  "https://www.fdr.uni-hamburg.de/record/18503/files/edak_beta_2025.2.csmc?download=1",
+  "datasets/inscriptions/edak/edak_beta_2025.2.csmc",
+  "CC BY 4.0 (Epigraphic Database of Ancient Asia Minor, EDAK beta 2025.2, FDR Hamburg record 18503)"
+ ],
+ [
+  "izmir-opendata",
+  "antikkentler",
+  "https://openapi.izmir.bel.tr/api/ibb/cbs/antikkentler",
+  "datasets/izmir-open-data/antikkentler.json",
+  "CC BY 4.0 (İzmir Metropolitan Municipality Open Data License, https://acikveri.bizizmir.com/en/license: 'Includes public sector information licensed under Attribution 4.0 International (CC BY 4.0)')"
+ ],
+ [
+  "izmir-opendata",
+  "antikkentyapilari",
+  "https://openapi.izmir.bel.tr/api/ibb/cbs/antikkentyapilari",
+  "datasets/izmir-open-data/antikkentyapilari.json",
+  "CC BY 4.0 (İzmir Metropolitan Municipality Open Data License)"
+ ],
+ [
+  "izmir-opendata",
+  "muzeler",
+  "https://openapi.izmir.bel.tr/api/ibb/cbs/muzeler",
+  "datasets/izmir-open-data/muzeler.json",
+  "CC BY 4.0 (İzmir Metropolitan Municipality Open Data License)"
+ ],
+ [
+  "mdpi",
+  "religions-16-00366",
+  "https://mdpi-res.com/d_attachment/religions/religions-16-00366/article_deploy/religions-16-00366.pdf?version=1741932681",
+  "texts/articles/mdpi/religions-16-00366-one-hundred-years-of-bloodshed.pdf",
+  "CC BY (MDPI open access; page dc.rights https://creativecommons.org/licenses/by/3.0/). Perspective: the author's genocide interpretation of anti-Christian violence 1894-1924"
+ ],
+ [
+  "mdpi",
+  "ijerph-19-00081",
+  "https://mdpi-res.com/d_attachment/ijerph/ijerph-19-00081/article_deploy/ijerph-19-00081.pdf?version=1640175629",
+  "texts/articles/mdpi/ijerph-19-00081-dersim-transgenerational-trauma.pdf",
+  "CC BY (MDPI open access; page dc.rights https://creativecommons.org/licenses/by/3.0/). Perspective: survivor-family trauma research on Dersim 1937-38"
+ ],
+ [
+  "dergipark",
+  "321652",
+  "https://dergipark.org.tr/en/download/article-file/321652",
+  "texts/articles/dergipark/trakyasobed-326395-ermeni-iddialarinin-tarihsel-gecersizligi.pdf",
+  "CC BY 4.0 per the journal statement quoted in the catalogue (Trakya University Journal of Social Sciences); not shown on the article page. Perspective: Turkish official / denial position on 1915"
+ ],
+ [
+  "dergipark",
+  "282840",
+  "https://dergipark.org.tr/en/download/article-file/282840",
+  "texts/articles/dergipark/gumusmaviatlas-297457-seyyid-abdulkadir.pdf",
+  "CC BY 4.0 per the journal statement quoted in the catalogue (Mavi Atlas). Perspective: Turkish academic biography"
+ ],
+ [
+  "dergipark",
+  "5934230",
+  "https://dergipark.org.tr/en/download/article-file/5934230",
+  "texts/articles/dergipark/nesir-1934845-comic-routines-turkish-theatre.pdf",
+  "CC BY 4.0 (article page links creativecommons.org/licenses/by/4.0)"
+ ],
+ [
+  "dergipark",
+  "2172089",
+  "https://dergipark.org.tr/en/download/article-file/2172089",
+  "texts/articles/dergipark/gumusmaviatlas-1052709-denizaltilar.pdf",
+  "CC BY 4.0 per the journal statement quoted in the catalogue (Mavi Atlas)"
+ ],
+ [
+  "dergipark",
+  "4898424",
+  "https://dergipark.org.tr/en/download/article-file/4898424",
+  "texts/articles/dergipark/sinefilozofi-4898424-deli-deli-kupeli-12-eylul.pdf",
+  "CC BY 4.0 ('Bu makale Creative Commons Atıf 4.0 Uluslararası Lisansı ile lisanslanmıştır', as quoted in the catalogue)"
+ ],
+ [
+  "dergipark",
+  "1005913",
+  "https://dergipark.org.tr/en/download/article-file/1005913",
+  "texts/articles/dergipark/1005913-ali-haydar-efendi-madenlerle-sabit-borclar.pdf",
+  "CC BY 4.0 ('Bu eser Creative Commons Atıf 4.0 Uluslararası Lisansı ile lisanslanmıştır', as quoted in the catalogue)"
+ ],
+ [
+  "official-docs",
+  "law-6752",
+  "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6752.pdf",
+  "modern/law/founding-laws/law-6752-2016-kahramankazan-and-15-july-holiday.pdf",
+  "Official text (Law 5846 art. 31: laws are free to use)"
+ ]
+]

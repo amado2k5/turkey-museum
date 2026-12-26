@@ -1,0 +1,3005 @@
+{
+ "note": "Internet Archive items for turkey.islam.museum (Anatolia and Eastern Thrace, all eras; Ottoman lands elsewhere only where the story passes through them). Every identifier was checked through IA's own metadata API (/metadata/<id>) on 25 December 2026. 'pd' = published before 1931 according to the IA metadata of the item (its date field, a Hijri or Rumi year in that field, a date stated in its title or description, or for the Toronto Salname-i Devlet volumes the Hijri year in the identifier), so public domain in the US; manuscripts (BULAC MS.TURC) are pre-1900 copies. 'read-only' = a lending-library item (IA 'access-restricted'), a 1931-or-later edition, or an item whose date cannot be shown from IA metadata (the undated vilayet salnames, Tarih-i Asım, Halide Edib's Memoirs, the Treaty of Sèvres upload; the Türk Tarih Encümeni volumes because the series ran into 1931): read and cited, never republished (islam.museum sources policy). Contested modern topics (1915 and the Armenians, the Greek-Turkish war, Pontus, Smyrna) are covered by sources from each side, each label naming whose perspective it is; they are listed for labelled perspectives, never as the museum's voice. No Qur'an editions; nothing by, about or sympathetic to a designated organisation. An optional fifth element is a regex: only PDFs whose names match are fetched. Choices, rejected items and uncertain dates: sources-raw/turkey-books-curation-notes.md.",
+ "items": [
+  [
+   "amasyatrhi01yasauoft",
+   "Hüseyin Hüsameddin, Amasya tarihi, vol. 1 (Istanbul 1911-13)",
+   "pd",
+   "ota"
+  ],
+  [
+   "amasyatrhi02yasauoft",
+   "Hüseyin Hüsameddin, Amasya tarihi, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "amasyatrhi04yasauoft",
+   "Hüseyin Hüsameddin, Amasya tarihi (Toronto vol. 4)",
+   "pd",
+   "ota"
+  ],
+  [
+   "amasyatarihicilt3",
+   "Hüseyin Hüsameddin, Amasya tarihi, vol. 3 (1927)",
+   "pd",
+   "ota"
+  ],
+  [
+   "amasyatarihicilt4",
+   "Hüseyin Hüsameddin, Amasya tarihi, vol. 4 part 1 (1928)",
+   "pd",
+   "ota"
+  ],
+  [
+   "anlyalivsitrhi00fikr",
+   "Süleyman Fikri, Antalya livası tarihi (1922)",
+   "pd",
+   "ota"
+  ],
+  [
+   "arsiddsulnlsesin00uzun",
+   "Uzunçarşılı (ed.), Karesi İdadi-Sultani lisesine mahsus salname (1923)",
+   "pd",
+   "ota"
+  ],
+  [
+   "aydinvilyetineme00bura",
+   "Bursalı Mehmed Tahir, Aydın vilayetine mensub meşayih, ulema, şuara ... (1906)",
+   "pd",
+   "ota"
+  ],
+  [
+   "devletialiyeios6v10hayr",
+   "Hayrullah Efendi, Devlet-i Aliye-i Osmaniye tarihi, vols. 6-10",
+   "pd",
+   "ota"
+  ],
+  [
+   "devletialiyeiosm1118hayr",
+   "Hayrullah Efendi, Devlet-i Aliye-i Osmaniye tarihi, vols. 11-18",
+   "pd",
+   "ota"
+  ],
+  [
+   "devletialyeiled00turk",
+   "Devlet-i Aliye ile düvel-i mütehabbe (treaties of the Ottoman state, 1859)",
+   "pd",
+   "ota"
+  ],
+  [
+   "edirnerehnmsi00osma",
+   "Tosyavizade Rifat Osman, Edirne rehnüması (1920)",
+   "pd",
+   "ota"
+  ],
+  [
+   "edirnevilyetslnm00edir",
+   "Edirne vilayeti salnamesi",
+   "read-only",
+   "ota"
+  ],
+  [
+   "evfihmynnere00turkuoft",
+   "İnal (ed.), Evkaf-ı Hümayun Nezaretinin tarihçe-i teşkilatı (1919)",
+   "pd",
+   "ota"
+  ],
+  [
+   "evliyaelebisey01evliuoft",
+   "Evliya Çelebi, Seyahatname, vol. 1 (Istanbul 1314/1896)",
+   "pd",
+   "ota"
+  ],
+  [
+   "evliyaelebisey02evliuoft",
+   "Evliya Çelebi, Seyahatname, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "evliyaelebisey03evliuoft",
+   "Evliya Çelebi, Seyahatname, vol. 3",
+   "pd",
+   "ota"
+  ],
+  [
+   "evliyaelebisey04evliuoft",
+   "Evliya Çelebi, Seyahatname, vol. 4",
+   "pd",
+   "ota"
+  ],
+  [
+   "evliyaelebisey05evliuoft",
+   "Evliya Çelebi, Seyahatname, vol. 5",
+   "pd",
+   "ota"
+  ],
+  [
+   "evliyaelebisey06evliuoft",
+   "Evliya Çelebi, Seyahatname, vol. 6",
+   "pd",
+   "ota"
+  ],
+  [
+   "evliyaelebisey07evliuoft",
+   "Evliya Çelebi, Seyahatname, vol. 7",
+   "pd",
+   "ota"
+  ],
+  [
+   "evliyaelebisey08evliuoft",
+   "Evliya Çelebi, Seyahatname, vol. 8",
+   "pd",
+   "ota"
+  ],
+  [
+   "evliyaelebiseyah09evli",
+   "Evliya Çelebi, Seyahatname, vol. 9",
+   "pd",
+   "ota"
+  ],
+  [
+   "evliyaelebisey10evliuoft",
+   "Evliya Çelebi, Seyahatname, vol. 10",
+   "pd",
+   "ota"
+  ],
+  [
+   "fethiosaninyevet00istn",
+   "Feth-i Konstantiniyye ve tarif-i Ayasofya (1273/1856-57)",
+   "pd",
+   "ota"
+  ],
+  [
+   "hatirata00niyauoft",
+   "Resneli Niyazi, Hatırat (1908)",
+   "pd",
+   "ota"
+  ],
+  [
+   "htillveinkilbios00nadi",
+   "Yunus Nadi, İhtilal ve inkılab-ı Osmani (1909)",
+   "pd",
+   "ota"
+  ],
+  [
+   "irimseferimehrie00amed",
+   "Ahmed Muhtar Paşa, Kırım seferi (Crimean War 1853-56) (1922)",
+   "pd",
+   "ota"
+  ],
+  [
+   "kmsellme01emse",
+   "Şemseddin Sami, Kamusü'l-a'lam, vol. 1 (1889)",
+   "pd",
+   "ota"
+  ],
+  [
+   "kmsellme02emse",
+   "Şemseddin Sami, Kamusü'l-a'lam, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "kmsellme03emse",
+   "Şemseddin Sami, Kamusü'l-a'lam, vol. 3",
+   "pd",
+   "ota"
+  ],
+  [
+   "kmsellme04emse",
+   "Şemseddin Sami, Kamusü'l-a'lam, vol. 4",
+   "pd",
+   "ota"
+  ],
+  [
+   "kmsellmemse05emse",
+   "Şemseddin Sami, Kamusü'l-a'lam, vol. 5",
+   "pd",
+   "ota"
+  ],
+  [
+   "kamsellm06emse",
+   "Şemseddin Sami, Kamusü'l-a'lam, vol. 6",
+   "pd",
+   "ota"
+  ],
+  [
+   "knhelahbar0102liuoft",
+   "Gelibolulu Mustafa Ali, Künhü'l-ahbar, vols. 1-2 (1860s)",
+   "pd",
+   "ota"
+  ],
+  [
+   "lehceiosmn00amaduoft",
+   "Ahmed Vefik Paşa, Lehce-i Osmani (1888)",
+   "pd",
+   "ota"
+  ],
+  [
+   "mereltevrh01amda",
+   "Şemdanizade Fındıklılı Süleyman, Mür'i't-tevarih, vol. 1 (1919)",
+   "pd",
+   "ota"
+  ],
+  [
+   "mecelleiakmiadly00ahme",
+   "Mecelle-i ahkam-ı adliye (Ottoman civil code, Ahmed Cevdet et al.) (1883)",
+   "pd",
+   "ota"
+  ],
+  [
+   "mecelleiumrubele01ergiuoft",
+   "Osman Nuri Ergin, Mecelle-i umur-ı belediye, vol. 1 (1912)",
+   "pd",
+   "ota"
+  ],
+  [
+   "mecelleiumrubele02ergiuoft",
+   "Osman Nuri Ergin, Mecelle-i umur-ı belediye, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "memlikosmnyenint00ceva",
+   "Ali Cevad, Memalik-i Osmaniye'nin tarih ve coğrafya lugatı (1895)",
+   "pd",
+   "ota"
+  ],
+  [
+   "memlikosmnyenint01ceva",
+   "Ali Cevad, Memalik-i Osmaniye'nin tarih ve coğrafya lugatı (1895), vol. 1",
+   "pd",
+   "ota"
+  ],
+  [
+   "musavvariesfarib00kr",
+   "Mehmed Şükrü, Musavver esfar-ı bahriye-i Osmaniye (Ottoman naval campaigns) (1889)",
+   "pd",
+   "ota"
+  ],
+  [
+   "nuhbeteltevarihv00mehmuoft",
+   "Mehmed b. Mehmed, Nuhbetü't-tevarih ve'l-ahbar (1859)",
+   "pd",
+   "ota"
+  ],
+  [
+   "osmanlimellifl02burs",
+   "Bursalı Mehmed Tahir, Osmanlı müellifleri, vol. 2 (1914)",
+   "pd",
+   "ota"
+  ],
+  [
+   "osmanlitrh01namkuoft",
+   "Namık Kemal, Osmanlı tarihi, vol. 1 (1908)",
+   "pd",
+   "ota"
+  ],
+  [
+   "osmanlitrh02namkuoft",
+   "Namık Kemal, Osmanlı tarihi, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "osmanlitrh03namkuoft",
+   "Namık Kemal, Osmanlı tarihi, vol. 3",
+   "pd",
+   "ota"
+  ],
+  [
+   "osmanlitrh04namkuoft",
+   "Namık Kemal, Osmanlı tarihi, vol. 4",
+   "pd",
+   "ota"
+  ],
+  [
+   "osmnliittidveter00ttihuoft",
+   "İttihad ve Terakki Cemiyeti, nizamnamesi",
+   "pd",
+   "ota"
+  ],
+  [
+   "salnamaidevlet1274istauoft",
+   "Salname-i Devlet-i Aliye-i Osmaniye, 1274 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "salnamaidevlet1286istauoft",
+   "Salname-i Devlet-i Aliye-i Osmaniye, 1286 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "salnamaidevlet1305istauoft",
+   "Salname-i Devlet-i Aliye-i Osmaniye, 1305 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "salnamaidevlet1327istauoft",
+   "Salname-i Devlet-i Aliye-i Osmaniye, 1327 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "salnamaidevlet1330istauoft",
+   "Salname-i Devlet-i Aliye-i Osmaniye, 1330 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "sanizadetarihi01aniz",
+   "Şanizade Mehmed Ataullah, Tarih, vol. 1 (1873)",
+   "pd",
+   "ota"
+  ],
+  [
+   "sanizadetarihi03aniz",
+   "Şanizade Mehmed Ataullah, Tarih, vol. 3",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihisanizade01sani",
+   "Şanizade Mehmed Ataullah, Tarih (1867 edition), vol. 1",
+   "pd",
+   "ota"
+  ],
+  [
+   "sicilliosmani01sruoft",
+   "Mehmed Süreyya, Sicill-i Osmani, vol. 1 (1890)",
+   "pd",
+   "ota"
+  ],
+  [
+   "sicilliosmani03sruoft",
+   "Mehmed Süreyya, Sicill-i Osmani, vol. 3",
+   "pd",
+   "ota"
+  ],
+  [
+   "sicilliosmani04sruoft",
+   "Mehmed Süreyya, Sicill-i Osmani, vol. 4",
+   "pd",
+   "ota"
+  ],
+  [
+   "slnmeiasker1908stnbuoft",
+   "Salname-i askeri (military yearbook)",
+   "pd",
+   "ota"
+  ],
+  [
+   "devatlmeyihmaz00ahme",
+   "Ahmed Rifat, Devhatü'l-meşayih ma'a zeyl (the Şeyhülislams)",
+   "pd",
+   "ota"
+  ],
+  [
+   "ariirtrh00readuoft",
+   "Ali Reşad, Asr-ı ahir tarihi (1912)",
+   "pd",
+   "ota"
+  ],
+  [
+   "osmnllkesindeh00cami",
+   "Cami, Osmanlı ülkesinde Hıristiyan Türkler (Karamanlides) (1919)",
+   "pd",
+   "ota"
+  ],
+  [
+   "taceltevarih01sadeuoft",
+   "Hoca Sadeddin, Tacü't-tevarih, vol. 1 (1862)",
+   "pd",
+   "ota"
+  ],
+  [
+   "taceltevarih02sadeuoft",
+   "Hoca Sadeddin, Tacü't-tevarih, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "tevarihaliosma00ipaauoft",
+   "Aşıkpaşazade, Tevarih-i Al-i Osman (Istanbul 1332/1914)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tevarihiliosma00lutfuoft",
+   "Lütfi Paşa, Tevarih-i Al-i Osman (1922)",
+   "pd",
+   "ota"
+  ],
+  [
+   "solkzadetarihi00solauoft",
+   "Solakzade Mehmed Hemdemi, Tarih (1880)",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhicevdet01ahmeuoft",
+   "Ahmed Cevdet Paşa, Tarih-i Cevdet, vol. 1",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhicevdet02ahmeuoft",
+   "Ahmed Cevdet Paşa, Tarih-i Cevdet, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhicevdet03ahmeuoft",
+   "Ahmed Cevdet Paşa, Tarih-i Cevdet, vol. 3",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhicevdet04ahmeuoft",
+   "Ahmed Cevdet Paşa, Tarih-i Cevdet, vol. 4",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhicevdet05ahmeuoft",
+   "Ahmed Cevdet Paşa, Tarih-i Cevdet, vol. 5",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhicevdet06ahmeuoft",
+   "Ahmed Cevdet Paşa, Tarih-i Cevdet, vol. 6",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhicevdet07ahmeuoft",
+   "Ahmed Cevdet Paşa, Tarih-i Cevdet, vol. 7",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhicevdet08ahmeuoft",
+   "Ahmed Cevdet Paşa, Tarih-i Cevdet, vol. 8",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhicevdet09ahmeuoft",
+   "Ahmed Cevdet Paşa, Tarih-i Cevdet, vol. 9",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhicevdet10ahmeuoft",
+   "Ahmed Cevdet Paşa, Tarih-i Cevdet, vol. 10",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhicevdet11ahmeuoft",
+   "Ahmed Cevdet Paşa, Tarih-i Cevdet, vol. 11",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhicevdet12ahmeuoft",
+   "Ahmed Cevdet Paşa, Tarih-i Cevdet, vol. 12",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihiltfi01ltuoft",
+   "Ahmed Lütfi, Tarih-i Lütfi, vol. 1 (1873)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihiltfi02ltuoft",
+   "Ahmed Lütfi, Tarih-i Lütfi, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhiluf03lufa",
+   "Ahmed Lütfi, Tarih-i Lütfi, vol. 3",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihiltfi04ltuoft",
+   "Ahmed Lütfi, Tarih-i Lütfi, vol. 4",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihiltfi08ltuoft",
+   "Ahmed Lütfi, Tarih-i Lütfi, vol. 8",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihipeevi01peuoft",
+   "İbrahim Peçevi, Tarih-i Peçevi, vol. 1 (1866)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihipeevi02peuoft",
+   "İbrahim Peçevi, Tarih-i Peçevi, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihirid01riuoft",
+   "Mehmed Raşid, Tarih-i Raşid, vol. 1 (1865)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihirid02riuoft",
+   "Mehmed Raşid, Tarih-i Raşid, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihirid03riuoft",
+   "Mehmed Raşid, Tarih-i Raşid, vol. 3",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihirid04riuoft",
+   "Mehmed Raşid, Tarih-i Raşid, vol. 4",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihirid05riuoft",
+   "Mehmed Raşid, Tarih-i Raşid, vol. 5",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihirid06riuoft",
+   "Mehmed Raşid, Tarih-i Raşid, vol. 6",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihisaf00tak",
+   "Taşköprüzade Kemaleddin, Tarih-i Safi (1870)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihiselniki00seluoft",
+   "Selaniki Mustafa, Tarih-i Selaniki (1864)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tercmeiaiinumn00shkuuoft",
+   "Taşköprüzade, Şakaik-ı Nu'maniye, tr. Mecdi (1852)",
+   "pd",
+   "ota"
+  ],
+  [
+   "zeyliayi00ayauuoft",
+   "Nev'izade Atai, Zeyl-i Şakaik (1851)",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhninci00mehmuoft",
+   "Nişancı Mehmed Paşa, Tarih (1862)",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhiaima01ayntuoft",
+   "Ahmed Asım Ayıntabi, Tarih-i Asım, vol. 1",
+   "read-only",
+   "ota"
+  ],
+  [
+   "trhiaima02ayntuoft",
+   "Ahmed Asım Ayıntabi, Tarih-i Asım, vol. 2",
+   "read-only",
+   "ota"
+  ],
+  [
+   "trhibrsa00smlbuoft",
+   "İsmail Beliğ, Güldeste-i riyaz-ı irfan (Tarih-i Bursa) (1884)",
+   "pd",
+   "ota"
+  ],
+  [
+   "trheierurm00nusr",
+   "Mehmed Nusret, Tarihçe-i Erzurum (1922)",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhisiysdevletia01km",
+   "Kıbrıslı Kamil Paşa, Tarih-i siyasi-i Devlet-i Aliye-i Osmaniye, vol. 1 (1909)",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhisiysdevletia02km",
+   "Kıbrıslı Kamil Paşa, Tarih-i siyasi, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhisiysdevletia03km",
+   "Kıbrıslı Kamil Paşa, Tarih-i siyasi, vol. 3",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhisulnmemedhni00krituoft",
+   "Kritoboulos, Tarih-i Sultan Mehmed Han-ı Sani, Turkish tr. (1910)",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhidevletiosmny01abdu",
+   "Abdurrahman Şeref, Tarih-i Devlet-i Osmaniye, vol. 1 (1897)",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhidevletiosmny02abdu",
+   "Abdurrahman Şeref, Tarih-i Devlet-i Osmaniye, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhiglenimarif01fera",
+   "Feraizizade Mehmed Said, Tarih-i Gülşen-i maarif, vol. 1 (1836)",
+   "pd",
+   "ota"
+  ],
+  [
+   "trhiglenimarif02fera",
+   "Feraizizade Mehmed Said, Tarih-i Gülşen-i maarif, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "vekyiletifiender00hizi",
+   "Hafız Hızır İlyas, Vekayi-i letaif-i Enderun (1849)",
+   "pd",
+   "ota"
+  ],
+  [
+   "vesaikitarihiyev00hayr",
+   "Hayreddin, Vesaik-i tarihiye ve siyasiye (1908)",
+   "pd",
+   "ota"
+  ],
+  [
+   "trkmedeniyettr01gk",
+   "Ziya Gökalp, Türk medeniyet tarihi (1922)",
+   "pd",
+   "ota"
+  ],
+  [
+   "trkistiklalhar00keriuoft",
+   "Cevdet Kerim, Türk istiklal harbi (1922)",
+   "pd",
+   "ota"
+  ],
+  [
+   "avnniliosmn00aynuoft",
+   "Ayn Ali, Kavanin-i Al-i Osman (1863)",
+   "pd",
+   "ota"
+  ],
+  [
+   "bursatarihi00abd",
+   "Abdülkadir, Bursa tarihi (1909)",
+   "pd",
+   "ota"
+  ],
+  [
+   "kamusitrki00emse",
+   "Şemseddin Sami, Kamus-ı Türki (1899)",
+   "pd",
+   "ota"
+  ],
+  [
+   "memalikiosmaniye00alit",
+   "Ali Tevfik, Memalik-i Osmaniye coğrafyası",
+   "pd",
+   "ota"
+  ],
+  [
+   "mirtadletyhdtrih00lf",
+   "Ahmed Lütfi, Mir'at-ı adalet (history of Ottoman justice) (1886)",
+   "pd",
+   "ota"
+  ],
+  [
+   "onuncuasirhicrid00ahmeuoft",
+   "Ahmet Refik, Onuncu asr-ı hicride İstanbul hayatı (1914)",
+   "pd",
+   "ota"
+  ],
+  [
+   "osmanlitekitatve00mahmuoft",
+   "Mahmud Şevket Paşa, Osmanlı teşkilat ve kıyafet-i askeriyesi (1907)",
+   "pd",
+   "ota"
+  ],
+  [
+   "salnameinezareti00turkuoft",
+   "Salname-i Nezaret-i Maarif (1898)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihiata0405atatuoft",
+   "Tayyarzade Ahmed Ata, Tarih-i Ata, vols. 4-5 (1876)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tezkereilatifi00latiuoft",
+   "Latifi, Tezkire (1896)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tezkireisalim00mirzuoft",
+   "Mirzazade Salim, Tezkire (1897)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tezkiretlbny00smuauoft",
+   "Sai Mustafa Çelebi, Tezkiretü'l-bünyan (Mimar Sinan's memoir) (1897)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tezkireiseh00ediruoft",
+   "Sehi Bey, Tezkire (1907)",
+   "pd",
+   "ota"
+  ],
+  [
+   "ziyaretievliya00ilma",
+   "Hocazade Ahmed Hilmi, Ziyaret-i evliya (Istanbul saints' tombs) (1907)",
+   "pd",
+   "ota"
+  ],
+  [
+   "trkedebytitrhi01kpuoft",
+   "Mehmed Fuad Köprülü, Türk edebiyatı tarihi (1920)",
+   "pd",
+   "ota"
+  ],
+  [
+   "ahkmlevkaf0001me",
+   "Ömer Hilmi, Ahkamü'l-evkaf (1889)",
+   "pd",
+   "ota"
+  ],
+  [
+   "anadoluinklabmca0001me",
+   "Mehmed Arif, Anadolu inkılabı: mücahedat-ı milliye hatıratı (1921)",
+   "pd",
+   "ota"
+  ],
+  [
+   "bebkasrlktrktabb008800",
+   "Osman Şevki Uludağ, Beşbuçuk asırlık Türk tababeti tarihi (1925)",
+   "pd",
+   "ota"
+  ],
+  [
+   "bildiklerimttiha008800",
+   "Mehmed Salahi, Bildiklerim: İttihad ve Terakki ... (1918)",
+   "pd",
+   "ota"
+  ],
+  [
+   "buyukharb19141910003tu",
+   "Turkish General Staff, Büyük Harb 1914-1918, vol. 3 (1925)",
+   "pd",
+   "ota"
+  ],
+  [
+   "dsturkavaninveni00turk",
+   "Düstur (Ottoman law code collection) (1863)",
+   "pd",
+   "ota"
+  ],
+  [
+   "hdavendigrvilyet00unse",
+   "Hüdavendigar vilayeti salname-i resmisi",
+   "read-only",
+   "ota"
+  ],
+  [
+   "lozansulhmuahede00turk",
+   "Lozan sulh muahedenamesi (Treaty of Lausanne, Turkish text) (1923)",
+   "pd",
+   "ota"
+  ],
+  [
+   "luhudvemakabiria0001mz",
+   "Müze-i Hümayun, Luhud ve makabir-i atika kataloğu (1892)",
+   "pd",
+   "ota"
+  ],
+  [
+   "saitpaannhatrat00sait",
+   "Küçük Said Paşa, Hatırat (1912)",
+   "pd",
+   "ota"
+  ],
+  [
+   "salnameyidevleti00unse",
+   "Salname-i Devlet-i Aliye-i Osmaniye (OSU copy a)",
+   "pd",
+   "ota"
+  ],
+  [
+   "ssizafer1241008800",
+   "Esad Efendi, Üss-i zafer (abolition of the Janissaries) (1827)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihiosmanencme110unse",
+   "Tarih-i Osmani Encümeni mecmuası, supplements nos. 1-10 (1910s)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihiosmanencme112unse",
+   "Tarih-i Osmani Encümeni mecmuası (OSU vol. b)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihiosmanencme3777unse",
+   "Tarih-i Osmani Encümeni mecmuası (OSU vol. c)",
+   "pd",
+   "ota"
+  ],
+  [
+   "turktarihencumen1911unse",
+   "Türk Tarih Encümeni mecmuası (IA volume '1911')",
+   "read-only",
+   "ota"
+  ],
+  [
+   "turktarihencumen1912unse",
+   "Türk Tarih Encümeni mecmuası (IA volume '1912')",
+   "read-only",
+   "ota"
+  ],
+  [
+   "turktarihencumen1915unse",
+   "Türk Tarih Encümeni mecmuası (IA volume '1915')",
+   "read-only",
+   "ota"
+  ],
+  [
+   "tarihivasfmahasi01ahme",
+   "Ahmed Vasıf, Mehasinü'l-asar ve hakaikü'l-ahbar, vol. 1 (1830)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihivasfmahasi02ahme",
+   "Ahmed Vasıf, Mehasinü'l-asar, vol. 2",
+   "pd",
+   "ota"
+  ],
+  [
+   "trkstikllharbiga008800",
+   "Cevdet Kerim İncedayı, Türk İstiklal Harbi: garp cephesi (1925)",
+   "pd",
+   "ota"
+  ],
+  [
+   "turkkanunumedens0001tu",
+   "Türk kanun-ı medenisi (Turkish Civil Code) (1926)",
+   "pd",
+   "ota"
+  ],
+  [
+   "turkiyecumhuriye00turk",
+   "TBMM, Yeni Türk Ceza Kanunu (1926)",
+   "pd",
+   "ota"
+  ],
+  [
+   "umumnfustahriri20004tu",
+   "Umumi nüfus tahriri 28 Teşrinievvel 1927: muvakkat rakamlar (1927 census)",
+   "pd",
+   "ota"
+  ],
+  [
+   "tarihinaima008800",
+   "Naima, Tarih-i Naima (Müteferrika press, 1734)",
+   "pd",
+   "ota"
+  ],
+  [
+   "1295-dustur",
+   "Düstur, Kanun-i esasi (Ottoman constitution of 1876) (1877)",
+   "pd",
+   "ota"
+  ],
+  [
+   "muzeihumajunmask02gali",
+   "İsmail Galib, Müze-i Hümayun meskukat-ı kadime-i İslamiye kataloğu, vol. 2 (1894)",
+   "pd",
+   "ota"
+  ],
+  [
+   "muzeihumajunmask03gali",
+   "İsmail Galib, Müze-i Hümayun coin catalogue, vol. 3",
+   "pd",
+   "ota"
+  ],
+  [
+   "muzeihumajunmask04gali",
+   "İsmail Galib, Müze-i Hümayun coin catalogue, vol. 4",
+   "pd",
+   "ota"
+  ],
+  [
+   "muzeihumajunmask06gali",
+   "İsmail Galib, Müze-i Hümayun coin catalogue, vol. 6",
+   "pd",
+   "ota"
+  ],
+  [
+   "ldpd_11727060_000",
+   "Mehmed Raif, Mir'at-ı İstanbul (1896)",
+   "pd",
+   "ota"
+  ],
+  [
+   "vanbitlisvilayet00mehm",
+   "Mehmed Sadık, Van, Bitlis vilayetleri askeri istatistiki (1914)",
+   "pd",
+   "ota"
+  ],
+  [
+   "ethnographiedesvilayetsdandrinople",
+   "Ethnographie des vilayets d'Andrinople, de Monastir et de Salonique (1878)",
+   "pd",
+   "fr"
+  ],
+  [
+   "tashkilat-vilayet-nizamnamesi",
+   "Teşkilat-ı vilayet nizamnamesi",
+   "pd",
+   "ota"
+  ],
+  [
+   "mscoll200_firman",
+   "Firman of Abdülhamid I on the imam of a mosque in Izmir (1779)",
+   "pd",
+   "ota"
+  ],
+  [
+   "1301YiliDevletSalnamesi",
+   "Salname-i Devlet, 1301 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "1309.YiliDevletSalnamesi",
+   "Salname-i Devlet, 1309 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "1319yiliDevletSalnamesi",
+   "Salname-i Devlet, 1319 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "1325YiliDevletSalnamesi",
+   "Salname-i Devlet, 1325 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "adna-vilayeti-salname",
+   "Adana vilayeti salnamesi",
+   "read-only",
+   "ota"
+  ],
+  [
+   "ankarh-Vilayeti-salname",
+   "Ankara vilayeti salnamesi",
+   "read-only",
+   "ota"
+  ],
+  [
+   "aydin-vilayeti-salname-1319-21",
+   "Aydın vilayeti salnamesi 1319-21 AH",
+   "read-only",
+   "ota"
+  ],
+  [
+   "diyarbakir-vilayeti-salname",
+   "Diyarbakır vilayeti salnamesi",
+   "read-only",
+   "ota"
+  ],
+  [
+   "erzurum-vilayet-salname",
+   "Erzurum vilayeti salnamesi",
+   "read-only",
+   "ota"
+  ],
+  [
+   "kastamonu-vilayeti-salname",
+   "Kastamonu vilayeti salnamesi",
+   "read-only",
+   "ota"
+  ],
+  [
+   "salname-Vilayet-Konya",
+   "Konya vilayeti salnamesi",
+   "read-only",
+   "ota"
+  ],
+  [
+   "sivas-vilayeti-salname",
+   "Sivas vilayeti salnamesi",
+   "read-only",
+   "ota"
+  ],
+  [
+   "trabzon-vilayeti-salnmh",
+   "Trabzon vilayeti salnamesi",
+   "read-only",
+   "ota"
+  ],
+  [
+   "van-vilayet-salname",
+   "Van vilayeti salnamesi",
+   "read-only",
+   "ota"
+  ],
+  [
+   "salname-vilayeti-bitlis",
+   "Bitlis vilayeti salnamesi",
+   "read-only",
+   "ota"
+  ],
+  [
+   "Takvim-i-Vekayi77-81",
+   "Takvim-i Vekayi 1277-1281 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "Takvim-i-Vekayi95",
+   "Takvim-i Vekayi 1295 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "Takvim-i-Vekayi27",
+   "Takvim-i Vekayi 1327 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "Takvim-i-Vekayi29",
+   "Takvim-i Vekayi 1329 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "Takvim-i-Vekayi31",
+   "Takvim-i Vekayi 1331 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "Takvim-i-Vekayi33",
+   "Takvim-i Vekayi 1333 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "Takvim-i-Vekayi35",
+   "Takvim-i Vekayi 1335 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "takvim-i-vekayi37",
+   "Takvim-i Vekayi 1337 AH (1919: includes the courts-martial records)",
+   "pd",
+   "ota"
+  ],
+  [
+   "takvim-i-vekayi38",
+   "Takvim-i Vekayi 1338 AH",
+   "pd",
+   "ota"
+  ],
+  [
+   "MS.TURC.101",
+   "Hezarfen Hüseyin, Tenkih-i tevarih-i müluk (BULAC manuscript, 1672)",
+   "pd",
+   "ota"
+  ],
+  [
+   "MS.TURC.107",
+   "Tuği Çelebi, Hikayet-i Sultan Mustafa Han (on the deposition of Osman II) (BULAC MS)",
+   "pd",
+   "ota"
+  ],
+  [
+   "MS.TURC.138",
+   "Abdurrahman Abdi Paşa, Kanunname-i Al-i Osman (BULAC MS)",
+   "pd",
+   "ota"
+  ],
+  [
+   "MS.TURC.171",
+   "Copies of Ottoman firmans and official documents, 1236-1249 AH (1820-34) (BULAC MS)",
+   "pd",
+   "ota"
+  ],
+  [
+   "MS.TURC.91",
+   "Defterdar Sarı Mehmed Paşa, Tarih (BULAC MS)",
+   "pd",
+   "ota"
+  ],
+  [
+   "MS.TURC.78",
+   "Mehmed Subhi, Tarih (events of 1143-1156/1730-1743) (BULAC manuscript)",
+   "pd",
+   "ota"
+  ],
+  [
+   "MS.TURC.85",
+   "Selimname: anecdotes on the life of Selim I, perhaps by Hoca Sadeddin (BULAC manuscript, copied 1731)",
+   "pd",
+   "ota"
+  ],
+  [
+   "MS.TURC.72",
+   "Kemalpaşazade, Mohaçname (BULAC manuscript, copied 1581)",
+   "pd",
+   "ota"
+  ],
+  [
+   "MS.TURC.102",
+   "Katib Çelebi, Tuhfetü'l-kibar fi esfari'l-bihar (BULAC MS)",
+   "pd",
+   "ota"
+  ],
+  [
+   "b22008214",
+   "Naima, Annals of the Turkish Empire from 1591 to 1659, tr. C. Fraser, vol. 1 (1832)",
+   "pd",
+   "en"
+  ],
+  [
+   "narrativeoftrave01evli",
+   "Evliya Çelebi, Narrative of travels in Europe, Asia and Africa, tr. J. von Hammer, vol. 1 (1834)",
+   "pd",
+   "en"
+  ],
+  [
+   "narrativeoftrave02evli",
+   "Evliya Çelebi, Narrative of travels, tr. Hammer, vol. 2 (1846-50)",
+   "pd",
+   "en"
+  ],
+  [
+   "kashfalzunun01hajiuoft",
+   "Katib Çelebi, Kashf al-zunun, ed. and Latin tr. G. Flügel, vol. 1 (1835)",
+   "pd",
+   "ar"
+  ],
+  [
+   "kashfalzunun02hajiuoft",
+   "Katib Çelebi, Kashf al-zunun, ed. Flügel, vol. 2",
+   "pd",
+   "ar"
+  ],
+  [
+   "kashfalzunun03hajiuoft",
+   "Katib Çelebi, Kashf al-zunun, ed. Flügel, vol. 3",
+   "pd",
+   "ar"
+  ],
+  [
+   "kashfalzunun04hajiuoft",
+   "Katib Çelebi, Kashf al-zunun, ed. Flügel, vol. 4",
+   "pd",
+   "ar"
+  ],
+  [
+   "kashfalzunun06hajiuoft",
+   "Katib Çelebi, Kashf al-zunun, ed. Flügel, vol. 6",
+   "pd",
+   "ar"
+  ],
+  [
+   "kashfalzunun07hajiuoft",
+   "Katib Çelebi, Kashf al-zunun, ed. Flügel, vol. 7 (indexes)",
+   "pd",
+   "ar"
+  ],
+  [
+   "historymaritime00elgoog",
+   "Katib Çelebi, The history of the maritime wars of the Turks, tr. J. Mitchell (1831)",
+   "pd",
+   "en"
+  ],
+  [
+   "rumeliundbosnag00purgoog",
+   "Katib Çelebi, Rumeli und Bosna, geographisch beschrieben, tr. Hammer (1812)",
+   "pd",
+   "de"
+  ],
+  [
+   "bub_gb_Owyd0NKBP6wC",
+   "Katib Çelebi, Cronologia historica, tr. G. R. Carli (1697)",
+   "pd",
+   "it"
+  ],
+  [
+   "geschichtedesosm01iorguoft",
+   "N. Iorga, Geschichte des osmanischen Reiches, vol. 1 (1908)",
+   "pd",
+   "de"
+  ],
+  [
+   "geschichtedesosm02iorguoft",
+   "N. Iorga, Geschichte des osmanischen Reiches, vol. 2 (1909)",
+   "pd",
+   "de"
+  ],
+  [
+   "geschichtedesosm03iorguoft",
+   "N. Iorga, Geschichte des osmanischen Reiches, vol. 3 (1910)",
+   "pd",
+   "de"
+  ],
+  [
+   "geschichtedesosm04iorguoft",
+   "N. Iorga, Geschichte des osmanischen Reiches, vol. 4 (1911)",
+   "pd",
+   "de"
+  ],
+  [
+   "geschichtedesosm05iorguoft",
+   "N. Iorga, Geschichte des osmanischen Reiches, vol. 5 (1913)",
+   "pd",
+   "de"
+  ],
+  [
+   "campaignsofosman01hammuoft",
+   "J. von Hammer-Purgstall, Campaigns of Osman sultans, chiefly in Western Asia (1835)",
+   "pd",
+   "en"
+  ],
+  [
+   "tableaugnral01mour",
+   "Mouradgea d'Ohsson, Tableau général de l'Empire othoman, vol. 1 (1788)",
+   "pd",
+   "fr"
+  ],
+  [
+   "tableaugnraldele02mour",
+   "Mouradgea d'Ohsson, Tableau général de l'Empire othoman, vol. 2 (1790)",
+   "pd",
+   "fr"
+  ],
+  [
+   "tableaugnral04mour",
+   "Mouradgea d'Ohsson, Tableau général de l'Empire othoman, vol. 4 part 1 (législation mahométane)",
+   "pd",
+   "fr"
+  ],
+  [
+   "bim_eighteenth-century_the-history-of-the-growt_dimitrie-cantemir-voivo_1756",
+   "D. Cantemir, The history of the growth and decay of the Othman Empire (1756)",
+   "pd",
+   "en"
+  ],
+  [
+   "presentstateofot00ryca",
+   "P. Rycaut, The present state of the Ottoman Empire (1670)",
+   "pd",
+   "en"
+  ],
+  [
+   "b30332989",
+   "R. Knolles, The generall historie of the Turkes (1638)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofottoman00creauoft",
+   "E. S. Creasy, History of the Ottoman Turks (1878)",
+   "pd",
+   "en"
+  ],
+  [
+   "foundationofotto00gibb",
+   "H. A. Gibbons, The foundation of the Ottoman Empire (1916)",
+   "pd",
+   "en"
+  ],
+  [
+   "governmentofotto00lyby",
+   "A. H. Lybyer, The government of the Ottoman Empire in the time of Suleiman the Magnificent (1913)",
+   "pd",
+   "en"
+  ],
+  [
+   "storyofturkey00lanerich",
+   "S. Lane-Poole, The story of Turkey (1888)",
+   "pd",
+   "en"
+  ],
+  [
+   "peopleofturkeytw01blunuoft",
+   "F. J. Blunt (ed. S. Lane-Poole), The people of Turkey: twenty years' residence (1878)",
+   "pd",
+   "en"
+  ],
+  [
+   "christianityandi032456mbp",
+   "F. W. Hasluck, Christianity and Islam under the sultans, vol. 1 (1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "chrstianityandis032586mbp",
+   "F. W. Hasluck, Christianity and Islam under the sultans, vol. 2 (1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "cyzicusbeingsome00hasluoft",
+   "F. W. Hasluck, Cyzicus (1910)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofottoman01gibbuoft",
+   "E. J. W. Gibb, A history of Ottoman poetry, vol. 1 (1900)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofottoman02gibbuoft",
+   "E. J. W. Gibb, A history of Ottoman poetry, vol. 2 (1902)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofottoman03gibbuoft",
+   "E. J. W. Gibb, A history of Ottoman poetry, vol. 3 (1904)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofottoman04gibb",
+   "E. J. W. Gibb, A history of Ottoman poetry, vol. 4 (1905)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofottoman05gibbuoft",
+   "E. J. W. Gibb, A history of Ottoman poetry, vol. 5 (1907)",
+   "pd",
+   "en"
+  ],
+  [
+   "turkishempireits00ever",
+   "Lord Eversley, The Turkish Empire, its growth and decay (1917)",
+   "pd",
+   "en"
+  ],
+  [
+   "lifeofabdulhamid00pearuoft",
+   "E. Pears, Life of Abdul Hamid (1917)",
+   "pd",
+   "en"
+  ],
+  [
+   "turkeyitspeople00pearuoft",
+   "E. Pears, Turkey and its people (1911)",
+   "pd",
+   "en"
+  ],
+  [
+   "destructionofgre00pear",
+   "E. Pears, The destruction of the Greek Empire and the story of the capture of Constantinople (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "fortyyearsincons00peariala",
+   "E. Pears, Forty years in Constantinople (1916)",
+   "pd",
+   "en"
+  ],
+  [
+   "sc_0001068641_00000001364801",
+   "La constitution ottomane du 7 zilhidjé 1293 (23 décembre 1876), ed. A. Ubicini (1877)",
+   "pd",
+   "fr"
+  ],
+  [
+   "laturquieactuel00ubicgoog",
+   "A. Ubicini, La Turquie actuelle (1855)",
+   "pd",
+   "fr"
+  ],
+  [
+   "tatprsentdelemp00ubicgoog",
+   "A. Ubicini and Pavet de Courteille, État présent de l'Empire ottoman (1876)",
+   "pd",
+   "fr"
+  ],
+  [
+   "laturquiedasieg00cuingoog",
+   "V. Cuinet, La Turquie d'Asie, géographie administrative (1890-95), volume a",
+   "pd",
+   "fr"
+  ],
+  [
+   "laturquiedasieg01cuingoog",
+   "V. Cuinet, La Turquie d'Asie, volume b",
+   "pd",
+   "fr"
+  ],
+  [
+   "laturquiedasieg02cuingoog",
+   "V. Cuinet, La Turquie d'Asie, volume c",
+   "pd",
+   "fr"
+  ],
+  [
+   "ottomanempire18000milluoft",
+   "W. Miller, The Ottoman Empire, 1801-1913 (1913)",
+   "pd",
+   "en"
+  ],
+  [
+   "ottomanempireitsmill",
+   "W. Miller, The Ottoman Empire and its successors, 1801-1922 (1923)",
+   "pd",
+   "en"
+  ],
+  [
+   "briefeberzust00molt",
+   "H. von Moltke, Briefe über Zustände und Begebenheiten in der Türkei (1841)",
+   "pd",
+   "de"
+  ],
+  [
+   "lifelettbusbecq01forsuoft",
+   "O. G. de Busbecq, Life and letters, ed. Forster and Daniell, vol. 1 (1881)",
+   "pd",
+   "en"
+  ],
+  [
+   "lifelettbusbecq02forsuoft",
+   "O. G. de Busbecq, Life and letters, vol. 2 (1881)",
+   "pd",
+   "en"
+  ],
+  [
+   "bub_gb_CMzG5uTi7tYC",
+   "O. G. de Busbecq, Legationis Turcicae epistolae quatuor (1620)",
+   "pd",
+   "la"
+  ],
+  [
+   "turkishlettersof0000busb",
+   "O. G. de Busbecq, The Turkish letters, tr. E. S. Forster (1927)",
+   "read-only",
+   "en"
+  ],
+  [
+   "lettersworksofla01inmont",
+   "Lady Mary Wortley Montagu, Letters and works, vol. 1 (1861)",
+   "pd",
+   "en"
+  ],
+  [
+   "voyageintolevant01tour",
+   "J. P. de Tournefort, A voyage into the Levant, vol. 1 (1718)",
+   "pd",
+   "en"
+  ],
+  [
+   "voyageintolevant02tour",
+   "J. P. de Tournefort, A voyage into the Levant, vol. 2 (1718)",
+   "pd",
+   "en"
+  ],
+  [
+   "gri_33125009339611",
+   "R. Pococke, A description of the East, vol. 2 (1743-45)",
+   "pd",
+   "en"
+  ],
+  [
+   "gri_33125009339603",
+   "R. Pococke, A description of the East, vol. 1 (1743)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsinasiamin00chan",
+   "R. Chandler, Travels in Asia Minor (1776)",
+   "pd",
+   "en"
+  ],
+  [
+   "gri_000033125011216732",
+   "W. M. Leake, Journal of a tour in Asia Minor (1824)",
+   "pd",
+   "en"
+  ],
+  [
+   "discoveriesinasi01arun",
+   "F. V. J. Arundell, Discoveries in Asia Minor, vol. 1 (1834)",
+   "pd",
+   "en"
+  ],
+  [
+   "discoveriesinasi02arun",
+   "F. V. J. Arundell, Discoveries in Asia Minor, vol. 2 (1834)",
+   "pd",
+   "en"
+  ],
+  [
+   "visittosevenchur00arun",
+   "F. V. J. Arundell, A visit to the seven churches of Asia (1828)",
+   "pd",
+   "en"
+  ],
+  [
+   "researchesinasia01hami",
+   "W. J. Hamilton, Researches in Asia Minor, Pontus and Armenia, vol. 1 (1842)",
+   "pd",
+   "en"
+  ],
+  [
+   "researchesinasia02hami",
+   "W. J. Hamilton, Researches in Asia Minor, Pontus and Armenia, vol. 2 (1842)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsandresea00ainsgoog",
+   "W. F. Ainsworth, Travels and researches in Asia Minor, Mesopotamia, Chaldea and Armenia (1842)",
+   "pd",
+   "en"
+  ],
+  [
+   "journalwrittendu00felliala",
+   "C. Fellows, A journal written during an excursion in Asia Minor (1839)",
+   "pd",
+   "en"
+  ],
+  [
+   "accountofdiscove00fell",
+   "C. Fellows, An account of discoveries in Lycia (1841)",
+   "pd",
+   "en"
+  ],
+  [
+   "asiemineuredesc00texigoog",
+   "C. Texier, Asie mineure: description géographique, historique et archéologique (1862)",
+   "pd",
+   "fr"
+  ],
+  [
+   "gri_33125008782936",
+   "C. Texier and R. P. Pullan, The principal ruins of Asia Minor (1865)",
+   "pd",
+   "en"
+  ],
+  [
+   "ByzantineArchitectureIllustrated",
+   "C. Texier and R. P. Pullan, Byzantine architecture (1864)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyartinphry00perriala",
+   "G. Perrot and C. Chipiez, History of art in Phrygia, Lydia, Caria and Lycia (1892)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyartinsar02chipgoog",
+   "G. Perrot and C. Chipiez, History of art in Sardinia, Judaea, Syria and Asia Minor, vol. 1 (1890)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyartinsar04chipgoog",
+   "G. Perrot and C. Chipiez, History of art in Sardinia, Judaea, Syria and Asia Minor, vol. 2 (1890)",
+   "pd",
+   "en"
+  ],
+  [
+   "historicalgeogra01rams",
+   "W. M. Ramsay, The historical geography of Asia Minor (1890)",
+   "pd",
+   "en"
+  ],
+  [
+   "citiesandbishop00ramsgoog",
+   "W. M. Ramsay, The cities and bishoprics of Phrygia, vol. 1 part 1 (1895)",
+   "pd",
+   "en"
+  ],
+  [
+   "citiesandbishop01ramsgoog",
+   "W. M. Ramsay, The cities and bishoprics of Phrygia, vol. 1 part 2 (1897)",
+   "pd",
+   "en"
+  ],
+  [
+   "studiesinhistory00ramsuoft",
+   "W. M. Ramsay (ed.), Studies in the history and art of the eastern provinces of the Roman Empire (1906)",
+   "pd",
+   "en"
+  ],
+  [
+   "thousandonechurc00rams_0",
+   "W. M. Ramsay and G. L. Bell, The thousand and one churches (1909)",
+   "pd",
+   "en"
+  ],
+  [
+   "thechurchinthero00ramsuoft",
+   "W. M. Ramsay, The church in the Roman Empire before A.D. 170 (1893)",
+   "pd",
+   "en"
+  ],
+  [
+   "anatolianstudies00robi",
+   "W. H. Buckler and W. M. Calder (eds.), Anatolian studies presented to Sir William Mitchell Ramsay (1923)",
+   "pd",
+   "en"
+  ],
+  [
+   "amurathtoamurath00bell",
+   "G. L. Bell, Amurath to Amurath (1911)",
+   "pd",
+   "en"
+  ],
+  [
+   "amidamateriauxpo00bercuoft",
+   "M. van Berchem and J. Strzygowski, Amida (Diyarbakır) (1910)",
+   "pd",
+   "fr"
+  ],
+  [
+   "landofhittitesac00garsuoft",
+   "J. Garstang, The land of the Hittites (1910)",
+   "pd",
+   "en"
+  ],
+  [
+   "hittitesstoryoff00saycuoft",
+   "A. H. Sayce, The Hittites: the story of a forgotten empire (1890)",
+   "pd",
+   "en"
+  ],
+  [
+   "boghazkistudie01leipuoft",
+   "Boghazköi-Studien, Heft 1 (Hrozný, Die Sprache der Hethiter) (1917)",
+   "pd",
+   "de"
+  ],
+  [
+   "boghazkistudie03leipuoft",
+   "Boghazköi-Studien, Heft 3",
+   "pd",
+   "de"
+  ],
+  [
+   "boghazkistudie05leipuoft",
+   "Boghazköi-Studien, Heft 5",
+   "pd",
+   "de"
+  ],
+  [
+   "boghazkistudie06leipuoft",
+   "Boghazköi-Studien, Heft 6",
+   "pd",
+   "de"
+  ],
+  [
+   "boghazkistudie07leipuoft",
+   "Boghazköi-Studien, Heft 7",
+   "pd",
+   "de"
+  ],
+  [
+   "boghazkistudie08leipuoft",
+   "Boghazköi-Studien, Heft 8",
+   "pd",
+   "de"
+  ],
+  [
+   "diekunstderhethi00webe",
+   "O. Weber, Die Kunst der Hethiter (1922)",
+   "pd",
+   "de"
+  ],
+  [
+   "codehittiteprove01hroz",
+   "B. Hrozný, Code hittite provenant de l'Asie Mineure (1922)",
+   "pd",
+   "fr"
+  ],
+  [
+   "berdievlkerundsp00hroz",
+   "B. Hrozný, Über die Völker und Sprachen des alten Chatti-Landes (1920)",
+   "pd",
+   "de"
+  ],
+  [
+   "pt1cuneiformtext00brituoft",
+   "British Museum, Cuneiform texts from Cappadocian tablets, part 1 (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "trentetablettesc00cont",
+   "G. Contenau, Trente tablettes cappadociennes (1919)",
+   "pd",
+   "fr"
+  ],
+  [
+   "tablettescappado00contuoft",
+   "G. Contenau, Tablettes cappadociennes (Louvre) (1920)",
+   "pd",
+   "fr"
+  ],
+  [
+   "tablettes-cappadociennes-deuxieme-serie",
+   "F. Thureau-Dangin, Tablettes cappadociennes, deuxième série (1928)",
+   "pd",
+   "fr"
+  ],
+  [
+   "CorpusInscriptionumHettiticarum",
+   "L. Messerschmidt, Corpus inscriptionum Hettiticarum (1900)",
+   "pd",
+   "de"
+  ],
+  [
+   "catalogueofgreek00headrich",
+   "B. V. Head, Catalogue of the Greek coins of Phrygia (British Museum) (1906)",
+   "pd",
+   "en"
+  ],
+  [
+   "gordionergebniss00kort",
+   "G. and A. Körte, Gordion: Ergebnisse der Ausgrabung im Jahre 1900 (1904)",
+   "pd",
+   "de"
+  ],
+  [
+   "anatolicaorjourn00davi",
+   "E. J. Davis, Anatolica (1874)",
+   "pd",
+   "en"
+  ],
+  [
+   "pt1sardispublica07ameruoft",
+   "American Society for the Excavation of Sardis, Sardis publications (1916)",
+   "pd",
+   "en"
+  ],
+  [
+   "magnesiaammaeand00humauoft",
+   "C. Humann et al., Magnesia am Maeander (1904)",
+   "pd",
+   "de"
+  ],
+  [
+   "bub_gb_sjTgAAAAMAAJ",
+   "C. Humann et al., Altertümer von Hierapolis (1898)",
+   "pd",
+   "de"
+  ],
+  [
+   "dieergebnisseder00conz",
+   "A. Conze et al., Die Ergebnisse der Ausgrabungen zu Pergamon (1880)",
+   "pd",
+   "de"
+  ],
+  [
+   "dieinschriftenvo01fruoft",
+   "M. Fränkel, Die Inschriften von Pergamon, vol. 1 (1890)",
+   "pd",
+   "de"
+  ],
+  [
+   "gri_33125000180261",
+   "M. Collignon and E. Pontremoli, Pergame: restauration et description des monuments (1900)",
+   "pd",
+   "fr"
+  ],
+  [
+   "archaologischere01sarr",
+   "F. Sarre and E. Herzfeld, Archäologische Reise im Euphrat- und Tigris-Gebiet, vol. 1 (1911)",
+   "pd",
+   "de"
+  ],
+  [
+   "archaologischere02sarr",
+   "F. Sarre and E. Herzfeld, Archäologische Reise, vol. 2 (1920)",
+   "pd",
+   "de"
+  ],
+  [
+   "archaologischere03sarr",
+   "F. Sarre and E. Herzfeld, Archäologische Reise, vol. 3 (1911)",
+   "pd",
+   "de"
+  ],
+  [
+   "kunstgeschichte00strzrich",
+   "J. Strzygowski, Kleinasien, ein Neuland der Kunstgeschichte (1903)",
+   "pd",
+   "de"
+  ],
+  [
+   "diebaukunstderar01strz",
+   "J. Strzygowski, Die Baukunst der Armenier und Europa, vol. 1 (1918)",
+   "pd",
+   "de"
+  ],
+  [
+   "diebaukunstderar02strz",
+   "J. Strzygowski, Die Baukunst der Armenier und Europa, vol. 2 (1918)",
+   "pd",
+   "de"
+  ],
+  [
+   "armeniatravelsst01lync",
+   "H. F. B. Lynch, Armenia: travels and studies, vol. 1 (1901)",
+   "pd",
+   "en"
+  ],
+  [
+   "armeniatravelsst02lync",
+   "H. F. B. Lynch, Armenia: travels and studies, vol. 2 (1901)",
+   "pd",
+   "en"
+  ],
+  [
+   "stambulunddasmod01mord",
+   "A. D. Mordtmann, Stambul und das moderne Türkenthum, vol. 1 (1877)",
+   "pd",
+   "de"
+  ],
+  [
+   "stambulunddasmod02mord",
+   "A. D. Mordtmann, Stambul und das moderne Türkenthum, vol. 2 (1878)",
+   "pd",
+   "de"
+  ],
+  [
+   "belagerungunder01mordgoog",
+   "A. D. Mordtmann, Belagerung und Eroberung Constantinopels durch die Türken im Jahre 1453 (1858)",
+   "pd",
+   "de"
+  ],
+  [
+   "byzantineconstan00vanm",
+   "A. van Millingen, Byzantine Constantinople: the walls of the city (1899)",
+   "pd",
+   "en"
+  ],
+  [
+   "byzantinechurche014623mbp",
+   "A. van Millingen, Byzantine churches in Constantinople (1912)",
+   "pd",
+   "en"
+  ],
+  [
+   "constantinople01grosuoft",
+   "E. A. Grosvenor, Constantinople, vol. 1 (1895)",
+   "pd",
+   "en"
+  ],
+  [
+   "constantinople02grosuoft",
+   "E. A. Grosvenor, Constantinople, vol. 2 (1895)",
+   "pd",
+   "en"
+  ],
+  [
+   "constantinopleol00dwiguoft",
+   "H. G. Dwight, Constantinople old and new (1915)",
+   "pd",
+   "en"
+  ],
+  [
+   "constantinopleit00dwiguoft",
+   "H. O. Dwight, Constantinople and its problems (1901)",
+   "pd",
+   "en"
+  ],
+  [
+   "ilioscitycountry1880schl",
+   "H. Schliemann, Ilios: the city and country of the Trojans (1880)",
+   "pd",
+   "en"
+  ],
+  [
+   "trojaresultsofla00schl",
+   "H. Schliemann, Troja: results of the latest researches (1884)",
+   "pd",
+   "en"
+  ],
+  [
+   "trojaundilionerg00drpf",
+   "W. Dörpfeld, Troja und Ilion (1902)",
+   "pd",
+   "de"
+  ],
+  [
+   "discoveriesateph00wood",
+   "J. T. Wood, Discoveries at Ephesus (1877)",
+   "pd",
+   "en"
+  ],
+  [
+   "GIBMIIIAsiaMinorHicks",
+   "C. T. Newton and E. L. Hicks, The collection of ancient Greek inscriptions in the British Museum, part III: Priene, Iasos and Ephesos (1886-90)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsdiscover00colngoog",
+   "C. T. Newton, Travels and discoveries in the Levant, vol. 1 (1865)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsdiscover01colngoog",
+   "C. T. Newton, Travels and discoveries in the Levant, vol. 2 (1865)",
+   "pd",
+   "en"
+  ],
+  [
+   "prieneergebnisse00wieg",
+   "T. Wiegand and H. Schrader, Priene (1904)",
+   "pd",
+   "de"
+  ],
+  [
+   "inschriftenvonpr00hill",
+   "F. Hiller von Gaertringen, Inschriften von Priene (1906)",
+   "pd",
+   "de"
+  ],
+  [
+   "dieinschriftenv00berlgoog",
+   "O. Kern, Die Inschriften von Magnesia am Maeander (1900)",
+   "pd",
+   "de"
+  ],
+  [
+   "stdtepamphylie01lancuoft",
+   "K. Lanckoroński, Städte Pamphyliens und Pisidiens, vol. 1 (1890)",
+   "pd",
+   "de"
+  ],
+  [
+   "stdtepamphylie02lancuoft",
+   "K. Lanckoroński, Städte Pamphyliens und Pisidiens, vol. 2 (1892)",
+   "pd",
+   "de"
+  ],
+  [
+   "kleinasiatische00rottgoog",
+   "H. Rott, Kleinasiatische Denkmäler aus Pisidien, Pamphylien, Kappadokien und Lykien (1908)",
+   "pd",
+   "de"
+  ],
+  [
+   "bub_gb_F2wCAAAAYAAJ",
+   "G. F. Hill, Catalogue of the Greek coins of Lycia, Pamphylia and Pisidia (British Museum) (1897)",
+   "pd",
+   "en"
+  ],
+  [
+   "ldpd_11897691_000",
+   "B. V. Head, Catalogue of the Greek coins of Caria, Cos, Rhodes (British Museum) (1897)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsinlyciami01spra",
+   "T. A. B. Spratt and E. Forbes, Travels in Lycia, Milyas and the Cibyratis, vol. 1 (1847)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsinlyciami02spra",
+   "T. A. B. Spratt and E. Forbes, Travels in Lycia, vol. 2 (1847)",
+   "pd",
+   "en"
+  ],
+  [
+   "geographyofstrab05strauoft",
+   "Strabo, Geography, tr. H. L. Jones (Loeb), vol. 5: books 10-12 (Asia Minor) (1928)",
+   "pd",
+   "en"
+  ],
+  [
+   "geographyofstrab06strauoft",
+   "Strabo, Geography, tr. H. L. Jones (Loeb), vol. 6: books 13-14 (Asia Minor) (1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "StudiaPonticaIIIAnderson",
+   "J. G. C. Anderson, F. Cumont and H. Grégoire, Studia Pontica III: inscriptions grecques et latines du Pont et de l'Arménie (1910)",
+   "pd",
+   "fr"
+  ],
+  [
+   "Travel1890sAndersonStudiaPontica1",
+   "J. G. C. Anderson, Studia Pontica I: a journey of exploration in Pontus (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "Travel1900CumontStudiaPontica2",
+   "F. and E. Cumont, Studia Pontica II: voyage d'exploration archéologique dans le Pont et la Petite Arménie (1906)",
+   "pd",
+   "fr"
+  ],
+  [
+   "monumentaasiaemi0001unse",
+   "W. M. Calder (ed.), Monumenta Asiae Minoris Antiqua, vol. 1 (1928)",
+   "read-only",
+   "en"
+  ],
+  [
+   "gri_33125010455224",
+   "Tituli Asiae Minoris, vol. 1: Tituli Lyciae lingua Lycia conscripti (1901)",
+   "pd",
+   "la"
+  ],
+  [
+   "voyagearchologi00basgoog",
+   "P. Le Bas and W. H. Waddington, Voyage archéologique en Grèce et en Asie Mineure, ed. S. Reinach (1888)",
+   "pd",
+   "fr"
+  ],
+  [
+   "moderngreekinas00hallgoog",
+   "R. M. Dawkins, Modern Greek in Asia Minor (Cappadocian dialects) (1916)",
+   "pd",
+   "en"
+  ],
+  [
+   "handbookofasiami01greauoft",
+   "Great Britain, Naval Staff Intelligence, A handbook of Asia Minor, vol. 1 (1919)",
+   "pd",
+   "en"
+  ],
+  [
+   "handbookfortrav02firgoog",
+   "Murray, Handbook for travellers in Asia Minor, Transcaucasia, Persia (1895)",
+   "pd",
+   "en"
+  ],
+  [
+   "geographicalhist01cramuoft",
+   "J. A. Cramer, A geographical and historical description of Asia Minor, vol. 1 (1832)",
+   "pd",
+   "en"
+  ],
+  [
+   "geographicalhis02cramuoft",
+   "J. A. Cramer, A geographical and historical description of Asia Minor, vol. 2 (1832)",
+   "pd",
+   "en"
+  ],
+  [
+   "acrossasiaminoro00chiluoft",
+   "W. J. Childs, Across Asia Minor on foot (1917)",
+   "pd",
+   "en"
+  ],
+  [
+   "martyrdomofsmyrn00oecouoft",
+   "L. Oeconomos, The martyrdom of Smyrna and Eastern Christendom (1922) [a Greek perspective; label]",
+   "pd",
+   "en"
+  ],
+  [
+   "TurkishArmeniaAndEasternAsiaMinor",
+   "H. F. Tozer, Turkish Armenia and Eastern Asia Minor (1881)",
+   "pd",
+   "en"
+  ],
+  [
+   "researchesinhigh01toze",
+   "H. F. Tozer, Researches in the highlands of Turkey, vol. 1 (1869)",
+   "pd",
+   "en"
+  ],
+  [
+   "constantinoplesc02allo",
+   "T. Allom and R. Walsh, Constantinople and the scenery of the seven churches of Asia Minor (1839)",
+   "pd",
+   "en"
+  ],
+  [
+   "reiseinkleinasi00sarrgoog",
+   "F. Sarre, Reise in Kleinasien, Sommer 1895: Forschungen zur seldjukischen Kunst und Geographie (1896)",
+   "pd",
+   "de"
+  ],
+  [
+   "anatolienwirtsch00fitzuoft",
+   "R. Fitzner, Anatolien: Wirtschaftsgeographie (1902)",
+   "pd",
+   "de"
+  ],
+  [
+   "enasiemineurelat00noel",
+   "Noëlle Roger, En Asie Mineure: la Turquie du Ghazi (1930)",
+   "pd",
+   "fr"
+  ],
+  [
+   "konstantinopelu00baedgoog",
+   "K. Baedeker, Konstantinopel und das westliche Kleinasien (1905)",
+   "pd",
+   "de"
+  ],
+  [
+   "tudessurlhisto00hausuoft",
+   "B. Haussoullier, Études sur l'histoire de Milet et du Didymeion (1902)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lifeinasiatictur00davi",
+   "E. J. Davis, Life in Asiatic Turkey: a journal of travel in Cilicia, Isauria and Cappadocia (1879)",
+   "pd",
+   "en"
+  ],
+  [
+   "procopiuswitheng01procuoft",
+   "Procopius, History of the wars, tr. H. B. Dewing (Loeb), vol. 1 (1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "alexiasexrecens00comngoog",
+   "Anna Komnene, Alexias, ed. A. Reifferscheid, vol. 1 (1884)",
+   "pd",
+   "el"
+  ],
+  [
+   "alexiasexrecens01comngoog",
+   "Anna Komnene, Alexias, ed. Reifferscheid, vol. 2 (1884)",
+   "pd",
+   "el"
+  ],
+  [
+   "ducaemichaelisd00ducagoog",
+   "Doukas, Historia Byzantina, ed. I. Bekker (Bonn) (1834)",
+   "pd",
+   "el"
+  ],
+  [
+   "georgiusphrantz00bekkgoog",
+   "Georgios Sphrantzes, Ioannes Kananos, Ioannes Anagnostes, ed. Bekker (Bonn) (1838)",
+   "pd",
+   "el"
+  ],
+  [
+   "laonicichalcoco00bekkgoog",
+   "Laonikos Chalkokondyles, Historiarum libri decem, ed. Bekker (Bonn) (1843)",
+   "pd",
+   "el"
+  ],
+  [
+   "laonicichalcocan00chaluoft",
+   "Laonikos Chalkokondyles, Historiarum demonstrationes, ed. E. Darkó, vol. 1 (1922)",
+   "pd",
+   "el"
+  ],
+  [
+   "kritoblosziime00krit",
+   "Kritoboulos, Life of Mehmed II, Greek text with Hungarian tr. (1875)",
+   "pd",
+   "el"
+  ],
+  [
+   "georgiipachymer00pousgoog",
+   "Georgios Pachymeres, De Michaele et Andronico Palaeologis, ed. Bekker, vol. 1 (1835)",
+   "pd",
+   "el"
+  ],
+  [
+   "demichaeleetand01bekkgoog",
+   "Georgios Pachymeres, De Michaele et Andronico Palaeologis, vol. 2 (1835)",
+   "pd",
+   "el"
+  ],
+  [
+   "ioanniscantacuz00unkngoog",
+   "John VI Kantakouzenos, Historiarum libri IV (Bonn) (1828)",
+   "pd",
+   "el"
+  ],
+  [
+   "nicephorigregor00bekkgoog",
+   "Nikephoros Gregoras, Byzantina historia (Bonn), vol. 1 (1829)",
+   "pd",
+   "el"
+  ],
+  [
+   "nicephorigregor01bekkgoog",
+   "Nikephoros Gregoras, Byzantina historia (Bonn), vol. 2 (1830)",
+   "pd",
+   "el"
+  ],
+  [
+   "historyofpsellus00pseluoft",
+   "Michael Psellos, The history of Psellus, ed. C. Sathas (1899)",
+   "pd",
+   "el"
+  ],
+  [
+   "michaelisattali00bekkgoog",
+   "Michael Attaleiates, Historia (Bonn) (1853)",
+   "pd",
+   "el"
+  ],
+  [
+   "ioanniscinnamie00meingoog",
+   "John Kinnamos, Epitome rerum ab Ioanne et Alexio Comnenis gestarum (Bonn) (1836)",
+   "pd",
+   "el"
+  ],
+  [
+   "georgiiacropolit01akro",
+   "George Akropolites, Opera, ed. A. Heisenberg, vol. 1 (1903)",
+   "pd",
+   "el"
+  ],
+  [
+   "ioannoutouzonara03zonauoft",
+   "John Zonaras, Epitome historiarum, ed. Dindorf, vol. 3 (1870)",
+   "pd",
+   "el"
+  ],
+  [
+   "georgiuscedrenu00scylgoog",
+   "Georgios Kedrenos, Compendium historiarum (with Skylitzes) (Bonn) (1838)",
+   "pd",
+   "el"
+  ],
+  [
+   "leonisdiaconica00liudgoog",
+   "Leo the Deacon, Historiae libri decem (Bonn) (1828)",
+   "pd",
+   "el"
+  ],
+  [
+   "agathiaemyrinae01niebgoog",
+   "Agathias, Historiarum libri quinque (Bonn) (1828)",
+   "pd",
+   "el"
+  ],
+  [
+   "theophanischron01theogoog",
+   "Theophanes, Chronographia (Bonn), vol. 1 (1839)",
+   "pd",
+   "el"
+  ],
+  [
+   "bub_gb_OFpFAAAAYAAJ",
+   "Constantine VII Porphyrogennetos, De ceremoniis aulae Byzantinae (Bonn) (1829)",
+   "pd",
+   "el"
+  ],
+  [
+   "lempiregrecaudix00rambuoft",
+   "A. Rambaud, L'Empire grec au dixième siècle: Constantin Porphyrogénète (1870)",
+   "pd",
+   "fr"
+  ],
+  [
+   "historyofeastern00buryuoft",
+   "J. B. Bury, A history of the Eastern Roman Empire, 802-867 (1912)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofgreeceu00finluoft",
+   "G. Finlay, The history of Greece under Othoman and Venetian domination (1856)",
+   "pd",
+   "en"
+  ],
+  [
+   "sandystravelscon00sand",
+   "G. Sandys, Travels: containing an history of the original and present state of the Turkish Empire (1673)",
+   "pd",
+   "en"
+  ],
+  [
+   "herodotus01hero",
+   "Herodotus, tr. A. D. Godley (Loeb), vol. 1 (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "recueildetextesr03houtuoft",
+   "M. Th. Houtsma (ed.), Recueil de textes relatifs à l'histoire des Seljoucides, vols. 3-4: Ibn Bibi, Turkish version (Yazıcıoğlu) and Persian abridgment (1902)",
+   "pd",
+   "fa"
+  ],
+  [
+   "mirchondsgeschi00vullgoog",
+   "Mirkhwand, Geschichte der Seldschuken, tr. J. A. Vullers (1838)",
+   "pd",
+   "de"
+  ],
+  [
+   "byzanceetlesturcs",
+   "J. Laurent, Byzance et les Turcs seldjoucides dans l'Asie occidentale jusqu'en 1081 (1913)",
+   "pd",
+   "fr"
+  ],
+  [
+   "bub_gb_7wFBAAAAYAAJ",
+   "Aristakes Lastivertsi, Histoire d'Arménie, tr. E. Prud'homme (1864)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lessaintsdesderv01jalauoft",
+   "Aflaki, Les saints des derviches tourneurs, tr. C. Huart, vol. 1 (1918)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lessaintsdesderv02jalauoft",
+   "Aflaki, Les saints des derviches tourneurs, tr. C. Huart, vol. 2 (1922)",
+   "pd",
+   "fr"
+  ],
+  [
+   "serhimesnevi00abduuoft",
+   "Sarı Abdullah, Şerh-i Mesnevi (1870)",
+   "pd",
+   "ota"
+  ],
+  [
+   "mesneviyiserifse01ismauoft",
+   "İsmail Ankaravi, Mesnevi-yi şerif şerhi, vol. 1 (1872)",
+   "pd",
+   "ota"
+  ],
+  [
+   "masnavimanav0102jall",
+   "Jalal al-Din Rumi, Masnavi-i ma'navi, books 1-2 (1851)",
+   "pd",
+   "fa"
+  ],
+  [
+   "masnavimanav0507jall",
+   "Jalal al-Din Rumi, Masnavi-i ma'navi, books 5-7 (1851)",
+   "pd",
+   "fa"
+  ],
+  [
+   "bub_gb_22IbAQAAMAAJ",
+   "Ibn Battuta, The travels of Ibn Batuta, tr. S. Lee (1829)",
+   "pd",
+   "en"
+  ],
+  [
+   "TheGeographicalPartOFTheNuzhatAlQulub",
+   "Hamd Allah Mustawfi, The geographical part of the Nuzhat al-qulub, tr. G. Le Strange (1919)",
+   "pd",
+   "en"
+  ],
+  [
+   "tarkhiguzdao00hamd",
+   "Hamd Allah Mustawfi, Tarikh-i guzida, facsimile, ed. E. G. Browne (1910)",
+   "pd",
+   "fa"
+  ],
+  [
+   "narrativeembass00markgoog",
+   "Ruy González de Clavijo, Narrative of the embassy to the court of Timour, tr. C. Markham (1859)",
+   "pd",
+   "en"
+  ],
+  [
+   "bondagetravelsof00schirich",
+   "J. Schiltberger, The bondage and travels (Nicopolis, Ankara 1402), tr. J. B. Telfer (1879)",
+   "pd",
+   "en"
+  ],
+  [
+   "levoyagedoutreme00labruoft",
+   "Bertrandon de la Broquière, Le voyage d'outremer, ed. C. Schefer (1892)",
+   "pd",
+   "fr"
+  ],
+  [
+   "chroniquedematt00mattgoog",
+   "Matthew of Edessa, Chronique (962-1136), tr. E. Dulaurier (1858)",
+   "pd",
+   "fr"
+  ],
+  [
+   "MichelLeSyrien3",
+   "Michael the Syrian, Chronique, tr. J.-B. Chabot, vol. 3 (1905)",
+   "pd",
+   "fr"
+  ],
+  [
+   "MichelLeSyrien2",
+   "Michael the Syrian, Chronique, tr. Chabot, vol. 2 (1901)",
+   "pd",
+   "fr"
+  ],
+  [
+   "recueildeshistor01acad",
+   "Recueil des historiens des croisades: historiens orientaux, vol. 1 (1872)",
+   "pd",
+   "fr"
+  ],
+  [
+   "recueildeshistor04acad_0",
+   "Recueil des historiens des croisades: historiens orientaux, vol. 4 (1898)",
+   "pd",
+   "fr"
+  ],
+  [
+   "bub_gb_GLIaAAAAYAAJ",
+   "Abu al-Fida, Géographie d'Aboulféda, tr. Reinaud (1848)",
+   "pd",
+   "fr"
+  ],
+  [
+   "landsofeasternca00lest",
+   "G. Le Strange, The lands of the eastern caliphate (1905)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofarmenia00morg",
+   "J. de Morgan, The history of the Armenian people (1918)",
+   "pd",
+   "en"
+  ],
+  [
+   "turkeyarmenianat00blisuoft",
+   "E. M. Bliss, Turkey and the Armenian atrocities (1896) [contemporary account; label]",
+   "pd",
+   "en"
+  ],
+  [
+   "treatmentofarmen00toyn_0",
+   "J. Bryce and A. J. Toynbee (eds.), The treatment of Armenians in the Ottoman Empire, 1915-16 (British parliamentary paper, 1916) [one perspective; label]",
+   "pd",
+   "en"
+  ],
+  [
+   "deutschlandundar00leps",
+   "J. Lepsius (ed.), Deutschland und Armenien, 1914-1918: Sammlung diplomatischer Aktenstücke (1919)",
+   "pd",
+   "de"
+  ],
+  [
+   "aspirationsetagi00istauoft",
+   "Ottoman government, Aspirations et agissements révolutionnaires des comités arméniens (1917) [the Ottoman government's perspective; label]",
+   "pd",
+   "fr"
+  ],
+  [
+   "collectiondeshi00langgoog",
+   "V. Langlois, Collection des historiens anciens et modernes de l'Arménie, vol. 1 (1867)",
+   "pd",
+   "fr"
+  ],
+  [
+   "collectiondeshi02langgoog",
+   "V. Langlois, Collection des historiens de l'Arménie, vol. 2 (1869)",
+   "pd",
+   "fr"
+  ],
+  [
+   "collectiondhist00arhagoog",
+   "M. Brosset, Collection d'historiens arméniens (1874)",
+   "pd",
+   "fr"
+  ],
+  [
+   "historyofarmenia02cham",
+   "M. Chamich, History of Armenia, tr. J. Avdall, vol. 2 (1827)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyarmenia01avdagoog",
+   "M. Chamich, History of Armenia, tr. Avdall, vol. 1 (1827)",
+   "pd",
+   "en"
+  ],
+  [
+   "westernquestioni00toynrich",
+   "A. J. Toynbee, The Western question in Greece and Turkey (1922)",
+   "pd",
+   "en"
+  ],
+  [
+   "hellenisminasiam0000diet",
+   "K. Dieterich, Hellenism in Asia Minor (1918)",
+   "read-only",
+   "en"
+  ],
+  [
+   "historiakaistat01iagoog",
+   "S. Ioannides, Historia kai statistike Trapezountos (history of Trabzon) (1870)",
+   "pd",
+   "el"
+  ],
+  [
+   "blackbooktragedy00281prich",
+   "Black book: the tragedy of Pontus, 1914-1922 (1922) [a Greek perspective; label]",
+   "pd",
+   "en"
+  ],
+  [
+   "greekatrocitiesi00lausiala",
+   "Greek atrocities in the vilayet of Smyrna, May to July 1919 (1919) [an Ottoman/Turkish perspective; label]",
+   "pd",
+   "en"
+  ],
+  [
+   "martyrdommiracle00budguoft",
+   "E. A. W. Budge, The martyrdom and miracles of Saint George of Cappadocia (1888)",
+   "pd",
+   "en"
+  ],
+  [
+   "ismeerorsmyrnait00nico",
+   "M. Nicol, Ismeer, or Smyrna and its British hospital in 1855 (1856)",
+   "pd",
+   "en"
+  ],
+  [
+   "cradleofmankindl00wigrrich",
+   "W. A. and E. T. A. Wigram, The cradle of mankind: life in eastern Kurdistan (1922)",
+   "pd",
+   "en"
+  ],
+  [
+   "assyrianstheirne0000wigr",
+   "W. A. Wigram, The Assyrians and their neighbours (1929)",
+   "read-only",
+   "en"
+  ],
+  [
+   "nestorianstheirr01badg",
+   "G. P. Badger, The Nestorians and their rituals, vol. 1 (1852)",
+   "pd",
+   "en"
+  ],
+  [
+   "sixmonthsinasyr00parrgoog",
+   "O. H. Parry, Six months in a Syrian monastery (Tur Abdin) (1895)",
+   "pd",
+   "en"
+  ],
+  [
+   "drgrantmountainn00laurrich",
+   "T. Laurie, Dr. Grant and the mountain Nestorians (1853)",
+   "pd",
+   "en"
+  ],
+  [
+   "doctrineofaddaia00phil",
+   "G. Phillips, The doctrine of Addai the Apostle (Edessa) (1876)",
+   "pd",
+   "en"
+  ],
+  [
+   "chronicleofjoshu00josh",
+   "Joshua the Stylite, Chronicle (Edessa, 495-506), tr. W. Wright (1882)",
+   "pd",
+   "en"
+  ],
+  [
+   "ancientsyriacdoc00cure",
+   "W. Cureton, Ancient Syriac documents relative to the earliest establishment of Christianity in Edessa (1864)",
+   "pd",
+   "en"
+  ],
+  [
+   "essaisurlhistoir00franuoft",
+   "M. Franco, Essai sur l'histoire des Israélites de l'Empire ottoman (1897)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lasituationdesis00loeb",
+   "I. Loeb, La situation des Israélites en Turquie, en Serbie et en Roumanie (1877)",
+   "pd",
+   "fr"
+  ],
+  [
+   "tomesopotamiakur00soanuoft",
+   "E. B. Soane, To Mesopotamia and Kurdistan in disguise (1912)",
+   "pd",
+   "en"
+  ],
+  [
+   "rosettaproject_kmr_multiple-1",
+   "E. B. Soane, Grammar of the Kurmanji or Kurdish language (1913)",
+   "pd",
+   "en"
+  ],
+  [
+   "turkeyawakeningo00kniguoft",
+   "E. F. Knight, The awakening of Turkey: the Turkish revolution of 1908 (1909)",
+   "pd",
+   "en"
+  ],
+  [
+   "jungtrkenundver00stergoog",
+   "B. Stern, Jungtürken und Verschwörer (1901)",
+   "pd",
+   "de"
+  ],
+  [
+   "easternquestionh00marr",
+   "J. A. R. Marriott, The Eastern question (1917)",
+   "pd",
+   "en"
+  ],
+  [
+   "gallipolidiary02hamiuoft",
+   "I. Hamilton, Gallipoli diary, vol. 2 (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "blackseapilotda00offigoog",
+   "US Hydrographic Office, The Black Sea Pilot: the Dardanelles, Sea of Marmara, Bosporus (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.36231",
+   "Treaty of peace with Turkey (Lausanne), Cmd. 1929 (1923)",
+   "pd",
+   "en"
+  ],
+  [
+   "TS00113",
+   "Treaty of Sèvres (1920)",
+   "read-only",
+   "en"
+  ],
+  [
+   "Nutuk-MustafaKemalTarafindan1927",
+   "Mustafa Kemal, Nutuk (1927 edition)",
+   "pd",
+   "ota"
+  ],
+  [
+   "angoraconstantin00geor",
+   "Georges-Gaulis, Angora, Constantinople, Londres (1922)",
+   "pd",
+   "fr"
+  ],
+  [
+   "in.ernet.dli.2015.81520",
+   "G. Ellison, An Englishwoman in Angora (1923)",
+   "pd",
+   "en"
+  ],
+  [
+   "memoirsofhalide00haliuoft",
+   "Halide Edib, Memoirs (1926)",
+   "read-only",
+   "en"
+  ],
+  [
+   "turkeyfaceswesta010382mbp",
+   "Halide Edib, Turkey faces West (1930)",
+   "pd",
+   "en"
+  ],
+  [
+   "tedengmlek00advauoft",
+   "Halide Edib, Ateşten gömlek (1922)",
+   "pd",
+   "ota"
+  ],
+  [
+   "yenituranadvar00advauoft",
+   "Halide Edib, Yeni Turan (1911)",
+   "pd",
+   "ota"
+  ],
+  [
+   "developmentofmod00yalmuoft",
+   "Ahmed Emin (Yalman), The development of modern Turkey as measured by its press (1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "turkeyinworldwar0000ahme",
+   "Ahmed Emin (Yalman), Turkey in the World War (1930)",
+   "read-only",
+   "en"
+  ],
+  [
+   "ModernTurkey",
+   "E. G. Mears (ed.), Modern Turkey: a politico-economic interpretation, 1908-1923 (1924)",
+   "pd",
+   "en"
+  ],
+  [
+   "turkeypastandfut00toyn",
+   "A. J. Toynbee, Turkey: a past and a future (1917)",
+   "pd",
+   "en"
+  ],
+  [
+   "ottomanlandcode00turkuoft",
+   "The Ottoman land code, tr. F. Ongley (1892)",
+   "pd",
+   "en"
+  ],
+  [
+   "lescostumespopul00osma",
+   "Osman Hamdi Bey and Marie de Launay, Les costumes populaires de la Turquie en 1873 (1873)",
+   "pd",
+   "fr"
+  ],
+  [
+   "ruhlmecelletarih1401ah",
+   "Ahmed Reşid, Ruhü'l-Mecelle (1910)",
+   "pd",
+   "ota"
+  ],
+  [
+   "defteriktbha00ista",
+   "Defter-i Kütübhane-i Ayasofya (catalogue of the Ayasofya library manuscripts) (1887)",
+   "pd",
+   "ota"
+  ],
+  [
+   "despatchfromhism00grearich",
+   "Great Britain, Despatch from His Majesty's ambassador at Constantinople (1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "servet-i-funun",
+   "Servet-i Fünun (illustrated Ottoman review), volume (1890s)",
+   "pd",
+   "ota"
+  ],
+  [
+   "turkishdictionar01redhuoft",
+   "J. W. Redhouse, Turkish dictionary, English and Turkish (1880)",
+   "pd",
+   "en"
+  ],
+  [
+   "ottomanliteratur00gibbiala",
+   "E. J. W. Gibb, Ottoman literature: the poets and poetry of Turkey (1901)",
+   "pd",
+   "en"
+  ],
+  [
+   "fnfjahretrke00limauoft",
+   "O. Liman von Sanders, Fünf Jahre Türkei (1919)",
+   "pd",
+   "de"
+  ],
+  [
+   "berichtberdiew00grunuoft",
+   "J. Grunzel, Bericht über die wirtschaftlichen Verhältnisse der Türkei (1903)",
+   "pd",
+   "de"
+  ],
+  [
+   "medizinaberglaub01steruoft",
+   "B. Stern, Medizin, Aberglaube und Geschlechtsleben in der Türkei, vol. 1 (1903)",
+   "pd",
+   "de"
+  ],
+  [
+   "derhodschanasred01wess",
+   "A. Wesselski, Der Hodscha Nasreddin, vol. 1 (1911)",
+   "pd",
+   "de"
+  ],
+  [
+   "dervishesororien00brow",
+   "J. P. Brown, The dervishes, or Oriental spiritualism (1868)",
+   "pd",
+   "en"
+  ],
+  [
+   "cityofdancingder00lukeuoft",
+   "H. C. Luke, The city of dancing dervishes (Konya) (1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "Konia",
+   "J. H. Löytved, Konia: Inschriften der seldschukischen Bauten (1907)",
+   "pd",
+   "de"
+  ],
+  [
+   "karserzeroumwith00montuoft",
+   "W. Monteith, Kars and Erzeroum (1856)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.108332",
+   "S. Lane-Poole, Catalogue of Oriental coins in the British Museum, vol. 8: the Turkuman houses and the Ottoman sultans (1883)",
+   "pd",
+   "en"
+  ],
+  [
+   "geschichtedesosm01hamm",
+   "J. von Hammer-Purgstall, Geschichte des osmanischen Reiches, 2nd ed., vol. 1 (Pest 1834-40)",
+   "pd",
+   "de"
+  ],
+  [
+   "geschichtedesosm02hamm",
+   "J. von Hammer-Purgstall, Geschichte des osmanischen Reiches, 2nd ed., vol. 2",
+   "pd",
+   "de"
+  ],
+  [
+   "geschichtedesosm03hamm",
+   "J. von Hammer-Purgstall, Geschichte des osmanischen Reiches, 2nd ed., vol. 3",
+   "pd",
+   "de"
+  ],
+  [
+   "geschichtedeso04hamm",
+   "J. von Hammer-Purgstall, Geschichte des osmanischen Reiches, 2nd ed., vol. 4",
+   "pd",
+   "de"
+  ],
+  [
+   "geschichtedesosm01zinkuoft",
+   "J. W. Zinkeisen, Geschichte des osmanischen Reiches in Europa, vol. 1 (1840)",
+   "pd",
+   "de"
+  ],
+  [
+   "geschichtedesosm02zinkuoft",
+   "J. W. Zinkeisen, Geschichte des osmanischen Reiches in Europa, vol. 2 (1854)",
+   "pd",
+   "de"
+  ],
+  [
+   "geschichtedesosm03zinkuoft",
+   "J. W. Zinkeisen, Geschichte des osmanischen Reiches in Europa, vol. 3 (1855)",
+   "pd",
+   "de"
+  ],
+  [
+   "kashfalzunun05hajiuoft",
+   "Katib Çelebi, Kashf al-zunun, ed. Flügel, vol. 5",
+   "pd",
+   "ar"
+  ],
+  [
+   "nicetaechoniata01chongoog",
+   "Niketas Choniates, Historia, ed. I. Bekker (Bonn) (1835)",
+   "pd",
+   "el"
+  ],
+  [
+   "speechdeliveredg010347mbp",
+   "Mustafa Kemal, A speech delivered by Ghazi Mustapha Kemal, October 1927 (Leipzig 1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "impressionsoftur00ramsrich",
+   "W. M. Ramsay, Impressions of Turkey during twelve years' wanderings (1897)",
+   "pd",
+   "en"
+  ],
+  [
+   "revolutionincons00ramsuoft",
+   "W. M. Ramsay, The revolution in Constantinople and Turkey: a diary (1909)",
+   "pd",
+   "en"
+  ],
+  [
+   "intermixtureofra00ramsuoft",
+   "W. M. Ramsay, The intermixture of races in Asia Minor (1917)",
+   "pd",
+   "en"
+  ],
+  [
+   "asianicelementsi00rams",
+   "W. M. Ramsay, Asianic elements in Greek civilization (1927)",
+   "pd",
+   "en"
+  ],
+  [
+   "letterstosevench00ramsrich",
+   "W. M. Ramsay, The letters to the seven churches of Asia (1904)",
+   "pd",
+   "en"
+  ],
+  [
+   "citiesofstpaul00ramsuoft",
+   "W. M. Ramsay, The cities of St. Paul (1908)",
+   "pd",
+   "en"
+  ],
+  [
+   "citiesbishoprics02rams",
+   "W. M. Ramsay, The cities and bishoprics of Phrygia, vol. 1 part 2 (1897)",
+   "pd",
+   "en"
+  ],
+  [
+   "nevdirlsr00recuoft",
+   "Recaizade Ahmed Cevdet (d. 1831), Nevadirü'l-asar (1840)",
+   "pd",
+   "ota"
+  ]
+ ]
+}

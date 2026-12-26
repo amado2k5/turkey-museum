@@ -1,0 +1,30 @@
+[
+ [
+  "oracc-ecut",
+  "ecut.zip",
+  "https://oracc.museum.upenn.edu/json/ecut.zip",
+  "datasets/inscriptions/oracc-ecut/ecut.zip",
+  "CC BY-SA 3.0 (Electronic Corpus of Urartian Texts, eCUT, LMU Munich / Oracc: 'Content released under a CC BY-SA 3.0 license, 2007-14')"
+ ],
+ [
+  "oracc-ecut",
+  "ecut-home",
+  "https://oracc.museum.upenn.edu/ecut/",
+  "datasets/inscriptions/oracc-ecut/ecut-home.html",
+  "CC BY-SA 3.0 (eCUT project page, licence statement)"
+ ],
+ [
+  "iaph2007",
+  "IAph2007inscriptionsXML.zip",
+  "https://ndownloader.figshare.com/files/51848354",
+  "datasets/inscriptions/iaph2007/IAph2007inscriptionsXML.zip",
+  "CC BY 4.0 (Inscriptions of Aphrodisias 2007: The EpiDoc files, Roueché, Reynolds, Bodard et al., King's College London, figshare DOI 10.18742/28256156.v1)"
+ ],
+ [
+  "iaph2007",
+  "figshare-record",
+  "https://api.figshare.com/v2/articles/28256156",
+  "datasets/inscriptions/iaph2007/_figshare_record.json",
+  "CC BY 4.0 (figshare record metadata of DOI 10.18742/28256156.v1)"
+ ]
+]

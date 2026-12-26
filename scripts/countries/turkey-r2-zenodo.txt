@@ -1,0 +1,26 @@
+# Second Zenodo list for Turkey (25 December 2026): catalogue rows (ChatGPT and checked Gemini) marked reuse that no earlier harvest covers. Licence and the 2 GB cap are checked by zenodo.py.
+14568765 cuneiform-inscriptions-geographical-site-index-cigs
+17550848 from-the-earliest-settlements-to-the-historical
+18416346 village-survey-and-boundary-dataset-for-the
+19713325 tbmm-parliamentary-proceedings-corpus-with-speaker-turn
+3667558 3d-models-of-catalhoyuk-artifacts
+4774996 lex-portorii-provinciae-lyciae-the-customs-law
+20052348 new-epigraphic-finds-from-the-city-of
+10960325 yozgat-hanlar-the-caravanserais-of-yozgat
+18793079 seljuk-period-interior-architectural-style-comparative-analysis
+6604225 selcuklu-ve-osmanl-doneminde-yollar-roads-in
+12635113 the-influence-of-seljuk-architectural-elements-on
+20475210 seal-cbl-ar-3007-seal-of-sultan
+7073677 urbanoccupationsoetr-hdr-nicaea-6k-dataset
+14649050 rescued-ottoman-monthly-rainfall-data-in-istanbul
+21377979 iznik-jug-with-english-mounts
+10894640 osmanl-minyaturlerinde-topografik-istanbul-tasvirleri
+10342678 tarihi-mezar-tas-historical-gravestone
+10431392 hattat-imzal-mezartaslar-yahya-efendi-dergah-kabristan
+13386343 damage-to-rc-structures-and-intensity-measures
+10366618 camlica-camii-camlica-mosque
+18845608 meam-loez-of-pirqey-avot-by-itzhak
+6684037 spatial-mapping-of-the-ottoman-cities-and
+19454188 1930-1970-aras-gazetelerde-arapca-ve-farsca
+14185541 post-predicate-elements-in-the-western-asian
+20792671 database-of-byzantine-book-epigrams-archive

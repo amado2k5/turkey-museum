@@ -1,0 +1,237 @@
+{
+  "museum": "turkey",
+  "name": "Turkey in Layers",
+  "title": "<page> · Turkey in Layers",
+  "header": [
+    "Dig",
+    "Levels",
+    "Finds",
+    "People",
+    "Scripts",
+    "Stories"
+  ],
+  "moves": [
+    "Down",
+    "Up",
+    "Across"
+  ],
+  "own": [
+    "/level/<slug>/",
+    "/across/<level>/<region>/",
+    "/script/<slug>/"
+  ],
+  "standsFor": {
+    "period": "/level/<slug>/",
+    "topic:script": "/script/<slug>/"
+  },
+  "lists": "/list/",
+  "graph": "/ties/",
+  "field": "Find a place",
+  "words": {
+    "kept": "Now in <holder>, <city>",
+    "footer": [
+      "About this dig",
+      "Sources and licences",
+      "Open data"
+    ]
+  },
+  "faces": {
+    "reading": "Spectral",
+    "interface": "Commissioner",
+    "arabic": [
+      "Vazirmatn"
+    ]
+  },
+  "type": {
+    "base": 18,
+    "scale": 1.2,
+    "measure": 66,
+    "leading": 1.6,
+    "interfaceSize": 14,
+    "headingWeight": 600,
+    "steps": {
+      "1600": 19,
+      "1920": 20.5,
+      "2560": 28,
+      "3840": 40
+    }
+  },
+  "radius": {
+    "control": 6,
+    "panel": 0,
+    "figure": 0
+  },
+  "layout": {
+    "kind": "bands",
+    "column": 44,
+    "margin": "a depth scale 72 px wide on the left, from 768 px up; a 4 px edge strip on phones"
+  },
+  "texture": [
+    "four hatchings of section drawings (stone, mud brick, ash, fill) as CSS line patterns in a 12 px band edge"
+  ],
+  "motion": {
+    "across": {
+      "ms": 260,
+      "easing": "cubic-bezier(.2,.7,.2,1)",
+      "what": "the level slides sideways to the next region"
+    },
+    "down": {
+      "ms": 0,
+      "easing": "none",
+      "what": "the page moves to the level below; the browser scrolls"
+    }
+  },
+  "reducedMotion": "every movement is replaced by an immediate change",
+  "themes": {
+    "light": {
+      "ground": "#EDF0F1",
+      "link": "#0A6770",
+      "surfaces": [
+        {
+          "name": "ground",
+          "ground": "#EDF0F1",
+          "text": [
+            "#1B1D1F",
+            "#4A4F54",
+            "#0A6770",
+            "#5B4A84"
+          ],
+          "ui": [
+            "#7D837F",
+            "#0A6770",
+            "#2B2E33",
+            "#4A4D52",
+            "#3F6B55",
+            "#7D837F",
+            "#6E2A4A",
+            "#0A6770",
+            "#1F3F8F",
+            "#A93420",
+            "#6B6F73",
+            "#A93420"
+          ]
+        },
+        {
+          "name": "ground2",
+          "ground": "#E4E6E1",
+          "text": [
+            "#1B1D1F",
+            "#4A4F54",
+            "#0A6770",
+            "#5B4A84"
+          ],
+          "ui": [
+            "#0A6770"
+          ]
+        },
+        {
+          "name": "accent",
+          "ground": "#A93420",
+          "text": [
+            "#FFFFFF"
+          ],
+          "ui": [
+            "#EDF0F1"
+          ]
+        }
+      ],
+      "tokens": {
+        "ground": "#EDF0F1",
+        "ground2": "#E4E6E1",
+        "ink": "#1B1D1F",
+        "ink2": "#4A4F54",
+        "rule": "#7D837F",
+        "link": "#0A6770",
+        "visited": "#5B4A84",
+        "accent": "#A93420",
+        "onAccent": "#FFFFFF",
+        "focus": "#0A6770",
+        "matObsidian": "#2B2E33",
+        "matBasalt": "#4A4D52",
+        "matBronze": "#3F6B55",
+        "matMarble": "#7D837F",
+        "matPorphyry": "#6E2A4A",
+        "matTile": "#0A6770",
+        "matCobalt": "#1F3F8F",
+        "matBole": "#A93420",
+        "matConcrete": "#6B6F73",
+        "focus_on_accent": "#EDF0F1"
+      }
+    },
+    "dark": {
+      "ground": "#11171C",
+      "link": "#62CBD1",
+      "surfaces": [
+        {
+          "name": "ground",
+          "ground": "#11171C",
+          "text": [
+            "#ECEAE4",
+            "#B4B6B1",
+            "#62CBD1",
+            "#BCA9E6"
+          ],
+          "ui": [
+            "#7A807D",
+            "#62CBD1",
+            "#8E949C",
+            "#9AA0A6",
+            "#6FB08F",
+            "#D9DCD6",
+            "#C77BA0",
+            "#62CBD1",
+            "#7FA2F0",
+            "#E8806C",
+            "#A9ADB0",
+            "#F07A5E"
+          ]
+        },
+        {
+          "name": "ground2",
+          "ground": "#20262A",
+          "text": [
+            "#ECEAE4",
+            "#B4B6B1",
+            "#62CBD1",
+            "#BCA9E6"
+          ],
+          "ui": [
+            "#62CBD1"
+          ]
+        },
+        {
+          "name": "accent",
+          "ground": "#F07A5E",
+          "text": [
+            "#15181A"
+          ],
+          "ui": [
+            "#11171C"
+          ]
+        }
+      ],
+      "tokens": {
+        "ground": "#11171C",
+        "ground2": "#20262A",
+        "ink": "#ECEAE4",
+        "ink2": "#B4B6B1",
+        "rule": "#7A807D",
+        "link": "#62CBD1",
+        "visited": "#BCA9E6",
+        "accent": "#F07A5E",
+        "onAccent": "#15181A",
+        "focus": "#62CBD1",
+        "matObsidian": "#8E949C",
+        "matBasalt": "#9AA0A6",
+        "matBronze": "#6FB08F",
+        "matMarble": "#D9DCD6",
+        "matPorphyry": "#C77BA0",
+        "matTile": "#62CBD1",
+        "matCobalt": "#7FA2F0",
+        "matBole": "#E8806C",
+        "matConcrete": "#A9ADB0",
+        "focus_on_accent": "#11171C"
+      }
+    }
+  }
+}

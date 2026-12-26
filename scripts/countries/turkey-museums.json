@@ -1,0 +1,337 @@
+{
+ "note": "Per-source settings of the Turkey open-museum harvest (25 December 2026). The record-level country test is in turkey-match.json. ikmk: one Nomisma query per mint or region name (titles begin with it), at most ikmk_per_title objects each.",
+ "aic_places": [
+  "Turkey",
+  "Ottoman Empire",
+  "Byzantine Empire",
+  "Istanbul",
+  "Constantinople",
+  "Anatolia",
+  "Asia Minor",
+  "Iznik",
+  "Bursa",
+  "Konya",
+  "Izmir",
+  "Smyrna",
+  "Ankara",
+  "Edirne",
+  "Ephesus",
+  "Trebizond",
+  "Kütahya",
+  "Ushak",
+  "Usak",
+  "Cappadocia",
+  "Lydia",
+  "Ionia",
+  "Caria",
+  "Phrygia",
+  "Lycia",
+  "Cilicia",
+  "Pergamon",
+  "Sardis",
+  "Troy"
+ ],
+ "smithsonian_units": [
+  "fsg",
+  "nmaa",
+  "nmnhanthro",
+  "chndm",
+  "nmah",
+  "sil",
+  "naa",
+  "sia",
+  "saam"
+ ],
+ "rijksmuseum_terms": [
+  "Turkije",
+  "Turks",
+  "Turkse",
+  "Turken",
+  "Osmaans",
+  "Osmaanse",
+  "Ottomaans",
+  "Ottomaanse",
+  "Constantinopel",
+  "Konstantinopel",
+  "Istanbul",
+  "Smyrna",
+  "Smirna",
+  "Bosporus",
+  "Galata",
+  "Pera",
+  "Scutari",
+  "Klein-Azië",
+  "Anatolië",
+  "Efeze",
+  "Ephesus",
+  "Bursa",
+  "Brussa",
+  "Konya",
+  "Ankara",
+  "Edirne",
+  "Adrianopel",
+  "Trebizonde",
+  "Dardanellen",
+  "Gallipoli",
+  "Hellespont",
+  "Janitsaar",
+  "Janitsaren",
+  "Grootvizier",
+  "Byzantium",
+  "Cappadocië",
+  "Pergamon",
+  "Sardes",
+  "Iznik",
+  "Kütahya",
+  "Izmir",
+  "Atatürk",
+  "Turkey",
+  "Turkish",
+  "Ottoman",
+  "Constantinople",
+  "Anatolia",
+  "Asia Minor",
+  "Turquie",
+  "Turc"
+ ],
+ "mia_queries": [
+  "country:Turkey",
+  "turkey",
+  "turkish",
+  "ottoman",
+  "istanbul",
+  "constantinople",
+  "anatolia",
+  "anatolian",
+  "iznik",
+  "kutahya",
+  "seljuk",
+  "byzantine",
+  "hittite",
+  "bursa",
+  "smyrna",
+  "izmir",
+  "ushak",
+  "konya",
+  "cappadocia",
+  "ephesus",
+  "asia minor"
+ ],
+ "princeton_queries": [
+  "turkey",
+  "turkish",
+  "ottoman",
+  "istanbul",
+  "constantinople",
+  "anatolia",
+  "anatolian",
+  "asia minor",
+  "iznik",
+  "seljuk",
+  "byzantine",
+  "hittite",
+  "phrygian",
+  "lydian",
+  "antioch",
+  "smyrna",
+  "bursa",
+  "konya",
+  "ephesus",
+  "pergamon",
+  "sardis",
+  "cappadocia",
+  "trebizond"
+ ],
+ "nga_regex": "\\bturkey\\b|t[üu]rkiye|\\bturkish\\b|\\bturk\\b|\\bturks\\b|ottoman|istanbul|constantinop|stamboul|bosph?orus|golden horn|scutari|galata|anatoli|asia minor|smyrna|izmir|bursa|brousse|broussa|konya|edirne|adrianople|trebizond|ephesus|pergam|sardis|cappadoc|dardanelles|gallipoli|byzantium|sultan",
+ "ikmk_titles": [
+  "Ephesos",
+  "Milet",
+  "Smyrna",
+  "Pergamon",
+  "Sardeis",
+  "Kyzikos",
+  "Lampsakos",
+  "Phokaia",
+  "Knidos",
+  "Halikarnassos",
+  "Side",
+  "Perge",
+  "Aspendos",
+  "Tarsos",
+  "Sinope",
+  "Trapezus",
+  "Nikaia",
+  "Nikomedeia",
+  "Kaisareia",
+  "Ikonion",
+  "Byzantion",
+  "Konstantinopel",
+  "Kolophon",
+  "Teos",
+  "Klazomenai",
+  "Erythrai",
+  "Chalkedon",
+  "Abydos",
+  "Alexandreia Troas",
+  "Ilion",
+  "Mylasa",
+  "Magnesia",
+  "Tralleis",
+  "Laodikeia",
+  "Hierapolis",
+  "Aphrodisias",
+  "Apameia",
+  "Synnada",
+  "Ankyra",
+  "Pessinus",
+  "Amisos",
+  "Amaseia",
+  "Herakleia Pontike",
+  "Kios",
+  "Prusa",
+  "Lykien",
+  "Karien",
+  "Lydien",
+  "Ionien",
+  "Mysien",
+  "Troas",
+  "Bithynien",
+  "Pontos",
+  "Kappadokien",
+  "Kilikien",
+  "Pamphylien",
+  "Pisidien",
+  "Phrygien",
+  "Galatien",
+  "Kommagene",
+  "Paphlagonien",
+  "Lykaonien"
+ ],
+ "ans_queries": [
+  [
+   "region_facet:\"Anatolia\" AND imagesavailable:true",
+   400
+  ],
+  [
+   "Islambul AND imagesavailable:true",
+   130
+  ],
+  [
+   "Qustantiniya AND imagesavailable:true",
+   20
+  ],
+  [
+   "Qustantiniyya AND imagesavailable:true",
+   20
+  ],
+  [
+   "Edirne AND department_facet:\"Islamic\" AND imagesavailable:true",
+   30
+  ],
+  [
+   "Bursa AND department_facet:\"Islamic\" AND imagesavailable:true",
+   30
+  ],
+  [
+   "Amasya AND department_facet:\"Islamic\" AND imagesavailable:true",
+   30
+  ],
+  [
+   "Konya AND department_facet:\"Islamic\" AND imagesavailable:true",
+   40
+  ],
+  [
+   "Sivas AND department_facet:\"Islamic\" AND imagesavailable:true",
+   40
+  ],
+  [
+   "Rum AND department_facet:\"Islamic\" AND imagesavailable:true",
+   150
+  ],
+  [
+   "Constantinople AND department_facet:\"Byzantine\" AND imagesavailable:true",
+   400
+  ],
+  [
+   "department_facet:\"Byzantine\" AND (Nicomedia OR Cyzicus OR Nicaea OR Antioch OR Trebizond) AND imagesavailable:true",
+   300
+  ],
+  [
+   "region_facet:\"Ionia\" AND imagesavailable:true",
+   200
+  ],
+  [
+   "region_facet:\"Lydia\" AND imagesavailable:true",
+   120
+  ],
+  [
+   "region_facet:\"Caria\" AND imagesavailable:true",
+   120
+  ],
+  [
+   "region_facet:\"Mysia\" AND imagesavailable:true",
+   150
+  ],
+  [
+   "region_facet:\"Troas\" AND imagesavailable:true",
+   80
+  ],
+  [
+   "region_facet:\"Aeolis\" AND imagesavailable:true",
+   60
+  ],
+  [
+   "region_facet:\"Bithynia\" AND imagesavailable:true",
+   80
+  ],
+  [
+   "region_facet:\"Pontus\" AND imagesavailable:true",
+   80
+  ],
+  [
+   "region_facet:\"Paphlagonia\" AND imagesavailable:true",
+   40
+  ],
+  [
+   "region_facet:\"Cappadocia\" AND imagesavailable:true",
+   60
+  ],
+  [
+   "region_facet:\"Cilicia\" AND imagesavailable:true",
+   120
+  ],
+  [
+   "region_facet:\"Lycia\" AND imagesavailable:true",
+   80
+  ],
+  [
+   "region_facet:\"Pamphylia\" AND imagesavailable:true",
+   80
+  ],
+  [
+   "region_facet:\"Pisidia\" AND imagesavailable:true",
+   40
+  ],
+  [
+   "region_facet:\"Phrygia\" AND imagesavailable:true",
+   50
+  ],
+  [
+   "region_facet:\"Galatia\" AND imagesavailable:true",
+   30
+  ],
+  [
+   "region_facet:\"Lycaonia\" AND imagesavailable:true",
+   20
+  ],
+  [
+   "region_facet:\"Commagene\" AND imagesavailable:true",
+   20
+  ],
+  [
+   "region_facet:\"Thrace\" AND (Byzantium OR Perinthus OR Ainos OR Hadrianopolis) AND imagesavailable:true",
+   80
+  ]
+ ],
+ "ikmk_per_title": 25
+}

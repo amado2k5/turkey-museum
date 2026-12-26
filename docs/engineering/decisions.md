@@ -1,0 +1,119 @@
+# Turkey in Layers: decisions
+
+The decisions of the museum of Turkey, each with what was decided, why, and how to reverse it. The shared engine's
+decisions (E1 and following) are in `docs/decisions.md` of `amado2k5/museum-engine`. Phase B adds its own decisions
+below these, with the next number.
+
+All decisions below are of 26 December 2026.
+
+## D1 · The idea: Turkey in Layers
+
+**Decided.** A section drawing: full-width bands, one for each level, read from the surface down. The page is a
+measured drawing, so it is exact, flat and without shadows. The header says Dig, Levels, Finds, People, Scripts,
+Stories. The move words are Down, Up, Across.
+
+**Why.** In Anatolia a town stands on its earlier selves. A place is therefore read as a section, level by level,
+and not as a line of dates. Egypt's museum is entered through a timeline and a room, and Morocco's through its own;
+a third museum of the same build would be one site in another colour.
+
+**To reverse.** The idea cannot be changed without a new concept, journeys and architecture. Change `01-concept.md`
+first.
+
+## D2 · One page for each thing
+
+**Decided.** The classes that stand at this museum's own addresses: `period` at `/level/<slug>/`; `topic:script` at
+`/script/<slug>/`. The class address answers with a permanent redirect. Every other class keeps `/<class>/<slug>/`.
+
+**Why.** Engine decision E16. Two pages for one age or one land would drift apart, and links from sister museums use
+the class address.
+
+**To reverse.** Remove the class from `standsFor` in `site/museum.ts` and from `site/design.json`; the engine then
+writes the redirects the other way.
+
+## D3 · Words and addresses that are this museum's own
+
+**Decided.** Lists by name stand under `/list/`, the page that ties two records is `/ties/`, and the field in the
+header says "Find a place". The caption that says where a thing is kept: "Now in <holder>, <city>". Nothing was
+changed after the comparison of the eight. Syria gave up "Find a place", which is now Turkey's alone.
+
+**Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
+two museums share makes them one site.
+
+**To reverse.** Change the word in `03-information-architecture.md` and in `site/design.json`, and add a row to the
+redirect table for an address that was published.
+
+## D4 · Typefaces
+
+**Decided.** Reading: Spectral. Interface: Commissioner. Arabic script: Vazirmatn. The reading face sets every name.
+
+**Why.** A fine, upright book face over a plain technical sans, as a section drawing has a text and a legend.
+Vazirmatn holds every letter of Ottoman Turkish and Persian. The choice rests on measured coverage
+(`docs/engineering/notes/font-lab.md` in the engine), and no sister uses these faces in these roles.
+
+**To reverse.** Change the face in `site/design.json`, run the lab's script for it, and let `check fonts` read the
+built pages.
+
+## D5 · Colour
+
+**Decided.** Light ground `#EDF0F1`, dark ground `#11171C`; links `#0A6770` and `#62CBD1`. After the comparison the
+marble ground was made cooler (`#EDF0F1`) and the obsidian ground bluer (`#11171C`), so that neither stands close to
+Yemen, Algeria, Syria or Pakistan. Nine material colours for the band edges were added and measured at 3 to 1.
+
+**Why.** Each colour is measured on the surface it stands on and meets WCAG 2.2 AA; the table is in
+`04-design-system.md`. The colours are those of materials of this land, named in the concept.
+
+**To reverse.** Change the value in `site/design.json`; the contrast check and the comparison with the sisters must
+pass again.
+
+## D6 · Motion
+
+**Decided.** The museum has 2 movements: the level slides sideways to the next region (260 ms); the page moves to
+the level below; the browser scrolls (0 ms). Nothing else moves, and with reduced motion nothing moves.
+
+**Why.** A movement here says how the museum is travelled. More movement would be decoration, and would cost
+visitors on slow devices.
+
+**To reverse.** Remove the movement from `site/design.json`; every page already works without it.
+
+## D7 · The quiet page
+
+**Decided.** The band loses its hatching and its material colour: the edge is the `rule` colour. No Iznik red. No
+lead picture. The accounts are bands of equal height on wide screens only where their texts are of similar length;
+otherwise each takes the height it needs and none is folded. What the sources agree on comes first, then the
+accounts in the order of the frames.
+
+**Why.** Painful history is not a place for the museum's ornament. The order with the agreed facts first is the
+editorial method's (section 4).
+
+**To reverse.** Not to be reversed without the founder.
+
+## D8 · Names of armed parties
+
+**Decided.** The armed Kurdish group is "an armed Kurdish group" and is not named. Whether it may be named is one
+question to the founder. Pages on the armed part of the Kurdish question wait for his answer.
+
+**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). A name that the frames
+put to the founder stays out until he answers.
+
+**To reverse.** The founder's answer; then one line in `05-editorial-frames.md`.
+
+## D9 · Pictures of human remains
+
+**Decided.** A picture of human remains stands behind a notice with a blurred preview, as the engine provides, and
+is never a preview card.
+
+**Why.** The founder's rule for all museums.
+
+**To reverse.** Not to be reversed without the founder.
+
+## D10 · What the review of 26 December 2026 changed
+
+**Decided.** A band is as thick as the length of time of its level and no longer as what the museum holds, because
+sizing by holdings is Algeria's idea; the count stands in the band as a number. Down and Up are at least 44 px high
+wherever they stand. Hebrew has a face, Noto Serif Hebrew.
+
+**Why.** Two readers with no stake read the eight designs, and the lead ruled on each finding. The changes that
+touch what two museums shared are in `09-eight-designs-compared.md` in the engine.
+
+**To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
+comparison to pass again.

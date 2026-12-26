@@ -1,0 +1,479 @@
+{
+ "note": "Second list of Internet Archive items for turkey.islam.museum (25 December 2026): the Gemini book leads (sources-raw/gemini-1-turkey.jsonl, unverified, from memory) resolved against IA advancedsearch and /metadata/<id>; none repeats an identifier of turkey-books.json. Status by the same rule as turkey-books.json: 'pd' = IA metadata dates the item before 1931 (date field, or a date in the title or description); 'read-only' = undated upload or a 1931-or-later edition. Labels give the volume's own year where it is known; IA's Google-scan volume numbers that could not be read from the metadata are written 'volume a/b/...'. Resolution of every lead: sources-raw/turkey-sources-resolution.md.",
+ "items": [
+  [
+   "lgislationottom00nikogoog",
+   "G. Aristarchi (ed. D. Nicolaïdes), Législation ottomane, vol. 1 (Constantinople 1873)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lgislationottom01nikogoog",
+   "G. Aristarchi, Législation ottomane, vol. 5 (1873-88; IA date 1873)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lgislationottom02nikogoog",
+   "G. Aristarchi, Législation ottomane, IA 'v. 3' (1881 printing)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lgislationottom03nikogoog",
+   "G. Aristarchi, Législation ottomane, vol. 3 (1878)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lgislationottom04nikogoog",
+   "G. Aristarchi, Législation ottomane, vol. 4 (1874)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lgislationottom05nikogoog",
+   "G. Aristarchi, Législation ottomane, vol. 6 (1874)",
+   "pd",
+   "fr"
+  ],
+  [
+   "recueildactesin03turkgoog",
+   "G. Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, vol. 1 (1897-1903)",
+   "pd",
+   "fr"
+  ],
+  [
+   "recueildactesin00turkgoog",
+   "G. Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, volume a (1897-1903)",
+   "pd",
+   "fr"
+  ],
+  [
+   "recueildactesin01turkgoog",
+   "G. Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, volume b (1897-1903)",
+   "pd",
+   "fr"
+  ],
+  [
+   "recueildactesin02turkgoog",
+   "G. Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, vol. 3 (1903)",
+   "pd",
+   "fr"
+  ],
+  [
+   "recueildactesin00noragoog",
+   "G. Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, vol. 4 (1897-1903)",
+   "pd",
+   "fr"
+  ],
+  [
+   "corpsdedroitott00turkgoog",
+   "G. Young, Corps de droit ottoman (Oxford 1905-06), volume a",
+   "pd",
+   "fr"
+  ],
+  [
+   "corpsdedroitott01turkgoog",
+   "G. Young, Corps de droit ottoman, volume b",
+   "pd",
+   "fr"
+  ],
+  [
+   "corpsdedroitott02turkgoog",
+   "G. Young, Corps de droit ottoman, volume c",
+   "pd",
+   "fr"
+  ],
+  [
+   "corpsdedroitott03turkgoog",
+   "G. Young, Corps de droit ottoman, volume d",
+   "pd",
+   "fr"
+  ],
+  [
+   "corpsdedroitott04turkgoog",
+   "G. Young, Corps de droit ottoman, volume e",
+   "pd",
+   "fr"
+  ],
+  [
+   "corpsdedroitott05turkgoog",
+   "G. Young, Corps de droit ottoman, volume f",
+   "pd",
+   "fr"
+  ],
+  [
+   "corpsdedroitott06turkgoog",
+   "G. Young, Corps de droit ottoman, volume g",
+   "pd",
+   "fr"
+  ],
+  [
+   "corpsdedroitotto07younuoft",
+   "G. Young, Corps de droit ottoman, vol. 7 (1906)",
+   "pd",
+   "fr"
+  ],
+  [
+   "aturkishandenglishlexicon1",
+   "J. W. Redhouse, A Turkish and English lexicon (Constantinople 1890)",
+   "pd",
+   "en"
+  ],
+  [
+   "OsmanlMMellifleri1.Cild-BursalaMehmedTdhirEfendi",
+   "Bursalı Mehmed Tahir, Osmanlı müellifleri, vol. 1 (undated upload; first printed 1333/1915)",
+   "read-only",
+   "ota"
+  ],
+  [
+   "OsmanlMMellifleri3.Cild-BursalaMehmedTdhirEfendi",
+   "Bursalı Mehmed Tahir, Osmanlı müellifleri, vol. 3 (undated upload; first printed 1342/1923-24)",
+   "read-only",
+   "ota"
+  ],
+  [
+   "Kitb-Cihan-NmNerTarihiI.Cilt-MehmedNer",
+   "Mehmed Neşri, Kitab-ı Cihan-nüma, vol. 1 (undated upload; edition not identified, probably the TTK edition of 1949)",
+   "read-only",
+   "ota"
+  ],
+  [
+   "Kitb-Cihan-NmNerTarihiII.Cilt-MehmedNer",
+   "Mehmed Neşri, Kitab-ı Cihan-nüma, vol. 2 (undated upload; edition not identified, probably the TTK edition of 1957)",
+   "read-only",
+   "ota"
+  ],
+  [
+   "in.ernet.dli.2015.325380",
+   "Jalal al-Din Rumi, The Mathnawi, ed. R. A. Nicholson, vol. 1: Persian text of books 1-2 (Gibb Memorial, 1925)",
+   "pd",
+   "fa"
+  ],
+  [
+   "in.ernet.dli.2015.70297",
+   "Jalal al-Din Rumi, The Mathnawi, tr. R. A. Nicholson, vol. 2: translation of books 1-2 (1926)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.325386",
+   "Jalal al-Din Rumi, The Mathnawi, ed. R. A. Nicholson, vol. 3: Persian text of books 3-4 (1929)",
+   "pd",
+   "fa"
+  ],
+  [
+   "in.ernet.dli.2015.70298",
+   "Jalal al-Din Rumi, The Mathnawi, tr. R. A. Nicholson, vol. 4: translation of books 3-4 (1930)",
+   "pd",
+   "en"
+  ],
+  [
+   "voyagesdibnbato02sanggoog",
+   "Ibn Battuta, Voyages, Arabic text with French tr. by C. Defrémery and B. R. Sanguinetti, vol. 1 (1853)",
+   "pd",
+   "fr"
+  ],
+  [
+   "voyagesdibnbato00sanggoog",
+   "Ibn Battuta, Voyages, ed. and tr. Defrémery and Sanguinetti, volume a (1853-58; vol. 2 has Anatolia)",
+   "pd",
+   "fr"
+  ],
+  [
+   "voyagesdibnbato01sanggoog",
+   "Ibn Battuta, Voyages, ed. and tr. Defrémery and Sanguinetti, volume b (1853-58)",
+   "pd",
+   "fr"
+  ],
+  [
+   "voyagesdibnbato03sanggoog",
+   "Ibn Battuta, Voyages, ed. and tr. Defrémery and Sanguinetti, vol. 3",
+   "pd",
+   "fr"
+  ],
+  [
+   "procopiuswitheng02procuoft",
+   "Procopius, History of the wars, tr. H. B. Dewing (Loeb), vol. 2 (1916)",
+   "pd",
+   "en"
+  ],
+  [
+   "b24750281_0003",
+   "Procopius, History of the wars, tr. H. B. Dewing (Loeb), vol. 3 (1919)",
+   "pd",
+   "en"
+  ],
+  [
+   "procopiuswitheng04procuoft",
+   "Procopius, History of the wars, tr. H. B. Dewing (Loeb), vol. 4 (1924)",
+   "pd",
+   "en"
+  ],
+  [
+   "procopiuswitheng05procuoft",
+   "Procopius, History of the wars, tr. H. B. Dewing (Loeb), vol. 5 (1928)",
+   "pd",
+   "en"
+  ],
+  [
+   "anna-comnena-the-alexiad",
+   "Anna Komnene, The Alexiad, tr. E. A. S. Dawes (1928)",
+   "pd",
+   "en"
+  ],
+  [
+   "fragmentahistori05mueluoft",
+   "C. Müller (ed.), Fragmenta historicorum graecorum, vol. 5 (1870; includes Kritoboulos)",
+   "pd",
+   "el"
+  ],
+  [
+   "in.ernet.dli.2015.69769",
+   "Herodotus, tr. A. D. Godley (Loeb), vol. 2 (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.69771",
+   "Herodotus, tr. A. D. Godley (Loeb), vol. 3 (1922)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.69772",
+   "Herodotus, tr. A. D. Godley (Loeb), vol. 4 (1925)",
+   "pd",
+   "en"
+  ],
+  [
+   "anabasisorexpedi00xeno",
+   "Xenophon, The Anabasis, or Expedition of Cyrus, tr. J. S. Watson (1893)",
+   "pd",
+   "en"
+  ],
+  [
+   "boghazkoi-texte-in-umschrift.-erster-band.-einleitung.-die-keilschrift-von-boghazkoi",
+   "E. Forrer, Die Boghazköi-Texte in Umschrift, vol. 1: Einleitung, die Keilschrift von Boghazköi (IA date 1921)",
+   "pd",
+   "de"
+  ],
+  [
+   "boghazkoi-texte-in-umschrift.-zweiter-band.-geschichtliche-texte-aus-dem-alten-u",
+   "E. Forrer, Die Boghazköi-Texte in Umschrift, vol. 2: Geschichtliche Texte (1926)",
+   "pd",
+   "de"
+  ],
+  [
+   "keilschrifttexte-aus-boghazkoi.-erster-bis-viertes-heft",
+   "Keilschrifttexte aus Boghazköi (KBo), Hefte 1-4 (1916-23)",
+   "pd",
+   "de"
+  ],
+  [
+   "keilschrifttexte-aus-boghazkoi-funftes-und-sechstes-heft",
+   "Keilschrifttexte aus Boghazköi (KBo), Hefte 5-6 (1921)",
+   "pd",
+   "de"
+  ],
+  [
+   "chroniquedemiche01mich",
+   "Michael the Syrian, Chronique, tr. J.-B. Chabot, vol. 1 (1899)",
+   "pd",
+   "fr"
+  ],
+  [
+   "ChroniqueDeMichelLeSyrienTome4",
+   "Michael the Syrian, Chronique, ed. Chabot, vol. 4: Syriac text (1910; undated upload)",
+   "read-only",
+   "syc"
+  ],
+  [
+   "recueildeshistoriensdescroarme1",
+   "Recueil des historiens des croisades: documents arméniens, vol. 1 (1869; Cilician Armenia)",
+   "pd",
+   "fr"
+  ],
+  [
+   "RecueilDesHistoriensDesCroisadesDocumentsArmeniensTomeSecond",
+   "Recueil des historiens des croisades: documents arméniens, vol. 2 (Paris 1906, as the IA description states)",
+   "pd",
+   "fr"
+  ],
+  [
+   "recueildeshistor02acad",
+   "Recueil des historiens des croisades: historiens orientaux, vol. 2 (1876-87)",
+   "pd",
+   "fr"
+  ],
+  [
+   "recueildeshistoriensdescroisorienv2p2",
+   "Recueil des historiens des croisades: historiens orientaux, vol. 2 part 2 (1876)",
+   "pd",
+   "fr"
+  ],
+  [
+   "recueildeshistor03acad",
+   "Recueil des historiens des croisades: historiens orientaux, vol. 3 (1884)",
+   "pd",
+   "fr"
+  ],
+  [
+   "recueildeshistor05acad_0",
+   "Recueil des historiens des croisades: historiens orientaux, vol. 5 (1906)",
+   "pd",
+   "fr"
+  ],
+  [
+   "RecueilDesHistoriensDesCroisadesGrecs1",
+   "Recueil des historiens des croisades: historiens grecs, vol. 1 (1875)",
+   "pd",
+   "el"
+  ],
+  [
+   "ldpd_10824499_002",
+   "Recueil des historiens des croisades: historiens grecs, vol. 2 (1881)",
+   "pd",
+   "el"
+  ],
+  [
+   "gri_33125000949897",
+   "A. Boeckh et al., Corpus inscriptionum graecarum, vol. 2 (1843; Asia Minor)",
+   "pd",
+   "el"
+  ],
+  [
+   "gri_33125000950002",
+   "A. Boeckh et al., Corpus inscriptionum graecarum, vol. 3 (1853; Asia Minor continued)",
+   "pd",
+   "el"
+  ],
+  [
+   "gri_33125015244292",
+   "Tituli Asiae Minoris, vol. 2 (Lycia; IA date 1901 is the series date, and the fascicles of vol. 2 appeared from 1920 to 1944, so the item's contents are not shown to be pre-1931)",
+   "read-only",
+   "el"
+  ],
+  [
+   "gri_33125014992479",
+   "C. Gurlitt, Die Baukunst Konstantinopels, portfolio 1 (1907-12)",
+   "pd",
+   "de"
+  ],
+  [
+   "gri_33125014992461",
+   "C. Gurlitt, Die Baukunst Konstantinopels, portfolio 2 (1907-12)",
+   "pd",
+   "de"
+  ],
+  [
+   "MIFAO29",
+   "Halil Edhem and M. van Berchem, Matériaux pour un Corpus inscriptionum arabicarum, part 3: Asie Mineure (Siwas, Diwrigi) (1910-17)",
+   "pd",
+   "fr"
+  ],
+  [
+   "gri_33125001110812",
+   "W. R. Lethaby and H. Swainson, The church of Sancta Sophia, Constantinople (1894)",
+   "pd",
+   "en"
+  ],
+  [
+   "gri_33125001083183",
+   "Usul-i mimari-i Osmani / L'architecture ottomane (Montani, de Launay et al., 1873)",
+   "pd",
+   "fr"
+  ],
+  [
+   "catalogue-explicatif-des-principales-mosaiques-peintures-et-sculptures-existant-",
+   "A. Leval and P. Sébah, Catalogue explicatif des principales mosaïques ... à Kahrié-djami (1885)",
+   "pd",
+   "fr"
+  ],
+  [
+   "gri_33125008279602",
+   "A. I. Melling, Voyage pittoresque de Constantinople et des rives du Bosphore, vol. 1 (1819)",
+   "pd",
+   "fr"
+  ],
+  [
+   "gri_33125008739092",
+   "A. I. Melling, Voyage pittoresque de Constantinople et des rives du Bosphore, vol. 2: plates (1819)",
+   "pd",
+   "fr"
+  ],
+  [
+   "beautiesofbospho00parduoft",
+   "J. Pardoe and W. H. Bartlett, The beauties of the Bosphorus (1838)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofottoman06gibbuoft",
+   "E. J. W. Gibb, A history of Ottoman poetry, vol. 6 (1909)",
+   "pd",
+   "en"
+  ],
+  [
+   "bub_gb_-VDWAAAAMAAJ",
+   "Altertümer von Pergamon (Königliche Museen zu Berlin), a volume (IA date 1885)",
+   "pd",
+   "de"
+  ],
+  [
+   "bub_gb_aHMMAQAAMAAJ",
+   "T. Wiegand (ed.), Milet: Ergebnisse der Ausgrabungen, Heft 1 (1906)",
+   "pd",
+   "de"
+  ],
+  [
+   "miletergebnissed12staa",
+   "T. Wiegand (ed.), Milet, vol. 1 part 2 (1908-19)",
+   "pd",
+   "de"
+  ],
+  [
+   "miletergebnissed13staa",
+   "T. Wiegand (ed.), Milet, vol. 1 part 3: Das Delphinion (1914)",
+   "pd",
+   "de"
+  ],
+  [
+   "miletergebnissed15staa",
+   "T. Wiegand (ed.), Milet, vol. 1 part 5 (1919)",
+   "pd",
+   "de"
+  ],
+  [
+   "fossati-aya-sofia-constantinople",
+   "G. Fossati, Aya Sofia, Constantinople, as recently restored by order of H.M. the Sultan Abdul-Medjid (1852)",
+   "pd",
+   "en"
+  ],
+  [
+   "gri_33125008605863",
+   "G. Perrot, E. Guillaume and J. Delbet, Exploration archéologique de la Galatie et de la Bithynie, vol. 1 (1862)",
+   "pd",
+   "fr"
+  ],
+  [
+   "gri_33125008754364",
+   "G. Perrot, E. Guillaume and J. Delbet, Exploration archéologique de la Galatie et de la Bithynie, vol. 2: plates (1862)",
+   "pd",
+   "fr"
+  ],
+  [
+   "entzifferungund00mordgoog",
+   "A. D. Mordtmann, Entzifferung und Erklärung der armenischen Keilinschriften von Van (Urartian) (1872)",
+   "pd",
+   "de"
+  ],
+  [
+   "gri_33125006540377",
+   "O. Benndorf, Zur Ortskunde und Stadtgeschichte von Ephesos (offprint from Forschungen in Ephesos 1, 1905)",
+   "pd",
+   "de"
+  ]
+ ]
+}

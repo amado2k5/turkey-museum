@@ -1,0 +1,22 @@
+# Wikisource pages for Turkey (lang<TAB>title<TAB>subpage depth); from the ChatGPT source list (catalogue rows), checked 25 Dec 2026.
+tr	Nutuk	2
+tr	Fatih Kanunnâmesi	1
+tr	Tanzimat Fermanı	0
+tr	Kânûn-ı Esâsî	1
+ar	القانون الأساسي لممالك الدولة العثمانية	1
+ar	معجم البلدان/الجزء الثالث	0
+ru	Кючук-Кайнарджийский мирный договор (1774)	0
+en	The European Concert in the Eastern Question	1
+# not found on Wikisource (25 Dec 2026): de | Berliner Vertrag | 0
+en	Treaty of Sèvres	1
+en	Ambassador Morgenthau's Story/Chapter 24	0
+en	Catholic Encyclopedia (1913)/Justinian I	0
+# not found on Wikisource (25 Dec 2026): hy | Բոդիլ Բյորնի նամակ, 1917 | 0
+el	Ιστορίαι (Ηροδότου)/Κλειώ	0
+el	Γεωγραφία Στοιχειώδης/Μέρος Β΄/Βιβλίον Α΄/Κεφάλαιον Α΄	0
+la	Epistularum libri decem (Keil, 1870)/Liber X/Epistula 37	0
+la	Naturalis Historia/Liber V	0
+fa	سفرنامه ناصر خسرو/مرند، هسودان، خوی، برکری، وان، اخلاط و بطیس	0
+fa	دیوان شمس/بیست و چهارم	0
+it	Poesie (De Amicis)/Ricordi di Costantinopoli	0
+fr	Constantinople (Gautier)	1

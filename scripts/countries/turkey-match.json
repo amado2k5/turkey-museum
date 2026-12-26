@@ -1,0 +1,188 @@
+{
+ "note": "The Turkey test for the open-museum harvest (scripts/openmuseum.py country_match). Tiers: place (a Turkish place in the record's place or culture fields), culture (an Anatolian culture or dynasty in the culture fields; Byzantine, Armenian, Kurdish, Seljuk, Hittite, East Greek and the Turkmen confederations need a Turkish place or no place at all; Ottoman/Turkish made elsewhere is kept with made_outside_turkey), depicts (a Turkish place, ruler or institution in the title), title-culture (Ottoman/Turkish/Turk in the title, withdrawn when the record's own culture or place is elsewhere: Turkish as a European style or costume), text (a Turkish place only in the description: kept only where the source allows it). Written 25 December 2026 from the Morocco test.",
+ "strong": [
+  [
+   "\\b(?:in|of|from|across|through|to|near|Republic of|Asiatic|European|Ottoman|Eastern|Western|Central|Southern|Northern|Southeastern|Northwestern)\\s+Turkey\\b|\\bTurkey\\s+in\\s+(?:Asia|Europe)\\b|\\(Turkey\\)|,\\s*Turkey\\b|\\bTurkey\\s*[:(]",
+   ""
+  ],
+  [
+   "\\bt[üu]rkiye\\b|\\bturkije\\b|\\bt[üu]rkei\\b|\\bturquie\\b|\\bturqu[ií]a\\b|\\bturchia\\b|\\btyrkiet\\b|\\bturcja\\b",
+   "i"
+  ],
+  [
+   "\\banatoli\\w*|\\basia minor\\b|\\basie mineure\\b|\\bklein-?azi[eë]\\b|\\bkleinasi\\w*|\\basia menor\\b|\\basia minore\\b",
+   "i"
+  ],
+  [
+   "\\bistanbul\\b|\\bi̇stanbul\\b|\\bconstantinop\\w*|\\bkonstantinop\\w*|\\bstamboul\\b|\\bstambul\\b|\\bbyzanti(?:um|on)\\b|\\bbyzanz\\b|\\bgalata\\b|\\b[üu]sk[üu]dar\\b|\\bscutari\\b|\\bey[üu]p\\b|\\bbeyo[ğg]lu\\b|\\btophane\\b|\\btopkap[ıi]\\b|\\bdolmabah[çc]e\\b|\\bs[üu]leymaniye\\b|\\bhagia sophia\\b|\\baya ?sofya\\b|\\bayasofya\\b|\\bsainte-sophie\\b|\\bbosph?or\\w*|\\bgolden horn\\b|\\bgouden hoorn\\b|\\bdardanel\\w*|\\bhellespont\\w*|\\bgallipoli\\b|\\bgelibolu\\b|\\b[çc]anakkale\\b|\\bsea of marmara\\b|\\bmarmara\\b",
+   "i"
+  ],
+  [
+   "\\bankara\\b|\\bancyra\\b|\\bi̇?zmir\\b|\\bsmyrn\\w*|\\bbrussa\\b|\\bbroussa\\b|\\bprusa\\b|\\bkonya\\b|\\bkonia\\b|\\biconium\\b|\\bikonion\\b|\\bedirne\\b|\\badrianop\\w*|\\bandrinop\\w*|\\btrabzon\\b|\\btrebizond\\w*|\\btrapezunt\\w*|\\btrapezus\\b|\\bantalya\\b|\\badalia\\b|\\battaleia\\b|\\bkayseri\\b|\\bkaisareia\\b|\\bmazaca\\b|\\bsivas\\b|\\bsebasteia\\b|\\bdiyarbak[ıi]r\\b|\\bdiyarbekir\\b|\\bdiarbekir\\b|\\bdiarbekr\\b|\\berzurum\\b|\\berzeroum\\b|\\berzerum\\b|\\bmardin\\b|\\b[şs]anl[ıi]urfa\\b|\\burfa\\b|\\bedessa\\b|\\bantakya\\b|\\bantioch\\w*|\\bhatay\\b|\\biskenderun\\b|\\balexandretta\\b",
+   "i"
+  ],
+  [
+   "\\bBursa\\b(?!\\s+(?:of|sac|mucosa|fabricii))",
+   ""
+  ],
+  [
+   "\\bi̇?znik\\b|\\bnica?ea\\b|\\bnikaia\\b|\\bk[üu]tahya\\b|\\bkutaya\\b|\\bephes\\w*|\\befes\\b|\\bpergam\\w*|\\bbergama\\b|\\bcappadoc\\w*|\\bkappadok\\w*|\\bg[öo]reme\\b|\\b[üu]rg[üu]p\\b|\\bsardis\\b|\\bgordion\\b|\\bgordium\\b|\\bhattu[sš]a\\w*|\\bbo[ğg]azk[öo]y\\b|\\bbo[ğg]azkale\\b|\\b[çc]atal ?h[öo]y[üu]k\\b|\\bg[öo]bekli\\b|\\bnevali [çc]ori\\b|\\bhisarl[ıi]k\\b|\\btroas\\b|\\btroad\\b|\\bmilet(?:us|os)\\b|\\bdidyma\\w*|\\baphrodisias\\b|\\bhalicarnass\\w*|\\bhalikarnass\\w*|\\bbodrum\\b|\\bpamukkale\\b|\\bperge\\b|\\baspendos\\b|\\btermessos\\b|\\bsagalassos\\b|\\bxanth(?:os|us)\\b|\\bletoon\\b|\\bpatara\\b|\\bfethiye\\b|\\bkaunos\\b|\\bknidos\\b|\\bcnidus\\b|\\bpriene\\b|\\bphoka?ia\\b|\\bphocaea\\b|\\bassos\\b|\\blampsa(?:kos|cus)\\b|\\bkyzikos\\b|\\bcyzicus\\b|\\bchalcedon\\b|\\bkad[ıi]k[öo]y\\b|\\bnicomedia\\b|\\bnikomedeia\\b|\\bizmit\\b|\\bbithyni\\w*|\\bsinope\\b|\\bsinop\\b|\\bamisos\\b|\\bsamsun\\b|\\bamasya\\b|\\bamaseia\\b|\\btokat\\b|\\bni[ğg]de\\b|\\baksaray\\b|\\bnev[şs]ehir\\b|\\bk[üu]ltepe\\b|\\bkanesh\\b|\\bala[çc]a ?h[öo]y[üu]k\\b|\\bkaratepe\\b|\\bzincirli\\b|\\bcarchemish\\b|\\bkarkemi[sš]\\b|\\barslantepe\\b|\\bmalatya\\b|\\bmelitene\\b|\\bharput\\b|\\bela[zğ][ıi][ğg]\\b|\\bbitlis\\b|\\bahlat\\b|\\bkhilat\\b|\\blake van\\b|\\bvan g[öo]l[üu]\\b|\\bdo[ğg]ubayaz[ıi]t\\b|\\bhasankeyf\\b|\\bmidyat\\b|\\btur ?abdin\\b|\\bnusaybin\\b|\\bnisibis\\b|\\bharran\\b|\\bgaziantep\\b|\\baintab\\b|\\bzeugma\\b|\\bkahramanmara[şs]\\b|\\bmarash\\b|\\bgermanicia\\b|\\bnemrut\\b|\\bnemrud da[ğg]\\w*|\\bcommagen\\w*|\\bkommagene\\b|\\badana\\b|\\bmersin\\b|\\bsilifke\\b|\\bcilici\\w*|\\bkilikien\\b|\\blyci(?:a|an|ans)\\b|\\blykien\\b|\\blykia\\b|\\bpamphyli\\w*|\\bpisidi\\w*|\\blycaoni\\w*|\\bpaphlagoni\\w*|\\bgalatia\\b|\\bmysia\\b|\\bionia\\b|\\baeolis\\b|\\bphrygia\\b|\\bmanisa\\b|\\bmagnesia (?:ad|on the) (?:sipylum|maeander|maeandrum)\\b|\\bu[şs]ak\\b|\\bushak\\b|\\boushak\\b|\\bgh?iordes\\b|\\bg[öo]rdes\\b|\\bladik\\b|\\bmilas\\b|\\bdenizli\\b|\\blaodicea (?:on the lycus|ad lycum)\\b|\\balanya\\b|\\beski[şs]ehir\\b|\\bdorylaeum\\b|\\bafyon\\w*|\\bisparta\\b|\\bkaraman\\b|\\bk[ıi]r[şs]ehir\\b|\\beastern thrace\\b|\\bani,? (?:turkey|kars|cathedral|ruins)\\b|\\bkars\\b|\\bararat\\b|\\bcilician armenia\\b|\\barmenia minor\\b|\\blesser armenia\\b|\\bwestern armenia\\b",
+   "i"
+  ],
+  [
+   "\\bCaria\\b|\\bCarian\\w*|\\bTarsus\\b(?! of)|\\bTarsos\\b|\\bSide,? (?:Pamphylia|Turkey)\\b|\\bLake Van\\b|\\bVan,\\s*(?:Turkey|Türkiye|eastern Turkey)|\\bVan \\((?:Turkey|Türkiye)\\)|\\bKula,\\s*(?:Turkey|Manisa|Anatolia)",
+   ""
+  ],
+  [
+   "\\bAtat[üu]rk\\b|\\bMustafa Kemal\\b|\\bSult[aá]n\\w*\\s+(?:Mehmed|Mehmet|Mahomet|Mahomed|Süleyman|Suleyman|Soliman|Solyman|Suleiman|Selim|Murad|Murat|Amurath|Bayezid|Bajazet|Bayazid|Osman|Orhan|Orkhan|Ahmed|Ahmet|Achmet|Mustafa|Mahmud|Mahmoud|Abd[üu]l\\w*|Abdul\\w*|Ibrahim|Ibrahim)\\b|\\b(?:Mehmed|Mehmet|Mahomet) (?:II|the Conqueror|Fatih)\\b|\\bS[üu]leyman the Magnificent\\b|\\bSuleiman the Magnificent\\b|\\bSoliman (?:le Magnifique|II)\\b|\\bAbd[üu]l[ -]?(?:Hamid|Hamit|Mecid|Mejid|Medjid|Aziz)\\b|\\bAbdulhamid\\b|\\bAbdülhamid\\b|\\bjanissar\\w*|\\bjanitsaar\\w*|\\bjanitschar\\w*|\\bgrand vizier\\b|\\bgrootvizier\\b|\\bsublime porte\\b|\\bhoge porte\\b|\\bsultan of turkey\\b|\\bgrand turk\\b|\\bgrote turk\\b|\\bmevlevi\\w*|\\bwhirling dervish\\w*|\\bkaragöz\\b",
+   "i"
+  ]
+ ],
+ "place_only": [
+  [
+   "\\bturkey\\b|\\bottoman empire\\b|\\bbyzantine empire\\b|\\bangora\\b|\\bpera\\b|\\blydia\\b|\\bionia\\b|\\bcaria\\b|\\btroy\\b|\\bside\\b|\\bvan\\b|\\bkula\\b|\\bamida?\\b|\\bsardes\\b|\\btarsus\\b|\\bthrace\\b|\\bthracia\\b",
+   "i"
+  ]
+ ],
+ "place_exact": [
+  "Van",
+  "Side",
+  "Kula",
+  "Ani",
+  "Troy",
+  "Amida",
+  "Amid",
+  "Sardes",
+  "Tarsus",
+  "Lydia",
+  "Pera",
+  "Angora",
+  "Thrace (Turkey)",
+  "Turkish Thrace",
+  "Edessa (Urfa)",
+  "Laodicea"
+ ],
+ "culture": [
+  [
+   "\\bottoman\\w*|\\bosmanl\\w*|\\bosmani\\w*|\\bottomaans\\w*|\\bturkish\\b|\\bturk\\b|\\bt[üu]rk\\b|\\bt[üu]rkisch\\w*|\\bturkse?\\b|\\bturc(?:s|que|ques)?\\b|\\bseljuk\\w*|\\bseljuq\\w*|\\bsaljuq\\w*|\\bsel[çc]uk\\w*|\\bseldjuk\\w*|\\bseldschuk\\w*|\\bsalduqid\\w*|\\bbeylik\\w*|\\bkaraman\\w*|\\bdanishmend\\w*|\\bartuq\\w*|\\bartuk\\w*|\\baydin[ıi]?d\\w*|\\bgermiyan\\w*|\\bmente[şs]e\\w*|\\bsaltuk\\w*|\\bmeng[üu]c[eü]k\\w*|\\bmengujek\\w*|\\bsaruhan\\w*|\\bkaresi\\b|\\bramazan\\w*id|\\bdulkadir\\w*|\\beretnid\\w*|\\bak ?koyunlu|\\baq ?qoyunlu|\\baqquyunlu|\\bkara ?koyunlu|\\bqara ?qoyunlu|\\bhittite\\w*|\\bneo-hittite\\w*|\\bluwian\\w*|\\burart\\w*|\\bphrygian\\w*|\\blydian\\w*|\\blycian\\w*|\\bcarian\\w*|\\beast greek\\b|\\bgreek,? east\\b|\\beast(?:ern)? greek\\b|\\bionian\\b|\\bgalatian\\b|\\bcappadocian\\b|\\bpontic\\b|\\bcommagen\\w*|\\bbyzantin\\w*|\\barmenian\\b|\\bkurd\\w*|\\banatolian\\w*",
+   "i"
+  ]
+ ],
+ "needs_place": "byzantin|armenian|kurd|seljuk|seljuq|saljuq|seldjuk|seldschuk|ak ?koyunlu|aq ?qoyunlu|aqquyunlu|kara ?koyunlu|qara ?qoyunlu|hittite|luwian|east greek|greek,? east|eastern greek|ionian|pontic|galatian",
+ "period_only": "ottoman (?:period|era|dynasty|times|rule|province)|(?:period|era) of ottoman",
+ "title_culture": [
+  [
+   "\\bottoman\\w*|\\bosman(?:en|li|lı|ische?n?|isch)\\b|\\bottomaans\\w*|\\bturkish\\b|\\bturks?\\b|\\bturkse?\\b|\\bturken\\b|\\bturc(?:s|que|ques)?\\b|\\bt[üu]rkisch\\w*|\\bturcos?\\b|\\bturchi\\b|\\bturque\\b|\\bseljuk\\w*|\\bseljuq\\w*|\\bhittite\\w*|\\burart\\w*|\\bphrygian\\w*|\\blydian\\w*|\\blycian\\w*",
+   "i"
+  ]
+ ],
+ "scrub": [
+  [
+   "\\bturkey[- ](?:red|work|feathers?|vultures?|buzzards?|cocks?|hens?|gobblers?|calls?|trot|shoot|dinner|platter|carving|tail|wings?|legs?|breast|beard|oak|fan|wing fan|poults?|eggs?|pen|farm|raffle|hunt\\w*|day)\\b",
+   "i"
+  ],
+  [
+   "\\b(?:wild|domestic\\w*|roast\\w*|thanksgiving|christmas|tom|hen|young|male|female|bronze|ocellated|brush|plucked|dead|stuffed|baby|carved|carving|cooked|dressed|fat|live|a|the|two|three|our)\\s+turkeys?\\b",
+   "i"
+  ],
+  [
+   "\\bturkeys\\b",
+   "i"
+  ],
+  [
+   "\\bturkey\\b",
+   ""
+  ],
+  [
+   "\\b(?:adrianople|andrinople|turkey|turkish)[- ]red\\b|\\brouge d'andrinople\\b|\\bturks? ?rood\\b|\\bt[üu]rkischrot\\b",
+   "i"
+  ],
+  [
+   "\\bturk'?s[- ](?:cap|head|heads|turban|lily)\\b|\\bturks? ?kop\\b|\\bturkish (?:towels?|baths?|delight|tobacco|cigarettes?|coffee|slippers?|trousers|corner|style|taste|fashion|knots?|march|music|crescent|carpet knot|rose|hazel|oak|knot)\\b|\\bin (?:the )?turkish (?:dress|costume|manner|style|taste|fashion|habit|attire|garb|mode)\\b|\\b(?:dressed|costumed|attired) (?:as|like) a turk\\b|\\b[àa] la turque\\b|\\balla turca\\b|\\bturquerie\\w*|\\bturqueries\\b|\\bturkse mode\\b|\\bop zijn turks\\b",
+   "i"
+  ],
+  [
+   "\\bin turkse? (?:kleding|kledij|dracht|kostuum|klederdracht|gewaad)\\b|\\bturks kostuum\\b|\\ben turc\\b|\\ben turque\\b|\\bhabill[ée]e? (?:à|en) (?:la )?turque?\\b|\\bin t[üu]rkischer tracht\\b|\\bturkey rhubarb\\b|\\bturkse rabarber\\b",
+   "i"
+  ],
+  [
+   "\\bottomans?\\s+(?:footstools?|stools?|sofas?|seats?|couch|bench|covers?|cushions?)\\b|\\b(?:an|upholstered|tufted|round|circular|box|storage|footstool|velvet|leather|needlework|beadwork|wool(?:work)?)\\s+ottomans?\\b|\\bottoman[- ](?:silk|rib|ribbed|weave|cloth|fabric|faille|satin|velvet|stitch)\\b|\\bottomans\\b",
+   "i"
+  ],
+  [
+   "\\bitalo-?byzantin\\w*|\\brusso-?byzantin\\w*|\\bsiculo-?byzantin\\w*|\\bveneto-?byzantin\\w*|\\bneo-?byzantin\\w*|\\bbyzantine[- ]revival\\b|\\bbyzantine style\\b|\\bbyzantinesque\\b|\\bbyzantine chain\\b|\\bbyzantinis\\w*",
+   "i"
+  ],
+  [
+   "\\bturkmen\\w*|\\bt[üu]rkmen\\w*|\\bturkoman\\w*|\\bturcoman\\w*|\\bturkomen\\w*|\\bturkestan\\w*|\\bturkistan\\w*|\\bturco-mongol\\w*|\\bturkic\\b",
+   "i"
+  ],
+  [
+   "\\bsmyrna,?\\s+(?:delaware|del\\.|georgia|ga\\.|tennessee|tenn\\.|new york|n\\.\\s?y\\.|maine|me\\.)|\\bsmyrna rugs?\\b",
+   "i"
+  ],
+  [
+   "\\bantioch,?\\s+(?:california|calif\\.|ca\\.|ohio|illinois|ill\\.|tennessee)|\\bantioch college\\b",
+   "i"
+  ],
+  [
+   "\\bsardis,?\\s+(?:mississippi|miss\\.|georgia|ga\\.|alabama|ohio)\\b",
+   "i"
+  ],
+  [
+   "\\bedessa,?\\s+(?:greece|macedonia)\\b",
+   "i"
+  ],
+  [
+   "\\bscutari,?\\s+(?:albania|shkod\\w*)|\\bshkod[eë]r\\b",
+   "i"
+  ],
+  [
+   "\\bcimmerian bosp\\w*|\\bbosporan\\w*|\\b(?:kingdom|king|kings|queen) of (?:the )?bosporus\\b|\\bbosporus kingdom\\b|\\bpanticapaeum\\b",
+   "i"
+  ],
+  [
+   "\\bphrygian (?:caps?|bonnets?|mode)\\b|\\bbonnet phrygien\\b|\\bfrygische muts\\b|\\bphrygische m[üu]tze\\b",
+   "i"
+  ],
+  [
+   "\\bgalatians\\b|\\bephesians\\b|\\bionian (?:islands?|sea)\\b|\\bpergamon[- ]?museum\\w*|\\bpergamonmuseum\\b|\\bpergament\\w*",
+   "i"
+  ],
+  [
+   "\\bangora (?:goats?|cats?|rabbits?|wool|yarn|sweaters?|mohair|kittens?|geiten?|katten?)\\b",
+   "i"
+  ],
+  [
+   "\\bAnatol(?:i|y|ij|iy|e)\\b",
+   ""
+  ],
+  [
+   "\\b(?:Paul|Paulus|Nicholas|Nicolas|Nicolaas|Nikolaus|Margaret|Margaretha|Marina|Ignatius|Basil|Basilius|Gregory|Gregorius|Polycarp|Polycarpus|George|Theodore|Blaise|Blasius|Barbara|Simeon|Pelagia|Theodora|Juliana|John|Johannes|Babylas|Lucian|Methodius|Cosmas|Damian)\\s+(?:of|de|van|von|di|da)\\s+(?:Tarsus|Myra|Antioch\\w*|Antiochi\\w*|Nicaea|Nicomedia|Caesarea|Smyrna|Ephesus|Cappadocia|Constantinople|Sebaste|Iconium|Nyssa|Nazianzus|Pontus|Chalcedon|Ancyra|Laodicea)\\b",
+   ""
+  ],
+  [
+   "\\bjazz club constantinople\\b",
+   "i"
+  ],
+  [
+   "\\bnew smyrna\\b|\\blydian (?:bold|italic|cursive|roman|light|\\d+ ?point)\\b|\\btowels?,? turkish\\b|\\bturkish,? (?:white|towel\\w*)\\b",
+   "i"
+  ],
+  [
+   "\\bkonya-?ch[oō]\\b|\\bkonyach[oō]\\b|\\bkonya ?machi\\b",
+   "i"
+  ]
+ ],
+ "scrub_if": [
+  [
+   "\\bottoman(?:e|es|s)?\\b",
+   "\\b(?:furniture|footstool|upholster\\w*|sofa|settee|stool|seating|seat furniture|meubel|meubilair|poef|pouf|chaise|fauteuil)\\b"
+  ],
+  [
+   "\\bturk\\w*\\b",
+   "\\b(?:recorder|clarinet|cymbals?|sheet music|music score|piano|march)\\b.*\\bturk|\\bturk\\w*\\b.*\\b(?:march|marche|marsch|rondo)\\b"
+  ]
+ ],
+ "vague": "^\\s*(?:the |eastern |east |western |west |north(?:ern)? |south(?:ern)? |central |greater )*(?:mediterranean|near east|middle east|levant|asia|europe|west asia|western asia|islamic(?: world| lands)?|black sea|aegean|caucasus|kurdistan|armenia|thrace|balkans?|ottoman empire|byzantine empire|roman empire|greek world|greece or asia minor|unknown|uncertain|probably|possibly|attributed to|made in|found|excavated|said to be from|reportedly|islamic world|islamic lands|anatolia or|silk road|eurasia|world|international|asia minor or)\\s*$"
+}

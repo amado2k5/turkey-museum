@@ -1,0 +1,5 @@
+# Mendeley Data datasets for Turkey ("<id> <version> <folder>"); found through DataCite (prefix 10.17632), 25 Dec 2026.
+# Left out: the two 2023 earthquake tweet collections (personal data of private people), the crack-image set (off topic).
+83xmd99wcg 1 ottoman-migration-figures
+8xyt6kf4vn 1 kahramanmaras-2023-satellite-images
+5m349hfvkb 2 uavs-tebde-2023-building-damage

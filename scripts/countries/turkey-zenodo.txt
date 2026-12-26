@@ -1,0 +1,25 @@
+# Zenodo records for Turkey ("<record id> <folder name>"); concept ids are resolved to the latest version.
+# Chosen from DataCite searches (api.datacite.org, prefix 10.5281) on 25 Dec 2026; open licences only, research groups'
+# deposits preferred; self-published speculative items (e.g. "quantum" Göbekli Tepe papers) left out on purpose.
+15459133 tlhdig-hittite-corpus
+7351936 ottoman-nfs-gazetteer-kabadayi
+10441018 ottoman-bursa-1840s-population-micro
+12610778 ottoman-bursa-district-temettuat-geosample
+13220610 ottoman-temettuat-animals-6-regions
+21486738 ottoman-temettuat-cultivation-6-regions
+15307154 lotuc-ottoman-turkish-latin-corpus
+19445113 latoc-ottoman-turkish-latin-corpus
+15620807 luwian-site-atlas-western-anatolia
+15754872 tepecik-ciftlik-macrolithic-2022-2023
+20707002 catalhoyuk-agropastoral-abm
+3686971 catalhoyuk-photogrammetry-images
+3670403 catalhoyuk-reconstructed-houses-images
+3666677 catalhoyuk-houses-360-images
+23810198 sanliurfa-neolithic-obsidian
+17047793 harbetsuvan-ppnb-geophysics
+20172244 urban-scaling-ancient-southwest-asia
+22151369 konya-byzantine-opus-sectile-mortar
+4467905 north-anatolian-fault-middle-strand-holocene
+22855608 elbistan-2023-surface-rupture
+20123158 kahramanmaras-2023-geospatial-gdke
+20135869 kahramanmaras-2023-interferograms-fault-traces

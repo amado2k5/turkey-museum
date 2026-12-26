@@ -1,0 +1,3272 @@
+[
+ {
+  "id": "Q41137",
+  "en": "Assyrian Empire",
+  "ar": "آشور",
+  "fr": "Assyrie",
+  "desc": "major Mesopotamian East Semitic kingdom",
+  "sitelinks": 118,
+  "wiki_en": "Assyria",
+  "kind": [
+   "Q3024240",
+   "Q48349"
+  ],
+  "from": -2025,
+  "to": -609,
+  "capital": [
+   "Assur",
+   "Ekallatum",
+   "Nineveh",
+   "Tell Leilan"
+  ],
+  "rulers_found": 117
+ },
+ {
+  "id": "Q178665",
+  "en": "Mitanni",
+  "ar": "ميتاني",
+  "fr": "Mitanni",
+  "desc": "state in northern Syria and south-east Anatolia from ca. 1500 BC–1300 BC",
+  "sitelinks": 79,
+  "wiki_en": "Mitanni",
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "from": -1650,
+  "to": -1260,
+  "capital": [
+   "Tell el Fakhariya"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q649262",
+  "en": "Arzawa",
+  "ar": "أرزاوا",
+  "fr": "Arzawa",
+  "desc": "ancient kingdom or federation in western Anatolia",
+  "sitelinks": 35,
+  "wiki_en": "Arzawa",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -1650,
+  "to": -1300,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4496560",
+  "en": "Hatti",
+  "ar": "الإمبراطورية الحيثية",
+  "fr": "royaume hittite",
+  "desc": "Empire of the Hittites",
+  "sitelinks": 20,
+  "wiki_en": "Hittite Empire",
+  "kind": [
+   "Q48349",
+   "Q3024240"
+  ],
+  "from": -1650,
+  "to": -1178,
+  "capital": [
+   "Hattusa"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12406731",
+  "en": "Old Hittite Kingdom",
+  "desc": "historical state in Anataolia",
+  "sitelinks": 5,
+  "wiki_en": "Old Hittite Kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -1650,
+  "to": -1500,
+  "capital": [
+   "Hattusa"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q337767",
+  "en": "Wilusa",
+  "fr": "Wilusa",
+  "desc": "ancient city-state, potential historical counterpart of Troy",
+  "sitelinks": 20,
+  "wiki_en": "Wilusa",
+  "kind": [
+   "Q3024240",
+   "Q133442"
+  ],
+  "from": -1600,
+  "to": -1300,
+  "rulers_found": 2
+ },
+ {
+  "id": "Q599590",
+  "en": "Hayasa-Azzi",
+  "fr": "Hayasa-Azzi",
+  "desc": "Confederation mentioned n Hittite sources of 16-13 cc. BC.",
+  "sitelinks": 21,
+  "wiki_en": "Hayasa-Azzi",
+  "kind": [
+   "Q3117863",
+   "Q3024240"
+  ],
+  "from": -1501,
+  "to": -1201,
+  "capital": [
+   "Kemah"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q752265",
+  "en": "Seha River Land",
+  "desc": "kingdom in West-Anatolia",
+  "sitelinks": 10,
+  "wiki_en": "Seha River Land",
+  "kind": [
+   "Q3024240",
+   "Q1250464"
+  ],
+  "from": -1430,
+  "to": -1185,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12642600",
+  "en": "Middle Assyrian Empire",
+  "ar": "الإمبراطورية الآشورية الوسطى",
+  "fr": "Royaume médio-assyrien",
+  "desc": "period in the history of Assyria after the fall of the Old Assyrian Empire in the 1300s BC",
+  "sitelinks": 23,
+  "wiki_en": "Middle Assyrian Empire",
+  "kind": [
+   "Q3024240",
+   "Q11514315"
+  ],
+  "from": -1363,
+  "to": -912,
+  "capital": [
+   "Assur"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q283680",
+  "en": "Carchemish",
+  "ar": "كركميش",
+  "fr": "Karkemish",
+  "desc": "ancient city in Turkey / Syria",
+  "sitelinks": 44,
+  "wiki_en": "Carchemish",
+  "kind": [
+   "Q3024240",
+   "Q839954"
+  ],
+  "from": -1321,
+  "to": -900,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1108112",
+  "en": "Khalitu",
+  "fr": "Khalitu",
+  "desc": "ancient state in Asia Minor",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -1300,
+  "to": -600,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1068171",
+  "en": "Tarḫuntašša",
+  "fr": "Tarhuntassa",
+  "desc": "former Hittite country",
+  "sitelinks": 19,
+  "wiki_en": "Tarḫuntašša",
+  "kind": [
+   "Q3024240",
+   "Q15661340"
+  ],
+  "from": -1295,
+  "to": -1200,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q143737",
+  "en": "Gurgum",
+  "ar": "جورجوم",
+  "fr": "Gurgum",
+  "desc": "former country",
+  "sitelinks": 15,
+  "wiki_en": "Gurgum",
+  "kind": [
+   "Q3024240",
+   "Q1250464"
+  ],
+  "from": -1200,
+  "to": -800,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q620765",
+  "en": "Lydia",
+  "ar": "لوذية",
+  "fr": "Lydie",
+  "desc": "Iron Age kingdom and then province in Asia Minor (1200–546 BC)",
+  "sitelinks": 86,
+  "wiki_en": "Lydia",
+  "kind": [
+   "Q3024240",
+   "Q1250464",
+   "Q1620908",
+   "Q3502482"
+  ],
+  "from": -1200,
+  "to": -546,
+  "capital": [
+   "Sardis"
+  ],
+  "rulers_found": 5
+ },
+ {
+  "id": "Q17080982",
+  "en": "Palistin",
+  "ar": "فالستين",
+  "fr": "Palistin",
+  "desc": "early Syro-Hittite kingdom",
+  "sitelinks": 9,
+  "wiki_en": "Palistin",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -1100,
+  "to": -900,
+  "capital": [
+   "Tell Tayinat"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q823862",
+  "en": "Quwê",
+  "ar": "قوء",
+  "desc": "Luwian-speaking Syro-Hittite state",
+  "sitelinks": 13,
+  "wiki_en": "Hiyawa",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -900,
+  "to": -700,
+  "capital": [
+   "Adana"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q185068",
+  "en": "Urartu",
+  "ar": "أورارتو",
+  "fr": "royaume d'Ourartou",
+  "desc": "Iron Age kingdom located in a large region around Lake Van",
+  "sitelinks": 80,
+  "wiki_en": "Urartu",
+  "kind": [
+   "Q3024240",
+   "Q28171280"
+  ],
+  "from": -860,
+  "to": -590,
+  "capital": [
+   "Tushpa",
+   "Arzashkun"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q450736",
+  "en": "Alzi",
+  "desc": "former country in ancient Near East",
+  "sitelinks": 6,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -856,
+  "to": -600,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q83958",
+  "en": "Macedonia",
+  "ar": "مملكة مقدونيا",
+  "fr": "royaume de Macédoine",
+  "desc": "ancient Hellenic kingdom",
+  "sitelinks": 103,
+  "wiki_en": "Macedonia (ancient kingdom)",
+  "kind": [
+   "Q1250464",
+   "Q3024240"
+  ],
+  "from": -808,
+  "to": -167,
+  "capital": [
+   "Aigai",
+   "Pella",
+   "Aigai"
+  ],
+  "rulers_found": 36
+ },
+ {
+  "id": "Q3272890",
+  "en": "Mermnades",
+  "fr": "Mermnades",
+  "desc": "Greek dynasty",
+  "sitelinks": 12,
+  "kind": [
+   "Q164950"
+  ],
+  "from": -687,
+  "to": -546,
+  "rulers_found": 5
+ },
+ {
+  "id": "Q95982472",
+  "en": "Kingdom of Cilicia (ancient)",
+  "fr": "royaume de Cilicie",
+  "desc": "independent state (612 BC–549 BC)",
+  "sitelinks": 3,
+  "wiki_en": "Kingdom of Cilicia (Ancient)",
+  "kind": [
+   "Q3024240",
+   "Q1250464"
+  ],
+  "from": -612,
+  "to": -549,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q373189",
+  "en": "Bithynia",
+  "ar": "بتونية",
+  "fr": "Bithynie",
+  "desc": "ancient region of Asia Minor",
+  "sitelinks": 70,
+  "wiki_en": "Bithynia",
+  "kind": [
+   "Q34876",
+   "Q3024240",
+   "Q1414991",
+   "Q1620908"
+  ],
+  "from": -322,
+  "to": -74,
+  "rulers_found": 1
+ },
+ {
+  "id": "Q29654286",
+  "en": "Kingdom of Cappadocia",
+  "ar": "مملكة قبادوقية",
+  "fr": "royaume de Cappadoce",
+  "desc": "Iranian kingdom in Asia Minor (331 BC-17 AD)",
+  "sitelinks": 14,
+  "wiki_en": "Kingdom of Cappadocia",
+  "kind": [
+   "Q417175",
+   "Q3024240"
+  ],
+  "from": -320,
+  "to": 17,
+  "capital": [
+   "Caesarea of Cappadocia"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q93180",
+  "en": "Seleucid Empire",
+  "ar": "الإمبراطورية السلوقية",
+  "fr": "royaume séleucide",
+  "desc": "Hellenistic-era Greek state in Western Asia (312–63 BC)",
+  "sitelinks": 96,
+  "wiki_en": "Seleucid Empire",
+  "kind": [
+   "Q3932025",
+   "Q48349",
+   "Q1088391",
+   "Q3024240"
+  ],
+  "from": -312,
+  "to": -63,
+  "capital": [
+   "Seleucia",
+   "Babylon",
+   "Antioch",
+   "Lysimachia"
+  ],
+  "rulers_found": 76
+ },
+ {
+  "id": "Q19083",
+  "en": "Kingdom of Iberia",
+  "ar": "مملكة إيبيريا",
+  "fr": "royaume d'Ibérie",
+  "desc": "ancient Georgian kingdom of Kartli",
+  "sitelinks": 64,
+  "wiki_en": "Kingdom of Iberia",
+  "kind": [
+   "Q1250464",
+   "Q6256",
+   "Q3024240"
+  ],
+  "from": -299,
+  "to": 580,
+  "capital": [
+   "Q1280770",
+   "Tbilisi",
+   "Q180810"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q321029",
+  "en": "Attalid dynasty",
+  "ar": "الأسرة الأتالية",
+  "fr": "Attalides",
+  "desc": "dynasty",
+  "sitelinks": 40,
+  "wiki_en": "Attalid dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "from": -282,
+  "to": -133,
+  "capital": [
+   "Pergamon"
+  ],
+  "rulers_found": 8
+ },
+ {
+  "id": "Q7380487",
+  "en": "Kingdom of Pontus",
+  "ar": "مملكة البنطس",
+  "fr": "Royaume du Pont",
+  "desc": "Hellenistic-era kingdom centred in northern Anatolia (281 BC-62 AD)",
+  "sitelinks": 45,
+  "wiki_en": "Kingdom of Pontus",
+  "kind": [
+   "Q3932025",
+   "Q48349",
+   "Q3932035"
+  ],
+  "from": -281,
+  "to": 62,
+  "capital": [
+   "Amasya",
+   "Sinop"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q237234",
+  "en": "Osroene",
+  "ar": "مملكة الرها",
+  "fr": "Osroène",
+  "desc": "historical Arab kingdom in Upper Mesopotamia; semi-autonomous or independent from 132 BCE to 244 CE; Roman province from 244–608 CE",
+  "sitelinks": 47,
+  "wiki_en": "Osroene",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -132,
+  "to": 214,
+  "capital": [
+   "Edessa"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q136884",
+  "en": "Lazica",
+  "ar": "لازيكا",
+  "fr": "royaume de Lazique",
+  "desc": "ancient kingdom in western Georgia",
+  "sitelinks": 28,
+  "wiki_en": "Lazica",
+  "kind": [
+   "Q3024240",
+   "Q1620908"
+  ],
+  "from": -100,
+  "to": 700,
+  "capital": [
+   "Nokalakevi"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2277",
+  "en": "Roman Empire",
+  "ar": "الإمبراطورية الرومانية",
+  "fr": "Empire romain",
+  "zgh": "ⵜⴰⵎⵏⵓⴽⵍⴰ ⵜⴰⵕⵓⵎⴰⵏⵜ",
+  "desc": "period of Ancient Rome following the Republic",
+  "sitelinks": 210,
+  "wiki_en": "Roman Empire",
+  "kind": [
+   "Q48349",
+   "Q11514315",
+   "Q3024240"
+  ],
+  "from": -27,
+  "to": 476,
+  "capital": [
+   "Rome",
+   "Q490",
+   "Ravenna",
+   "ancient Roma"
+  ],
+  "rulers_found": 9
+ },
+ {
+  "id": "Q704151",
+  "en": "Arsacid dynasty of Armenia",
+  "ar": "السلالة الأرشكية في أرمينيا",
+  "fr": "Arsacides",
+  "desc": "Dynasty which ruled the Kingdom of Armenia (AD 12-428)",
+  "sitelinks": 34,
+  "wiki_en": "Arsacid dynasty of Armenia",
+  "kind": [
+   "Q30682671",
+   "Q164950",
+   "Q653734"
+  ],
+  "from": 66,
+  "to": 428,
+  "rulers_found": 42
+ },
+ {
+  "id": "Q12544",
+  "en": "Byzantine Empire",
+  "ar": "الإمبراطورية البيزنطية",
+  "fr": "Empire byzantin",
+  "desc": "Roman Empire during Late Antiquity and the Middle Ages",
+  "sitelinks": 192,
+  "wiki_en": "Byzantine Empire",
+  "kind": [
+   "Q48349",
+   "Q3024240",
+   "Q11514315",
+   "Q392160"
+  ],
+  "from": 395,
+  "to": 1453,
+  "capital": [
+   "Constantinople"
+  ],
+  "rulers_found": 1462
+ },
+ {
+  "id": "Q199389",
+  "en": "Principality of Iberia",
+  "fr": "principauté d'Ibérie",
+  "desc": "early medieval aristocratic regime in a core Georgian region of Kartli",
+  "sitelinks": 21,
+  "wiki_en": "Principality of Iberia",
+  "kind": [
+   "Q208500",
+   "Q3024240"
+  ],
+  "from": 588,
+  "to": 888,
+  "capital": [
+   "Tbilisi",
+   "Q1351318",
+   "Ardanuç Castle"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q8575586",
+  "en": "Umayyad Caliphate",
+  "ar": "الدولة الأموية",
+  "fr": "Califat omeyyade",
+  "zgh": "ⵜⴰⵅⴰⵍⴰⴼⵉⵜ ⵏ ⴰⵢⵜ ⵓⵎⴰⵢⵢⴰ",
+  "desc": "second Islamic caliphate (661–750 CE)",
+  "sitelinks": 91,
+  "wiki_en": "Umayyad Caliphate",
+  "kind": [
+   "Q1323642",
+   "caliphate",
+   "Q3024240",
+   "Q3624078"
+  ],
+  "from": 661,
+  "to": 750,
+  "capital": [
+   "Damascus",
+   "Harran"
+  ],
+  "rulers_found": 37
+ },
+ {
+  "id": "Q2981019",
+  "en": "Ostikanate of Arminiya",
+  "ar": "إمارة أرمينية",
+  "fr": "émirat d'Arménie",
+  "desc": "emirate",
+  "sitelinks": 27,
+  "wiki_en": "Arminiya",
+  "kind": [
+   "Q189898",
+   "Q3024240",
+   "Q34876"
+  ],
+  "from": 685,
+  "to": 885,
+  "capital": [
+   "Q429059",
+   "Q842869"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4802751",
+  "en": "Arzen",
+  "fr": "émirat d'Arzen",
+  "sitelinks": 1,
+  "kind": [
+   "Q189898",
+   "Q3024240"
+  ],
+  "from": 752,
+  "to": 898,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3194420",
+  "en": "Kaysites",
+  "ar": "الإمارة القيسية",
+  "fr": "Kaysites",
+  "desc": "medieval emirate in the Armenian highlands",
+  "sitelinks": 6,
+  "wiki_en": "Kaysites",
+  "kind": [
+   "Q189898",
+   "Q3024240"
+  ],
+  "from": 772,
+  "to": 968,
+  "capital": [
+   "Q11934791"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q943562",
+  "en": "Byzantine–Arab Wars of 780–1180",
+  "ar": "الحروب البيزنطية العربية (780-1180)",
+  "fr": "Guerres byzantino-arabes (780–1180)",
+  "desc": "eastern Mediterranean military conflicts",
+  "sitelinks": 12,
+  "wiki_en": "Byzantine–Arab wars (780–1180)",
+  "kind": [
+   "Q11514315"
+  ],
+  "from": 780,
+  "to": 1180,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q603771",
+  "en": "Emirate of Crete",
+  "ar": "إمارة إقريطش",
+  "fr": "émirat de Crète",
+  "desc": "Muslim state that existed on the Mediterranean island of Crete from the late 820s to the reconquest of the island by the Byzantine Empire in 961",
+  "sitelinks": 35,
+  "wiki_en": "Emirate of Crete",
+  "kind": [
+   "Q189898",
+   "Q3024240"
+  ],
+  "from": 820,
+  "to": 961,
+  "capital": [
+   "Heraklion"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2622868",
+  "en": "Bagratid Armenia",
+  "ar": "أرمينية البقرادونية",
+  "fr": "Royaume bagratide d'Arménie",
+  "desc": "Armenian state ruled by the Bagratuni dynasty (885–1045)",
+  "sitelinks": 39,
+  "wiki_en": "Bagratid Armenia",
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "from": 884,
+  "to": 1045,
+  "capital": [
+   "Shirakavan",
+   "Bagaran",
+   "Kars",
+   "Ani"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4164435",
+  "en": "House of Bagratuni",
+  "ar": "السلالة البقرادونية",
+  "fr": "Bagratouni",
+  "desc": "royal dynasty of Armenia",
+  "sitelinks": 36,
+  "wiki_en": "Bagratuni dynasty",
+  "kind": [
+   "Q13417114"
+  ],
+  "from": 885,
+  "to": 1045,
+  "rulers_found": 68
+ },
+ {
+  "id": "Q154816",
+  "en": "Kingdom of the Iberians",
+  "ar": "مملكة الأيبيريين",
+  "fr": "royaume des Kartvels",
+  "desc": "medieval Georgian principality and kingdom, succeeding the Principality of Iberia",
+  "sitelinks": 27,
+  "wiki_en": "Kingdom of the Iberians",
+  "kind": [
+   "Q1250464",
+   "Q3024240"
+  ],
+  "from": 888,
+  "to": 1008,
+  "capital": [
+   "Oltu",
+   "Ardanuç",
+   "Ardanuç Castle",
+   "Q16373727"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q5228183",
+  "en": "Kingdom of Vaspurakan",
+  "fr": "royaume de Vaspurakan",
+  "desc": "medieval Armenian kingdom, 908-1021",
+  "sitelinks": 23,
+  "wiki_en": "Kingdom of Vaspurakan",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 908,
+  "to": 1021,
+  "capital": [
+   "Van"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q130443364",
+  "sitelinks": 2,
+  "kind": [
+   "Q13417114"
+  ],
+  "from": 961,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4251263",
+  "en": "Kiurikian dynasty",
+  "fr": "Kiourikides",
+  "desc": "Armenian royal dynasty",
+  "sitelinks": 6,
+  "wiki_en": "Kiurikian dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "from": 978,
+  "rulers_found": 8
+ },
+ {
+  "id": "Q106151168",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1021,
+  "capital": [
+   "Amuk"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3175929",
+  "en": "Mirdasid dynasty",
+  "ar": "مرداسيون",
+  "fr": "Mirdassides",
+  "desc": "Arab dynasty",
+  "sitelinks": 17,
+  "wiki_en": "Mirdasid dynasty",
+  "kind": [
+   "Q164950",
+   "Q189898",
+   "Q3024240",
+   "Q6256"
+  ],
+  "from": 1024,
+  "to": 1080,
+  "rulers_found": 7
+ },
+ {
+  "id": "Q3708094",
+  "en": "Seljuk Empire",
+  "ar": "الدولة السلجوقية",
+  "fr": "Empire seldjoukide",
+  "desc": "Turco-Persian Sunni Muslim empire (1037–1194)",
+  "sitelinks": 82,
+  "wiki_en": "Seljuk Empire",
+  "kind": [
+   "Q3024240",
+   "Q48349"
+  ],
+  "from": 1037,
+  "to": 1194,
+  "capital": [
+   "Nishapur",
+   "Ray",
+   "Isfahan",
+   "Q28587"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q125675829",
+  "en": "Emirate of Kars",
+  "fr": "Émirat de Kars",
+  "sitelinks": 0,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1065,
+  "to": 1206,
+  "capital": [
+   "Kars"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q846670",
+  "en": "Danishmendid dynasty",
+  "ar": "دانشمنديون",
+  "fr": "Danichmendides",
+  "desc": "dynasty",
+  "sitelinks": 43,
+  "wiki_en": "Danishmendids",
+  "kind": [
+   "Q3024240",
+   "Q853309",
+   "Q164950"
+  ],
+  "from": 1071,
+  "to": 1178,
+  "capital": [
+   "Sivas"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4147015",
+  "en": "Principality of Philaretos Brachamios",
+  "fr": "État de Philaretus Brachamius",
+  "desc": "short-lived principality in Cilicia founded and ruled by Philaretos Brachamios (Varajnuni)",
+  "sitelinks": 3,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1071,
+  "to": 1086,
+  "capital": [
+   "Kahramanmaraş"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q798581",
+  "en": "Hethumids",
+  "fr": "Héthoumides",
+  "desc": "Armenian noble family",
+  "sitelinks": 23,
+  "wiki_en": "Hethumids",
+  "kind": [
+   "Q13417114"
+  ],
+  "from": 1073,
+  "to": 1372,
+  "rulers_found": 43
+ },
+ {
+  "id": "Q975405",
+  "en": "Sultanate of Rum",
+  "ar": "دولة سلاجقة الروم",
+  "fr": "sultanat de Roum",
+  "desc": "former sultanate in Anatolia",
+  "sitelinks": 75,
+  "wiki_en": "Sultanate of Rum",
+  "kind": [
+   "Q12759805",
+   "Q3024240",
+   "Q1088391"
+  ],
+  "from": 1077,
+  "to": 1307,
+  "capital": [
+   "Konya",
+   "Nicaea"
+  ],
+  "rulers_found": 29
+ },
+ {
+  "id": "Q335088",
+  "en": "Armenian Kingdom of Cilicia",
+  "ar": "مملكة أرمينيا الصغرى",
+  "fr": "Royaume arménien de Cilicie",
+  "desc": "Armenian Middle Ages state (1080–1375)",
+  "sitelinks": 52,
+  "wiki_en": "Armenian Kingdom of Cilicia",
+  "kind": [
+   "Q3624078",
+   "Q3024240"
+  ],
+  "from": 1080,
+  "to": 1375,
+  "capital": [
+   "Tarsus",
+   "Kozan"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3053271",
+  "en": "Byzantine Empire under the Komnenos dynasty",
+  "ar": "الإمبراطورية البيزنطية تحت حكم السلالة الكومنينية",
+  "fr": "Empire byzantin sous les Comnènes",
+  "desc": "Byzantine Empire from 1081 to 1185",
+  "sitelinks": 22,
+  "wiki_en": "Byzantine Empire under the Komnenos dynasty",
+  "kind": [
+   "Q11514315"
+  ],
+  "from": 1081,
+  "to": 1185,
+  "capital": [
+   "Constantinople"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q163814",
+  "en": "Komnenos",
+  "ar": "كومنينيون",
+  "fr": "Comnène",
+  "desc": "noble family",
+  "sitelinks": 48,
+  "wiki_en": "Komnenos",
+  "kind": [
+   "Q164950",
+   "Q13417114"
+  ],
+  "from": 1081,
+  "to": 1185,
+  "rulers_found": 77
+ },
+ {
+  "id": "Q4529862",
+  "en": "Principality of Èdesskoe",
+  "fr": "Principauté d'Èdesskoe",
+  "desc": "former state",
+  "sitelinks": 2,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1083,
+  "to": 1098,
+  "capital": [
+   "Edessa"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2501055",
+  "en": "Beylik of Dilmaç",
+  "ar": "بنو ديلمتش",
+  "fr": "Dilmaçoğlu",
+  "desc": "Anatolian beylik in the 12th century",
+  "sitelinks": 13,
+  "wiki_en": "Beylik of Dilmaç",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1085,
+  "to": 1394,
+  "capital": [
+   "Bitlis"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3775345",
+  "en": "Beylik of Çubukoğulları",
+  "ar": "إمارة تشوبوك أوغلاري",
+  "desc": "Anatolian beylik of the 11th and 12th centuries",
+  "sitelinks": 11,
+  "wiki_en": "Beylik of Çubukoğulları",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1085,
+  "to": 1112,
+  "capital": [
+   "Elazığ"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q232806",
+  "en": "County of Edessa",
+  "ar": "كونتية الرها",
+  "fr": "comté d'Édesse",
+  "desc": "crusader state in the 12th century",
+  "sitelinks": 52,
+  "wiki_en": "County of Edessa",
+  "kind": [
+   "Q353344",
+   "Q3024240"
+  ],
+  "from": 1098,
+  "to": 1150,
+  "capital": [
+   "Edessa"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q235030",
+  "en": "Principality of Antioch",
+  "ar": "إمارة أنطاكية",
+  "fr": "Principauté d'Antioche",
+  "desc": "Crusader state formed by Bohemond of Taranto",
+  "sitelinks": 51,
+  "wiki_en": "Principality of Antioch",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1098,
+  "to": 1268,
+  "capital": [
+   "Antioch"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q1133431",
+  "en": "Artuqids",
+  "ar": "الدولة الأرتقية",
+  "fr": "Artukides",
+  "desc": "Turkmen dynasty ruled north Mesopotamia and north Levant",
+  "sitelinks": 33,
+  "wiki_en": "Artuqids",
+  "kind": [
+   "Q164950",
+   "Q19953632",
+   "Q3024240"
+  ],
+  "from": 1102,
+  "to": 1409,
+  "capital": [
+   "Hasankeyf",
+   "Diyarbakır"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q521122",
+  "en": "Angelos",
+  "ar": "أنجيلوس",
+  "fr": "Ange",
+  "desc": "noble family",
+  "sitelinks": 34,
+  "wiki_en": "Angelos",
+  "kind": [
+   "Q13417114"
+  ],
+  "from": 1185,
+  "rulers_found": 23
+ },
+ {
+  "id": "Q178897",
+  "en": "Latin Empire",
+  "ar": "الإمبراطورية اللاتينية",
+  "fr": "Empire latin de Constantinople",
+  "desc": "feudal Crusader state founded by the leaders of the Fourth Crusade on lands captured from the Byzantine Empire",
+  "sitelinks": 80,
+  "wiki_en": "Latin Empire",
+  "kind": [
+   "Crusader states",
+   "Q3024240"
+  ],
+  "from": 1204,
+  "to": 1261,
+  "capital": [
+   "Constantinople"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q178913",
+  "en": "Empire of Trebizond",
+  "ar": "إمبراطورية طربزون",
+  "fr": "empire de Trébizonde",
+  "desc": "Byzantine Greek state on Black Sea coast",
+  "sitelinks": 68,
+  "wiki_en": "Empire of Trebizond",
+  "kind": [
+   "Q3024240",
+   "Q48349"
+  ],
+  "from": 1204,
+  "to": 1461,
+  "capital": [
+   "Trabzon"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q181254",
+  "en": "Empire of Nicaea",
+  "ar": "إمبراطورية نيقية",
+  "fr": "Empire de Nicée",
+  "desc": "successor state of the Byzantine Empire when the crusaders conquered Constantinople at Fourth Crusade of 1204",
+  "sitelinks": 69,
+  "wiki_en": "Empire of Nicaea",
+  "kind": [
+   "Q3024240",
+   "Q48349",
+   "Q1088391"
+  ],
+  "from": 1204,
+  "to": 1261,
+  "capital": [
+   "Nicaea"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q11909242",
+  "en": "Beylik of Sinop",
+  "fr": "beylicat de Sinope",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240",
+   "Q96354653"
+  ],
+  "from": 1247,
+  "to": 1330,
+  "capital": [
+   "Sinop"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1469100",
+  "en": "Karamanids",
+  "ar": "إمارة قرمان",
+  "fr": "Karamanides",
+  "desc": "1255–1487 Turkish state in south-central Anatolia",
+  "sitelinks": 38,
+  "wiki_en": "Karamanids",
+  "kind": [
+   "Q3024240",
+   "Q12759805",
+   "Q853309"
+  ],
+  "from": 1255,
+  "to": 1487,
+  "capital": [
+   "Karaman",
+   "Konya"
+  ],
+  "rulers_found": 23
+ },
+ {
+  "id": "Q717451",
+  "en": "Beylik of Lâdik",
+  "ar": "أمراء لادق",
+  "fr": "Beylicat de Ladik",
+  "desc": "historical country",
+  "sitelinks": 10,
+  "wiki_en": "Beylik of Lâdik",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1262,
+  "to": 1368,
+  "capital": [
+   "Denizli"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q25432366",
+  "en": "Genoese Galata",
+  "sitelinks": 3,
+  "kind": [
+   "Q3024240",
+   "Q1502702"
+  ],
+  "from": 1273,
+  "to": 1453,
+  "capital": [
+   "Galata"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1254667",
+  "en": "Beylik of Erzincan",
+  "ar": "إمارة إرزنجان",
+  "desc": "Turkoman beylik in Anatolia (14-15th centuries)",
+  "sitelinks": 8,
+  "wiki_en": "Emirate of Erzincan",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1279,
+  "to": 1410,
+  "capital": [
+   "Erzincan"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2410637",
+  "en": "Beylik of Hamid",
+  "ar": "بنو حميد",
+  "fr": "Hamidides",
+  "desc": "14th century Anatolian beylik",
+  "sitelinks": 18,
+  "wiki_en": "Hamidids",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1280,
+  "to": 1391,
+  "capital": [
+   "Uluborlu"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2096678",
+  "en": "Candar dynasty",
+  "ar": "بنو جاندار",
+  "fr": "Dynastie Candar",
+  "desc": "Anatolian princely dynasty",
+  "sitelinks": 17,
+  "wiki_en": "Candar dynasty",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1291,
+  "to": 1461,
+  "capital": [
+   "Eflani",
+   "Kastamonu",
+   "Sinop"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2830724",
+  "en": "Beylik of Alaiye",
+  "ar": "علائية",
+  "fr": "Alaya",
+  "desc": "city-state in modern-day Turkey (1293-1471)",
+  "sitelinks": 10,
+  "wiki_en": "Alaiye",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1293,
+  "to": 1471,
+  "capital": [
+   "Alanya"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q941887",
+  "en": "Beylik of Karasi",
+  "ar": "بنو قرا صي",
+  "fr": "Karesioğulları",
+  "desc": "historical Anatolian beylik",
+  "sitelinks": 17,
+  "wiki_en": "Karasids",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1297,
+  "to": 1361,
+  "capital": [
+   "Balıkesir"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12560",
+  "en": "Ottoman Empire",
+  "ar": "الدولة العثمانية",
+  "fr": "Empire ottoman",
+  "desc": "empire with the monarchs from the Ottoman dynasty (1299–1922)",
+  "sitelinks": 213,
+  "wiki_en": "Ottoman Empire",
+  "kind": [
+   "Q48349",
+   "Q3024240",
+   "Q12759805"
+  ],
+  "from": 1299,
+  "to": 1922,
+  "capital": [
+   "Söğüt",
+   "Bursa",
+   "Edirne",
+   "Constantinople"
+  ],
+  "rulers_found": 1328
+ },
+ {
+  "id": "Q193383",
+  "en": "Ottoman dynasty",
+  "ar": "السلالة العثمانية",
+  "fr": "dynastie ottomane",
+  "desc": "royal family of the Ottoman Empire",
+  "sitelinks": 60,
+  "wiki_en": "Ottoman dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "from": 1299,
+  "rulers_found": 316
+ },
+ {
+  "id": "Q717112",
+  "en": "Beylik of Aydın",
+  "ar": "بنو آيدين",
+  "fr": "émirat d'Aydın",
+  "desc": "14th-15th Century Anatolian Beylik",
+  "sitelinks": 21,
+  "wiki_en": "Aydinids",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1300,
+  "to": 1426,
+  "capital": [
+   "Birgi",
+   "Selçuk"
+  ],
+  "rulers_found": 9
+ },
+ {
+  "id": "Q1324889",
+  "en": "Beylik of Germiyan",
+  "ar": "كرمايان",
+  "fr": "Germiyan",
+  "desc": "former country",
+  "sitelinks": 21,
+  "wiki_en": "Germiyanids",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1300,
+  "to": 1429,
+  "capital": [
+   "Kütahya"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1932829",
+  "en": "Mihaloğulları",
+  "desc": "Clan Leaders of the Early Ottoman Empire's Army.",
+  "sitelinks": 8,
+  "wiki_en": "Mihaloğlu",
+  "kind": [
+   "Q8436"
+  ],
+  "from": 1300,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6680233",
+  "en": "Lordship of Chios",
+  "fr": "seigneurie de Chios",
+  "desc": "autonomous lordship the Aegean Sea",
+  "sitelinks": 13,
+  "wiki_en": "Lordship of Chios",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1304,
+  "to": 1329,
+  "capital": [
+   "Chios"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1968654",
+  "en": "Beylik of Saruhan",
+  "ar": "بنو صاروخان",
+  "fr": "Saruhanides",
+  "desc": "Anatolian beylik",
+  "sitelinks": 18,
+  "wiki_en": "Sarukhanids",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1313,
+  "to": 1412,
+  "capital": [
+   "Manisa"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q19611741",
+  "en": "Kubadoğulları State",
+  "desc": "Turkoman Emirate",
+  "sitelinks": 3,
+  "wiki_en": "Kubadoğulları Beylik",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1318,
+  "to": 1419,
+  "capital": [
+   "Ladik"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q373988",
+  "en": "Beylik of Teke",
+  "ar": "بنو تكة",
+  "fr": "Tekeoğulları",
+  "desc": "former country",
+  "sitelinks": 15,
+  "wiki_en": "Beylik of Teke",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1321,
+  "to": 1423,
+  "capital": [
+   "Antalya Province"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q583057",
+  "en": "Eretnids",
+  "ar": "بنو آرتين",
+  "fr": "Eretnides",
+  "desc": "Turkish Beylik in Anatolia, between 1335-1381",
+  "sitelinks": 17,
+  "wiki_en": "Eretnid dynasty",
+  "kind": [
+   "Q96354653",
+   "Q3024240"
+  ],
+  "from": 1335,
+  "to": 1381,
+  "capital": [
+   "Sivas",
+   "Kayseri"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1264808",
+  "en": "Beylik of Dulkadir",
+  "ar": "ذو القدر",
+  "fr": "Dulkadir",
+  "desc": "Turkoman beylik in southern Anatolia (1337–1522)",
+  "sitelinks": 24,
+  "wiki_en": "Beylik of Dulkadir",
+  "kind": [
+   "Q3024240",
+   "Q96354653"
+  ],
+  "from": 1337,
+  "to": 1522,
+  "capital": [
+   "Elbistan",
+   "Kahramanmaraş"
+  ],
+  "rulers_found": 16
+ },
+ {
+  "id": "Q4449685",
+  "en": "Beylik of Tacettin",
+  "ar": "إمارة تاج الدين",
+  "fr": "Taceddinoğulları",
+  "desc": "Turkoman beylik in Anatolia (14-15th centuries)",
+  "sitelinks": 10,
+  "wiki_en": "Emirate of Limnia",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1348,
+  "to": 1428,
+  "capital": [
+   "Niksar"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2261321",
+  "en": "Beylik of Adana",
+  "ar": "بنو رمضان",
+  "fr": "Ramazanides",
+  "desc": "de facto independent emirate that existed from 1352 to 1608 in Cilicia",
+  "sitelinks": 17,
+  "wiki_en": "Ramadanid Emirate",
+  "kind": [
+   "Q3024240",
+   "Q164950"
+  ],
+  "from": 1352,
+  "to": 1608,
+  "capital": [
+   "Adana"
+  ],
+  "rulers_found": 20
+ },
+ {
+  "id": "Q324470",
+  "en": "Qara Qoyunlu",
+  "ar": "قره قويونلو",
+  "fr": "Qara Qoyunlu",
+  "desc": "Persianate Muslim Turkoman monarchy (1374–1468)",
+  "sitelinks": 60,
+  "wiki_en": "Qara Qoyunlu",
+  "kind": [
+   "Q3024240",
+   "Q1250464",
+   "Q48349"
+  ],
+  "from": 1375,
+  "to": 1468,
+  "capital": [
+   "Tabriz",
+   "Erciş",
+   "Mosul"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q555994",
+  "en": "Aq Qoyunlu",
+  "ar": "آق قويونلو",
+  "fr": "Aq Qoyunlu",
+  "desc": "historical state that ruled Eastern Anatolia, Azerbaijan, and Iran (1378–1503)",
+  "sitelinks": 58,
+  "wiki_en": "Aq Qoyunlu",
+  "kind": [
+   "Q3024240",
+   "Q1250464"
+  ],
+  "from": 1378,
+  "to": 1508,
+  "capital": [
+   "Diyarbakır",
+   "Tabriz",
+   "Baghdad"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q4834782",
+  "en": "Beylik of Kadi Burhan al-Din",
+  "desc": "Turkish Beylik in Anatolia, between 1381-1398",
+  "sitelinks": 3,
+  "kind": [
+   "Q96354653",
+   "Q3024240"
+  ],
+  "from": 1381,
+  "to": 1398,
+  "capital": [
+   "Sivas"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6743936",
+  "en": "Malkoçoğlu family",
+  "fr": "Malkoçoğlu",
+  "desc": "Ottoman noble family",
+  "sitelinks": 5,
+  "wiki_en": "Malkoçoğlu family",
+  "kind": [
+   "Q13417114"
+  ],
+  "from": 1389,
+  "to": 1604,
+  "rulers_found": 1
+ },
+ {
+  "id": "Q4690373",
+  "en": "Afshar Beylik",
+  "desc": "small principality in East Anatolia",
+  "sitelinks": 1,
+  "wiki_en": "Afshar Beylik",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1480,
+  "to": 1534,
+  "capital": [
+   "Erzurum"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12882209",
+  "en": "Pattakos family",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436"
+  ],
+  "from": 1770,
+  "rulers_found": 1
+ },
+ {
+  "id": "Q361",
+  "en": "World War I",
+  "ar": "الحرب العالمية الأولى",
+  "fr": "Première Guerre mondiale",
+  "zgh": "ⵉⵎⵏⵖⵉ ⴰⵎⴰⴹⵍⴰⵏ ⴰⵎⵣⵡⴰⵔⵓ",
+  "desc": "1914–1918 global conflict",
+  "sitelinks": 268,
+  "wiki_en": "World War I",
+  "kind": [
+   "Q103495",
+   "Q11514315"
+  ],
+  "from": 1914,
+  "to": 1918,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1518576",
+  "en": "Provisional National Government of the Southwestern Caucasus",
+  "ar": "الحكومة الوطنية المؤقتة لجنوب غرب القوقاز",
+  "desc": "former country",
+  "sitelinks": 22,
+  "wiki_en": "Provisional National Government of the Southwestern Caucasus",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1918,
+  "to": 1919,
+  "capital": [
+   "Kars",
+   "Nakhchivan"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2468597",
+  "en": "Turkish Republic of Aras",
+  "ar": "جمهورية آراس",
+  "desc": "short-lived Turkish state in the Caucasus",
+  "sitelinks": 22,
+  "wiki_en": "Republic of Aras",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1918,
+  "to": 1919,
+  "capital": [
+   "Iğdır",
+   "Nakhchivan"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q858",
+  "en": "Syria",
+  "ar": "سوريا",
+  "fr": "Syrie",
+  "zgh": "ⵙⵓⵔⵢⴰ",
+  "desc": "country in West Asia",
+  "sitelinks": 338,
+  "wiki_en": "Syria",
+  "kind": [
+   "Q6256",
+   "Q3624078",
+   "Q51576574"
+  ],
+  "from": 1920,
+  "capital": [
+   "Damascus"
+  ],
+  "rulers_found": 10
+ },
+ {
+  "id": "Q43",
+  "en": "Turkey",
+  "ar": "تركيا",
+  "fr": "Turquie",
+  "zgh": "ⵜⵓⵔⴽⵢⴰ",
+  "desc": "country in West Asia and Southeast Europe",
+  "sitelinks": 434,
+  "wiki_en": "Turkey",
+  "kind": [
+   "Q3624078",
+   "Q1323642",
+   "Q51576574",
+   "Q6256"
+  ],
+  "from": 1923,
+  "capital": [
+   "Ankara"
+  ],
+  "rulers_found": 7072
+ },
+ {
+  "id": "Q150061",
+  "en": "Republic of Ararat",
+  "ar": "جمهورية أرارات",
+  "fr": "république de l'Ararat",
+  "desc": "former country",
+  "sitelinks": 36,
+  "wiki_en": "Republic of Ararat",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1927,
+  "to": 1930,
+  "capital": [
+   "Doğubayazıt"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q146761",
+  "en": "Hatay State",
+  "ar": "دولة حطاي",
+  "fr": "République du Hatay",
+  "desc": "former country in western Asia",
+  "sitelinks": 35,
+  "wiki_en": "Hatay State",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1938,
+  "to": 1939,
+  "capital": [
+   "Antakya"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q362",
+  "en": "World War II",
+  "ar": "الحرب العالمية الثانية",
+  "fr": "Seconde Guerre mondiale",
+  "zgh": "ⵉⵎⵏⵖⵉ ⴰⵎⴰⴹⵍⴰⵏ ⵡⵉⵙ ⵙⵉⵏ",
+  "desc": "1939–1945 global conflict",
+  "sitelinks": 294,
+  "wiki_en": "World War II",
+  "kind": [
+   "Q103495",
+   "Q11514315"
+  ],
+  "from": 1939,
+  "to": 1945,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6934483",
+  "en": "multi-party period in Turkish history",
+  "sitelinks": 2,
+  "wiki_en": "Multi-party period of the Republic of Turkey",
+  "kind": [
+   "Q11514315"
+  ],
+  "from": 1945,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q138300045",
+  "en": "prelude to the 2026 Iran war",
+  "ar": "النزاع بين إيران والولايات المتحدة 2026",
+  "fr": "crise américano-iranienne de 2026",
+  "desc": "period of heightened tensions between Iran and the United States",
+  "sitelinks": 11,
+  "wiki_en": "Prelude to the 2026 Iran war",
+  "kind": [
+   "Q5791104",
+   "Q11514315"
+  ],
+  "from": 2026,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11767",
+  "en": "Mesopotamia",
+  "ar": "بلاد الرافدين",
+  "fr": "Mésopotamie",
+  "desc": "historical region within the Tigris–Euphrates river system",
+  "sitelinks": 179,
+  "wiki_en": "Mesopotamia",
+  "kind": [
+   "Q1129474",
+   "Q28171280",
+   "Q1620908",
+   "Q3502482"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q32579",
+  "en": "Phrygia",
+  "ar": "فريجيا",
+  "fr": "Phrygie",
+  "desc": "ancient kingdom in Asia Minor",
+  "sitelinks": 77,
+  "wiki_en": "Phrygia",
+  "kind": [
+   "Q417175",
+   "Q1414991",
+   "Q1620908"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q41741",
+  "en": "Thrace",
+  "ar": "تراقيا",
+  "fr": "Thrace",
+  "desc": "geographical and historical region in Southeast Europe",
+  "sitelinks": 102,
+  "wiki_en": "Thrace",
+  "kind": [
+   "Q1620908",
+   "Q28171280"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q372292",
+  "en": "Kussara",
+  "ar": "كوشارا",
+  "fr": "Kussara",
+  "desc": "Bronze Age kingdom in Anatolia",
+  "sitelinks": 22,
+  "wiki_en": "Kussara",
+  "kind": [
+   "Q15661340",
+   "Q133442",
+   "Q417175",
+   "Q65064889"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q951484",
+  "en": "Koçgiri",
+  "fr": "Tribus de Koçgiri",
+  "desc": "Qizilbash tribe in Central Anatolia Region, Turkey",
+  "sitelinks": 8,
+  "wiki_en": "Koçgiri (tribe)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1417344",
+  "en": "Kayı tribe",
+  "ar": "قبيلة قايى",
+  "fr": "Kayi",
+  "desc": "Oghuz Turkic people",
+  "sitelinks": 29,
+  "wiki_en": "Kayı (tribe)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1792017",
+  "en": "Kummuh",
+  "ar": "كوموه",
+  "fr": "Kummuh",
+  "desc": "Neo-Hittite kingdom",
+  "sitelinks": 14,
+  "wiki_en": "Kummuh",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2096441",
+  "en": "Subartu",
+  "ar": "سوبارتو",
+  "fr": "Subartu",
+  "desc": "Bronze age city-state mentioned in the Armana Letters",
+  "sitelinks": 25,
+  "wiki_en": "Subartu",
+  "kind": [
+   "Q3024240"
+  ],
+  "to": -7,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3395206",
+  "en": "Hapalla",
+  "desc": "bronze Age kingdom",
+  "sitelinks": 7,
+  "wiki_en": "Hapalla",
+  "kind": [
+   "Q1250464"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4875068",
+  "en": "Baz",
+  "fr": "Baz",
+  "desc": "tribe of the Hakkari region, Turkey",
+  "sitelinks": 5,
+  "wiki_en": "Baz (tribe)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q5686295",
+  "en": "Malekshahi Kurdish tribe",
+  "ar": "الملكشاهية",
+  "fr": "Malekshahi",
+  "desc": "tribe of Iran",
+  "sitelinks": 4,
+  "wiki_en": "Malekshahi (tribe)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6004204",
+  "en": "Dorak",
+  "fr": "Dorak",
+  "desc": "Tribe from Central Asia",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6058526",
+  "en": "Elya",
+  "fr": "Elya",
+  "desc": "Eastern Anatolian tribe",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6441874",
+  "en": "Şêxbizin (tribe)",
+  "desc": "Kurdish tribe, originally from East Kurdistan",
+  "sitelinks": 5,
+  "wiki_en": "Şêxbizin (tribe)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6581670",
+  "en": "Oğrak",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6908021",
+  "en": "Alxasî",
+  "fr": "Alxasî",
+  "desc": "Kurdish tribe",
+  "sitelinks": 3,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6916946",
+  "en": "Bayî",
+  "fr": "Bayî",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6926109",
+  "en": "Brûkan",
+  "fr": "Brûkan",
+  "desc": "Tribe from Northern Kurdistan",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6928134",
+  "en": "Bîdrî",
+  "fr": "Bîdrî",
+  "desc": "Arabic-speaking tribe in Northern Kurdistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6928797",
+  "en": "Bûgon",
+  "fr": "Bûgon",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6930258",
+  "en": "Celkî",
+  "fr": "Celkî",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6930903",
+  "en": "Cengrewî",
+  "fr": "Cengrewî",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6951990",
+  "en": "Gerdî",
+  "fr": "Gerdî",
+  "desc": "tribe in Turkey",
+  "sitelinks": 2,
+  "wiki_en": "Gerdî",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6952551",
+  "en": "Gewdan",
+  "fr": "Gewdan",
+  "desc": "Tribe in southern Kurdistan",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6958695",
+  "en": "Gêloyî",
+  "fr": "Gêloyî",
+  "desc": "Jalali tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6959418",
+  "en": "Hacikan",
+  "fr": "Hacikan",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6962038",
+  "en": "Hemikan",
+  "fr": "Hemikan",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6963708",
+  "en": "Hevadan",
+  "fr": "Hevadan",
+  "desc": "Tribe of Yazidi Kurds",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6970258",
+  "en": "Kazkî",
+  "fr": "Kazkî",
+  "desc": "Tribe in the Serhed region",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6973862",
+  "en": "Keçelî",
+  "fr": "Keçelî",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6986015",
+  "en": "Mamekan",
+  "fr": "Mamekan",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6993230",
+  "en": "Mil û Zil",
+  "fr": "Mil û Zil",
+  "desc": "Two large Kurdish tribal groups",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6998330",
+  "en": "Mîran",
+  "fr": "Mîran",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7022851",
+  "en": "Qasimlû",
+  "fr": "Qasimlû",
+  "desc": "tribe of the Kurmanj people",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7028067",
+  "en": "Qerçor",
+  "fr": "Qerçor",
+  "desc": "Kurdish tribe",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7029664",
+  "en": "Qiliçan",
+  "fr": "Qiliçan",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7040313",
+  "en": "Rojkî",
+  "fr": "Rojkî",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7050508",
+  "en": "Serdû",
+  "fr": "Serdû",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7055646",
+  "en": "Sipkî",
+  "fr": "Sipkî",
+  "desc": "Kurdish tribe",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7059353",
+  "en": "Sêvilan",
+  "fr": "Sêvilan",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7065648",
+  "en": "Tirkan",
+  "fr": "Tirkan",
+  "desc": "Middle Eastern tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q10955756",
+  "en": "Arawanna",
+  "sitelinks": 3,
+  "kind": [
+   "Q1250464"
+  ],
+  "to": -1400,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11255740",
+  "sitelinks": 2,
+  "kind": [
+   "Q1250464"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11906577",
+  "en": "Armatana",
+  "sitelinks": 4,
+  "kind": [
+   "Q1250464"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11908096",
+  "en": "Banu Othman",
+  "desc": "tribe in Amiuk (Armenia) on VIII century",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311",
+   "Q211503"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12400954",
+  "en": "Tegarama",
+  "desc": "Ancient Anatolian city, location disputed",
+  "sitelinks": 6,
+  "wiki_en": "Tegarama",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q13175794",
+  "en": "Kîkan",
+  "fr": "Kîkan",
+  "desc": "Kurdish tribe",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q13175866",
+  "en": "Moxilî",
+  "fr": "Moxilî",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q25536906",
+  "en": "Erivansky",
+  "desc": "family name",
+  "sitelinks": 1,
+  "kind": [
+   "Q164950",
+   "Q101352"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q28136352",
+  "en": "Cebrenia",
+  "desc": "ancient country in the Troad (modern Turkey)",
+  "sitelinks": 1,
+  "wiki_en": "Cebrenia",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q28195245",
+  "en": "Milyas",
+  "fr": "Milyade",
+  "desc": "mountainous country in the north of ancient Lycia, the south of Pisidia, and a portion of eastern Phrygia",
+  "sitelinks": 9,
+  "wiki_en": "Milyas",
+  "kind": [
+   "Q82794",
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q59227477",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q112920438",
+  "en": "Kingdom of Macrones and Heniochi",
+  "desc": "ancient state in Colchis",
+  "sitelinks": 5,
+  "wiki_en": "Machelonia",
+  "kind": [
+   "Q3024240"
+  ],
+  "capital": [
+   "Zilkale"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q116245052",
+  "en": "Dımışkılı",
+  "desc": "turkoman tribe",
+  "sitelinks": 1,
+  "wiki_en": "Dımışkılı (tribe)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q131712796",
+  "en": "Basilidae",
+  "desc": "dynastic groups in ancient Asia Minor",
+  "sitelinks": 0,
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q131919857",
+  "en": "Sheikhan principality",
+  "ar": "إمارة شيخان",
+  "desc": "yazidi Kurdish principality",
+  "sitelinks": 6,
+  "wiki_en": "Sheikhan principality",
+  "kind": [
+   "Q6501447",
+   "Q3024240",
+   "Q133311",
+   "Q2742167"
+  ],
+  "capital": [
+   "Q4058903",
+   "Q4837020"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q139549019",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q207585",
+  "en": "Palaiologos",
+  "ar": "باليولوج",
+  "fr": "Paléologue",
+  "desc": "Byzantine imperial family",
+  "sitelinks": 51,
+  "wiki_en": "Palaiologos",
+  "kind": [
+   "Q164950",
+   "Q2006518"
+  ],
+  "rulers_found": 104
+ },
+ {
+  "id": "Q224757",
+  "en": "Rubenids",
+  "fr": "maison roupénide",
+  "desc": "noble family",
+  "sitelinks": 27,
+  "wiki_en": "Rubenids",
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 18
+ },
+ {
+  "id": "Q378193",
+  "en": "House of Lusignan",
+  "ar": "سلالة لوزينيان",
+  "fr": "maison de Lusignan",
+  "desc": "French noble family, 10th century on",
+  "sitelinks": 35,
+  "wiki_en": "House of Lusignan",
+  "kind": [
+   "Q164950",
+   "Q13417114"
+  ],
+  "to": 1473,
+  "rulers_found": 64
+ },
+ {
+  "id": "Q618644",
+  "en": "Apion (family)",
+  "ar": "عائلة أبيون",
+  "fr": "Apion",
+  "desc": "5th/7th century clan of landholders in Byzantine Egypt",
+  "sitelinks": 8,
+  "wiki_en": "Apion family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q645578",
+  "en": "Mavrocordatos family",
+  "fr": "Mavrocordato",
+  "desc": "noble family",
+  "sitelinks": 13,
+  "wiki_en": "Mavrokordatos family",
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 9
+ },
+ {
+  "id": "Q697011",
+  "en": "Caradja",
+  "fr": "famille Caradja",
+  "desc": "noble family",
+  "sitelinks": 7,
+  "wiki_en": "Caradja",
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 6
+ },
+ {
+  "id": "Q827510",
+  "en": "Racoviță",
+  "fr": "Racoviță",
+  "desc": "noble family",
+  "sitelinks": 8,
+  "wiki_en": "Racoviță",
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 8
+ },
+ {
+  "id": "Q969156",
+  "en": "Laskaris",
+  "ar": "لسقاريس",
+  "fr": "Lascaris",
+  "desc": "noble family",
+  "sitelinks": 26,
+  "wiki_en": "House of Laskaris",
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 16
+ },
+ {
+  "id": "Q1495853",
+  "en": "Gattilusio",
+  "ar": "جاتيلوسي",
+  "fr": "Gattilusio",
+  "desc": "noble and royal family, dynasty, rulers of Lesbos and other Aegean islands",
+  "sitelinks": 17,
+  "wiki_en": "Gattilusio",
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 13
+ },
+ {
+  "id": "Q1501877",
+  "en": "House of Flanders",
+  "ar": "أسرة فلاندرز",
+  "fr": "maison de Flandre",
+  "desc": "noble family",
+  "sitelinks": 16,
+  "wiki_en": "House of Flanders",
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 37
+ },
+ {
+  "id": "Q1607787",
+  "en": "Heraclian dynasty",
+  "fr": "dynastie des Héraclides",
+  "desc": "Byzantine dynasty",
+  "sitelinks": 28,
+  "wiki_en": "Heraclian dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 8
+ },
+ {
+  "id": "Q1670168",
+  "en": "Phokas",
+  "ar": "فوقاس",
+  "fr": "Phocas",
+  "desc": "noble Byzantine family",
+  "sitelinks": 15,
+  "wiki_en": "Phokas (Byzantine family)",
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q2178524",
+  "en": "Ypsilantis family",
+  "fr": "Ypsilántis",
+  "desc": "family",
+  "sitelinks": 15,
+  "wiki_en": "Ypsilantis family",
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q2209413",
+  "en": "Sabancı family",
+  "ar": "آل صبنجي",
+  "fr": "famille Sabancı",
+  "desc": "Turkish family",
+  "sitelinks": 6,
+  "wiki_en": "Sabancı family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q2446654",
+  "en": "Ghica family",
+  "ar": "آل غيكة",
+  "fr": "famille Ghica",
+  "desc": "noble Phanariot family of Ottoman Empire; later of the Kingdom of Romania",
+  "sitelinks": 15,
+  "wiki_en": "Ghica family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 48
+ },
+ {
+  "id": "Q2612468",
+  "en": "Çandarlı family",
+  "ar": "أسرة جاندرلي",
+  "fr": "famille Çandarlı",
+  "desc": "family",
+  "sitelinks": 14,
+  "wiki_en": "Çandarlı family",
+  "kind": [
+   "Q8436",
+   "Q13417114"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q2842783",
+  "en": "Mur",
+  "desc": "family",
+  "sitelinks": 3,
+  "kind": [
+   "Q1642895",
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3270070",
+  "en": "Lakapenos",
+  "fr": "Lécapène",
+  "desc": "Byzantine noble family",
+  "sitelinks": 11,
+  "wiki_en": "Lekapenos",
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 6
+ },
+ {
+  "id": "Q3894673",
+  "en": "House of Papadopoli",
+  "fr": "Maison de Papadopoli",
+  "desc": "Greek and Italian noble family",
+  "sitelinks": 3,
+  "kind": [
+   "Q3519259",
+   "Q13417114"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q4498921",
+  "en": "Khoyski",
+  "ar": "خويسكي",
+  "fr": "Khoïsky",
+  "desc": "family",
+  "sitelinks": 3,
+  "wiki_en": "Khoyskis",
+  "kind": [
+   "Q13417114",
+   "Q8436"
+  ],
+  "rulers_found": 12
+ },
+ {
+  "id": "Q4790234",
+  "en": "Arianites",
+  "desc": "medieval Byzantine noble family",
+  "sitelinks": 3,
+  "wiki_en": "Arianites",
+  "kind": [
+   "Q13417114",
+   "Q211503"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q5210224",
+  "en": "Dalassenos",
+  "fr": "Dalassène",
+  "desc": "Byzantine aristocratic family",
+  "sitelinks": 11,
+  "wiki_en": "Dalassenos",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 7
+ },
+ {
+  "id": "Q6020064",
+  "en": "İnönü family",
+  "desc": "family in Turkey",
+  "sitelinks": 2,
+  "kind": [
+   "Q8436",
+   "Q213381"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6435455",
+  "en": "Koç family",
+  "ar": "آل قوج",
+  "fr": "famille Koç",
+  "desc": "Turkish family of business people",
+  "sitelinks": 4,
+  "wiki_en": "Koç family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 7
+ },
+ {
+  "id": "Q6640207",
+  "en": "Furukh",
+  "fr": "Furukh",
+  "desc": "Dynasty between 1603 and 1670",
+  "sitelinks": 2,
+  "wiki_en": "Farrukh dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6918056",
+  "en": "Begzade",
+  "fr": "Begzade",
+  "desc": "Kurdish ruling family",
+  "sitelinks": 1,
+  "kind": [
+   "Q164950"
+  ],
+  "to": 1900,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7066974",
+  "en": "Torinî",
+  "fr": "Torinî",
+  "desc": "Kurdish noble family",
+  "sitelinks": 0,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7293726",
+  "en": "Raoul",
+  "fr": "Raoul",
+  "desc": "Byzantine aristocratic family of Norman origin",
+  "sitelinks": 5,
+  "wiki_en": "Raoul (Byzantine family)",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 8
+ },
+ {
+  "id": "Q7333044",
+  "en": "Ridwan dynasty",
+  "ar": "آل رضوان",
+  "desc": "prominent pasha family in Palestine in the 1560s",
+  "sitelinks": 7,
+  "wiki_en": "Ridwan dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q7646943",
+  "en": "Sursock family",
+  "ar": "سرسق",
+  "fr": "famille Sursock",
+  "desc": "Greek Orthodox Christian family in Beirut",
+  "sitelinks": 8,
+  "wiki_en": "Sursock family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q8079104",
+  "en": "Özal family",
+  "desc": "family in Turkey",
+  "sitelinks": 2,
+  "wiki_en": "Özal family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q11039886",
+  "en": "Karaosmanoğlu family",
+  "desc": "Turkish family",
+  "sitelinks": 3,
+  "wiki_en": "Karaosmanoğlu family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q12188376",
+  "en": "Al-Saadun",
+  "ar": "آل سعدون",
+  "desc": "arab chiefly family of the Muntafiq confederation in southern Iraq",
+  "sitelinks": 2,
+  "wiki_en": "Al Sa'dun",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q12276964",
+  "en": "Geshovs",
+  "desc": "Bulgarian family",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q12299033",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12387106",
+  "en": "Dinastia de Kushara",
+  "sitelinks": 2,
+  "kind": [
+   "Q164950"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q13156044",
+  "en": "Kadızadeli",
+  "ar": "حركة قاضي زاده",
+  "desc": "Islamic fundamentalist movement",
+  "sitelinks": 6,
+  "wiki_en": "Kadizadeli",
+  "kind": [
+   "Q1826286",
+   "Q13417114"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q16149864",
+  "en": "Makrembolites",
+  "fr": "Macrembolite",
+  "desc": "family of the Byzantine aristocracy",
+  "sitelinks": 1,
+  "wiki_en": "Makrembolites",
+  "kind": [
+   "Q13417114",
+   "Q101352"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q16206471",
+  "en": "Taronites",
+  "desc": "Byzantine noble family of Armenian origin",
+  "sitelinks": 7,
+  "wiki_en": "Taronites",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q16761521",
+  "en": "Čolak-Antić family",
+  "fr": "famille Čolak-Antić",
+  "desc": "prominent Serbian family",
+  "sitelinks": 3,
+  "wiki_en": "Čolak-Antić family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q17631660",
+  "en": "House of Giocoli",
+  "fr": "maison de Giocoli",
+  "desc": "Italian noble family",
+  "sitelinks": 1,
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q18210617",
+  "en": "Turahanoğlu family",
+  "desc": "Ottoman noble family",
+  "sitelinks": 4,
+  "wiki_en": "Turahanoğlu family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q19666570",
+  "en": "Serblias family",
+  "desc": "family",
+  "sitelinks": 3,
+  "wiki_en": "Serblias family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q20189034",
+  "en": "Rosetti family",
+  "fr": "famille Rosetti",
+  "desc": "Moldavian boyar princely family",
+  "sitelinks": 7,
+  "wiki_en": "Rosetti family",
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 7
+ },
+ {
+  "id": "Q20511097",
+  "en": "Nubarian family",
+  "fr": "Famille Noubarian",
+  "desc": "Armenian dynasty",
+  "sitelinks": 1,
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q20568960",
+  "sitelinks": 2,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q21510205",
+  "en": "Piccio family",
+  "ar": "فيغ",
+  "fr": "famille Piccio",
+  "desc": "Veneto-Ottoman family",
+  "sitelinks": 3,
+  "wiki_en": "Piccio",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 32
+ },
+ {
+  "id": "Q25536699",
+  "en": "Kangarli",
+  "fr": "Kangarli",
+  "desc": "family name",
+  "sitelinks": 2,
+  "kind": [
+   "Q13417114",
+   "Q8436",
+   "Q101352"
+  ],
+  "rulers_found": 20
+ },
+ {
+  "id": "Q28228880",
+  "en": "Apokaukos",
+  "desc": "family",
+  "sitelinks": 3,
+  "wiki_en": "Apokaukos",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 5
+ },
+ {
+  "id": "Q28664579",
+  "desc": "family",
+  "sitelinks": 0,
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q52698649",
+  "en": "House of Calogerà",
+  "desc": "family",
+  "sitelinks": 1,
+  "wiki_en": "Calogerà family",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q61587805",
+  "en": "Sultanos-Paleologos Family",
+  "desc": "family",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q65080892",
+  "en": "Abgarid dynasty",
+  "ar": "السلالة الأبجرية",
+  "fr": "Abgarides",
+  "desc": "dynasty of Nabataean Arab origin who were rulers of Edessa and Osroene (134 BC - 242 AD)",
+  "sitelinks": 7,
+  "wiki_en": "Abgarid dynasty",
+  "kind": [
+   "Q164950",
+   "Q13417114"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q83723496",
+  "desc": "family",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q98396997",
+  "en": "Ertegün family",
+  "desc": "Turkish family",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q108786042",
+  "en": "Korutürk family",
+  "desc": "Turkish family",
+  "sitelinks": 0,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 5
+ },
+ {
+  "id": "Q109315243",
+  "fr": "Kastamonitis",
+  "sitelinks": 1,
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q110987417",
+  "en": "Scholarioi",
+  "fr": "Scholarioi",
+  "desc": "family",
+  "sitelinks": 3,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q123907501",
+  "en": "Rogerios family",
+  "desc": "Byzantine noble family of Norman origin",
+  "sitelinks": 0,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 3
+ },
+ {
+  "id": "Q124519520",
+  "en": "family of Mustafa Kemal Atatürk",
+  "desc": "family of the 1st president of Turkey",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q127962187",
+  "en": "Botaneiates",
+  "fr": "Botaniatès",
+  "desc": "byzantine aristocratic family",
+  "sitelinks": 4,
+  "wiki_en": "Botaneiates",
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q135455168",
+  "en": "Taşköprizade family",
+  "ar": "عائلة طاشكبري زاده",
+  "desc": "prominent family of Ottomans of the 15th–17th centuries",
+  "sitelinks": 2,
+  "wiki_en": "Taşköprü family",
+  "kind": [
+   "Q13417114",
+   "Q952037",
+   "Q721790",
+   "Q211503"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q136147668",
+  "en": "Dürrizadeler",
+  "sitelinks": 0,
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q139380680",
+  "en": "Hagiozacharitai",
+  "fr": "Hagiozacharitès",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q139499858",
+  "en": "Branas",
+  "desc": "Byzantine noble family",
+  "sitelinks": 1,
+  "wiki_en": "Branas",
+  "kind": [
+   "Q13417114"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q139580877",
+  "en": "Tzirithon family",
+  "fr": "Famille Tzirithon",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q140131606",
+  "fr": "famille Xiphilin",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ }
+]

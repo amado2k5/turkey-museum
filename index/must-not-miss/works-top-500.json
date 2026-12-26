@@ -1,0 +1,4483 @@
+[
+ {
+  "id": "Q42040",
+  "en": "Book of Revelation",
+  "ar": "رؤيا يوحنا",
+  "fr": "Apocalypse",
+  "desc": "final book of the New Testament",
+  "sitelinks": 142,
+  "wiki_en": "Book of Revelation",
+  "kind": [
+   "Q29154430",
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q216299",
+  "en": "Suda",
+  "ar": "سودا",
+  "fr": "Souda",
+  "desc": "Byzantine lexicon",
+  "sitelinks": 50,
+  "wiki_en": "Suda",
+  "kind": [
+   "Q7725634",
+   "Q521983"
+  ]
+ },
+ {
+  "id": "Q177359",
+  "en": "Alexiad",
+  "ar": "ألكسياد",
+  "fr": "Alexiade",
+  "desc": "12th-century Byzantine history by Anna Komnene",
+  "sitelinks": 44,
+  "wiki_en": "Alexiad",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q470464",
+  "en": "My Name Is Red",
+  "ar": "اسمي أحمر",
+  "fr": "Mon nom est Rouge",
+  "desc": "1998 novel by Orhan Pamuk",
+  "sitelinks": 40,
+  "wiki_en": "My Name Is Red",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q903320",
+  "en": "Book of Dede Korkut",
+  "ar": "كتاب دده قورقوت",
+  "fr": "livre de Dede Korkut",
+  "desc": "national epic of Turks, Azerbaijani and Turkmen",
+  "sitelinks": 40,
+  "wiki_en": "Book of Dede Korkut",
+  "kind": [
+   "Q571",
+   "Q1521512",
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q6579646",
+  "en": "Masnavi",
+  "ar": "المثنوي المعنوي",
+  "fr": "Masnavi-I Ma'navi",
+  "desc": "poetic work by Rumi",
+  "sitelinks": 39,
+  "wiki_en": "Masnavi",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q1478870",
+  "en": "Snow",
+  "ar": "ثلج",
+  "fr": "Neige",
+  "desc": "novel by Orhan Pamuk",
+  "sitelinks": 30,
+  "wiki_en": "Snow (Pamuk novel)",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q737625",
+  "en": "Dīwān ul-Lughat al-Turk",
+  "ar": "ديوان لغات الترك",
+  "fr": "Recueil des langues turques",
+  "desc": "earliest known dictionary of Turkic Languages",
+  "sitelinks": 28,
+  "wiki_en": "Dīwān Lughāt al-Turk",
+  "kind": [
+   "Q7725634",
+   "Q23622",
+   "Q17537576"
+  ]
+ },
+ {
+  "id": "Q785974",
+  "en": "The Museum of Innocence",
+  "ar": "متحف البراءة",
+  "fr": "Le Musée de l'innocence",
+  "desc": "novel by Orhan Pamuk",
+  "sitelinks": 27,
+  "wiki_en": "The Museum of Innocence",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q1782992",
+  "en": "Strategikon of Maurice",
+  "fr": "Strategikon de Maurice",
+  "desc": "manual of war by written in the late 6th century and usually attributed to Byzantine Emperor Maurice",
+  "sitelinks": 25,
+  "wiki_en": "Strategikon of Maurice",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q2559737",
+  "en": "The White Castle",
+  "ar": "القلعة البيضاء",
+  "fr": "Le Château blanc",
+  "desc": "novel by Orhan Pamuk",
+  "sitelinks": 22,
+  "wiki_en": "The White Castle",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q13172027",
+  "en": "Oğuzname",
+  "ar": "أوغوز نامه",
+  "desc": "Name of several historical books comprising of Oghuz Turkic legends",
+  "sitelinks": 21,
+  "wiki_en": "Oghuznameh",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6088995",
+  "en": "Istoriya Slavyanobolgarskaya",
+  "ar": "تاريخ الصقالبة البلغار",
+  "fr": "Histoire slavo-bulgare",
+  "desc": "book by Paisius of Hilendar",
+  "sitelinks": 18,
+  "wiki_en": "Istoriya Slavyanobolgarskaya",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q1810000",
+  "en": "Paris Psalter",
+  "fr": "Psautier de Paris",
+  "desc": "illuminated manuscript of the Book of Psalms",
+  "sitelinks": 17,
+  "wiki_en": "Paris Psalter",
+  "kind": [
+   "Q48498",
+   "Q956165",
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q3821400",
+  "en": "The Bastard of Istanbul",
+  "ar": "لقيطة اسطنبول",
+  "fr": "La batarde d'Istanbul",
+  "desc": "novel by Elif Şafak",
+  "sitelinks": 16,
+  "wiki_en": "The Bastard of Istanbul",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q21527102",
+  "en": "TDV Islamic Encyclopedia",
+  "ar": "دائرة المعارف الإسلامية التركية",
+  "fr": "TDV İslam Ansiklopedisi",
+  "desc": "Turkish encyclopedia",
+  "sitelinks": 16,
+  "wiki_en": "TDV Encyclopedia of Islam",
+  "kind": [
+   "Q3331189",
+   "Q615699"
+  ]
+ },
+ {
+  "id": "Q557511",
+  "en": "Istanbul: Memories and the City",
+  "ar": "إسطنبول: الذكريات والمدينة",
+  "fr": "Istanbul",
+  "desc": "2003 novel by Orhan Pamuk",
+  "sitelinks": 15,
+  "wiki_en": "Istanbul: Memories and the City",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q463060",
+  "en": "The Black Book",
+  "ar": "الكتاب الأسود (رواية باموق)",
+  "fr": "Le Livre noir",
+  "desc": "novel by Orhan Pamuk",
+  "sitelinks": 14,
+  "wiki_en": "The Black Book (Pamuk novel)",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q3508819",
+  "en": "Synecdemus",
+  "ar": "سيناكديموس",
+  "fr": "Synekdémos",
+  "desc": "Byzantine geographical treatise (6th century)",
+  "sitelinks": 14,
+  "wiki_en": "Synecdemus",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q31720",
+  "en": "The New Life",
+  "ar": "الحياة الجديدة",
+  "fr": "La Vie nouvelle",
+  "desc": "1994 novel by Orhan Pamuk",
+  "sitelinks": 13,
+  "wiki_en": "The New Life (Pamuk novel)",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q1105972",
+  "en": "Codex Cyprius",
+  "fr": "BnF. Département des Manuscrits. Grec 63",
+  "desc": "9th century Greek uncial manuscript of the four Gospels on parchment",
+  "sitelinks": 13,
+  "wiki_en": "Codex Cyprius",
+  "kind": [
+   "Q87167",
+   "Q1266076"
+  ]
+ },
+ {
+  "id": "Q1895625",
+  "en": "The Atlas of Creation",
+  "ar": "أطلس الخلق",
+  "fr": "Atlas de la Création",
+  "desc": "book by Harun Yahya",
+  "sitelinks": 12,
+  "wiki_en": "The Atlas of Creation",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q1906637",
+  "en": "Mas-Kom-Yah",
+  "desc": "theater play by Recep Tayyip Erdoğan (1975)",
+  "sitelinks": 12,
+  "wiki_en": "Mas-Kom-Yah",
+  "kind": [
+   "Q7725634",
+   "Q112849136"
+  ]
+ },
+ {
+  "id": "Q2338336",
+  "en": "Çalıkuşu",
+  "desc": "novel by Reşat Nuri Güntekin",
+  "sitelinks": 12,
+  "wiki_en": "Çalıkuşu",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q1718830",
+  "en": "Risale-i Nur",
+  "ar": "رسائل النور",
+  "fr": "Risale-i Nur",
+  "desc": "book by Said Nursi",
+  "sitelinks": 11,
+  "wiki_en": "Risale-i Nur",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q2876569",
+  "en": "Forbidden Love",
+  "ar": "العشق الممنوع",
+  "fr": "Aşk-ı Memnu",
+  "desc": "Ottoman Turkish romance novel by Halit Ziya Uşaklıgil",
+  "sitelinks": 11,
+  "wiki_en": "Aşk-ı Memnu (novel)",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q1919989",
+  "en": "Memed, My Hawk",
+  "fr": "Mèmed le Mince",
+  "desc": "1955 novel by Yasar Kemal",
+  "sitelinks": 10,
+  "wiki_en": "Memed, My Hawk",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q4658280",
+  "en": "A Mind at Peace",
+  "desc": "Turkish novel",
+  "sitelinks": 10,
+  "wiki_en": "A Mind at Peace",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q7674065",
+  "en": "Tactica of Emperor Leo VI the Wise",
+  "fr": "Taktika de Léon VI",
+  "desc": "Military treatise c. 900 CE",
+  "sitelinks": 10,
+  "wiki_en": "Tactica of Emperor Leo VI the Wise",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q12234949",
+  "en": "Kashf al-ẓunūn ʻan asāmī al-Kutub wa-al-Funūn",
+  "ar": "كشف الظنون عن أسامي الكتب والفنون",
+  "desc": "book by Ḥājjī Khalīfah",
+  "sitelinks": 10,
+  "wiki_en": "Kashf al-Zunun",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q751177",
+  "en": "Yaprak Dökümü",
+  "fr": "Yaprak Dökümü",
+  "desc": "novel by Resat Nuri Guntekin",
+  "sitelinks": 9,
+  "wiki_en": "Yaprak Dökümü",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q60211512",
+  "en": "Indica",
+  "fr": "L'Inde",
+  "desc": "lost account of Mauryan India by Greek writer Megasthenes",
+  "sitelinks": 9,
+  "wiki_en": "Indica (Megasthenes)",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q3974193",
+  "en": "History of the Wars",
+  "fr": "Les Guerres de Justinien",
+  "desc": "6th-century work by Procopius",
+  "sitelinks": 8,
+  "wiki_en": "History of the Wars",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q4115550",
+  "en": "Memoirs Of Mr. Hempher, The British Spy To The Middle East",
+  "ar": "مذكرات مستر همفر",
+  "desc": "Turkish forgery",
+  "sitelinks": 8,
+  "wiki_en": "Memoirs of Mr. Hempher, The British Spy to the Middle East",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q5166224",
+  "en": "Convention Concerning the Exchange of Greek and Turkish Populations",
+  "desc": "Historical agreement between Greece and Turkey",
+  "sitelinks": 7,
+  "wiki_en": "Convention Concerning the Exchange of Greek and Turkish Populations",
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q19611582",
+  "en": "A Strangeness in My Mind",
+  "ar": "غرابة في عقلي",
+  "fr": "Cette chose étrange en moi",
+  "desc": "novel by Orhan Pamuk",
+  "sitelinks": 7,
+  "wiki_en": "A Strangeness in My Mind",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q29474158",
+  "en": "Three Daughters of Eve",
+  "ar": "بنات حواء الثلاث",
+  "fr": "Trois Filles d'Ève",
+  "desc": "novel by Elif Safak",
+  "sitelinks": 6,
+  "wiki_en": "Three Daughters of Eve",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q2910524",
+  "en": "Me'am Lo'ez",
+  "fr": "Me'am Lo'ez",
+  "desc": "book by Yaakov Culi",
+  "sitelinks": 5,
+  "wiki_en": "Me'am Lo'ez",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q5670350",
+  "en": "Qāmūs al-ʾaʿlām",
+  "ar": "قاموس الأعلام",
+  "fr": "Dictionnaire Universel D' Histoire Et De Geographie",
+  "desc": "Biographical Dictionary in Ottoman Turkish",
+  "sitelinks": 5,
+  "kind": [
+   "Q7725634",
+   "Q3331189",
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q7362358",
+  "en": "Romana",
+  "fr": "Romana",
+  "desc": "Latin historiographical workwritten by Jordanes",
+  "sitelinks": 5,
+  "wiki_en": "Romana (Jordanes)",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q7857065",
+  "en": "The Disconnected",
+  "desc": "novel by Oğuz Atay",
+  "sitelinks": 5,
+  "wiki_en": "Tutunamayanlar",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q13141446",
+  "en": "Badāʼiʻ az-zuhūr fī waqāʼiʻ ad-duhūr",
+  "ar": "بدائع الزهور في وقائع الدهور",
+  "desc": "non-fiction work by Muhammad ibn Iyas",
+  "sitelinks": 5,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q16714199",
+  "en": "Khojaly 613",
+  "fr": "Khodjaly 613",
+  "desc": "musical play by Pierre Tilloy",
+  "sitelinks": 5,
+  "wiki_en": "Khojaly 613",
+  "kind": [
+   "Q105543609",
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q22704019",
+  "en": "Florence Shahname",
+  "ar": "شاهنامه فلورنسة",
+  "desc": "oldest surviving (but incomplete) manuscript of the Shahnameh epic poem",
+  "sitelinks": 5,
+  "wiki_en": "Florence Shahnameh",
+  "kind": [
+   "Q87167",
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q114342488",
+  "en": "The Sun and the Star",
+  "ar": "الشمس والنجمة",
+  "fr": "Le Soleil et l'Étoile",
+  "desc": "2023 novel by Rick Riordan and Mark Oshiro",
+  "sitelinks": 5,
+  "wiki_en": "The Sun and the Star",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q4026593",
+  "en": "2 Girls",
+  "desc": "2002 novel by Perihan Mağden",
+  "sitelinks": 4,
+  "wiki_en": "2 Girls",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q4291545",
+  "en": "Metal Fırtına",
+  "desc": "2004 novel by Orkun Uçar",
+  "sitelinks": 4,
+  "wiki_en": "Metal Fırtına",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q4920396",
+  "en": "The Remaining Documents of Talaat Pasha",
+  "ar": "بقايا وثائق طلعت باشا",
+  "desc": "book by Murat Bardakçı",
+  "sitelinks": 4,
+  "wiki_en": "The Remaining Documents of Talaat Pasha",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q6012463",
+  "en": "The Devil Within",
+  "ar": "الشيطان الذي بداخلنا",
+  "fr": "Le diable qui est en nous",
+  "desc": "1940 novel by Sabahattin Ali",
+  "sitelinks": 4,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6043068",
+  "en": "Ağrıdağı Efsanesi",
+  "fr": "La Légende du Mont Ararat",
+  "desc": "Turkish epic novel",
+  "sitelinks": 4,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6050081",
+  "en": "Yusuf from Kuyucak",
+  "fr": "Kuyucaklı Yusuf",
+  "desc": "novel written by Sabahattin Ali",
+  "sitelinks": 4,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6050703",
+  "en": "Have You Ever Seen Fireflies?",
+  "desc": "play written by Yılmaz Erdoğan",
+  "sitelinks": 4,
+  "wiki_en": "Have You Ever Seen Fireflies?",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q8046351",
+  "en": "Yaban",
+  "fr": "Yaban",
+  "desc": "novel by Yakup Kadri Karaosmanoğlu",
+  "sitelinks": 4,
+  "wiki_en": "Yaban",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q12234948",
+  "en": "Kashf al-Khafa' wa-Muzil al-Ilbas",
+  "ar": "كشف الخفاء ومزيل الإلباس",
+  "sitelinks": 4,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q20552759",
+  "en": "Oracles of Leo the Wise",
+  "desc": "Greek collection of oracles attributed to the Byzantine emperor Leo VI the Wise (886–912), the numbering of the oracles varies between manuscripts.",
+  "sitelinks": 4,
+  "wiki_en": "Oracles of Leo the Wise",
+  "kind": [
+   "Q87167",
+   "Q7832362"
+  ]
+ },
+ {
+  "id": "Q31189990",
+  "en": "Zenânnâme",
+  "ar": "زنان نامه",
+  "desc": "literary work by Enderûnlu Fâzıl",
+  "sitelinks": 4,
+  "wiki_en": "Zenanname",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q65045136",
+  "en": "Killing Orders: Talat Pasha’s Telegrams and the Armenian Genocide",
+  "desc": "Historical study of the Armenian Genocide",
+  "sitelinks": 4,
+  "wiki_en": "Killing Orders",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q1375349",
+  "desc": "literary work",
+  "sitelinks": 3,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q4884743",
+  "en": "Belthandros and Chrysantza",
+  "fr": "Belthandros et Chrysantza",
+  "desc": "13th or 14th century Byzantine romance",
+  "sitelinks": 3,
+  "wiki_en": "Belthandros and Chrysantza",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6048136",
+  "en": "The Daughter of Smyrna",
+  "desc": "novel by Halide Edip Adıvar",
+  "sitelinks": 3,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6082964",
+  "en": "Hak Dīni Kur'an Dili",
+  "desc": "Exegesis of Qur'an in Turkish",
+  "sitelinks": 3,
+  "wiki_en": "Hak Dīni Kur'an Dili",
+  "kind": [
+   "Q3331189",
+   "Q244783"
+  ]
+ },
+ {
+  "id": "Q6085156",
+  "en": "Homeland or Silistra",
+  "desc": "theater play",
+  "sitelinks": 3,
+  "wiki_en": "Vatan Yahut Silistre",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6096661",
+  "en": "The Useless Man",
+  "ar": "الرجل عديم الجدوى",
+  "desc": "short story collection by Sait Faik Abasıyanık",
+  "sitelinks": 3,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6104379",
+  "en": "The Imam's Army",
+  "ar": "جيش الإمام",
+  "desc": "2011 Turkish book by Ahmet Şık",
+  "sitelinks": 3,
+  "wiki_en": "The Imam's Army",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6574463",
+  "ar": "العمق الإستراتيجي",
+  "desc": "book by Ahmet Davutoğlu",
+  "sitelinks": 3,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6772672",
+  "en": "Dudaktan Kalbe",
+  "desc": "1925 novel by Reşat Nuri Güntekin",
+  "sitelinks": 3,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6870112",
+  "en": "Minuscule 269",
+  "fr": "BnF. Département des Manuscrits. Grec 74",
+  "desc": "New Testament manuscript",
+  "sitelinks": 3,
+  "wiki_en": "Minuscule 269",
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q12211115",
+  "en": "Dāʾirat al-Maʿārif: Qāmūs ʿĀmm li-Kull Fann wa-Maṭlab",
+  "ar": "دائرة المعارف: قاموس عام لكل فن ومطلب",
+  "desc": "Arabic encyclopedia",
+  "sitelinks": 3,
+  "wiki_en": "Da'irat al-Ma'arif",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q13054417",
+  "en": "Baghdasar Aghpar",
+  "fr": "Baghdassar Aghpar",
+  "desc": "play written by Hagop Baronian",
+  "sitelinks": 3,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q16054829",
+  "en": "Ali and Ramazan",
+  "desc": "2010 novel by Perihan Mağden",
+  "sitelinks": 3,
+  "wiki_en": "Ali and Ramazan",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q16956332",
+  "en": "They Burn the Thistles",
+  "fr": "Mèmed le Faucon",
+  "desc": "Turkish novelist",
+  "sitelinks": 3,
+  "wiki_en": "They Burn the Thistles",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q25420826",
+  "en": "Pink Flower Garden of the Khans or History of Crimea",
+  "desc": "1811 Crimean Tatar chronicle",
+  "sitelinks": 3,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q25486668",
+  "desc": "1851 novel by Vartan Pasha",
+  "sitelinks": 3,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q31191725",
+  "en": "Gurbet Hikayeleri",
+  "ar": "قصص من الخارج",
+  "desc": "short story collection by Refik Halit Karay",
+  "sitelinks": 3,
+  "wiki_en": "Gurbet Hikayeleri",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q58874673",
+  "en": "Armenian Gospel with Silver Cover",
+  "desc": "Armenian-made illuminated gospel created in the 13th and 17th centuries",
+  "sitelinks": 3,
+  "wiki_en": "Armenian Gospel with Silver Cover",
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q543881",
+  "en": "Dynameron",
+  "desc": "Byzantine compendium on medical science",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6001759",
+  "en": "September",
+  "desc": "novel by Mehmet Rauf",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6047501",
+  "en": "Soul Man",
+  "desc": "1972 novel by Nihal Atsız",
+  "sitelinks": 2,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q6049203",
+  "en": "Sand Fly",
+  "desc": "novel by Halide Edib Adıvar",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6051455",
+  "desc": "novel by Ahmet Ümit",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6059389",
+  "en": "Ankara",
+  "desc": "novel by Yakup Kadri",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6063387",
+  "en": "Zeyno's Son",
+  "desc": "novel by Halide Edib Adıvar",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634",
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q6063487",
+  "en": "Akile Hanım Street",
+  "desc": "novel by Halide Edib Adıvar",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634",
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q6074218",
+  "desc": "novel by Orhan Kemal",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6079627",
+  "en": "The House With Purple Bunches of Grapes",
+  "desc": "memoir by Halide Edib Adıvar",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634",
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q6083588",
+  "en": "Strike the Whore",
+  "desc": "novel by Halide Edip Adıvar",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6085234",
+  "en": "The End of Roads",
+  "desc": "1946 poetry book by Nihal Atsız",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6093137",
+  "en": "Şafak Türküsü",
+  "sitelinks": 2,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q6093702",
+  "en": "Hababam Sınıfı",
+  "desc": "novel by Rıfat Ilgaz",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6100017",
+  "desc": "1922 novel by Yakup Kadri Karaosmanoğlu",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6102036",
+  "desc": "novel by Sami Frashëri",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6499179",
+  "en": "Zübük",
+  "desc": "novel by Aziz Nesin",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6500301",
+  "en": "Mount of Olives",
+  "desc": "book by Falih Rıfkı Atay",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634",
+   "Q112983"
+  ]
+ },
+ {
+  "id": "Q7758589",
+  "en": "The Prophet Murders",
+  "desc": "2003 novel by Mehmet Murat Somer",
+  "sitelinks": 2,
+  "wiki_en": "The Prophet Murders",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q7765420",
+  "en": "The Sound of Fishsteps",
+  "desc": "1993 novel by Buket Uzuner",
+  "sitelinks": 2,
+  "wiki_en": "The Sound of Fishsteps",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q7855299",
+  "en": "Turkish Odyssey",
+  "desc": "book by Şerif Yenen",
+  "sitelinks": 2,
+  "wiki_en": "Turkish Odyssey",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q9260023",
+  "en": "Valley of Violets",
+  "desc": "short story",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q9284165",
+  "desc": "short story collection by Sabahattin Ali",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q12195039",
+  "en": "Kitab al-yawaqit wa al-jawahir fi bayan 'aqa'id al-akabir",
+  "ar": "اليواقيت والجواهر في بيان عقائد الأكابر",
+  "desc": "book by ʿAbd-al-Wahhāb Ibn-Aḥmad aš-Šaʿrānī",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q12809131",
+  "en": "The Night of the Sycophants",
+  "desc": "1941 historical allegory by Nihal Atsız",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q12836847",
+  "en": "Azerbaijani Poet Nizami",
+  "sitelinks": 2,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q16951777",
+  "en": "Mi Minör",
+  "desc": "play by Meltem Arıkan",
+  "sitelinks": 2,
+  "wiki_en": "Mi Minör",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q19611762",
+  "en": "A Marriage Under the Comet",
+  "desc": "novel by Huseyin Rahmi Gurpinar",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q20471120",
+  "sitelinks": 2,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q20511484",
+  "en": "My Grandmother",
+  "fr": "Ma grand-mère",
+  "desc": "2004 memoir by Fethiye Cetin",
+  "sitelinks": 2,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q22929294",
+  "en": "Muḥīṭ al-Muḥīṭ",
+  "ar": "محيط المحيط",
+  "sitelinks": 2,
+  "wiki_en": "Muhit al-Muhit",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q25474893",
+  "en": "Şeylerin Masumiyeti",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q30753090",
+  "fr": "Le Retour de Mèmed le Mince",
+  "desc": "1984 novel by Yaşar Kemal",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q30753093",
+  "fr": "Le Dernier Combat de Mèmed le Mince",
+  "desc": "1987 novel by Yaşar Kemal",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q31190909",
+  "en": "Muhayyelât",
+  "desc": "short story by Giritli Ali Aziz Efendi",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q31190915",
+  "en": "Müsâmeretnâme",
+  "desc": "short story collection",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q31191734",
+  "ar": "قصص الوطن",
+  "desc": "1919 short story collection by Refik Halid Karay",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q43033521",
+  "ar": "سليمان القانوني سلطان البرين والبحرين",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q43100533",
+  "en": "Küçük Şeyler",
+  "desc": "short story by Sami Paşazade Sezai",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q55700094",
+  "en": "In the Land of Free People",
+  "ar": "في أرض الشعب الحر",
+  "desc": "utopian essay by Ahmet Ağaoğlu",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q61071568",
+  "en": "Murder in Yolpalas",
+  "desc": "novel by Halide Edib Adıvar",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q61071670",
+  "desc": "novel by Orhan Kemal",
+  "sitelinks": 2,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q85791433",
+  "en": "Our Smallest Ally",
+  "ar": "حليفنا الصغير (كتاب)",
+  "desc": "1920 book by William Ainger Wigram",
+  "sitelinks": 2,
+  "wiki_en": "Our Smallest Ally",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131552388",
+  "en": "Kāfī al-mubtadiʼ min al-ṭullāb",
+  "ar": "كافي المبتدي",
+  "sitelinks": 2,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q1518927",
+  "en": "Paydos",
+  "desc": "play written by Cevat Fehmi Başkut",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q4590948",
+  "en": "Tabur ha-arets",
+  "desc": "book on Tiberias",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q6003887",
+  "en": "Otuz Beş Yaş",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6010772",
+  "desc": "novel by Aziz Nesin",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6022252",
+  "en": "21. Yüzyılda Türkiye",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6022794",
+  "en": "Çankaya",
+  "desc": "book by Falih Rıfkı Atay",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634",
+   "Q112983"
+  ]
+ },
+ {
+  "id": "Q6024591",
+  "en": "Cezmi",
+  "desc": "novel by Namık Kemal",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6030050",
+  "en": "Gazaname-i Rum",
+  "desc": "Ottoman literary work",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634",
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q6032742",
+  "desc": "1892 novel by Halid Ziya Uşaklıgil",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6032818",
+  "fr": "Şimşek",
+  "desc": "novel written by Peyami Safa",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6041354",
+  "desc": "novel written by Peyami Safa",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6043989",
+  "en": "The Adventure",
+  "desc": "novel by Sami Paşazade Sezai",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6046418",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6051304",
+  "en": "Gulyabani",
+  "desc": "novel by Huseyin Rahmi Gurpinar",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6055080",
+  "desc": "novel written by Muzaffer İzgü",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6055594",
+  "en": "Cihan İktisiyadında Turkey",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6058300",
+  "en": "Ferdi and his Associates",
+  "desc": "Turkish romance novel by Halit Ziya Uşaklıgil",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6066123",
+  "en": "Üç İstanbul",
+  "desc": "1938 novel by Mithat Cemal Kuntay",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6073548",
+  "en": "Gülünün Solduğu Akşam",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q6075097",
+  "desc": "novel written by Ebubekir Hâzım Tepeyran",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6082179",
+  "en": "Vitamin Z",
+  "desc": "1959 novel by Nihâl Atsız",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6087450",
+  "desc": "1876 novel by Namık Kemal",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6089018",
+  "desc": "play by Necip Fazıl Kısakürek",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634",
+   "Q5398426"
+  ]
+ },
+ {
+  "id": "Q6090017",
+  "en": "Bozuk Düzen",
+  "desc": "Turkish play",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6098339",
+  "en": "The Carriage Affair",
+  "desc": "novel by Recaizade Mahmud Ekrem",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6099058",
+  "en": "Tevarih-i Al-i Osman",
+  "desc": "historical non-fiction work by Turkish historian Aşıkpaşazade (1484)",
+  "sitelinks": 1,
+  "kind": [
+   "Q20540385",
+   "Q47461344",
+   "Q1517777"
+  ]
+ },
+ {
+  "id": "Q6104838",
+  "en": "Blue and Black",
+  "desc": "novel by Halid Ziya Uşaklıgil",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6753372",
+  "en": "Many and Many a Year Ago",
+  "desc": "2008 novel by Selçuk Altun",
+  "sitelinks": 1,
+  "wiki_en": "Many and Many a Year Ago",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q7561345",
+  "en": "Songs My Mother Never Taught Me",
+  "desc": "2007 novel by Selçuk Altun",
+  "sitelinks": 1,
+  "wiki_en": "Songs My Mother Never Taught Me",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q9311599",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q11796346",
+  "en": "Kazan töreni",
+  "desc": "satirical story by Turkish writer Aziz Nesin",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q17471768",
+  "en": "What was Ataturk?",
+  "desc": "book by Falih Rıfkı Atay",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q17471775",
+  "en": "What is Atatürkçülük?",
+  "desc": "book by Falih Rıfkı Atay",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q17471796",
+  "en": "Father Ataturk",
+  "desc": "book by Falih Rıfkı Atay",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q17471920",
+  "en": "Vahdettin Quoting from Mustafa Kemal",
+  "desc": "book by Falih Rıfkı Atay",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q17471921",
+  "en": "Mustafa Kemal's Armistice Notebook",
+  "desc": "book by Falih Rıfkı Atay",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634",
+   "Q112983"
+  ]
+ },
+ {
+  "id": "Q19454922",
+  "en": "Al-Futūḥāt Al-Islāmīyah Baʻda Muḍiy Al-Futūḥāt Al-Nabawīyah",
+  "ar": "الفتوحات الإسلامية بعد مضي الفتوحات النبوية",
+  "desc": "literally work by Ahmad Zayni Dahlan",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q19610591",
+  "en": "Fire and Sun",
+  "desc": "book by Falih Rıfkı Atay",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634",
+   "Q112983"
+  ]
+ },
+ {
+  "id": "Q19612364",
+  "desc": "book by Mehmet Zaman Saçlıoğlu",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q19613454",
+  "desc": "book by Muallim Naci",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q19925037",
+  "en": "Because they are Armenians",
+  "fr": "Parce qu’ils sont arméniens",
+  "desc": "essay by Pınar Selek published in 2015",
+  "sitelinks": 1,
+  "kind": [
+   "Q21112633",
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q20471807",
+  "en": "Years of Decline",
+  "desc": "memoir by Falih Rıfkı Atay",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634",
+   "Q112983"
+  ]
+ },
+ {
+  "id": "Q20473578",
+  "en": "Liberation",
+  "desc": "memoir by Falih Rıfkı Atay",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q20476827",
+  "en": "Çocuk Şiirleri",
+  "desc": "1911 poem collection by İbrahim Alaettin Gövsa",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q23035601",
+  "en": "L'Industrie Electrique et le Ressource Motrice de la Turquie",
+  "sitelinks": 1,
+  "wiki_en": "L'Industrie Electrique et le Ressource Motrice de la Turquie",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q25479906",
+  "en": "The Witch",
+  "desc": "novel by Huseyin Rahmi Gurpinar",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q25479952",
+  "en": "Quick Lover",
+  "desc": "novel by Huseyin Rahmi Gurpinar",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q25663635",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q30959391",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q31189989",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q31194362",
+  "en": "Bagnayri Gospel",
+  "sitelinks": 1,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q35634991",
+  "desc": "1901 book by Nazareth Taghavaryan",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q37914680",
+  "en": "I A. Th. Panagiotis o Anthimos o Z en Kalymno",
+  "desc": "book by Karl Flegel",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q53853102",
+  "en": "The Earth Museum",
+  "desc": "2018 Turkish sci-fi anthology",
+  "sitelinks": 1,
+  "wiki_en": "The Earth Museum",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q55342594",
+  "en": "Clarke Plato",
+  "desc": "earliest surviving manuscript of many dialogues of Plato",
+  "sitelinks": 1,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q60055721",
+  "desc": "manuscript at Matenadaran",
+  "sitelinks": 1,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q61072292",
+  "en": "The Mask and the Spirit",
+  "desc": "play by Halide Edib Adıvar",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q61072603",
+  "en": "Duhter-i Hindu",
+  "desc": "play by Abdülhak Hâmid Tarhan",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q61075627",
+  "en": "Bütün Şiirleri",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q61075628",
+  "en": "Evime ve Nihal'e Mektuplar",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q61075630",
+  "en": "Gün Eksilmesin Penceremden",
+  "desc": "2006 short story by Cahit Sıtkı Tarancı",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q65047212",
+  "en": "Operation Nemesis",
+  "desc": "2015 nonfiction history book by Eric Bogosian",
+  "sitelinks": 1,
+  "wiki_en": "Operation Nemesis (book)",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q85800703",
+  "en": "Shattered Dreams of Revolution",
+  "desc": "2014 book by Bedross Der Matossian",
+  "sitelinks": 1,
+  "wiki_en": "Shattered Dreams of Revolution",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q85970238",
+  "en": "Eski Şiirin Rüzgarıyle",
+  "desc": "poem collection by Yahya Kemal Beyatlı",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q85973800",
+  "en": "La science chez les Turc",
+  "desc": "Turkish physicist Adnan Adıvar's 1939 book on the science and technology in the Ottoman Empire",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q97208663",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q97236696",
+  "en": "The Empire's Longest Century",
+  "desc": "1983 non-fiction work by İlber Ortaylı",
+  "sitelinks": 1,
+  "kind": [
+   "Q10916116",
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q105107226",
+  "en": "Shadow Cities: A Billion Squatters, A New Urban World",
+  "desc": "2004 book",
+  "sitelinks": 1,
+  "wiki_en": "Shadow Cities (book)",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q106617975",
+  "en": "The Key to Happiness and the Lamp of Lordship",
+  "ar": "مفتاح السعادة ومصباح السيادة",
+  "desc": "encyclopedia by Ottoman historian Taşköprüzade Ahmet",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q107278729",
+  "en": "Piç",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q107280005",
+  "en": "Zargana",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q107280248",
+  "en": "Daha",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q107287604",
+  "en": "Sulwān al-muṭāʻ fī ʻudwān al-atbāʻ",
+  "ar": "سلوان المطاع في عدوان الأتباع",
+  "desc": "book by ibn Ẓafar al-Ṣiqillī",
+  "sitelinks": 1,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q108570287",
+  "en": "A History of Babylonia and Assyria",
+  "desc": "1900 non-fiction work by Robert William Rogers",
+  "sitelinks": 1,
+  "wiki_en": "A History of Babylonia and Assyria",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q109385335",
+  "desc": "1881 novel by Ahmet Mithat Efendi",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q109385336",
+  "en": "Black Eyes",
+  "desc": "novel by Cemil Suleyman",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q110158739",
+  "en": "Memoirs: National Existence and Cultural Struggles of Turkistan and Other Muslim Eastern Turks",
+  "desc": "memoirs by Zeki Velidi Togan",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q114903006",
+  "sitelinks": 1,
+  "kind": [
+   "Q571"
+  ]
+ },
+ {
+  "id": "Q115097394",
+  "sitelinks": 1,
+  "kind": [
+   "Q571"
+  ]
+ },
+ {
+  "id": "Q115097460",
+  "sitelinks": 1,
+  "kind": [
+   "Q571"
+  ]
+ },
+ {
+  "id": "Q115097542",
+  "en": "Anadolu Yemekleri ve Türk Mutfağı",
+  "sitelinks": 1,
+  "kind": [
+   "Q571"
+  ]
+ },
+ {
+  "id": "Q115097569",
+  "sitelinks": 1,
+  "kind": [
+   "Q571"
+  ]
+ },
+ {
+  "id": "Q115097577",
+  "sitelinks": 1,
+  "kind": [
+   "Q571"
+  ]
+ },
+ {
+  "id": "Q115280125",
+  "sitelinks": 1,
+  "kind": [
+   "Q571"
+  ]
+ },
+ {
+  "id": "Q116242991",
+  "en": "Qur'an Manuscript",
+  "desc": "non-illustrated manuscript at the Metropolitan Museum of Art (MET, 68.179)",
+  "sitelinks": 1,
+  "kind": [
+   "Q48498",
+   "Q22669850",
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q116555625",
+  "en": "The Banks of Thames",
+  "desc": "travel book by Falih Rıfkı Atay",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q117178378",
+  "en": "Tenezzüh",
+  "desc": "1902 short story by Ömer Seyfettin",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q118930035",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q118930063",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q118930065",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q119167165",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q119167178",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q125598650",
+  "fr": "BnF. Département des Manuscrits. Arabe 2570",
+  "sitelinks": 1,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q125958769",
+  "en": "The Essentials of the Islamic Faith",
+  "desc": "book by Fethullah Gülen",
+  "sitelinks": 1,
+  "wiki_en": "The Essentials of the Islamic Faith",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131303140",
+  "en": "The Princess Who Could Not Keep a Secret",
+  "desc": "Turkish fairy tale about a snake bridegroom",
+  "sitelinks": 1,
+  "wiki_en": "The Princess Who Could Not Keep a Secret",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q134228250",
+  "en": "Çoban Çeşmesi",
+  "desc": "Turkish pastoral poem written by Faruk Nafiz Çamlıbel",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q134238535",
+  "en": "Dear Shameless Death",
+  "desc": "1983 novel by Latife Tekin",
+  "sitelinks": 1,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q134238590",
+  "en": "The Highly Unreliable Account of the History of a Madhouse",
+  "desc": "Turkish novel written by Ayfer Tunç in 2009",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q134276069",
+  "en": "Cold Nights of Childhood",
+  "desc": "Tezer Özlü's autobiographical novel published in 1980",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q134429648",
+  "en": "A Long Day's Evening",
+  "desc": "Bilge Karasu's story book published in 1970",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q134561662",
+  "en": "Çıkrıklar Durunca",
+  "desc": "Sadri Ertmen's social realist novel",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135442007",
+  "desc": "novel by Oguz Atay",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q137662042",
+  "en": "The Stepdaughter and the Black Serpent",
+  "desc": "Turkish fairy tale",
+  "sitelinks": 1,
+  "wiki_en": "The Stepdaughter and the Black Serpent",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q137752606",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q6089369",
+  "en": "Karabasan",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q21523719",
+  "en": "Osman Fahir Seden filmography",
+  "fr": "filmographie d'Osman F. Seden",
+  "desc": "filmography",
+  "sitelinks": 0,
+  "kind": [
+   "Q1371849"
+  ]
+ },
+ {
+  "id": "Q26806321",
+  "en": "History",
+  "fr": "L'Histoire byzantine",
+  "desc": "work by Priscus; a fragment narrates the complicated negotiations between Attila and the diplomats of the Eastern Roman emperor Theodosius II",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q28042380",
+  "en": "Ethnica of Stephanus",
+  "fr": "Ethniques",
+  "desc": "Greek ancient lexicon of place names compiled by Stephanus of Byzantium",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q42193187",
+  "en": "Governess",
+  "desc": "novel by Huseyin Rahmi Gurpinar",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q55738529",
+  "en": "Stress and Diseases",
+  "desc": "book",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q55738596",
+  "en": "Psychological War, Grey Propaganda",
+  "desc": "book",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q56687557",
+  "en": "The Young Turks’ Crime against Humanity: The Armenian Genocide and Ethnic Cleansing in the Ottoman Empire",
+  "desc": "Historical study of the Armenian genocide",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q61439663",
+  "en": "Seven richter",
+  "desc": "play written by Behiç Ak",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q79091886",
+  "en": "Exile",
+  "fr": "L’Exil",
+  "desc": "2010 literary work by Çiler İlhan",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q80031874",
+  "en": "Nushirwan Sends Mihran Sitad to Fetch the Daughter of the King of China (recto) from a Shahnama (Book of Kings) of Firdausi (940–1019 or 1025)",
+  "desc": "manuscript by unknown artist (1962.25.a)",
+  "sitelinks": 0,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q81357445",
+  "en": "Praxis de stratilatis",
+  "desc": "written account of Saint Nicholas from around the 5th century",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634",
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q84312764",
+  "en": "Aha",
+  "desc": "2012 literary work by Birgül Oğuz",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q85809408",
+  "en": "Three Daughters of Eve",
+  "desc": "2016 novel by Elif Safak",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q91476233",
+  "en": "Aşktan Ötürü",
+  "desc": "Book written by Meta Akkus",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q91479403",
+  "en": "Abrakadabra",
+  "desc": "Book written by Meta Akkus",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q99853627",
+  "en": "Münşeâtü's-Selâtîn",
+  "ar": "كتاب منشآت السلاطين",
+  "fr": "Münşeâtü's-Selâtîn",
+  "desc": "book by Feridun Ahmed Bey",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q101552921",
+  "en": "Yalniz Aska Siginmak",
+  "desc": "2015 novel by Emre Tetikel",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q104520672",
+  "en": "Genel Kültür Dizisi",
+  "fr": "Genel Kültür Dizisi",
+  "desc": "Turkish edition of “Découvertes Gallimard”",
+  "sitelinks": 0,
+  "kind": [
+   "Q277759",
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q104876082",
+  "desc": "2016 Turkish edition of the Eleanor Catton novel The Luminaries",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q105338530",
+  "en": "Qawl al-anis wa-al-durr al-nafis ʻala manẓumat al-Shaykh al-Raʼis",
+  "ar": "القول الأنيس والدر النفيس على منظومة الشيخ الرئيس",
+  "sitelinks": 0,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q105338703",
+  "en": "al-Misbah al-munir ʽala al-Qanun al-saghir fi al-tibb",
+  "ar": "المصباح المنير على القانون الصغير في الطب",
+  "sitelinks": 0,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q105923763",
+  "en": "Kazı başkanının karavanası: arkeolojinin delikanlısından yemek tarifleri (2010)",
+  "fr": "Kazı başkanının karavanası: arkeolojinin delikanlısından yemek tarifler (2010)",
+  "desc": "Book of recipes from Muhibbe Darga (2010) mixed with recollections",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q106920646",
+  "en": "Hitit Sanatı",
+  "fr": "Hitit Sanatı",
+  "desc": "book published in 1992",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q107410622",
+  "en": "Al-Tawḍīḥ fī uṣūl Al-tashrīḥ",
+  "ar": "التوضيح في أصول التشريح",
+  "desc": "book by John Wortabet",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q107663912",
+  "en": "Bifolio from a Qur'an",
+  "desc": "object QUR 627 in the Khalili Collection of Islamic Art",
+  "sitelinks": 0,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q107664122",
+  "en": "A Lavishly Illuminated Copy of al-Jazuli's Dala'il al-Khayrat",
+  "desc": "object MSS 276 in the Khalili Collection of Hajj and the Arts of Pilgrimage",
+  "sitelinks": 0,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q107664124",
+  "en": "Circular Book of Prayers with Views of the Two Holy Sanctuaries",
+  "desc": "object MSS 312 in the Khalili Collection of Hajj and the Arts of Pilgrimage",
+  "sitelinks": 0,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q107664128",
+  "en": "Dala'il al-Khayrat of al-Jazuli",
+  "desc": "object MSS 97 in the Khalili Collection of Hajj and the Arts of Pilgrimage",
+  "sitelinks": 0,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q107664138",
+  "en": "Single-volume Qur'an with a Depiction of the Holy Sanctuary at Mecca",
+  "desc": "object QUR 0027 in the Khalili Collection of Hajj and the Arts of Pilgrimage",
+  "sitelinks": 0,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q108199736",
+  "en": "Minuscule 2604",
+  "desc": "Byzantine Gospel Book highlighted in the Chester Beatty Library collection",
+  "sitelinks": 0,
+  "kind": [
+   "Q48498",
+   "Q213924",
+   "Q690851"
+  ]
+ },
+ {
+  "id": "Q109335444",
+  "en": "Global Teacher Training Model for Turkey",
+  "desc": "book about teaching",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q110156864",
+  "en": "Emperyalizm, Tekelci Kapital ve Türkiye",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q110156871",
+  "en": "Geri Bıraktırılmış Türkiye: Emperyalizmin Sömürdüğü Ülkelerde Kalkınma Sorunu",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q110562333",
+  "en": "Majmaʻ al-masarrāt",
+  "ar": "مجمع المسرات",
+  "desc": "book by Shākir al-Khūrī",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q114356334",
+  "en": "Tārīkh al-Dawlah al-ʻUthmānīyah",
+  "ar": "تاريخ الدولة العثمانية",
+  "desc": "encyclopedia by Yılmaz Öztuna",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q114411691",
+  "en": "Al-Dawlah al-ʻUthmānīyah al-majhūlah : 303 sūʼal wa-jawāb tuwaḍiḥ ḥaqāʼiq ghāʼibah ʻan al-dawlah al-ʻUthmānīyah",
+  "ar": "الدولة العثمانية المجهولة: 303 سؤال وجواب توضح حقائق غائبة عن الدولة العثمانية",
+  "desc": "Arabic print of a book by Ahmet Akgündüz and Said Ozturk",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q115097477",
+  "en": "Türk Mutfak Sanatı",
+  "sitelinks": 0,
+  "kind": [
+   "Q571"
+  ]
+ },
+ {
+  "id": "Q116486887",
+  "en": "A life breaking the mold",
+  "desc": "autobiographical work by Nevzat Tarhan",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634",
+   "Q732577"
+  ]
+ },
+ {
+  "id": "Q119022242",
+  "en": "Osmanlı'nın Mahrem Tarihi",
+  "ar": "Osmanlı'nın Mahrem Tarihi",
+  "desc": "non-fiction work by Mustafa Armağan",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q119174278",
+  "en": "Fadhlakat Aqwāl Al-Akhyār Fī ʻilm Al-Tārīkh Wa Al-Akhbār",
+  "ar": "فذلكة أقوال الأخيار في علم التاريخ والأخبار (مؤسسة العالي أتاتورك)",
+  "desc": "the Türk Tarih Kurumu Basımevi edition of Fadhlakat Aqwāl Al-Akhyār Fī ʻilm Al-Tārīkh Wa Al-Akhbār. Published in 2009",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q119423993",
+  "en": "Osmanli Turkcesi Sozlugu",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q119705109",
+  "en": "Jāmiʻ Al-Duwal Fī Al-Tārīkh",
+  "ar": "جامع الدول في التاريخ",
+  "desc": "literally work by Ahmed Münejjim Bashi",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q119792227",
+  "en": "Akhbār Al-Duwal Wa Āthār Al-Uwal Fī Al-Tārīkh (1282 H)",
+  "ar": "أخبار الدول وآثار الأول في التاريخ (1282هـ)",
+  "desc": "the 1282 H edition of Akhbār Al-Duwal Wa Āthār Al-Uwal Fī Al-Tārīkh. Published in Baghdad by Mirza Abbas Tabrizi press",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q119841012",
+  "en": "Progress in the Dream",
+  "desc": "Islamic utopia book",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q119849931",
+  "en": "Tarīkh Jawdat (1308 H)",
+  "ar": "تاريخ جودت (1308هـ)",
+  "desc": "an Arabic edition of Tarīkh Jawdat. Published in Beirut in 1308 Hijri. Translated by Abdulqadir effendi Al-Dana",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q119850432",
+  "en": "Tarīkh Jawdat (1308 H, Vol. I)",
+  "ar": "تاريخ جودت (1308هـ، الجزء الأول)",
+  "desc": "the 1st volume of the Arabic edition of Tarīkh Jawdat. Published in Beirut in 1308 Hijri.",
+  "sitelinks": 0,
+  "kind": [
+   "Q13196193",
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q119859708",
+  "en": "Salāṭīn Al-dawlah Al-ʻUthmānīyah",
+  "ar": "سلاطين الدولة العثمانية",
+  "desc": "literally work by Salih Gülen",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q119860320",
+  "en": "Salāṭīn Al-dawlah Al-ʻUthmānīyah (1st edition)",
+  "ar": "سلاطين الدولة العثمانية (الطبعة الأولى)",
+  "desc": "the 1st edition of Salāṭīn Al-dawlah Al-ʻUthmānīyah by Salih Gülen. Published in 1435 Hijri = 2014 CE",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q120453895",
+  "en": "Nisanyan Names",
+  "desc": "online dictionary of Turkish person names",
+  "sitelinks": 0,
+  "kind": [
+   "Q3327521",
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q121030762",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q121914276",
+  "desc": "book edition published in 1982",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q121960137",
+  "desc": "book edition published in 2015",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q122260796",
+  "en": "Sharḥ Rāʼid Al-Farāʼiḍ (2nd ed.)",
+  "ar": "شرح رائد الفرائض (الطبعة الثانية)",
+  "desc": "the second edition of Sharḥ Rāʼid Al-Farāʼiḍ by Sheikh Yusuf Al-Asir",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q122364364",
+  "desc": "1928 novel by Aka Gündüz",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q122364789",
+  "en": "Exile",
+  "desc": "novel by Refik Halid Karay",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q122609652",
+  "en": "Chronicle",
+  "desc": "Latin chronicle written by Marcellinus Comes, first published in 518 and later in 534",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q122702909",
+  "en": "Kiyafetu'l-Insaniye Fi Sema Ilu'l-'Osmaniye",
+  "desc": "16th century Ottoman manuscript with 12 paintings of sultans",
+  "sitelinks": 0,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q122759474",
+  "desc": "1910 novel by Mehmet Rauf",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q123163086",
+  "desc": "novel by Huseyin Rahmi Gurpinar",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q123222327",
+  "desc": "novel by Ahmet Mithat Efendi",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q123246772",
+  "desc": "novel by Fatma Aliye",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q123258120",
+  "desc": "novel by Safvet Nezihi",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q123262201",
+  "en": "Diwān Al-Rawḍ Al-Arīḍ",
+  "ar": "ديوان الروض الأريض",
+  "desc": "collection of poems by Sheikh Yusuf Al-Asir",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q123821369",
+  "desc": "book by Ibrahim Agâh Çubukçu",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q123821538",
+  "desc": "book by Resat Kaynar",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q123821547",
+  "desc": "book by Atif Kahraman",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q123821548",
+  "desc": "book by Hamza Eroglu",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q123822097",
+  "desc": "book by Kemal H. Karpat",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q123822178",
+  "desc": "book by Abdulhalûk M. Çay",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q124360280",
+  "en": "Jalāʼ Al-Diajī Fī Al-Muʻmiyyāt Wa-Al-Alghāz Wa-Al-Aḥājī",
+  "ar": "جلاء الدياجي في المعميات والألغاز والأحاجي",
+  "desc": "Booklet by Ibrahim Effendi Al-Hawrani Al-Himsi",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q124652087",
+  "en": "The Path of God's Bondsmen: From Origin to Return",
+  "ar": "مرصاد العباد من المبدأ الی المعاد",
+  "desc": "Persian text on Sufism and Islamic theology by Najm al-Din Razi",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q125396468",
+  "en": "Al-Bilād Al-ʻArabīyah Fī Al-Wathāʼiq Al-ʻUthmānīyah",
+  "ar": "البلاد العربية في الوثائق العثمانية",
+  "desc": "Series of books by Fadil Bayat",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q125398128",
+  "en": "Ducae Michaelis nepotis historia Byzantina",
+  "desc": "15th-century Greek historical work covering Byzantine history from 1341 to the fall of Constantinople in 1453",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q125908323",
+  "en": "Fatih Sultan Mehmed: İki Çağın Sultanı",
+  "ar": "السلطان محمد الفاتح",
+  "desc": "Book by Yavuz Bahadıroğlu",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q125961225",
+  "en": "Fatih Sultan Mehmed: Büyük Kartal",
+  "ar": "السلطان محمد الفاتح",
+  "desc": "Literary work by Aytaç Özkan",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q127224095",
+  "desc": "non-fiction work by Barbara Yurtdaş",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q130563919",
+  "desc": "novel by Adalet Ağaoğlu",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q130638584",
+  "en": "Constantinople 1918 Konstantiniyye",
+  "desc": "Turkish photography book",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131322266",
+  "en": "Al- Milal Wa-'n-niḥal Wa-'l-Aʿrāq : Humūm Al-Aqallīyāt Fi 'l-waṭan Al-ʿArabī",
+  "ar": "الملل والنحل والأعراق: هموم الأقليات في الوطن العربي",
+  "desc": "Book Saad Al-Din Ibrahim",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q131338072",
+  "en": "Diaries of Emotions During the Pandemic",
+  "desc": "Book about the emotional experiences of individuals during the COVID-19 pandemic",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131552389",
+  "ar": "مختصر الإفادات في ربع العبادات والآداب وزيادات",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131552392",
+  "ar": "قلائد العقيان في اختصار عقيدة ابن حمدان",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131552395",
+  "ar": "بغية المستفيد في أحكام التجويد",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131552402",
+  "ar": "الرسالة في أجوبة أسئلة الزيدية",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131552406",
+  "ar": "الآداب الشرعية",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131596839",
+  "ar": "حاشية اللبدي على نيل المآرب",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131596879",
+  "ar": "دليل الناسك لأداء المناسك",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q131757233",
+  "desc": "poem collection by Nâzım Hikmet",
+  "sitelinks": 0,
+  "kind": [
+   "Q57933693",
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q132348533",
+  "ar": "الأجوبة الجلية في الأحكام الحنبلية",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q132397619",
+  "ar": "معطية الأمان من حنث الأيمان",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q133271767",
+  "fr": "Le bâtiment de pierre",
+  "desc": "2022 short story by Aslı Erdoğan",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q133272599",
+  "desc": "non-fiction work by Al-Ghazali",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q133449694",
+  "en": "Cold Nights of Childhood",
+  "desc": "1980 novel by Tezer Özlü",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q134442808",
+  "en": "Nefel",
+  "desc": "(Gedicht 2024) Müslüm Aslan",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q134442881",
+  "en": "RU",
+  "desc": "RU 2009 Müslüm Aslan Poetry book",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q134609340",
+  "en": "Şekaiku'n-Nu'mâniye",
+  "desc": "influential 16th century collection of biographies of famous Ottoman legislators, orators, and statesmen written by Taşköprizâde Ahmed Efendi",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634",
+   "Q1787111",
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q134701285",
+  "en": "Filozoflara Göre Felsefe",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q134701324",
+  "en": "İlim ve Muhit",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q134701329",
+  "en": "Demokrasi Üzerine",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q134701332",
+  "en": "Aristo'nun Mantık ve İlim Anlayışı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q134959208",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135198058",
+  "en": "Osmanlı İmparatorluğu'nun Kuruluş Ve Yükseliş Tarihi",
+  "ar": "تاريخ نشأة وصعود الدولة العثمانية",
+  "desc": "(1300-1600)",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135311893",
+  "en": "Süleymaniye Ktp., Esad Efendi, nr. 3873, vr. 99a",
+  "desc": "Ottoman manuscript of Râmiz's \"Âdâb-ı Zurefâ\"",
+  "sitelinks": 0,
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q135319290",
+  "en": "60'lı Yıllarda Türkiye: Sazlı Cazlı Sözlük",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q135333052",
+  "en": "50'li Yıllarda Türkiye: Sazlı Cazlı Sözlük",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q135333073",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q135333078",
+  "en": "80'li Yıllarda Türkiye: Sazlı Cazlı Sözlük",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q135419188",
+  "en": "el-Bakuretü's-Süleymaniye",
+  "ar": "الباكورة السليمانية في كشف أسرار الديانة النصيرية",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q135458500",
+  "desc": "book written by Çetin Özek",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q135468861",
+  "en": "Mecamiü'l-Hakaik",
+  "desc": "Ottoman book on jurisprudence published in 1857",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q135774834",
+  "en": "Devr-i İstila",
+  "desc": "non-fiction work by Namık Kemal",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775121",
+  "en": "Barika-i Zafer",
+  "desc": "non-fiction work by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775259",
+  "en": "Evrak-ı Perişan",
+  "desc": "non-fiction work by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775260",
+  "en": "Silistre Muhasarası",
+  "desc": "non-fiction work by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775261",
+  "en": "Kanije",
+  "desc": "non-fiction work by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775262",
+  "en": "Tercüme-i Hal-i Nevruz Bey",
+  "desc": "non-fiction work by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775263",
+  "en": "Mes Prisons Muahezenamesi",
+  "desc": "non-fiction work by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775264",
+  "en": "İrfan Paşa'ya Mektup",
+  "desc": "non-fiction work by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775265",
+  "en": "Rüya",
+  "desc": "non-fiction work by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775266",
+  "en": "Tahrib-i Harabat",
+  "desc": "non-fiction work by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775267",
+  "en": "Takip",
+  "desc": "non-fiction work by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775268",
+  "en": "Osmanlı Tarihi",
+  "desc": "non-fiction work by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775269",
+  "en": "Bahar-i Daniş",
+  "desc": "non-fiction work by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775270",
+  "en": "Muntahabat-ı Tasvir-i Efkar",
+  "desc": "non-fiction work by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775283",
+  "en": "Akif Bey",
+  "desc": "play by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775284",
+  "en": "Zavallı Çocuk",
+  "desc": "play by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775285",
+  "en": "Kara Bela",
+  "desc": "1908 play by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135775287",
+  "en": "Celaleddin Harzemşah",
+  "desc": "play by Yahya Kemal Beyatlı",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q136093976",
+  "en": "Künhü'l-Ahbar",
+  "desc": "non-fiction work by Gelibolulu Mustafa Ali",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136093979",
+  "en": "Mecmau'l-Enhur",
+  "desc": "literary work by Ottoman author Şeyhizade, publisher ca. 1667",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136098720",
+  "en": "Kafile-i Şuara",
+  "desc": "biographical work by Çaylak Tevfik",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136098735",
+  "en": "Sefinetü'l-Vüzera",
+  "desc": "biographical work by Ottoman author Hafid Efendi, published ca. 1811",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136108972",
+  "en": "Makasidü'l-Edvar",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136109007",
+  "en": "Ta‘Lim-i Edebiyyat",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344",
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q136109014",
+  "en": "Muvazzah Ilm-i Kelam",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136109207",
+  "en": "Ayine-yi Zurefa",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136109230",
+  "en": "Fetava-yı Feyziye",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136109231",
+  "en": "Fetava-yı Minkarizade",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136109232",
+  "en": "Fetava-yı Yahya Efendi",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136109233",
+  "en": "Ma'ruzat",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136109234",
+  "en": "Külliyyat-ı Kavanin",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136109249",
+  "en": "Türk Şairleri",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136109253",
+  "en": "Tezkiretü'l-Bünyan",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136121353",
+  "en": "Hulasatü'l-Beyan",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136121364",
+  "en": "Telhisü'l-Beyan",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136121471",
+  "en": "Bedayiu'l-Asar",
+  "desc": "non-fiction work by Cinani",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136126032",
+  "en": "Ahlak-i Alai",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136126035",
+  "en": "Ahlak-i Cemali",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136126215",
+  "en": "Tarih-i Hind-i Garbi",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136126232",
+  "en": "Ebsal ü Selaman",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136129431",
+  "en": "er-Risaletü'l-Fethiye",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136129487",
+  "en": "Menazirü'l-Avalim",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136129587",
+  "en": "Muhitü'l-Maarif",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136129876",
+  "en": "İstilahat-ı Edebiye",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136129907",
+  "en": "Hat ve Hattatan",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136130037",
+  "en": "Çöle İnen Nur",
+  "desc": "essay by Necip Fazıl Kısakürek",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344",
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q136130066",
+  "en": "Gazavat-ı Hayreddin Paşa",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136140723",
+  "en": "Ferahname",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136140724",
+  "en": "Fürkatname",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136140854",
+  "en": "Ferahname",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136140855",
+  "en": "Süheyl ü Nevbahar",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136141308",
+  "en": "Güneş",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136141372",
+  "en": "et-Tarikatü'l-Muhammediye",
+  "desc": "non-fiction work by Imam Birgivi",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136141384",
+  "en": "Tibyan Tefsiri",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136141429",
+  "en": "Batarya ile Ateş",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136141447",
+  "en": "Neticetü'l-Fetava",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136141463",
+  "en": "Fezleketü't-Tevarih",
+  "desc": "non-fiction work by Kâtip Çelebi",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136141505",
+  "en": "Mecmuatü Heyeti'l-Kadime ve'l-Cedide",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344",
+   "Q1002697"
+  ]
+ },
+ {
+  "id": "Q136141710",
+  "en": "İmadü'l-İslam",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136141714",
+  "en": "Şiratü'l-İslam",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136141718",
+  "en": "Amentü Şerhi",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136146510",
+  "en": "Tezakir",
+  "desc": "historical work by Ahmed Cevdet Pasha, published in ca. 1865",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136147362",
+  "en": "Mecelletü'n-Nisab",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136147363",
+  "en": "Medresetü'l-Arab",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136147441",
+  "en": "Kıssa-i Yusuf",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136147499",
+  "en": "el-Okyanusü'l-Basit",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136147598",
+  "en": "el-Usulü'l-Münife",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136147608",
+  "en": "Miracü'z-Zafer",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136147624",
+  "en": "Tarih-i Al-i Selçuk",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136147692",
+  "en": "Tabakatü'l-Memalik",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136147909",
+  "en": "Fetava-yı Abdürrahim",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136148069",
+  "en": "Boğaziçi Mehtapları",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344",
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q136148071",
+  "en": "Behcetü'l-Fetava",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136148101",
+  "en": "Mansurname",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136148749",
+  "en": "Tahririye",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136148750",
+  "en": "Mirkatü'l-Luga",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136148874",
+  "en": "Sefine-yi Evliya",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136148877",
+  "en": "Arif Hikmet Tezkiresi",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136148893",
+  "en": "Zübdetü'l-Eşar",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136148899",
+  "en": "Menakib-i Hoca-yi Cihan",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136148924",
+  "en": "Menakib-i Hünerveran",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136154139",
+  "en": "Aksa'l-Ereb",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136167338",
+  "en": "İzharü'l-Esrar",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136167796",
+  "en": "Çarhname",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136167969",
+  "en": "Gülşen-Abad",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136168031",
+  "en": "el-Farik Beyne'l-Mahluk ve'l-Halik",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136168033",
+  "en": "el-Hadaiku'l-Verdiye",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136168059",
+  "en": "Vahdetname",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136168064",
+  "en": "Anglikan Kilisesine Cevap",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136168204",
+  "en": "Pervane Bey Mecmuası",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344",
+   "Q1002697"
+  ]
+ },
+ {
+  "id": "Q136168227",
+  "en": "Bedayiu'l-Lugat",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136168231",
+  "en": "Hayrullah Efendi Tarihi",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136332154",
+  "en": "el-İkdü'l-Manzum",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136332155",
+  "en": "Maarifname",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136332172",
+  "en": "Hadaiku'l-Hakaik",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136332193",
+  "en": "Riyazü'n-Nükaba",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136332194",
+  "en": "Babus fi Tercemeti'l-Kamus",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136333613",
+  "en": "Tezkire-i Şuara-yı Mevleviye",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136333615",
+  "en": "Lemezat",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136333644",
+  "en": "el-Maksud",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136333650",
+  "en": "Mucemü'l-Matbuati'l-Arabiye ve'l-Muarrebe",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136333665",
+  "en": "Camiu'l-Meani",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136333704",
+  "en": "el-Kasidetü'n-Nuniyye",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136333779",
+  "en": "Gülşen-i Envar",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136333821",
+  "en": "Niza-ı İlm ü Din",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136333924",
+  "en": "Cilaü'l-Kulub",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136333936",
+  "en": "Sübhatü'l-Ahbar",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136333952",
+  "en": "Fütuh-i Yemen",
+  "desc": "non-fiction work by Rumuzi",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136334361",
+  "en": "Kavanin-i Al-i Osman",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136346601",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136346645",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136362886",
+  "en": "Şeriyye ve Evkaf Vekaleti",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136362895",
+  "en": "Tibyanü Vesaili'l-Hakaik",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136362984",
+  "en": "Gülşen-i Şuara",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136362989",
+  "en": "Cevahirü'l-Ebrar",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136363040",
+  "en": "Ravza-yı Evliya",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136363087",
+  "en": "Vekayiu'l-Fuzala",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136375637",
+  "en": "Mâtürîdî düşüncede ilâhi hikmet : tanrı-ahlâk ilişkisi üzerine mukayeseli bir inceleme",
+  "desc": "Monograph on the Māturīdī school thought in Islam",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q136429391",
+  "en": "İshak",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429392",
+  "en": "Bodur Minareden Öte",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429393",
+  "en": "Kınar Hanımın Denizleri",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429394",
+  "en": "Şapkam Dolu Çiçekle",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429395",
+  "en": "Bir Şiirden",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429396",
+  "en": "Unutulmuş Kent",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429397",
+  "en": "Ağıtlar",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429398",
+  "en": "Yort Savul",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429399",
+  "en": "Sarıklı İhtilâlci Ali Suâvî",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429400",
+  "en": "Abdullah Efendi'nin Rüyaları",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429401",
+  "en": "Döner Ayna",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q136429402",
+  "en": "Sinekli Bakkal",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429405",
+  "en": "Harap Mabedler",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q136429406",
+  "en": "Vicdan Alevleri",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429407",
+  "en": "Sosyalizm, Komünizm ve İnsanlık",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429408",
+  "en": "Günlerin Getirdiği",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429409",
+  "en": "Hazret-i Ali",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429410",
+  "en": "Kanlı Sarık",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429411",
+  "en": "Yılanlı Kuyudan",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429412",
+  "en": "Hakan",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429413",
+  "en": "İzmir'den Bursa'ya",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q136429414",
+  "en": "Jokond ile Si-Ya-U",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429415",
+  "en": "Pejmürde",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429416",
+  "en": "Takrizat",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429417",
+  "en": "Şemsa",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429418",
+  "en": "Yayımlanmamış 10 Ağıt",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429419",
+  "en": "Anamla Yıllar",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429420",
+  "en": "Rur Havzası'nda Türk Bahçeleri ve Öteki Öyküler",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429423",
+  "en": "Türklerde Yazı Sanatı",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429424",
+  "en": "Mustafa Kemal Çanakkale'yi Anlatıyor",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429425",
+  "en": "Çakırcalı Efe",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429426",
+  "en": "Üç Anadolu Efsanesi",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429427",
+  "en": "Son Liman",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429428",
+  "en": "Mektuplar I-II",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429429",
+  "en": "Türk'ün Ateşle İmtihanı",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429430",
+  "en": "Taş Çatlasa",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429431",
+  "en": "Ben Sana Mecburum",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429432",
+  "en": "Kurtlar Sofrası",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429433",
+  "en": "Saygılı Yosma",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429434",
+  "en": "İki Gözüm Ayşe",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429435",
+  "en": "İzmir'den Bursa'ya",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q136429436",
+  "en": "Kerim Usta'nın Oğlu",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429438",
+  "en": "Kubbede Kalan Hoş Sada",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q136429440",
+  "en": "Mev'ud Hüküm",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q136429441",
+  "en": "1950 Öncesi Cezaevi Notları",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429442",
+  "en": "Kitap Notları",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429443",
+  "en": "Notlar",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q136429444",
+  "en": "Notlar",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ }
+]

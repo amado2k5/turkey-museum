@@ -1,0 +1,6 @@
+[
+ ["syriaca", "srophe/syriaca-data", ["data/places", "data/persons", "data/works", "README.md"], "datasets/syriaca", "CC BY 3.0 (Syriaca.org TEI records: 'Distributed under a Creative Commons Attribution 3.0 Unported License'; some entries incorporate material used under CC BY, as each record's availability statement says)", [".xml", ".md"]],
+ ["calfa-armenian-inscriptions", "calfa-co/armenian-inscriptions-data", [], "datasets/armenian-inscriptions", "CC BY-SA 4.0 (README: 'The data are released under CC BY-SA 4.0'; Corpus Inscriptionum Armenicarum Electronicum, Calfa)", [".jsonl", ".json", ".md"]],
+ ["github", "UniversalDependencies/UD_Turkish-Kenet", [], "datasets/github/UD_Turkish-Kenet", "CC BY-SA 4.0 (README: 'License: CC BY-SA 4.0')", [".conllu", ".md", ".txt", ".xml"]],
+ ["github", "UniversalDependencies/UD_Ottoman_Turkish-TueCL", [], "datasets/github/UD_Ottoman_Turkish-TueCL", "CC BY-SA 4.0 (README: 'License: CC BY-SA 4.0')", [".conllu", ".md", ".txt", ".xml"]]
+]
