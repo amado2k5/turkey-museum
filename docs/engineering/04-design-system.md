@@ -24,8 +24,8 @@ choice is kept on the visitor's device and sent nowhere.
 
 | Token | Light | Dark |
 |---|---|---|
-| `ground` | `#EDF0F1` | `#11171C` |
-| `ground2` | `#E4E6E1` | `#20262A` |
+| `ground` | `#E6ECEF` | `#11171C` |
+| `ground2` | `#DBDFDB` | `#20262A` |
 | `ink` | `#1B1D1F` | `#ECEAE4` |
 | `ink2` | `#4A4F54` | `#B4B6B1` |
 | `rule` | `#7D837F` | `#7A807D` |
@@ -43,7 +43,7 @@ choice is kept on the visitor's device and sent nowhere.
 | `matCobalt` | `#1F3F8F` | `#7FA2F0` |
 | `matBole` | `#A93420` | `#E8806C` |
 | `matConcrete` | `#6B6F73` | `#A9ADB0` |
-| `focus_on_accent` | `#EDF0F1` | `#11171C` |
+| `focus_on_accent` | `#E6ECEF` | `#11171C` |
 
 ### 1.1 Contrast
 
@@ -53,29 +53,29 @@ in a style sheet that no surface lists.
 
 | Theme | Surface | Colour | Value | On | Ratio | Needs |
 |---|---|---|---|---|---|---|
-| light | ground | ink | `#1B1D1F` | `#EDF0F1` | 14.76 | 4.5 |
-| light | ground | ink2 | `#4A4F54` | `#EDF0F1` | 7.23 | 4.5 |
-| light | ground | link | `#0A6770` | `#EDF0F1` | 5.75 | 4.5 |
-| light | ground | visited | `#5B4A84` | `#EDF0F1` | 6.65 | 4.5 |
-| light | ground | rule | `#7D837F` | `#EDF0F1` | 3.38 | 3 |
-| light | ground | focus | `#0A6770` | `#EDF0F1` | 5.75 | 3 |
-| light | ground | matObsidian | `#2B2E33` | `#EDF0F1` | 11.90 | 3 |
-| light | ground | matBasalt | `#4A4D52` | `#EDF0F1` | 7.41 | 3 |
-| light | ground | matBronze | `#3F6B55` | `#EDF0F1` | 5.32 | 3 |
-| light | ground | matMarble | `#7D837F` | `#EDF0F1` | 3.38 | 3 |
-| light | ground | matPorphyry | `#6E2A4A` | `#EDF0F1` | 8.76 | 3 |
-| light | ground | matTile | `#0A6770` | `#EDF0F1` | 5.75 | 3 |
-| light | ground | matCobalt | `#1F3F8F` | `#EDF0F1` | 8.47 | 3 |
-| light | ground | matBole | `#A93420` | `#EDF0F1` | 5.73 | 3 |
-| light | ground | matConcrete | `#6B6F73` | `#EDF0F1` | 4.42 | 3 |
-| light | ground | accent | `#A93420` | `#EDF0F1` | 5.73 | 3 |
-| light | ground2 | ink | `#1B1D1F` | `#E4E6E1` | 13.45 | 4.5 |
-| light | ground2 | ink2 | `#4A4F54` | `#E4E6E1` | 6.58 | 4.5 |
-| light | ground2 | link | `#0A6770` | `#E4E6E1` | 5.24 | 4.5 |
-| light | ground2 | visited | `#5B4A84` | `#E4E6E1` | 6.06 | 4.5 |
-| light | ground2 | focus | `#0A6770` | `#E4E6E1` | 5.24 | 3 |
+| light | ground | ink | `#1B1D1F` | `#E6ECEF` | 14.18 | 4.5 |
+| light | ground | ink2 | `#4A4F54` | `#E6ECEF` | 6.94 | 4.5 |
+| light | ground | link | `#0A6770` | `#E6ECEF` | 5.53 | 4.5 |
+| light | ground | visited | `#5B4A84` | `#E6ECEF` | 6.39 | 4.5 |
+| light | ground | rule | `#7D837F` | `#E6ECEF` | 3.25 | 3 |
+| light | ground | focus | `#0A6770` | `#E6ECEF` | 5.53 | 3 |
+| light | ground | matObsidian | `#2B2E33` | `#E6ECEF` | 11.42 | 3 |
+| light | ground | matBasalt | `#4A4D52` | `#E6ECEF` | 7.12 | 3 |
+| light | ground | matBronze | `#3F6B55` | `#E6ECEF` | 5.11 | 3 |
+| light | ground | matMarble | `#7D837F` | `#E6ECEF` | 3.25 | 3 |
+| light | ground | matPorphyry | `#6E2A4A` | `#E6ECEF` | 8.41 | 3 |
+| light | ground | matTile | `#0A6770` | `#E6ECEF` | 5.53 | 3 |
+| light | ground | matCobalt | `#1F3F8F` | `#E6ECEF` | 8.13 | 3 |
+| light | ground | matBole | `#A93420` | `#E6ECEF` | 5.50 | 3 |
+| light | ground | matConcrete | `#6B6F73` | `#E6ECEF` | 4.25 | 3 |
+| light | ground | accent | `#A93420` | `#E6ECEF` | 5.50 | 3 |
+| light | ground2 | ink | `#1B1D1F` | `#DBDFDB` | 12.55 | 4.5 |
+| light | ground2 | ink2 | `#4A4F54` | `#DBDFDB` | 6.14 | 4.5 |
+| light | ground2 | link | `#0A6770` | `#DBDFDB` | 4.89 | 4.5 |
+| light | ground2 | visited | `#5B4A84` | `#DBDFDB` | 5.65 | 4.5 |
+| light | ground2 | focus | `#0A6770` | `#DBDFDB` | 4.89 | 3 |
 | light | accent | onAccent | `#FFFFFF` | `#A93420` | 6.56 | 4.5 |
-| light | accent | focus | `#EDF0F1` | `#A93420` | 5.73 | 3 |
+| light | accent | focus | `#E6ECEF` | `#A93420` | 5.50 | 3 |
 | dark | ground | ink | `#ECEAE4` | `#11171C` | 15.01 | 4.5 |
 | dark | ground | ink2 | `#B4B6B1` | `#11171C` | 8.83 | 4.5 |
 | dark | ground | link | `#62CBD1` | `#11171C` | 9.44 | 4.5 |
@@ -202,8 +202,8 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - The museum's own structures: `/level/<slug>/`, `/across/<level>/<region>/`, `/script/<slug>/`.
 - A class whose page stands at an own address: `period` at `/level/<slug>/`; `topic:script` at `/script/<slug>/`. The class address redirects to it (engine decision E16).
 - Lists by name stand under `/list/`, and the page that ties two records is `/ties/`.
-- The header: Dig, Levels, Finds, People, Scripts, Stories. The field in it says "Find a place". The move words:
-  Down, Up, Across.
+- The header: Dig, Levels, Finds, People, Scripts, Stories. The field in it says "Dig for a place or a name". The
+  move words: Down, Up, Across.
 - The caption that says where a thing is kept: "Now in <holder>, <city>". It never has "From here." before it.
 - The footer has this museum's own words: "About this dig", "Sources and licences", "Open data".
 
@@ -211,7 +211,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 
 | Move | Time | Curve | What moves |
 |---|---|---|---|
-| across | 260 ms | `cubic-bezier(.2,.7,.2,1)` | the level slides sideways to the next region |
+| across | 260 ms | `cubic-bezier(.45,.05,.15,1)` | the level slides sideways to the next region |
 | down | 0 ms | `none` | the page moves to the level below; the browser scrolls |
 
 - These are the only movements of the museum. Nothing moves by itself: no carousel, no parallax, no film that starts

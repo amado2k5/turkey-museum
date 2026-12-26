@@ -26,7 +26,7 @@
   },
   "lists": "/list/",
   "graph": "/ties/",
-  "field": "Find a place",
+  "field": "Dig for a place or a name",
   "words": {
     "kept": "Now in <holder>, <city>",
     "footer": [
@@ -72,7 +72,7 @@
   "motion": {
     "across": {
       "ms": 260,
-      "easing": "cubic-bezier(.2,.7,.2,1)",
+      "easing": "cubic-bezier(.45,.05,.15,1)",
       "what": "the level slides sideways to the next region"
     },
     "down": {
@@ -84,12 +84,12 @@
   "reducedMotion": "every movement is replaced by an immediate change",
   "themes": {
     "light": {
-      "ground": "#EDF0F1",
+      "ground": "#E6ECEF",
       "link": "#0A6770",
       "surfaces": [
         {
           "name": "ground",
-          "ground": "#EDF0F1",
+          "ground": "#E6ECEF",
           "text": [
             "#1B1D1F",
             "#4A4F54",
@@ -113,7 +113,7 @@
         },
         {
           "name": "ground2",
-          "ground": "#E4E6E1",
+          "ground": "#DBDFDB",
           "text": [
             "#1B1D1F",
             "#4A4F54",
@@ -131,13 +131,13 @@
             "#FFFFFF"
           ],
           "ui": [
-            "#EDF0F1"
+            "#E6ECEF"
           ]
         }
       ],
       "tokens": {
-        "ground": "#EDF0F1",
-        "ground2": "#E4E6E1",
+        "ground": "#E6ECEF",
+        "ground2": "#DBDFDB",
         "ink": "#1B1D1F",
         "ink2": "#4A4F54",
         "rule": "#7D837F",
@@ -155,7 +155,7 @@
         "matCobalt": "#1F3F8F",
         "matBole": "#A93420",
         "matConcrete": "#6B6F73",
-        "focus_on_accent": "#EDF0F1"
+        "focus_on_accent": "#E6ECEF"
       }
     },
     "dark": {

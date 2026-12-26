@@ -48,11 +48,11 @@ The closed list for `schema/perspectives.json`:
   group" or "militants".
 - **The armed part of the Kurdish question.** The organisation that has fought the Turkish state since 1984 is not on
   islam.museum's list, because that list holds Islam-linked organisations. Turkey, the United States and the European
-  Union list it. Until the founder answers, the stricter reading holds (decision E9 of the engine): it is not named,
-  and neither is its founder.
+  Union list it. The founder decided on 26 December 2026: it is not named, and neither is the person who founded
+  it. The museum writes "an armed Kurdish group".
 - No source whose title or address names a listed organisation is cited.
 
-## 4. Sentences that the founder sees before phase B writes
+## 4. The sentences that phase B writes, as the founder decided them
 
 These are the forms of the sentences. The figures and their sources are filled in from cited documents.
 
@@ -61,12 +61,13 @@ These are the forms of the sentences. The figures and their sources are filled i
    of the armed group, and civilians."
 3. "In the 1990s the army emptied about <number> villages, by the count of <source>, and <number> people left their
    homes."
-4. "Turkey, the United States and the European Union list this group as a terrorist organisation. This museum does
-   not name armed groups of the modern period that an official list holds. It tells what was done, where, when and
-   to whom."
+4. "Turkey, the United States and the European Union list this group as a terrorist organisation. This museum names
+   an armed group of the modern period only if it became a government, an army or a legal party, or signed a
+   published agreement with a state, and no official list of terrorist organisations holds it. For every other
+   group it tells what was done, where, when and to whom."
 5. "Talks between the state and the group were held from <year> to <year>."
 
-Question for the founder, asked once: may this group be named, as its listing is not on islam.museum's list?
+**Decided by the founder on 26 December 2026:** this group is not named. The sentences stand as written.
 
 ## 5. Tension cards
 
@@ -103,7 +104,7 @@ reader before it is merged:
 |---|---|
 | A | The exchange of populations, 1923 |
 | B | Hatay, 1936 to 1939 |
-| C | The armed conflict since 1984, after the founder has seen the sentences of section 4 |
+| C | The armed conflict since 1984, in the sentences of section 4 |
 | D | The Alevis |
 | E | The Seven Sleepers |
 | F | The end of the caliphate, 1924 |
