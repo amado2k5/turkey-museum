@@ -134,9 +134,9 @@ that looks more exact than it is: the precision and the words of the source stan
 
 **Who.** A person with a phone who stands in a town or plans a visit.
 
-**Arrives at** `/place/<slug>/` from a search engine, or at `/` and uses "Find a place".
+**Arrives at** `/place/<slug>/` from a search engine, or at `/` and uses "Dig for a place or a name".
 
-1. In "Find a place", they type the name on the road sign.
+1. In "Dig for a place or a name", they type the name on the road sign.
 2. On `/place/<slug>/`, they read the top band: what stands there now.
 3. They press Down, level by level, and see which monuments belong to which age.
 4. They open a monument, `/monument/<slug>/`, and read what is there and since when.
@@ -155,7 +155,7 @@ the museum does not give them. A monument page links to the website of the site 
 
 **Arrives at** `/`, often on a phone, with a name in another script or an old spelling.
 
-1. In "Find a place", they type the name as they know it, in Greek or Armenian letters or in Latin letters.
+1. In "Dig for a place or a name", they type the name as they know it, in Greek or Armenian letters or in Latin letters.
 2. The answer gives the place as it is called now, and the level at which the older name was used.
 3. They choose it. `/place/<slug>/#<level>` opens at that band, with the name they typed as its heading.
 4. They read the band: the community that lived there, its buildings, its people, its texts.
@@ -196,7 +196,7 @@ told only through painful events: the page of a people starts with its own accou
 
 **Arrives at** `/place/<slug>/` from a search engine, or at `/`.
 
-1. In "Find a place", they type the name in any spelling, with or without Turkish letters.
+1. In "Dig for a place or a name", they type the name in any spelling, with or without Turkish letters.
 2. If several places have that name, each answer shows its district and province. They choose theirs.
 3. On `/place/<slug>/`, they read the name used now, the province and the region in one line.
 4. They press Down through the bands. An empty band says "nothing is recorded here for this level".
@@ -221,7 +221,7 @@ go Across.
 its band is read, because that needs no script. Down, Up and Across are plain links: Down and Up lead to the next band
 of the page, Across to another page. The theme follows the device. The notice before human remains opens and closes.
 
-**Absent.** The answers of "Find a place". The form still leads to `/find/`, and that page says that the word was not
+**Absent.** The answers of "Dig for a place or a name". The form still leads to `/find/`, and that page says that the word was not
 looked up and links to the list of places from A to Z. The mark of the current level on the depth scale is absent; its
 ticks and years stay. The moving map is absent; `/map/` shows each region with a still map and its places. The answer
 of `/ties/` is absent; the page links to the lists. The theme switch is absent.
@@ -275,7 +275,7 @@ read. What they say is in the text: the name and the years of the level. The cou
 ### 3.7 With the keyboard only
 
 **Stays.** Every link and control can be reached with Tab, in the order in which it stands on the page. The focus is
-never hidden under the heading that stays at the top. In "Find a place", the arrow keys move through the answers,
+never hidden under the heading that stays at the top. In "Dig for a place or a name", the arrow keys move through the answers,
 Enter opens one, and Escape closes the list. The moving map can be moved and zoomed with keys, and the same places
 stand in a list below it.
 
@@ -382,14 +382,14 @@ works.
 
 - No account and no sign-in.
 - No cookie banner, because the museum sets no cookies.
-- No tracking. What is typed in "Find a place" is looked up in the browser and is not sent to the museum. On `/ties/`,
+- No tracking. What is typed in "Dig for a place or a name" is looked up in the browser and is not sent to the museum. On `/ties/`,
   the two chosen records are sent to the museum's own service to find the answer, and the page says so.
 - No permission for a position. "Near here" is measured from the place on the page, not from the visitor.
 - No AI at run time. Pages are made ahead of time, and nothing a visitor does starts a model.
 - No payment, no newsletter, no window over the page.
 - **No dead end.** Every page ends with "Ways on": Up, Down and Across, each with the name of the page it leads to. A
   page that has no neighbour in time leads to its list instead. A quiet page ends with its way out. The page for a
-  wrong address leads to "Find a place", to Dig and to Levels.
+  wrong address leads to "Dig for a place or a name", to Dig and to Levels.
 
 ## 7. Choices made in this document
 

@@ -33,8 +33,10 @@ writes the redirects the other way.
 ## D3 · Words and addresses that are this museum's own
 
 **Decided.** Lists by name stand under `/list/`, the page that ties two records is `/ties/`, and the field in the
-header says "Find a place". The caption that says where a thing is kept: "Now in <holder>, <city>". Nothing was
-changed after the comparison of the eight. Syria gave up "Find a place", which is now Turkey's alone.
+header says "Dig for a place or a name". The caption that says where a thing is kept: "Now in <holder>, <city>".
+After the check against Egypt and Morocco the field says "Dig for a place or a name", because Morocco's museum has
+"Find a place", and the movement across a level has a curve of its own, `cubic-bezier(.45,.05,.15,1)`, because the
+old one was the curve of both sisters.
 
 **Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
 two museums share makes them one site.
@@ -55,8 +57,8 @@ built pages.
 
 ## D5 · Colour
 
-**Decided.** Light ground `#EDF0F1`, dark ground `#11171C`; links `#0A6770` and `#62CBD1`. After the comparison the
-marble ground was made cooler (`#EDF0F1`) and the obsidian ground bluer (`#11171C`), so that neither stands close to
+**Decided.** Light ground `#E6ECEF`, dark ground `#11171C`; links `#0A6770` and `#62CBD1`. After the comparison the
+marble ground was made cooler (`#E6ECEF`) and the obsidian ground bluer (`#11171C`), so that neither stands close to
 Yemen, Algeria, Syria or Pakistan. Nine material colours for the band edges were added and measured at 3 to 1.
 
 **Why.** Each colour is measured on the surface it stands on and meets WCAG 2.2 AA; the table is in
@@ -117,3 +119,16 @@ touch what two museums shared are in `09-eight-designs-compared.md` in the engin
 
 **To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
 comparison to pass again.
+
+## D11 · Grounds that are this museum's own
+
+**Decided.** The marble ground is `#E6ECEF` and its second ground `#DBDFDB`. They were `#EDF0F1` and `#E4E6E1`: the
+first stood near Algeria's white plaster.
+
+**Why.** The check of the designs against each other (`fingerprint`) now measures grounds and second grounds of the
+eight museums and of Egypt and Morocco with one measure (CIEDE2000), and no two of the same role may stand nearer
+than 3.5. The values that stood nearer were moved, each inside its own material. Every colour on them still meets
+AA.
+
+**To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
+engine against the other seven.
