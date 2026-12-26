@@ -31,12 +31,17 @@ WORK = {"Q7725634", "Q571", "Q47461344", "Q87167", "Q1371849", "Q5185279", "Q333
 # The hard block (islam.museum AGENTS.md): a row whose label or description names a blocked organisation or its media is
 # left out of every list, word-bounded so that "Parthamaspates" or "Marj Dabiq" stay. Only the count is kept.
 import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-from hard_block_lists import screen   # the names are not in this public file
+from hard_block_lists import by_office_only, screen, tied_ids   # the names are not in this public file
 BLOCKED = re.compile(screen("must_not_miss:BLOCKED-1"))
 NOT_BLOCKED = re.compile(r"Marj Dabiq|Ibn Hamas|Tafsir al-Manar|Islamic State of Afghanistan", re.I)
 
 
+ABBR = re.compile(screen("must_not_miss:ABBR"))
+TIED = tied_ids()   # members of a listed organisation and pages about them: their own label does not name it
+
+
 def blocked(r):
+    if r.get("id") in TIED: return True
     t = " ".join(str(r.get(k) or "") for k in ("en", "desc", "fr", "position"))
     return bool(BLOCKED.search(NOT_BLOCKED.sub(" ", t)))
 
@@ -150,6 +155,7 @@ def main():
                                   "capital": [label(c) for c in ids(e, "capital")][:4],
                                   "rulers_found": len(rulers.get(e["id"], [])) + len(rulers.get("family:" + e["id"], []))}))
     os.makedirs(OUT, exist_ok=True)
+    out_states = [r for r in out_states if not blocked(r)]
     json.dump(out_states, open(os.path.join(OUT, "states-and-dynasties.json"), "w"), ensure_ascii=False, indent=1)
     life = {e["id"]: (year(e.get("inception", [])) or year(e.get("start", [])),
                       year(e.get("dissolved", [])) or year(e.get("end", []))) for e in states + dynasties}
@@ -189,8 +195,14 @@ def main():
     for f in list(lists):
         keep = [r for r in lists[f] if not blocked(r)]; screened += len(lists[f]) - len(keep); lists[f] = keep
     for k in list(rul):
-        keep = [r for r in rul[k]["rulers"] if not blocked(r)]; screened += len(rul[k]["rulers"]) - len(keep); rul[k]["rulers"] = keep
+        keep = [r for r in rul[k]["rulers"] if not blocked(r)]; screened += len(rul[k]["rulers"]) - len(keep); rul[k]["rulers"] = by_office_only(keep)
     json.dump(rul, open(os.path.join(OUT, "rulers-by-state.json"), "w"), ensure_ascii=False, indent=1)
+    lists = {f: by_office_only(v) for f, v in lists.items()}
+    for v in [*lists.values(), *[x["rulers"] for x in rul.values()], out_states]:   # innocent rows whose description names an organisation by its initials
+        for r in v:
+            if ABBR.search(r.get("desc") or ""): r["desc"] = None
+    json.dump(rul, open(os.path.join(OUT, "rulers-by-state.json"), "w"), ensure_ascii=False, indent=1)
+    json.dump(out_states, open(os.path.join(OUT, "states-and-dynasties.json"), "w"), ensure_ascii=False, indent=1)
     for f, v in lists.items():
         json.dump(v, open(os.path.join(OUT, f), "w"), ensure_ascii=False, indent=1)
     summ = {"states_and_dynasties": len(out_states), "state_keys_with_rulers": len(rul),
