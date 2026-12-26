@@ -3183,3 +3183,23 @@ ia	Kitb-Cihan-NmNerTarihiI.Cilt-MehmedNer	ota	archive-org/Kitb-Cihan-NmNerTarihi
 ia	Kitb-Cihan-NmNerTarihiII.Cilt-MehmedNer	ota	archive-org/Kitb-Cihan-NmNerTarihiII.Cilt-MehmedNer/2737-2-Kitabi_Cihannuma-2-Mehmed_Neshri-Reshit_Unat-A.Koymen-1957-431s.pdf	Mehmed Neşri, Kitab-ı Cihan-nüma, vol. 2 (undated upload; edition not identified, probably the TTK edition of 1957)
 ia	in.ernet.dli.2015.325380	fa	archive-org/in.ernet.dli.2015.325380/2015.325380.Mathnawi-Of.pdf	Jalal al-Din Rumi, The Mathnawi, ed. R. A. Nicholson, vol. 1: Persian text of books 1-2 (Gibb Memorial, 1925)
 ia	in.ernet.dli.2015.325386	fa	archive-org/in.ernet.dli.2015.325386/2015.325386.Mathnawi-Of.pdf	Jalal al-Din Rumi, The Mathnawi, ed. R. A. Nicholson, vol. 3: Persian text of books 3-4 (1929)
+# Added 25 Dec 2026: Ottoman-script parliamentary minutes from the TBMM Library open archive (official/tbmm/, outside books-public-domain, so outside ocr_queue_build.py's rules; path relative to books-public-domain).
+tbmm	meclis-i-mebusan-donem-1-1325-1327	ota	../official/tbmm/meclis-i-mebusan-donem-1-1325-1327/original/199809327.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-1-1325-1327
+tbmm	meclis-i-mebusan-donem-1-1325-1327	ota	../official/tbmm/meclis-i-mebusan-donem-1-1325-1327/original/199809330.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-1-1325-1327
+tbmm	meclis-i-mebusan-donem-1-1325-1327	ota	../official/tbmm/meclis-i-mebusan-donem-1-1325-1327/original/199809331.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-1-1325-1327
+tbmm	meclis-i-mebusan-donem-1-1325-1327	ota	../official/tbmm/meclis-i-mebusan-donem-1-1325-1327/original/199809333.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-1-1325-1327
+tbmm	meclis-i-mebusan-donem-1-1325-1327	ota	../official/tbmm/meclis-i-mebusan-donem-1-1325-1327/original/199809337.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-1-1325-1327
+tbmm	meclis-i-mebusan-donem-1-1325-1327	ota	../official/tbmm/meclis-i-mebusan-donem-1-1325-1327/original/199809338.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-1-1325-1327
+tbmm	meclis-i-mebusan-donem-1-1325-1327	ota	../official/tbmm/meclis-i-mebusan-donem-1-1325-1327/original/199809426.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-1-1325-1327
+tbmm	meclis-i-mebusan-donem-1-1325-1327	ota	../official/tbmm/meclis-i-mebusan-donem-1-1325-1327/original/199809428.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-1-1325-1327
+tbmm	meclis-i-mebusan-donem-1-1325-1327	ota	../official/tbmm/meclis-i-mebusan-donem-1-1325-1327/original/199809597.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-1-1325-1327
+tbmm	meclis-i-mebusan-donem-2-1328	ota	../official/tbmm/meclis-i-mebusan-donem-2-1328/original/199809436.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-2-1328
+tbmm	meclis-i-mebusan-donem-3-1330-1334	ota	../official/tbmm/meclis-i-mebusan-donem-3-1330-1334/original/199809439.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-3-1330-1334
+tbmm	meclis-i-mebusan-donem-3-1330-1334	ota	../official/tbmm/meclis-i-mebusan-donem-3-1330-1334/original/199809442.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-3-1330-1334
+tbmm	meclis-i-mebusan-donem-3-1330-1334	ota	../official/tbmm/meclis-i-mebusan-donem-3-1330-1334/original/199809448.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-3-1330-1334
+tbmm	meclis-i-mebusan-donem-3-1330-1334	ota	../official/tbmm/meclis-i-mebusan-donem-3-1330-1334/original/199809452.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-3-1330-1334
+tbmm	meclis-i-mebusan-donem-3-1330-1334	ota	../official/tbmm/meclis-i-mebusan-donem-3-1330-1334/original/199809457.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-3-1330-1334
+tbmm	meclis-i-mebusan-donem-3-1330-1334	ota	../official/tbmm/meclis-i-mebusan-donem-3-1330-1334/original/199809461.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-3-1330-1334
+tbmm	meclis-i-mebusan-donem-4-1336	ota	../official/tbmm/meclis-i-mebusan-donem-4-1336/original/199809464.pdf	TBMM Library facsimile: meclis-i-mebusan-donem-4-1336
+tbmm	tbmm-zabit-ceridesi-devre-1-1920-1923	ota	../official/tbmm/tbmm-zabit-ceridesi-devre-1-1920-1923/original/199806091_c1.pdf	TBMM Library facsimile: tbmm-zabit-ceridesi-devre-1-1920-1923
+tbmm	tbmm-zabit-ceridesi-devre-1-1920-1923	ota	../official/tbmm/tbmm-zabit-ceridesi-devre-1-1920-1923/original/199806092_c2.pdf	TBMM Library facsimile: tbmm-zabit-ceridesi-devre-1-1920-1923

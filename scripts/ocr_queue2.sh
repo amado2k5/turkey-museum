@@ -4,7 +4,9 @@
 # text-layer output as pages-layer.json / book-layer.txt and OCR every page again (--force-ocr), then write vision.done.
 # Stops after a pass that finds nothing to do. Start:  for i in 1 2; do nohup scripts/ocr_queue2.sh $i >/dev/null 2>&1 & done
 cd "$(dirname "$0")/.."
-OCR=/Users/ahmedabdelaal/islam-museum/scripts/harvest/library/ocr_book.py
+# Since 26 Dec 2026 the version that picks the language page by page (Arabic, or the Western ones named here).
+export OCR_LATIN=tr-TR,fr-FR,en-US,de-DE
+OCR=/Volumes/LaCie/country-museums/tools/ocr_book.py
 while true; do
   [ "$1" = 1 ] && python3 scripts/ocr_queue_build.py "${COUNTRY:-turkey}" >> logs/ocr-worker-$1.log 2>&1 || sleep 20
   did=0

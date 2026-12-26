@@ -1,4 +1,5 @@
 {
+ "rijksmuseum_images": false,
  "note": "Per-source settings of the Turkey open-museum harvest (25 December 2026). The record-level country test is in turkey-match.json. ikmk: one Nomisma query per mint or region name (titles begin with it), at most ikmk_per_title objects each.",
  "aic_places": [
   "Turkey",
