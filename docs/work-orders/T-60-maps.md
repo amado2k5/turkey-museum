@@ -48,7 +48,22 @@ The map shows the land as a surveyor's sheet: cool grey ground, clear relief, wa
    - `notes`: one sentence: “This map draws no border. Where a border or the name of a region was disputed, the page of that subject tells it.”;
    - `no_points`: `["kind:arsenal","kind:prison","kind:cemetery","kind:necropolis","kind:tumulus","kind:cave-site","kind:settlement-site","flag:human-remains"]`. An unguarded dig is shown by the town or the ancient city that it belongs to; its own page and the lists keep it. The kind `tomb` is not in the list, because here it holds the türbes, which people visit;
    - `overlays`: `[]`.
-4. **Borders. The land has none, and there is no overlay to turn on.** The provinces of geoBoundaries come from OpenStreetMap, which draws who controls the ground, so they only say in which province a point lies. No line of the Sanjak of Alexandretta before 1939 is drawn, for good: this museum draws no disputed line (decision E30 of the engine), and the words say what is meant. Cyprus lies in the picture as land abroad, without a line and without a point.
+4. **Borders. The land has none, and there is no overlay to turn on.** The provinces of geoBoundaries come from OpenStreetMap, which draws who controls the ground, so they only say in which province a point lies. No line of the Sanjak of Alexandretta before 1939 is drawn, for good: this museum draws no disputed line (decision E30 of the engine), and the words say what is meant. Cyprus lies in the picture as land abroad, without a line and without a point. Should an overlay ever be allowed here: `frame` has one exact form, and the tools stop at any other: `05-editorial-frames.md, section 2`, and behind it, when one row is meant, a comma and the first cell of that row, letter for letter.
+
+4a. **The notes on printed maps,** `schema/map-notes.json` (contract, section 7b). A scan of a printed map that shows land with a disputed border, or whose date is doubtful, waits in the import until this file has a note for it. The note then stands before the credit of the map on every page. An engine without `schema/disputed-borders.json` does not know the file: stop and tell. The file is `{ "notes": [ … ] }`, and its rows are:
+
+   - **a disputed land,** `{ "land": "<id>", "note": "…" }`: one or two sentences in the words of its row in section 2 of `docs/engineering/05-editorial-frames.md`, without a verdict and without a word that the row does not carry:
+
+     | `land` | The row of the frames | Scans that show it |
+     |---|---|---|
+     | `hatay` | “Hatay, 1936 to 1939” | 24 |
+     | `cyprus` | “Cyprus, 1974” | 24 |
+     | `kurdish-lands` | “The Kurdish question” | 2 |
+
+   - **a doubtful date,** `{ "map": "<local_path of its line>", "note": "…" }`, for each such map that a page or a list of the museum uses: the date that is printed on the map itself, or the one in the record of its holder, and the note says which of the two. Open the map or the record; nobody guesses a year. When both are silent, the note says that. A row for a map takes the place of the notes on lands: when the map also shows a land of the table, the note says both.
+
+   Counted on 27 December 2026: 62 scans pass the rule of the maker; 24 of them wait for a land and 31 for their date (`country` 18, `iraq-iran-253k-k501` 6, `europe-500k` 4, `syria-200k-k521` 3). A map without its note stays out, and the hand-back says how many. The import reads the file by itself.
+
 5. **One known pair for each region.** Before a tile is built, prove that no source has its columns exchanged:
 
    | Region | The pair |
@@ -137,6 +152,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `git diff --stat origin/main -- site/map-styles.json site/chart/land.json`, and `node .engine/bin/museum.ts check map-styles` | the first prints nothing; the second passes |
 | `python3 -I docs/work-orders/proof.py lies T-60` | seven pairs, all right |
+| `node -e 'import("./.engine/tools/ingest/lib/map-notes.ts").then((m) => console.log(m.mapRules().notes.length))'` | 3 or more: the notes on printed maps are read, and no row has a fault |
 | `python3 -I -c "import json;d=json.load(open('ingest/maps.json'));print(sorted(d),len(d['pairs']),len(d['overlays']),len(d['notes']),d['osm']['planet'])"` | the nine keys of the contract, section 9, and then 81, 0, 1 and 2026-12-21 |
 | `git ls-files derived/tiles schema/geo derived/geo` | `derived/tiles/tiles.json`, `schema/geo/units-1.json` and `schema/geo/water.json`, and no `.pmtiles` |
 | `node .engine/tools/maps/release-tiles.mjs --from /Volumes/country-build/work/maps/turkey/tiles` | both archives have the bytes and the hash of the list; it prints the founder's commands |
