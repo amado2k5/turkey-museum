@@ -2,11 +2,11 @@
 
 The set is not finished: no order may be started while this file is here. The last order writes `README.md`, takes this file away, and runs the checks (`check-orders`, `screen-docs`, `strip-held --check`, `proof.py sources`).
 
-**Done (13):** T-10, T-11, T-12, T-13, T-14, T-15, T-16, T-17, T-18, T-19, T-19a, T-19b, T-19c.
+**Done (20):** T-10, T-11, T-12, T-13, T-14, T-15, T-16, T-17, T-18, T-19, T-19a, T-19b, T-19c, T-20, T-21, T-22, T-23, T-24, T-25, T-26.
 
 **Missing files:** README.md, STATE.md, QUESTIONS.md, proof.py, waiting.mjs.
 
-**Missing orders (45).** The form of each is the order with the same number in the museum of Syria (S- for T-; `docs/work-orders/` there, branch `work-orders`); the content is Turkey's own, from the design in `docs/engineering/` and from the material below.
+**Missing orders (38).** The form of each is the order with the same number in the museum of Syria (S- for T-; `docs/work-orders/` there, branch `work-orders`); the content is Turkey's own, from the design in `docs/engineering/` and from the material below.
 
 | Order | What it must hold |
 |---|---|
@@ -20,13 +20,6 @@ The set is not finished: no order may be started while this file is here. The la
 | T-08 | library and inscriptions |
 | T-09 | flags, gaps, `accounts.md`, `books-by-order.md` |
 | T-09a | open sources for the framed pages; begins with the leads; opens the rows in hand once more; Chrome only |
-| T-20 | the region Marmara |
-| T-21 | the region Aegean |
-| T-22 | the region Mediterranean |
-| T-23 | the region Central Anatolia |
-| T-24 | the region Black Sea |
-| T-25 | the region Eastern Anatolia |
-| T-26 | the region Southeastern Anatolia |
 | T-30a | communities: Alevis (example of kind D), Greek Orthodox (Rum), Armenians, Syriacs and Assyrians, Jews, Kurds |
 | T-30b | communities: Yazidis, Circassians, Laz, Arab Alawites, Roma |
 | T-31 | scripts: Anatolian hieroglyphs, Carian, Lycian, Lydian, Syriac and the shared ones |
