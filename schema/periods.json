@@ -1,10 +1,264 @@
 {
- "about": "The levels of Turkey in Layers that the thin slice needs, with the source of each boundary year. docs/engineering/01-concept.md, section 4, lists thirteen working levels; the others are added with their sources when their records are imported. Levels overlap where history did. The newest has the highest number.",
+ "about": "The thirteen levels of Turkey in Layers, with the source of each boundary year (docs/engineering/01-concept.md, section 4). The cut into thirteen levels is the museum's own. Levels overlap where history did. The newest has the highest number. The years of the first nine levels come from PeriodO, from Wikidata and from single articles of the English Wikipedia, as each note says; those of the last four from Wikidata and the sources that their notes name. first_sure_year: from this year on the boundary years are given to the year. first_dated_year: from this year on a bare year of an event or a life may be exact, because the first event of this land that a source dates to the day is the battle by the Halys that an eclipse ended, 28 May 585 BCE (English Wikipedia, “Eclipse of Thales”, revision 1378907867); a bare year before it prints with “c.”. first_days: in 1923 the last level begins on 29 October, the day of the Republic, as the note of its row says.",
  "first_sure_year": 1500,
- "first_dated_year": 1000,
+ "first_dated_year": -585,
+ "first_days": {
+  "1923": [
+   10,
+   29
+  ]
+ },
+ "words": [
+  [
+   "pala?eolithic|mesolithic",
+   "period/before-farming"
+  ],
+  [
+   "neolithic",
+   "period/first-villages"
+  ],
+  [
+   "chalcolithic",
+   "period/copper-age"
+  ],
+  [
+   "early bronze|middle bronze|assyrian colony",
+   "period/early-and-middle-bronze-age"
+  ],
+  [
+   "late bronze|hittite empire|mycenaean",
+   "period/late-bronze-age"
+  ],
+  [
+   "phrygian|lydian|urartian|neo-hittite|syro-hittite|iron age",
+   "period/iron-age-kingdoms"
+  ],
+  [
+   "achaemenid",
+   "period/persian-rule"
+  ],
+  [
+   "hellenistic|seleucid|attalid",
+   "period/hellenistic-kingdoms"
+  ],
+  [
+   "(?<!late )(?<!eastern )(?<!east )(?<!holy )roman(?!esque)",
+   "period/roman"
+  ],
+  [
+   "byzantine|late roman|east(?:ern)? roman",
+   "period/east-roman"
+  ],
+  [
+   "seljuk|seljuq|saljuq|beylik|karamanid|artuqid",
+   "period/seljuks-and-beyliks"
+  ],
+  [
+   "ottoman",
+   "period/ottoman"
+  ],
+  [
+   "republican turkey|republic of turkey",
+   "period/republic"
+  ]
+ ],
  "chapters": [
   {
    "n": 1,
+   "id": "period/before-farming",
+   "label": "Before farming",
+   "long": "The level in which people lived from hunting and gathering, and used caves at Yarımburgaz and Karain.",
+   "start": -250000,
+   "end": -10000,
+   "deep": true,
+   "shown_start": "the first people",
+   "src": {
+    "start": {
+     "wikidata": "Q6537899",
+     "label": "Yarımburgaz Cave",
+     "note": "People used the cave in the Lower Palaeolithic; the working limit of the concept, 250,000 years ago, stands for the oldest layers that the museum shows (English Wikipedia, “Yarımburgaz Cave”, revision 1392131528)."
+    },
+    "end": {
+     "periodo": "p0qv6m8gfj2",
+     "label": "Pre-Pottery Neolithic A",
+     "authority": "DEFC, 2017",
+     "note": "The source begins it at about 10,000 BCE. The oldest buildings of Göbekli Tepe are dated from about 9500 BCE (English Wikipedia, “Göbekli Tepe”, revision 1392623501)."
+    }
+   }
+  },
+  {
+   "n": 2,
+   "id": "period/first-villages",
+   "label": "First villages",
+   "long": "The level in which people raised the stone pillars of Göbekli Tepe, settled in villages, and began to grow grain and keep animals.",
+   "start": -10000,
+   "end": -6000,
+   "src": {
+    "start": {
+     "periodo": "p0qv6m8gfj2",
+     "label": "Pre-Pottery Neolithic A",
+     "authority": "DEFC, 2017",
+     "note": "The source begins it at about 10,000 BCE. The oldest buildings of Göbekli Tepe are dated from about 9500 BCE (English Wikipedia, “Göbekli Tepe”, revision 1392623501)."
+    },
+    "end": {
+     "periodo": "p0qv6m8bxnn",
+     "label": "Early Chalcolithic",
+     "authority": "DEFC, 2017",
+     "note": "The source begins it at about 6000 BCE."
+    }
+   }
+  },
+  {
+   "n": 3,
+   "id": "period/copper-age",
+   "label": "Copper Age",
+   "long": "The level in which villages grew, and people began to work copper.",
+   "start": -6000,
+   "end": -3000,
+   "src": {
+    "start": {
+     "periodo": "p0qv6m8bxnn",
+     "label": "Early Chalcolithic",
+     "authority": "DEFC, 2017",
+     "note": "The source begins it at about 6000 BCE."
+    },
+    "end": {
+     "periodo": "p0m63njncbv",
+     "label": "Early Bronze Age",
+     "authority": "The Levantine Ceramics Project, 2012",
+     "note": "The source begins it at about 3000 BCE."
+    }
+   }
+  },
+  {
+   "n": 4,
+   "id": "period/early-and-middle-bronze-age",
+   "label": "Early and Middle Bronze Age",
+   "long": "The level in which towns had walls and rulers, and merchants from Ashur wrote letters on clay at Kültepe.",
+   "start": -3000,
+   "end": -1650,
+   "src": {
+    "start": {
+     "periodo": "p0m63njncbv",
+     "label": "Early Bronze Age",
+     "authority": "The Levantine Ceramics Project, 2012",
+     "note": "The source begins it at about 3000 BCE."
+    },
+    "end": {
+     "periodo": "p03wskdtwgw",
+     "label": "Old Hittite Anatolia (1650–1450 BC)",
+     "authority": "Pleiades, 2025",
+     "note": "The source begins it at about 1650 BCE."
+    }
+   }
+  },
+  {
+   "n": 5,
+   "id": "period/late-bronze-age",
+   "label": "Late Bronze Age",
+   "long": "The level in which the Hittite kings ruled from Hattusa and wrote to the kings of Egypt.",
+   "start": -1650,
+   "end": -1200,
+   "src": {
+    "start": {
+     "periodo": "p03wskdtwgw",
+     "label": "Old Hittite Anatolia (1650–1450 BC)",
+     "authority": "Pleiades, 2025",
+     "note": "The source begins it at about 1650 BCE."
+    },
+    "end": {
+     "periodo": "p0m63nj24nd",
+     "label": "Iron Age I",
+     "authority": "The Levantine Ceramics Project, 2012",
+     "note": "The source gives 1200 to 850 BCE; its first year is taken."
+    }
+   }
+  },
+  {
+   "n": 6,
+   "id": "period/iron-age-kingdoms",
+   "label": "Iron Age kingdoms",
+   "long": "The level of many kingdoms: Phrygia, Lydia, Urartu, and the smaller kingdoms of the south-east.",
+   "start": -1200,
+   "end": -547,
+   "src": {
+    "start": {
+     "periodo": "p0m63nj24nd",
+     "label": "Iron Age I",
+     "authority": "The Levantine Ceramics Project, 2012",
+     "note": "The source gives 1200 to 850 BCE; its first year is taken."
+    },
+    "end": {
+     "periodo": "p0m63njf3rx",
+     "label": "Persian Period",
+     "authority": "The Levantine Ceramics Project, 2012",
+     "note": "The source gives 547 to 333 BCE; its first year is taken. The siege of Sardis is put into 547 or 546 BCE (English Wikipedia, “Siege of Sardis (547 BC)”, revision 1386101022)."
+    }
+   }
+  },
+  {
+   "n": 7,
+   "id": "period/persian-rule",
+   "label": "Persian rule",
+   "long": "The level in which the Persian kings ruled this land through governors, the satraps.",
+   "start": -547,
+   "end": -334,
+   "src": {
+    "start": {
+     "periodo": "p0m63njf3rx",
+     "label": "Persian Period",
+     "authority": "The Levantine Ceramics Project, 2012",
+     "note": "The source gives 547 to 333 BCE; its first year is taken. The siege of Sardis is put into 547 or 546 BCE (English Wikipedia, “Siege of Sardis (547 BC)”, revision 1386101022)."
+    },
+    "end": {
+     "wikidata": "Q192938",
+     "label": "Battle of the Granicus",
+     "note": "The battle was fought in May 334 BCE (English Wikipedia, “Battle of the Granicus”, revision 1387053445)."
+    }
+   }
+  },
+  {
+   "n": 8,
+   "id": "period/hellenistic-kingdoms",
+   "label": "Hellenistic kingdoms",
+   "long": "The level in which kings who followed Alexander ruled, among them those of Pergamon, Pontus and Commagene.",
+   "start": -334,
+   "end": -133,
+   "src": {
+    "start": {
+     "wikidata": "Q192938",
+     "label": "Battle of the Granicus",
+     "note": "The battle was fought in May 334 BCE (English Wikipedia, “Battle of the Granicus”, revision 1387053445)."
+    },
+    "end": {
+     "wikidata": "Q309804",
+     "label": "Attalus III",
+     "note": "He died in 133 BCE and left the kingdom of Pergamon to Rome (English Wikipedia, “Attalus III”, revision 1378197608)."
+    }
+   }
+  },
+  {
+   "n": 9,
+   "id": "period/roman",
+   "label": "Roman",
+   "long": "The level in which this land was ruled from Rome, province by province.",
+   "start": -133,
+   "end": 330,
+   "src": {
+    "start": {
+     "wikidata": "Q309804",
+     "label": "Attalus III",
+     "note": "He died in 133 BCE and left the kingdom of Pergamon to Rome (English Wikipedia, “Attalus III”, revision 1378197608)."
+    },
+    "end": {
+     "wikidata": "Q16869",
+     "label": "Constantinople",
+     "note": "The city was dedicated on 11 May 330 (English Wikipedia, “Constantinople”, revision 1392112854)."
+    }
+   }
+  },
+  {
+   "n": 10,
    "id": "period/east-roman",
    "label": "East Roman",
    "long": "East Roman (Byzantine): the time in which the emperors at Constantinople ruled much of this land.",
@@ -24,7 +278,7 @@
    }
   },
   {
-   "n": 2,
+   "n": 11,
    "id": "period/seljuks-and-beyliks",
    "label": "Seljuks of Rum and the beyliks",
    "long": "The sultans of Rum at Konya, and the principalities, the beyliks, that followed them.",
@@ -44,7 +298,7 @@
    }
   },
   {
-   "n": 3,
+   "n": 12,
    "id": "period/ottoman",
    "label": "Ottoman",
    "long": "The time of the Ottoman Empire.",
@@ -64,7 +318,7 @@
    }
   },
   {
-   "n": 4,
+   "n": 13,
    "id": "period/republic",
    "label": "The Republic",
    "long": "The time of the Republic of Turkey.",

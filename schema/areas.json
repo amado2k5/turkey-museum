@@ -1,53 +1,141 @@
 {
- "about": "The seven geographical regions of Turkey in Layers (docs/engineering/01-concept.md, section 5). `units` holds the keys of the administrative units of a region; the thin slice has no list of provinces yet, so each record names its region itself.",
+ "about": "The seven geographical regions of Turkey in Layers (docs/engineering/01-concept.md, section 5). `units` holds the keys of the provinces of a region (schema/admin.json). The division is that of the congress of geographers of 1941 (English Wikipedia, “Geographical regions of Turkey”, revision 1367034865; “Provinces of Turkey”, revision 1393058969). A province belongs to one region whole, although the regions of 1941 cut through some of them.",
  "areas": [
   {
    "id": "area/marmara-region",
    "order": 1,
    "label": "Marmara Region",
-   "units": [],
+   "units": [
+    "TR-10",
+    "TR-11",
+    "TR-16",
+    "TR-17",
+    "TR-22",
+    "TR-34",
+    "TR-39",
+    "TR-41",
+    "TR-54",
+    "TR-59",
+    "TR-77"
+   ],
    "note": "The north-west: both shores of the Sea of Marmara, Istanbul and Thrace."
   },
   {
    "id": "area/aegean-region",
    "order": 2,
    "label": "Aegean Region",
-   "units": [],
+   "units": [
+    "TR-03",
+    "TR-09",
+    "TR-20",
+    "TR-35",
+    "TR-43",
+    "TR-45",
+    "TR-48",
+    "TR-64"
+   ],
    "note": "The west: the Aegean coast and the valleys behind it."
   },
   {
    "id": "area/mediterranean-region",
    "order": 3,
    "label": "Mediterranean Region",
-   "units": [],
+   "units": [
+    "TR-01",
+    "TR-07",
+    "TR-15",
+    "TR-31",
+    "TR-32",
+    "TR-46",
+    "TR-33",
+    "TR-80"
+   ],
    "note": "The south: the Mediterranean coast and the Taurus mountains above it."
   },
   {
    "id": "area/central-anatolia-region",
    "order": 4,
    "label": "Central Anatolia Region",
-   "units": [],
+   "units": [
+    "TR-68",
+    "TR-06",
+    "TR-18",
+    "TR-26",
+    "TR-70",
+    "TR-38",
+    "TR-71",
+    "TR-40",
+    "TR-42",
+    "TR-50",
+    "TR-51",
+    "TR-58",
+    "TR-66"
+   ],
    "note": "The high plain in the middle of the country, Konya, Kayseri and Sivas among its towns."
   },
   {
    "id": "area/black-sea-region",
    "order": 5,
    "label": "Black Sea Region",
-   "units": [],
+   "units": [
+    "TR-05",
+    "TR-08",
+    "TR-74",
+    "TR-69",
+    "TR-14",
+    "TR-19",
+    "TR-81",
+    "TR-28",
+    "TR-29",
+    "TR-78",
+    "TR-37",
+    "TR-52",
+    "TR-53",
+    "TR-55",
+    "TR-57",
+    "TR-60",
+    "TR-61",
+    "TR-67"
+   ],
    "note": "The north: the Black Sea coast and the mountains behind it."
   },
   {
    "id": "area/eastern-anatolia-region",
    "order": 6,
    "label": "Eastern Anatolia Region",
-   "units": [],
+   "units": [
+    "TR-04",
+    "TR-75",
+    "TR-12",
+    "TR-13",
+    "TR-23",
+    "TR-24",
+    "TR-25",
+    "TR-30",
+    "TR-76",
+    "TR-36",
+    "TR-44",
+    "TR-49",
+    "TR-62",
+    "TR-65"
+   ],
    "note": "The high east, around Lake Van and the upper Euphrates."
   },
   {
    "id": "area/southeastern-anatolia-region",
    "order": 7,
    "label": "Southeastern Anatolia Region",
-   "units": [],
+   "units": [
+    "TR-02",
+    "TR-72",
+    "TR-21",
+    "TR-27",
+    "TR-79",
+    "TR-47",
+    "TR-56",
+    "TR-63",
+    "TR-73"
+   ],
    "note": "The south-east, between the Taurus and the plains of Mesopotamia."
   }
  ]

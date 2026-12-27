@@ -1,0 +1,19 @@
+{
+ "about": "The states of Turkey in Layers, chosen by hand (engine: tools/ingest/lib/states.ts). `line` holds the states that ruled the land or the greater part of it; T-04 fills the lists.",
+ "line": [
+  [
+   "state/seljuks-of-rum",
+   "Q975405",
+   "Sultanate of Rum"
+  ],
+  [
+   "state/karamanids",
+   "Q1469100",
+   "Karamanids"
+  ]
+ ],
+ "dynasties": [],
+ "eras": [],
+ "others": [],
+ "out": []
+}
