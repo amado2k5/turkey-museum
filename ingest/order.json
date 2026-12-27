@@ -35,6 +35,12 @@
    "run": "selected",
    "stage": "library",
    "list": "communities"
+  },
+  {
+   "name": "hatay",
+   "run": "selected",
+   "stage": "library",
+   "list": "hatay"
   }
  ]
 }

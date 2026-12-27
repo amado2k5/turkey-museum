@@ -4,33 +4,38 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "bf0a4fa8fc715d3878a0020d4cb8b5a69c63182a898b6f42d02ce87c5f26308b",
+   "inputs": "f5f5fe28d40ba110e20edfb9d415cd40ecc6d6d0bf56aaf200ef647905f2e19a",
    "after": ""
   },
   {
    "name": "first-records",
-   "inputs": "016a2566262f6d04ae34ead7bb89ad9d7bb9c6630ed07ceb482936cdd54b6346",
-   "after": "d22af7eadea642572d27728301ff3815bca39e8e933d9df39334e068ac36366a"
+   "inputs": "726abb4f50cbb68d22e75063658073232597ed2c75d71587ee31d5b7be7ca0a6",
+   "after": "d0fe92775f06961b574d71deeed712707fb0074bc45ad008b7c46a3006688f5d"
   },
   {
    "name": "places-of-belief",
-   "inputs": "ac720d6f28e1c6f54c5f7142bf760ea2cad193f2134e49e8089b0ce9e254a6f5",
-   "after": "f73b5de3a772019e033b5f7051a138e15a3da5d83216d8cde46c1d957058a4c5"
+   "inputs": "11cf421b0db2609d87c1287d0383eadfb64bf135bb5e6f4a506211370a4d7320",
+   "after": "4f2a17fbb1c1be3e646b0496eb08e272d233432bc07e7ff50dea56dc4309c131"
   },
   {
    "name": "end-of-the-caliphate",
-   "inputs": "3ea70da4d0608da2f2f77b1813ec68424ce706f31fef15f49595b5b1721e10f8",
-   "after": "2a11ae1e4cbaa39ed43fb0731964086a602de90226a3ce317c6a8e58edb9a71f"
+   "inputs": "1dcf5238929019d4793756798124931af44fb854a0ab413b13c09545e95ea33f",
+   "after": "8739d892176913b00781f980ef5a2c7fcab2f9da90f7c1f4ada4a4ddf8306b9d"
   },
   {
    "name": "finds-abroad",
-   "inputs": "319327a18b50d8e4e33474b84950a4080b310d79e72a292b276dd3490700aa32",
-   "after": "093a31ca9b860b19da80e1cce993a772420416ded6e5f88c04ff2da4a90883da"
+   "inputs": "cd38776adf9acfefa41844e12efdff9203308f16d3c4b0994f88228009339254",
+   "after": "caca67a1860a1b1d80bb9849ca96d6bac2366a23c2bb313fb6f38d25b1738d49"
   },
   {
    "name": "communities",
-   "inputs": "78bedbecdb21064c52363448183066d383e287eaad6c455aba5328b058054090",
-   "after": "50abaf811e48c0a8017cda4dd32a8fb56f870094f910322318c5e80d03ec15ad"
+   "inputs": "3e721d730fd01c42280734a98287ce26602a600a36c90c522bd5bbe3dc014e16",
+   "after": "19bde289252044eb25d50a197fb0a6cf99a1390a238f2323499b77693bce55d0"
+  },
+  {
+   "name": "hatay",
+   "inputs": "33efe4ccaede818b5f148d3a91d2843f10c10f9a81f41b09b71c7a96b493d17c",
+   "after": "83041c8b72c8b6ad23b6115435a799ab3a4b9570a23607f6eb30361f55a44e3d"
   }
  ]
 }

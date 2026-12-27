@@ -419,6 +419,66 @@
    "url": "https://www.mdpi.com/2077-1444/17/8/897",
    "publisher": "MDPI, Religions",
    "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/frus-1938-v02",
+   "kind": "document",
+   "label": "Foreign Relations of the United States, 1938, volume II",
+   "desc": "Papers of American diplomats; the one used here (number 851) came from Turkey on 13 July 1938",
+   "lic": "pd",
+   "url": "https://history.state.gov/historicaldocuments/frus1938v02/d851",
+   "publisher": "Office of the Historian, United States Department of State",
+   "terms": "Public domain (a publication of the United States government)"
+  },
+  {
+   "id": "source/frus-1939-v04",
+   "kind": "document",
+   "label": "Foreign Relations of the United States, 1939, volume IV",
+   "desc": "Papers of American diplomats; the telegrams from Turkey on the Sanjak were read (numbers 886 to 899)",
+   "lic": "pd",
+   "url": "https://history.state.gov/historicaldocuments/frus1939v04",
+   "publisher": "Office of the Historian, United States Department of State",
+   "terms": "Public domain (a publication of the United States government)"
+  },
+  {
+   "id": "source/honvault-alexandretta",
+   "kind": "article",
+   "label": "Juliette Honvault, chapter on the talks at Ankara about the Sanjak of Alexandretta",
+   "desc": "A study of the envoy of Syria at Ankara, in French, in the volume France, Syrie et Liban (pages 211 to 227)",
+   "lic": "read-only",
+   "url": "https://books.openedition.org/ifpo/3184",
+   "publisher": "Institut français du Proche-Orient",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/khoury-sandjak",
+   "kind": "article",
+   "label": "Basile Khoury, “Le processus d’annexion du Sandjak d’Alexandrette” (4 July 2013)",
+   "desc": "An article in the research notes of a French institute, in French",
+   "lic": "read-only",
+   "url": "https://ifpo.hypotheses.org/5243",
+   "publisher": "Institut français du Proche-Orient",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/syria-parliament-2023",
+   "kind": "article",
+   "label": "Syrian Arab News Agency, statement of the parliament of Syria on Alexandretta (28 November 2023)",
+   "desc": "A report of the state agency with the words of the statement, in Arabic",
+   "lic": "read-only",
+   "url": "https://archive.sana.sy/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8-%D9%84%D9%88%D8%A7%D8%A1-%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%88%D9%86-%D8%AC%D8%B2%D8%A1-%D9%85%D9%86-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%88/",
+   "publisher": "SANA",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/syria-parliament-2021",
+   "kind": "article",
+   "label": "Alsoury, article on the statement of the parliament of Syria on Alexandretta (29 November 2021)",
+   "desc": "A news report with words of the statement, in Arabic",
+   "lic": "read-only",
+   "url": "https://alsoury.net/ar/post/8520/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D9%8A%D8%B5%D8%AF%D8%B1-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7-%D8%AD%D9%88%D9%84-%D9%84%D9%88%D8%A7%D8%A1-%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%88%D9%86",
+   "publisher": "Alsoury",
+   "terms": "All rights reserved. Read and cited, not copied."
   }
  ]
 }

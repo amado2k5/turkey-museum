@@ -10,7 +10,8 @@
   "As Christian tradition tells it",
   "As Islamic tradition tells it",
   "As Sunni tradition tells it",
-  "The Alevi community's own account"
+  "The Alevi community's own account",
+  "Official position of Syria"
  ],
  "frames": {
   "event/exchange-of-populations-1923": {
@@ -89,6 +90,21 @@
     "names given by others"
    ],
    "way_out": "place/sivas"
+  },
+  "topic/hatay-1936-to-1939": {
+   "frame": "hatay-1936-to-1939",
+   "kind": "B",
+   "order": "modern",
+   "labels": [
+    "Academic debate",
+    "Official position of Syria",
+    "Official position of Turkey"
+   ],
+   "left_to_others": [
+    "annexation",
+    "return"
+   ],
+   "way_out": "area/mediterranean-region"
   }
  }
 }
