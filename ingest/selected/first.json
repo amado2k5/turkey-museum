@@ -1,0 +1,2130 @@
+{
+ "v": 1,
+ "about": "The first records of Turkey in Layers: Konya with Sivas and Antalya, the Seljuks of Rum and the Karamanids after them, five sultans, two buildings, one battle, five things kept in New York, and the exchange of populations of 1923. Every value was read in a file that the record names.",
+ "by": "The slice builder of Turkey in Layers, an AI agent, 26 December 2026",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "place/konya",
+   "kind": "city",
+   "label": "Konya",
+   "names": [
+    {
+     "t": "Konya",
+     "lang": "tr",
+     "s": 0
+    },
+    {
+     "t": "Ἰκόνιον",
+     "lang": "grc",
+     "s": 0
+    },
+    {
+     "t": "Iconium",
+     "lang": "la",
+     "s": 0
+    },
+    {
+     "t": "Ικόνιο",
+     "lang": "el",
+     "s": 0
+    },
+    {
+     "t": "قونية",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "قونیه",
+     "lang": "fa",
+     "s": 0
+    },
+    {
+     "t": "Konia",
+     "lang": "en",
+     "type": "variant",
+     "by": "J. H. Löytved in 1907 and H. C. Lukach in 1914",
+     "s": 2
+    }
+   ],
+   "desc": "The town of the sultans of Rum, on the high plain of central Anatolia; Greek and Latin writers called it Iconium.",
+   "geo": [
+    37.872769,
+    32.492139
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "in_period",
+     "period/east-roman",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_period",
+     "period/ottoman",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_period",
+     "period/republic",
+     {
+      "s": 4
+     }
+    ],
+    [
+     "capital_of",
+     "state/seljuks-of-rum",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "related_to",
+     "state/karamanids",
+     {
+      "note": "The Karamanids held the town after 1308.",
+      "s": 1
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "Pleiades",
+     "v": "648647",
+     "s": 0
+    },
+    {
+     "k": "GeoNames",
+     "v": "306571",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q79857",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0,
+     "geo": 0
+    },
+    "level_names": [
+     {
+      "period": "period/east-roman",
+      "t": "Ἰκόνιον",
+      "lang": "grc",
+      "latin": "Iconium",
+      "s": 0
+     },
+     {
+      "period": "period/ottoman",
+      "t": "Konia",
+      "lang": "en",
+      "s": 2
+     },
+     {
+      "period": "period/republic",
+      "t": "Konya",
+      "lang": "tr",
+      "s": 0
+     }
+    ]
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q79857",
+     "url": "https://www.wikidata.org/wiki/Q79857"
+    },
+    {
+     "id": "source/loytved-konia",
+     "line": "books-public-domain/archive-org/Konia/Konia_djvu.txt",
+     "loc": "pages 6 to 12",
+     "url": "https://archive.org/details/Konia"
+    },
+    {
+     "id": "source/luke-dervishes",
+     "line": "books-public-domain/archive-org/cityofdancingder00lukeuoft/cityofdancingder00lukeuoft_djvu.txt",
+     "loc": "pages 10 to 16",
+     "url": "https://archive.org/details/cityofdancingder00lukeuoft"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    },
+    {
+     "id": "source/ladas-exchange",
+     "line": "ladas-exchange-of-minorities.txt",
+     "loc": "pages 712 to 713",
+     "url": "https://archive.org/details/in.ernet.dli.2015.212120"
+    }
+   ],
+   "imp": 1
+  },
+  {
+   "id": "place/sivas",
+   "kind": "city",
+   "label": "Sivas",
+   "names": [
+    {
+     "t": "Sivas",
+     "lang": "tr",
+     "s": 0
+    },
+    {
+     "t": "Σεβάστεια",
+     "lang": "grc",
+     "s": 0
+    },
+    {
+     "t": "Sebastea",
+     "lang": "la",
+     "s": 0
+    },
+    {
+     "t": "سيواس",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "سیواس",
+     "lang": "fa",
+     "s": 0
+    }
+   ],
+   "desc": "A town in the east of the central plain; Kayqubad I walled it, and Kaykaus I is buried there.",
+   "geo": [
+    39.75,
+    37.016667
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "under_state",
+     "state/seljuks-of-rum",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "Pleiades",
+     "v": "629075",
+     "s": 0
+    },
+    {
+     "k": "GeoNames",
+     "v": "300619",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q107401",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q107401",
+     "url": "https://www.wikidata.org/wiki/Q107401"
+    },
+    {
+     "id": "source/loytved-konia",
+     "line": "books-public-domain/archive-org/Konia/Konia_djvu.txt",
+     "loc": "pages 8 to 9",
+     "url": "https://archive.org/details/Konia"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "place/antalya",
+   "kind": "city",
+   "label": "Antalya",
+   "names": [
+    {
+     "t": "Antalya",
+     "lang": "tr",
+     "s": 0
+    },
+    {
+     "t": "Αττάλεια",
+     "lang": "el",
+     "s": 0
+    },
+    {
+     "t": "Attalea",
+     "lang": "la",
+     "s": 0
+    },
+    {
+     "t": "أنطالية",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "آنتالیا",
+     "lang": "fa",
+     "s": 0
+    },
+    {
+     "t": "Adalia",
+     "lang": "en",
+     "type": "variant",
+     "s": 0
+    }
+   ],
+   "desc": "A harbour town on the Mediterranean coast; Kaykhusraw I took it in 1207.",
+   "geo": [
+    36.90812,
+    30.69556
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/mediterranean-region",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "under_state",
+     "state/seljuks-of-rum",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "GeoNames",
+     "v": "323777",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q6487",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q6487",
+     "url": "https://www.wikidata.org/wiki/Q6487"
+    },
+    {
+     "id": "source/loytved-konia",
+     "line": "books-public-domain/archive-org/Konia/Konia_djvu.txt",
+     "loc": "page 8",
+     "url": "https://archive.org/details/Konia"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "state/seljuks-of-rum",
+   "kind": "sultanate",
+   "label": "Seljuks of Rum",
+   "names": [
+    {
+     "t": "Anadolu Selçuklu Devleti",
+     "lang": "tr",
+     "s": 1
+    },
+    {
+     "t": "دولة سلاجقة الروم",
+     "lang": "ar",
+     "s": 1
+    },
+    {
+     "t": "سلجوقیان روم",
+     "lang": "fa",
+     "s": 1
+    },
+    {
+     "t": "Sultanate of Rum",
+     "lang": "en",
+     "type": "variant",
+     "s": 1
+    }
+   ],
+   "desc": "The sultans who ruled much of Anatolia from Konya; from 1243 they were under the Mongols.",
+   "start": {
+    "y": 1077,
+    "cal": "julian",
+    "s": 0
+   },
+   "end": {
+    "y": 1308,
+    "cal": "julian",
+    "s": 0
+   },
+   "rel": [
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "in_area",
+     "area/mediterranean-region",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q975405",
+     "line": "wikidata/entities/part-00018.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/loytved-konia",
+     "line": "books-public-domain/archive-org/Konia/Konia_djvu.txt",
+     "loc": "pages 4 to 11",
+     "url": "https://archive.org/details/Konia"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00018.jsonl.gz",
+     "loc": "Q975405",
+     "url": "https://www.wikidata.org/wiki/Q975405"
+    },
+    {
+     "id": "source/luke-dervishes",
+     "line": "books-public-domain/archive-org/cityofdancingder00lukeuoft/cityofdancingder00lukeuoft_djvu.txt",
+     "loc": "page 10",
+     "url": "https://archive.org/details/cityofdancingder00lukeuoft"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 1
+  },
+  {
+   "id": "state/karamanids",
+   "kind": "principality",
+   "label": "Karamanids",
+   "names": [
+    {
+     "t": "Karamanoğulları Devleti",
+     "lang": "tr",
+     "s": 1
+    },
+    {
+     "t": "إمارة قرمان",
+     "lang": "ar",
+     "s": 1
+    },
+    {
+     "t": "قرامانیان",
+     "lang": "fa",
+     "s": 1
+    },
+    {
+     "t": "Beylik of Karaman",
+     "lang": "en",
+     "type": "variant",
+     "s": 1
+    }
+   ],
+   "desc": "One of the beyliks that followed the Seljuks of Rum; its lords held Konya until the Ottomans ended their rule.",
+   "start": {
+    "y": 1257,
+    "cal": "julian",
+    "s": 0
+   },
+   "end": {
+    "y": 1466,
+    "cal": "julian",
+    "s": 0
+   },
+   "rel": [
+    [
+     "successor_of",
+     "state/seljuks-of-rum",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q1469100",
+     "line": "wikidata/entities/part-00026.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/loytved-konia",
+     "line": "books-public-domain/archive-org/Konia/Konia_djvu.txt",
+     "loc": "pages 11 to 12",
+     "url": "https://archive.org/details/Konia"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00026.jsonl.gz",
+     "loc": "Q1469100",
+     "url": "https://www.wikidata.org/wiki/Q1469100"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "person/kilij-arslan-ii",
+   "kind": "person",
+   "label": "Kilij Arslan II",
+   "names": [
+    {
+     "t": "II. Kılıçarslan",
+     "lang": "tr",
+     "s": 1
+    },
+    {
+     "t": "قلج أرسلان الثاني",
+     "lang": "ar",
+     "s": 1
+    },
+    {
+     "t": "قلج ارسلان دوم",
+     "lang": "fa",
+     "s": 1
+    },
+    {
+     "t": "Clitzasthlan II",
+     "lang": "la",
+     "s": 1
+    }
+   ],
+   "desc": "Sultan of Rum from 1156 to 1192, who divided the state among eleven sons.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/seljuks-of-rum",
+     {
+      "from": 1156,
+      "to": 1192,
+      "s": 0
+     }
+    ],
+    [
+     "buried_in",
+     "place/konya",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q58982",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/loytved-konia",
+     "line": "books-public-domain/archive-org/Konia/Konia_djvu.txt",
+     "loc": "pages 4 and 7",
+     "url": "https://archive.org/details/Konia"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q58982",
+     "url": "https://www.wikidata.org/wiki/Q58982"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 2,
+   "end": {
+    "y": 1192,
+    "cal": "julian",
+    "s": 0
+   }
+  },
+  {
+   "id": "person/kaykhusraw-i",
+   "kind": "person",
+   "label": "Kaykhusraw I",
+   "names": [
+    {
+     "t": "I. Keyhüsrev",
+     "lang": "tr",
+     "s": 1
+    },
+    {
+     "t": "كيخسرو الأول",
+     "lang": "ar",
+     "s": 1
+    },
+    {
+     "t": "کیخسرو یکم",
+     "lang": "fa",
+     "s": 1
+    },
+    {
+     "t": "Caichosroës I",
+     "lang": "la",
+     "s": 1
+    }
+   ],
+   "desc": "Sultan of Rum twice, from 1192 to 1195 and from 1204 to 1211, with some ten years of exile between.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/seljuks-of-rum",
+     {
+      "from": 1192,
+      "to": 1195,
+      "s": 0
+     }
+    ],
+    [
+     "ruler_of",
+     "state/seljuks-of-rum",
+     {
+      "from": 1204,
+      "to": 1211,
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/kilij-arslan-ii",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "buried_in",
+     "place/konya",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q61591",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/loytved-konia",
+     "line": "books-public-domain/archive-org/Konia/Konia_djvu.txt",
+     "loc": "pages 4, 7 and 8",
+     "url": "https://archive.org/details/Konia"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q61591",
+     "url": "https://www.wikidata.org/wiki/Q61591"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 2,
+   "end": {
+    "y": 1211,
+    "cal": "julian",
+    "s": 0
+   }
+  },
+  {
+   "id": "person/kaykaus-i",
+   "kind": "person",
+   "label": "Kaykaus I",
+   "names": [
+    {
+     "t": "I. Keykavus",
+     "lang": "tr",
+     "s": 1
+    },
+    {
+     "t": "كيكاوس الأول",
+     "lang": "ar",
+     "s": 1
+    },
+    {
+     "t": "Caicaus I",
+     "lang": "la",
+     "s": 1
+    }
+   ],
+   "desc": "Sultan of Rum from 1211 to 1219, a son of Kaykhusraw I; he is buried in Sivas.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/seljuks-of-rum",
+     {
+      "from": 1211,
+      "to": 1219,
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/kaykhusraw-i",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "buried_in",
+     "place/sivas",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q61593",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/loytved-konia",
+     "line": "books-public-domain/archive-org/Konia/Konia_djvu.txt",
+     "loc": "pages 4 and 8",
+     "url": "https://archive.org/details/Konia"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q61593",
+     "url": "https://www.wikidata.org/wiki/Q61593"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 2,
+   "end": {
+    "y": 1219,
+    "cal": "julian",
+    "s": 0
+   }
+  },
+  {
+   "id": "person/kayqubad-i",
+   "kind": "person",
+   "label": "Kayqubad I",
+   "names": [
+    {
+     "t": "I. Keykubad",
+     "lang": "tr",
+     "s": 1
+    },
+    {
+     "t": "كيقباد الأول",
+     "lang": "ar",
+     "s": 1
+    },
+    {
+     "t": "کیقباد یکم",
+     "lang": "fa",
+     "s": 1
+    },
+    {
+     "t": "Caicobad I",
+     "lang": "la",
+     "s": 1
+    }
+   ],
+   "desc": "Sultan of Rum from 1219 to 1237, who walled Konya and Sivas and finished the Alâeddin Mosque.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/seljuks-of-rum",
+     {
+      "from": 1219,
+      "to": 1237,
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/kaykhusraw-i",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q61964",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/loytved-konia",
+     "line": "books-public-domain/archive-org/Konia/Konia_djvu.txt",
+     "loc": "pages 4, 8, 9 and 30",
+     "url": "https://archive.org/details/Konia"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q61964",
+     "url": "https://www.wikidata.org/wiki/Q61964"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 1
+  },
+  {
+   "id": "person/kaykhusraw-ii",
+   "kind": "person",
+   "label": "Kaykhusraw II",
+   "names": [
+    {
+     "t": "II. Keyhüsrev",
+     "lang": "tr",
+     "s": 1
+    },
+    {
+     "t": "كيخسرو الثاني",
+     "lang": "ar",
+     "s": 1
+    },
+    {
+     "t": "کیخسرو دوم",
+     "lang": "fa",
+     "s": 1
+    },
+    {
+     "t": "Gaiasadinus Minor",
+     "lang": "la",
+     "s": 1
+    },
+    {
+     "t": "Ghiyath al-Din Kaykhusraw II",
+     "lang": "en",
+     "type": "variant",
+     "s": 1
+    }
+   ],
+   "desc": "Sultan of Rum from 1237 to 1246, whose army the Mongols defeated in 1243.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/seljuks-of-rum",
+     {
+      "from": 1237,
+      "to": 1246,
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/kayqubad-i",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q467001",
+     "line": "wikidata/entities/part-00010.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/loytved-konia",
+     "line": "books-public-domain/archive-org/Konia/Konia_djvu.txt",
+     "loc": "pages 4 and 9",
+     "url": "https://archive.org/details/Konia"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00010.jsonl.gz",
+     "loc": "Q467001",
+     "url": "https://www.wikidata.org/wiki/Q467001"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 1,
+   "end": {
+    "y": 1246,
+    "cal": "julian",
+    "s": 0
+   }
+  },
+  {
+   "id": "event/battle-of-kose-dag",
+   "kind": "battle",
+   "label": "Battle of Köse Dağ",
+   "names": [
+    {
+     "t": "Kösedağ Muharebesi",
+     "lang": "tr",
+     "s": 1
+    },
+    {
+     "t": "معركة جبل كوسه",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "desc": "In 1243 the Mongols defeated Kaykhusraw II; after it the Seljuks of Rum paid them tribute.",
+   "start": {
+    "y": 1243,
+    "cal": "julian",
+    "s": 0
+   },
+   "rel": [
+    [
+     "had_participant",
+     "person/kaykhusraw-ii",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "under_state",
+     "state/seljuks-of-rum",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q136344",
+     "line": "wikidata/entities/part-00002.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/loytved-konia",
+     "line": "books-public-domain/archive-org/Konia/Konia_djvu.txt",
+     "loc": "page 9",
+     "url": "https://archive.org/details/Konia"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00002.jsonl.gz",
+     "loc": "Q136344",
+     "url": "https://www.wikidata.org/wiki/Q136344"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "event/exchange-of-populations-1923",
+   "kind": "migration",
+   "label": "Exchange of populations of 1923",
+   "names": [
+    {
+     "t": "Türk ve Rum ahalinin mübadelesi",
+     "lang": "tr",
+     "s": 0
+    }
+   ],
+   "desc": "The convention of Lausanne made most of the Greek Orthodox people of Turkey and most of the Muslims of Greece leave their homes for good.",
+   "start": {
+    "y": 1923,
+    "s": 0
+   },
+   "rel": [
+    [
+     "in_period",
+     "period/republic",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "related_to",
+     "place/konya",
+     {
+      "note": "Muslims who came from Greece were settled in the province of Konya.",
+      "s": 2
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "convention signed",
+     "v": "30 January 1923, at Lausanne",
+     "s": 0
+    },
+    {
+     "k": "approved by the Grand National Assembly",
+     "v": "Law no. 340 of 1923",
+     "s": 0
+    },
+    {
+     "k": "moved to Greece under the Mixed Commission, by its own count",
+     "v": 189916,
+     "s": 2
+    },
+    {
+     "k": "moved to Turkey under the Mixed Commission, by its own count",
+     "v": 355635,
+     "s": 2
+    }
+   ],
+   "x": {
+    "frame": "exchange-of-populations-1923",
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/law-340",
+     "loc": "item 3",
+     "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.340.pdf"
+    },
+    {
+     "id": "source/lausanne-convention",
+     "line": "mfa-lausanne-convention.html",
+     "loc": "Articles 1 to 3 and 11"
+    },
+    {
+     "id": "source/ladas-exchange",
+     "line": "ladas-exchange-of-minorities.txt",
+     "loc": "pages 437 to 439; pages 712 to 713",
+     "url": "https://archive.org/details/in.ernet.dli.2015.212120"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 1
+  },
+  {
+   "id": "monument/alaeddin-mosque",
+   "kind": "mosque",
+   "label": "Alâeddin Mosque",
+   "names": [
+    {
+     "t": "Alaeddin Camii",
+     "lang": "tr",
+     "s": 1
+    },
+    {
+     "t": "مسجد علاء الدين",
+     "lang": "ar",
+     "s": 1
+    },
+    {
+     "t": "مسجد علاءالدین کیقباد",
+     "lang": "fa",
+     "s": 1
+    }
+   ],
+   "desc": "The great mosque on the citadel hill of Konya, finished under Kayqubad I in the year 617 of the Hijra (1220–21).",
+   "start": {
+    "y": 1220,
+    "cal": "julian",
+    "s": 0,
+    "note": "The building was completed in 617 AH; its pulpit bears the date 550 AH (1155)."
+   },
+   "geo": [
+    37.873472,
+    32.492778
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/konya",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "commissioned_by",
+     "person/kaykaus-i",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "commissioned_by",
+     "person/kayqubad-i",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "under_state",
+     "state/seljuks-of-rum",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "architect",
+     "v": "Muhammad son of Khawlan, from Damascus",
+     "s": 0
+    },
+    {
+     "k": "columns",
+     "v": "42",
+     "s": 3
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q2620007",
+     "line": "wikidata/entities/part-00037.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1,
+     "geo": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/loytved-konia",
+     "line": "books-public-domain/archive-org/Konia/Konia_djvu.txt",
+     "loc": "pages 21 to 36",
+     "url": "https://archive.org/details/Konia"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00037.jsonl.gz",
+     "loc": "Q2620007",
+     "url": "https://www.wikidata.org/wiki/Q2620007"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    },
+    {
+     "id": "source/luke-dervishes",
+     "line": "books-public-domain/archive-org/cityofdancingder00lukeuoft/cityofdancingder00lukeuoft_djvu.txt",
+     "loc": "page 15",
+     "url": "https://archive.org/details/cityofdancingder00lukeuoft"
+    }
+   ],
+   "imp": 1
+  },
+  {
+   "id": "monument/karatay-madrasa",
+   "kind": "madrasa",
+   "label": "Karatay Madrasa",
+   "names": [
+    {
+     "t": "Karatay Medresesi",
+     "lang": "tr",
+     "s": 1
+    },
+    {
+     "t": "مدرسة كاراتاي",
+     "lang": "ar",
+     "s": 1
+    },
+    {
+     "t": "مدرسه قاراتای",
+     "lang": "fa",
+     "s": 1
+    }
+   ],
+   "desc": "A college in Konya that the emir Celaleddin Karatay founded in the year 649 of the Hijra (1251–52), lined with tiles.",
+   "start": {
+    "y": 1251,
+    "cal": "julian",
+    "s": 0
+   },
+   "geo": [
+    37.8750305,
+    32.492897
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/konya",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "under_state",
+     "state/seljuks-of-rum",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "founder",
+     "v": "Celaleddin Karatay, an emir",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q12060961",
+     "line": "wikidata/entities/part-00167.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1,
+     "geo": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/loytved-konia",
+     "line": "books-public-domain/archive-org/Konia/Konia_djvu.txt",
+     "loc": "pages 9, 45 and 46",
+     "url": "https://archive.org/details/Konia"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00167.jsonl.gz",
+     "loc": "Q12060961",
+     "url": "https://www.wikidata.org/wiki/Q12060961"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "object/dirham-of-kaykhusraw-ii-met-99-35-2379",
+   "kind": "coin",
+   "label": "Dirham of Kaykhusraw II with a sun and a lion",
+   "desc": "A silver coin struck in Konya in 638 of the Hijra, with a sun above a walking lion.",
+   "start": {
+    "y": 1240,
+    "cal": "julian",
+    "s": 0
+   },
+   "end": {
+    "y": 1241,
+    "cal": "julian",
+    "s": 0
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "minted_at",
+     "place/konya",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_reign_of",
+     "person/kaykhusraw-ii",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "under_state",
+     "state/seljuks-of-rum",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "99.35.2379",
+     "s": 0
+    },
+    {
+     "k": "title, in the holder's words",
+     "v": "Dirham of Ghiyath al-Din Kai Khusrau II (r. 1239–46); Astrological Device (Sun-Lion)",
+     "s": 0
+    },
+    {
+     "k": "date on the coin",
+     "v": "638 AH",
+     "s": 0
+    },
+    {
+     "k": "material",
+     "v": "Silver",
+     "s": 0
+    },
+    {
+     "k": "dimensions",
+     "v": "Diam. 2.2 cm; 2.8 g",
+     "s": 0
+    },
+    {
+     "k": "where it comes from, in the holder's words",
+     "v": "Minted in Konya",
+     "s": 0
+    },
+    {
+     "k": "credit line",
+     "v": "Bequest of Joseph H. Durkee, 1898",
+     "s": 0
+    }
+   ],
+   "img": [
+    "media/met-454764"
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/metadata/454764.json",
+     "loc": "99.35.2379",
+     "url": "https://www.metmuseum.org/art/collection/search/454764"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 1
+  },
+  {
+   "id": "media/met-454764",
+   "kind": "photograph",
+   "label": "Dirham of Kaykhusraw II, one side",
+   "desc": "A coin in close view: a sun with a face and rays above a lion that walks to the right, with Arabic letters round the edge",
+   "rel": [
+    [
+     "depicts",
+     "object/dirham-of-kaykhusraw-ii-met-99-35-2379"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Bequest of Joseph H. Durkee, 1898",
+   "page": "https://www.metmuseum.org/art/collection/search/454764",
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/images/454764.jpg"
+    }
+   ]
+  },
+  {
+   "id": "object/dirham-of-kaykhusraw-ii-met-99-35-2392",
+   "kind": "coin",
+   "label": "Dirham of Kaykhusraw II, dated 641",
+   "desc": "A silver coin made in Konya in 641 of the Hijra, the year in which the Mongols defeated its sultan.",
+   "start": {
+    "y": 1243,
+    "cal": "julian",
+    "s": 0
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "minted_at",
+     "place/konya",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_reign_of",
+     "person/kaykhusraw-ii",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "under_state",
+     "state/seljuks-of-rum",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "99.35.2392",
+     "s": 0
+    },
+    {
+     "k": "title, in the holder's words",
+     "v": "Dirham of Ghiyath al-Din Kai Khusrau II (r. 1237–46)",
+     "s": 0
+    },
+    {
+     "k": "date on the coin",
+     "v": "641 AH",
+     "s": 0
+    },
+    {
+     "k": "material",
+     "v": "Silver",
+     "s": 0
+    },
+    {
+     "k": "dimensions",
+     "v": "Diam. 2.2 cm",
+     "s": 0
+    },
+    {
+     "k": "where it comes from, in the holder's words",
+     "v": "Made in Konya",
+     "s": 0
+    },
+    {
+     "k": "credit line",
+     "v": "Bequest of Joseph H. Durkee, 1898",
+     "s": 0
+    }
+   ],
+   "img": [
+    "media/met-453444"
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/metadata/453444.json",
+     "loc": "99.35.2392",
+     "url": "https://www.metmuseum.org/art/collection/search/453444"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "media/met-453444",
+   "kind": "photograph",
+   "label": "Dirham of Kaykhusraw II, dated 641, one side",
+   "desc": "A small silver coin above a measuring scale: a sun with a face over a lion, with three small stars and Arabic letters along the upper edge",
+   "rel": [
+    [
+     "depicts",
+     "object/dirham-of-kaykhusraw-ii-met-99-35-2392"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Bequest of Joseph H. Durkee, 1898",
+   "page": "https://www.metmuseum.org/art/collection/search/453444",
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/images/453444.jpg"
+    }
+   ]
+  },
+  {
+   "id": "object/hexagonal-tiles-with-sphinx-met-1976-245",
+   "kind": "ceramic",
+   "label": "Hexagonal tiles with a sphinx",
+   "desc": "A panel of painted and gilded tiles from Konya, made about the 1160s or 1170s, with a sphinx on the star in the middle.",
+   "start": {
+    "y": 1160,
+    "p": "decade",
+    "cal": "julian",
+    "s": 0
+   },
+   "end": {
+    "y": 1170,
+    "p": "decade",
+    "cal": "julian",
+    "s": 0
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "found_at",
+     "place/konya",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "under_state",
+     "state/seljuks-of-rum",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1976.245",
+     "s": 0
+    },
+    {
+     "k": "title, in the holder's words",
+     "v": "Hexagonal Tile Ensemble with Sphinx",
+     "s": 0
+    },
+    {
+     "k": "material",
+     "v": "Stonepaste; over- and underglaze-painted, gilded",
+     "s": 0
+    },
+    {
+     "k": "dimensions",
+     "v": "H. 23.5 cm; W. 21 cm; D. 2.9 cm",
+     "s": 0
+    },
+    {
+     "k": "where it comes from, in the holder's words",
+     "v": "From Konya",
+     "s": 0
+    },
+    {
+     "k": "credit line",
+     "v": "Gift of Mr. and Mrs. Jack A. Josephson, 1976",
+     "s": 0
+    }
+   ],
+   "img": [
+    "media/met-452817"
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/metadata/452817.json",
+     "loc": "1976.245",
+     "url": "https://www.metmuseum.org/art/collection/search/452817"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "media/met-452817",
+   "kind": "photograph",
+   "label": "Hexagonal tiles with a sphinx, from the front",
+   "desc": "A six-sided panel: a white star with a sphinx, an animal with a human head and a wing, in the middle, turquoise tiles round it and dark blue tiles with gold ornament at the edge",
+   "rel": [
+    [
+     "depicts",
+     "object/hexagonal-tiles-with-sphinx-met-1976-245"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Gift of Mr. and Mrs. Jack A. Josephson, 1976",
+   "page": "https://www.metmuseum.org/art/collection/search/452817",
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/images/452817.jpg"
+    }
+   ]
+  },
+  {
+   "id": "object/stucco-frieze-with-animals-met-1984-505",
+   "kind": "architectural-element",
+   "label": "Pieces of a frieze with running animals",
+   "desc": "Four pieces of moulded and carved stucco from Konya, on which animals run after each other.",
+   "start": {
+    "y": 1150,
+    "p": "circa",
+    "cal": "julian",
+    "s": 0
+   },
+   "end": {
+    "y": 1250,
+    "p": "circa",
+    "cal": "julian",
+    "s": 0
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "found_at",
+     "place/konya",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "under_state",
+     "state/seljuks-of-rum",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1984.505a–d",
+     "s": 0
+    },
+    {
+     "k": "title, in the holder's words",
+     "v": "Fragments of a Frieze with Chasing Animals",
+     "s": 0
+    },
+    {
+     "k": "date, in the holder's words",
+     "v": "second half 12th–first half 13th century",
+     "s": 0
+    },
+    {
+     "k": "material",
+     "v": "Stucco; molded and carved",
+     "s": 0
+    },
+    {
+     "k": "where it comes from, in the holder's words",
+     "v": "From Konya",
+     "s": 0
+    },
+    {
+     "k": "credit line",
+     "v": "Gift of Professor Maan Z. Madina, 1984",
+     "s": 0
+    }
+   ],
+   "img": [
+    "media/met-453249"
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/metadata/453249.json",
+     "loc": "1984.505a–d",
+     "url": "https://www.metmuseum.org/art/collection/search/453249"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "media/met-453249",
+   "kind": "photograph",
+   "label": "Pieces of a frieze with running animals",
+   "desc": "Four broken strips of pale stucco on black, one above the other, with animals running between raised edges",
+   "rel": [
+    [
+     "depicts",
+     "object/stucco-frieze-with-animals-met-1984-505"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Gift of Professor Maan Z. Madina, 1984",
+   "page": "https://www.metmuseum.org/art/collection/search/453249",
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/images/453249.jpg"
+    }
+   ]
+  },
+  {
+   "id": "object/shaped-tiles-cuerda-seca-met-08-185",
+   "kind": "ceramic",
+   "label": "Shaped tiles in the cuerda seca technique",
+   "desc": "Two large glazed tiles of the late 14th century that the holder attributes to Konya.",
+   "start": {
+    "y": 1375,
+    "p": "circa",
+    "cal": "julian",
+    "s": 0
+   },
+   "end": {
+    "y": 1399,
+    "p": "circa",
+    "cal": "julian",
+    "s": 0
+   },
+   "rel": [
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "made_in",
+     "place/konya",
+     {
+      "cert": "attributed by the holder",
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/seljuks-and-beyliks",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_area",
+     "area/central-anatolia-region",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "08.185a, b",
+     "s": 0
+    },
+    {
+     "k": "title, in the holder's words",
+     "v": "Shaped Tiles in the 'Cuerda Seca' Technique",
+     "s": 0
+    },
+    {
+     "k": "date, in the holder's words",
+     "v": "late 14th century",
+     "s": 0
+    },
+    {
+     "k": "material",
+     "v": "Stonepaste; polychrome glaze within black wax resist outlines (cuerda seca technique)",
+     "s": 0
+    },
+    {
+     "k": "dimensions",
+     "v": "Tile a: H. 47.8 cm, W. 28.1 cm; tile b: H. 47 cm, W. 27.6 cm",
+     "s": 0
+    },
+    {
+     "k": "where it comes from, in the holder's words",
+     "v": "Attributed to Konya",
+     "s": 0
+    },
+    {
+     "k": "credit line",
+     "v": "Rogers Fund, 1908",
+     "s": 0
+    }
+   ],
+   "img": [
+    "media/met-445345"
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/metadata/445345.json",
+     "loc": "08.185a, b",
+     "url": "https://www.metmuseum.org/art/collection/search/445345"
+    },
+    {
+     "id": "source/turkey-museum",
+     "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
+    }
+   ],
+   "imp": 2
+  },
+  {
+   "id": "media/met-445345",
+   "kind": "photograph",
+   "label": "Two shaped tiles in the cuerda seca technique",
+   "desc": "Two tall tiles side by side that form one arch: leaves in turquoise and white on dark blue, a yellow frame, and white interlacing bands outside it",
+   "rel": [
+    [
+     "depicts",
+     "object/shaped-tiles-cuerda-seca-met-08-185"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Rogers Fund, 1908",
+   "page": "https://www.metmuseum.org/art/collection/search/445345",
+   "src": [
+    {
+     "id": "source/met",
+     "line": "met-open-access/images/445345.jpg"
+    }
+   ]
+  }
+ ]
+}
