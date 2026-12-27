@@ -104,9 +104,9 @@ direction, and isolated.
   its time: obsidian for the first villages, basalt, bronze green, marble, porphyry, the turquoise of Seljuk tile, the
   cobalt and red of Iznik, concrete grey for today. The body of a band stays the page ground, so text contrast is the
   same at every level.
-- **Type.** One book face for reading that holds Latin, Turkish and Greek in one design, because those run through
-  most levels. One plain face for the interface. Armenian and Ottoman Turkish each get a face that matches the reading
-  face in weight. The measured choice is in `04-design-system.md`.
+- **Type.** One book face for reading that holds Latin and Turkish. Greek is set in Noto Serif, because the reading
+  face holds no Greek letters. One plain face for the interface. Armenian and Ottoman Turkish each get a face that
+  matches the reading face in weight. The measured choice is in `04-design-system.md`.
 - **Motion.** Only two movements exist. Down and Up move along the page. Across slides the level sideways. Both stop
   at once for a visitor who asks for reduced motion.
 
