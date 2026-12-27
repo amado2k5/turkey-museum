@@ -173,3 +173,25 @@ Troy is told by a Greek of this land, and no label had a place for Strabo. The j
 **To reverse.** Take the row or the label out of `05-editorial-frames.md`, and the page with its frame in
 `schema/perspectives.json`, its card and its line in `content/reviews/pages.json`; put the old words back into the
 journey. A line on the map needs a new decision in the engine first.
+
+## D14 · The emblem, and the links to Volunteer, Shop and Donate
+
+**Decided** on 27 December 2026. The founder asked for an emblem in every place where one belongs, the address
+turkey@islam.museum on About, a page for volunteers and a page for gifts of this museum's own, and links to both and to
+shop.islam.museum on every page. How this museum does it:
+
+- The emblem is a drawing from ChatGPT, `site/static/emblem.svg`: a trench cut through three layers of ground, from the
+  second of two rounds. The first showed three stacked sheets. The colophon says so, and the page on the making of the
+  museum says that no picture of a place, a person or a find was made by AI.
+- The three links are a second list in the header, "Help this dig", and a fourth group in the footer. The six words of the
+  design stay as they are, so `site/design.json` and its copy in the engine do not change.
+- The page for volunteers reads what is missing from the records and types no figure.
+- The address, the shop and the seven ways to give stand in `site/giving.json`. The ways belong to islam.museum.
+- The list of the rulers of a state has a plain link on the page of the state. It had none.
+
+**Why.** The founder's words of 27 December 2026. A visitor who looks for the collection must not take a link to a shop for
+a part of it, so the three stand apart.
+
+**To reverse.** Take `HELP` out of the header and the footer in `site/theme/shell.ts`. The pages keep their addresses; if
+they go, `schema/former.json` and `site/addresses.lock` need a line for each. For another emblem, change `emblem.svg` and
+run `node tools/static.mjs --drawn`.

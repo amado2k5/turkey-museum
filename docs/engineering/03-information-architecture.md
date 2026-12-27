@@ -67,6 +67,8 @@ Finding
 
 About the museum
 /about/                              About this dig
+/about/volunteer/                    Volunteer on this dig
+/about/donate/                       Donate to keep the dig open
 /about/method/                       how it was made
 /about/sources/                      sources
 /about/licences/                     licences and credits
@@ -80,6 +82,7 @@ Files that are not pages for reading
 /404.html                            the page for a wrong address
 /sitemap.xml   /sitemaps/pages-<nn>.xml
 /robots.txt    /llms.txt    /share.jpg
+/emblem.svg    /favicon.svg    /apple-touch-icon.png    the emblem of the museum
 /data/index.json   /data/<file>      the open data
 /search/index.json and the files below /search/idx/, /search/sk/, /search/text/    the engine's index
 /find/levels/<key>.json              which older name belongs to which level
@@ -820,14 +823,16 @@ Pages under the frames of kinds D, E, F and G are not quiet pages. They keep the
 
 | Page | What stands on it, in order |
 |---|---|
-| `/about/` | "About this dig": the idea; what the museum holds, in numbers; the pages below; its family |
+| `/about/` | "About this dig", beside the large emblem: the idea; what the museum holds, in numbers; "Write to the museum" with the address turkey@islam.museum; the pages below; its family |
+| `/about/volunteer/` | "Volunteer on this dig", beside the large emblem: what a dig is here; "Where the section is still empty", read from the records (the oldest level, the regions without a record, the finds of one holder, the scripts); what a visitor can do; how to begin |
+| `/about/donate/` | "Donate to keep the dig open", beside the large emblem: where the gift goes; the seven ways to give of islam.museum; who handles the payment; help without a gift |
 | `/about/method/` | How this museum was made: AI agents built it under the direction of the founder of islam.museum; the second reader is an AI model. How levels were dated; how records are made; labelled accounts; pictures not shown |
 | `/about/sources/` | What counts as a source; the collections of data, each with its licence |
 | `/about/licences/` | The licence of the texts, of the data and of the pictures |
 | `/about/cite/` | How to cite a page, a find and the museum; the day of this state of the museum |
 | `/about/accessibility/` | What was tested, on which screens; what does not work yet |
-| `/about/privacy/` | No cookies, no accounts; what the browser keeps; the script that the host adds |
-| `/about/colophon/` | Who built it, the AI models included; the typefaces and their licences; the code |
+| `/about/privacy/` | No cookies, no accounts; what the browser keeps; the script that the host adds; what happens with a letter, and on the pages of the shop and the services for gifts |
+| `/about/colophon/` | Who built it, the AI models included; where the emblem comes from; the typefaces and their licences; the code |
 | `/about/data/` | The files to download, each with its class, count, size and terms |
 
 - **Blocks of each:** the title, one sentence, the parts of the table, "Ways on".
@@ -835,6 +840,9 @@ Pages under the frames of kinds D, E, F and G are not quiet pages. They keep the
   `holdingsLine`; `repositoryUrl`; the `source` records of the kinds `dataset` and `museum-collection`. Every number
   stands in a `data-claim` element, which the check `claims` compares with the data.
 - **Fields:** `source`: `label`, `kind`, `facts`.
+- **The address for letters, the shop and the ways to give** stand in one file, `site/giving.json`. No template types one.
+- **What a page for volunteers names as missing** is read at each build. A region that gets its first record leaves the
+  list by itself.
 - **The script that the host adds:** `/.webmcp/bridge.js` is named on the privacy page.
 - **Without scripts:** complete.
 - **Title and description:** the title of each page; its first sentence.
@@ -871,7 +879,16 @@ In this order:
 | 5 | People | `/person/` |
 | 6 | Scripts | `/script/` |
 | 7 | Stories | `/story/` |
-| 8 | Dig for a place or a name (field) | `/find/` |
+| 8 | Volunteer | `/about/volunteer/` |
+| 9 | Shop | `https://shop.islam.museum/` |
+| 10 | Donate | `/about/donate/` |
+| 11 | Dig for a place or a name (field) | `/find/` |
+
+- The emblem stands before the name, inside the same link. It is decoration there: the name is the words of the link.
+- Volunteer, Shop and Donate are a second list of links, "Help this dig", so that nobody takes them for parts of the
+  collection. They are no words of the design file, which names the parts of the museum only.
+- **From 640 px up** the header has two rows: the emblem, the name and the field; then the six words at the left and the
+  three links at the right.
 
 - The word of the current page has `aria-current="page"`. On a record page, the word of its class has the mark by a
   class on the body, `under-<word>`, because the engine's check knows `aria-current="page"` alone: Dig for places,
@@ -883,9 +900,10 @@ In this order:
   fills the header. The fields that answer while the visitor types stand in the main part of the home page, Dig, Find
   and the page for a wrong address. On those four pages the header has the link "Dig for a place or a name" and no second field.
 - **On a phone upright,** the name and "Dig for a place or a name" stand in the first row. The field becomes a link with the same
-  words to `/find/`. The six words stand in the rows below it and wrap. There is no menu button, so nothing is hidden
+  words to `/find/`. The six words stand in the rows below it and wrap. Under a thin rule
+  the three links have a row of their own. Where the first row is too narrow, the link to the field moves below the name. There is no menu button, so nothing is hidden
   and no script is needed.
-- **On a phone on its side,** all stands in one row where it fits, and wraps where it does not.
+- **On a phone on its side** the header has the two rows that it has from 640 px up.
 - The header scrolls away with the page. Only the heading of the level stays.
 
 ### 3.2 The footer
@@ -895,11 +913,14 @@ In this order:
 | About this dig | About, How it was made, How to cite, Accessibility, Privacy, Colophon |
 | Sources and licences | Sources, Licences and credits, All sources from A to Z |
 | Open data | Download the records, Source code, Every list, The map, Ties |
+| Help this dig | Volunteer, Shop, Donate, turkey@islam.museum |
+
+The emblem and the name of the museum stand above the groups.
 
 The addresses are those of section 1. "All sources from A to Z" is `/list/source/`. "Every list" is `/list/`. "Source
 code" is `repositoryUrl()`.
 
-Below the three groups stand one line on the licence of the texts and the data, and one line "Museums of the same
+Below the four groups stand one line on the licence of the texts and the data, and one line "Museums of the same
 family", with islam.museum and the sisters that are live (`family()`). When no sister is live, only islam.museum
 stands there. The last thing in the footer is the theme switch (section 3.5).
 
@@ -1071,6 +1092,7 @@ in. So this choice is made before the first deploy.
 
 **Navigation**
 
+- Volunteer, Shop and Donate stand apart from the six words, and in a group of the footer.
 - The field in the header leads to `/find/`; only a field in the main part answers while the visitor types.
 - The header has no menu button and does not stay on the screen.
 - The place line and the band at the left edge say where the visitor is.

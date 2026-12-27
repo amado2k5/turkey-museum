@@ -1,11 +1,11 @@
 // Writes the files that stand at the root of the site, from site/design.json, museum.json and schema/periods.json:
 //
-//   node tools/static.mjs            site/static/favicon.svg
+//   node tools/static.mjs            site/static/favicon.svg, a copy of the emblem
 //   node tools/static.mjs --drawn    also apple-touch-icon.png (180 by 180) and share.jpg (1200 by 630), drawn by the browser of the
 //                                    engine's Playwright with the museum's own faces
 //
-// The mark is a section: bands one on another, each in the material of its time. The card is Marble ground with the name in Spectral and
-// a depth scale with five ticks at the left edge (docs/engineering/04-design-system.md, section 9).
+// The emblem, site/static/emblem.svg, is a drawing and no tool writes it (docs/engineering/decisions.md, D14). The card is Marble ground with the name in Spectral and
+// a depth scale with five ticks at the left edge, and the emblem above the name (docs/engineering/04-design-system.md, section 9).
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
@@ -18,11 +18,13 @@ const design = json('site/design.json');
 const { title, tagline, lang } = json('museum.json');
 const c = design.themes.light.tokens;
 
-const BANDS = [[c.matConcrete, 10], [c.matCobalt, 15], [c.matTile, 13], [c.matPorphyry, 26]];
-let y = 0;
-const mark = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">${BANDS.map(([fill, height]) => { const r = `<rect y="${y}" width="64" height="${height}" fill="${fill}"/>`; y += height; return r; }).join('')}${[10, 25, 38].map((at) => `<rect y="${at - 1}" width="64" height="2" fill="${c.ground}"/>`).join('')}</svg>\n`;
+const emblem = readFileSync(join(OUT, 'emblem.svg'), 'utf8');
+/** The colour of the tile of the emblem: a phone cuts its own corners, so the icon has the tile up to its edges. */
+const tile = /<rect\b[^>]*\bfill=["'](#[0-9a-f]{6})["']/i.exec(emblem)?.[1];
+if (!tile) throw new Error('the emblem has no tile: its first <rect> gives the ground of the icon');
+const picture = `data:image/svg+xml;base64,${Buffer.from(emblem).toString('base64')}`;
 mkdirSync(OUT, { recursive: true });
-writeFileSync(join(OUT, 'favicon.svg'), mark);
+writeFileSync(join(OUT, 'favicon.svg'), emblem);
 
 if (process.argv.includes('--drawn')) {
   const { chromium } = createRequire(join(ROOT, '.engine', 'package.json'))('playwright');
@@ -43,9 +45,10 @@ body { margin: 0; width: 1200px; height: 630px; background: ${c.ground}; color: 
 .scale div::after { bottom: -2px; }
 .scale div:first-child i::after { top: -2px; }
 .text { align-self: center; padding: 0 80px; }
+img { display: block; width: 132px; height: 132px; margin-bottom: 28px; }
 h1 { font: 600 108px/1.1 "${reading}"; margin: 0; }
 p { font: 400 36px/1.4 "${words}"; color: ${c.ink2}; margin: 28px 0 0; }
-</style><div class="scale">${hatch.map((x, i) => `<div class="b${i}"><i></i></div><style>.b${i} { --h: ${x}; }</style>`).join('')}</div><div class="text"><h1>${title}</h1><p>${tagline}</p></div></html>`;
+</style><div class="scale">${hatch.map((x, i) => `<div class="b${i}"><i></i></div><style>.b${i} { --h: ${x}; }</style>`).join('')}</div><div class="text"><img src="${picture}" alt=""><h1>${title}</h1><p>${tagline}</p></div></html>`;
   const browser = await chromium.launch();
   try {
     const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
@@ -54,7 +57,7 @@ p { font: 400 36px/1.4 "${words}"; color: ${c.ink2}; margin: 28px 0 0; }
     if (!ready) throw new Error('the faces of the museum did not load into the card');
     await page.screenshot({ path: join(OUT, 'share.jpg'), type: 'jpeg', quality: 88 });
     await page.setViewportSize({ width: 180, height: 180 });
-    await page.setContent(`<!doctype html><style>body { margin: 0; } svg { display: block; width: 180px; height: 180px; }</style>${mark}`);
+    await page.setContent(`<!doctype html><style>body { margin: 0; background: ${tile}; } img { display: block; width: 180px; height: 180px; }</style><img src="${picture}" alt="">`);
     await page.screenshot({ path: join(OUT, 'apple-touch-icon.png') });
   } finally { await browser.close(); }
 }
