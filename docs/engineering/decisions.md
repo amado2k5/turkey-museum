@@ -195,3 +195,21 @@ a part of it, so the three stand apart.
 **To reverse.** Take `HELP` out of the header and the footer in `site/theme/shell.ts`. The pages keep their addresses; if
 they go, `schema/former.json` and `site/addresses.lock` need a line for each. For another emblem, change `emblem.svg` and
 run `node tools/static.mjs --drawn`.
+
+## D15 · The base lists (order T-01)
+
+**Decided** on 27 December 2026 with the order `docs/work-orders/T-01-base-lists.md`, whose rows stand letter by letter in
+`schema/`. What the order left open, or what had changed since it was written:
+
+- `schema/sources.json` held 76 rows when the order began, not the slice's 21: the framed pages had added theirs. The 29
+  rows of the order are added and none is taken out, so there are 105, not 50.
+- `source/iaph2007` has `"terms": "CC BY 4.0"`, not “CC BY 2.5”: the lines of the harvest manifest say 4.0.
+- `source/walters` keeps `cc0`: the first manifest line of that source is a withdrawn path without a licence text, and the
+  live lines say CC0 1.0.
+- A place without a frame now prints its tension cards behind its account, and their sources are numbered after those of
+  the page (`cardsOf` in `site/theme/quiet.ts`).
+- A group without a page says “Its page is not written yet.” in the lists, as a line of its row.
+
+**Why.** The order, and the rule that a manifest line that says otherwise is right.
+
+**To reverse.** Take the rows out of the schema files and run `museum ingest base --on <day>`.

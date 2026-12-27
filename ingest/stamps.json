@@ -4,43 +4,43 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "e6cdb483341a0342df8a5e42e0dfdaa22805a635439e7c85d2b32186c03c283a",
+   "inputs": "afc34dc07dd2964ac5a0ddca62e607104837e3611d9757baec049f0378119db4",
    "after": ""
   },
   {
    "name": "first-records",
-   "inputs": "0c0b7b423f097b762c4126632638b51cc7e1b2480ce673baa5f7498453d45eee",
-   "after": "4d37e29faef029b30a11403a443bbeb39f0201bc604a2c1bce3bab91077dabc8"
+   "inputs": "e1d2b6783e02b8b05a69cea1079c93e64630b87e804fb84bd2de04e677bf1ad2",
+   "after": "b46630a448c4361d16d3adc12d5e3224880074eaea58d9b637eddf9934476b3e"
   },
   {
    "name": "places-of-belief",
-   "inputs": "58c99dcc859b078247c1f47e3b4a191bc52223fbc84409e72e1f513c092ddfbe",
-   "after": "2471938c6daa38ae1ff0facc469a1d4190fd42585663fe06bef1c1827e823549"
+   "inputs": "78bc9f13c38d407119f7fbe0afc10b6a06fb78937fcba53c420f64346db7ab84",
+   "after": "05104608afe95b8b42b533f5ee678e0a2fc2a8e4d384f4041d4171e8aa2d186b"
   },
   {
    "name": "end-of-the-caliphate",
-   "inputs": "16fef3c3f8e984f8c1784cb7d1ac51d3b05693a79572d7bd6bf411dda68e2921",
-   "after": "7ec8b7af6f046741b7e5c38edd16224f3eade8ab0516ab523d061d407d06e29b"
+   "inputs": "adf3f21a13a5c3fe84a1d9d86e41e4bcffc9d8f57451c28f9f39577d175b4ad0",
+   "after": "a5ed8b6cb53d2da125ca336b5f6de8acc69a7f1abfd49dc7b58aeb0cdd848d3b"
   },
   {
    "name": "finds-abroad",
-   "inputs": "aa232325124441f9ca503049a047485291a20e834b2915a0e86eb2180daec2b4",
-   "after": "65939e3cbbf4daf266be3e8af7a13f49160ce66f94c0aa03372c105c13a91388"
+   "inputs": "84ac887116ba1faa21887fc871f0b987975d938d359ecb0c6289ac2af1217a73",
+   "after": "1424c024287473099f0271a325d4c5f1039dc27a523db07caec1cf0179d81223"
   },
   {
    "name": "communities",
-   "inputs": "52a19101bff0aa708fb2477bf705a23601bcd643ed50072d7619c4b7b3087894",
-   "after": "f038f9c9a576b278ded23bd9ad838934edd620d85106f231bfaf460056d757e3"
+   "inputs": "eaf24322dfb0f9052bb725b429dfe39829ef3768a6f517c508f02db9f5fb753d",
+   "after": "6b1b25e2b5eead1504b890983044f926a05bd5475fc6f37401e73364dad75d4c"
   },
   {
    "name": "hatay",
-   "inputs": "92a7cc521468a789a707e4e5ee86f2297350d33162883e2d97af6f4d7c8badf4",
-   "after": "df9fe5f176c3655317036d812fd9b3196679b39c5f400eba0d023074da6c362e"
+   "inputs": "7185565244ce77438155ccc4623006369f1634afa8dcdece9b82744327e6fa70",
+   "after": "f7a99906d68f1623027550f53f87b1067dc99697f9b02bbef0d9b6dffb4750da"
   },
   {
    "name": "conflict-since-1984",
-   "inputs": "d4b2c2e22932f8d12ac85f22bd202e1cfc6b4d290882964339306e373b52694d",
-   "after": "a5bf481f51f56345279ae5ea60e0f09a138d598d6ade00ae3f01d0f9637412bc"
+   "inputs": "fc3ece480e15e43e471fdc717becc98242afe74f60bd183c5ba5015fc8485c93",
+   "after": "8f13ecabfb01dbf545a57e5f7e2be73013ce59c26ec3db85a3dccf65c61a6dd7"
   }
  ]
 }
