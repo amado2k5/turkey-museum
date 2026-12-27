@@ -52,7 +52,7 @@ function stateBlock(store: Store, v: RecordView): ClassBlock {
   const places = groupsOf(v, ['i-capital_of-place', 'i-under_state-place', 'i-related_to-place', 'o-related_to']).flatMap((g) => g.list).filter((x) => x.cls === 'place');
   const seats = new Set(r.inb.filter((e) => e[0] === 'capital_of').map((e) => e[1]));
   return {
-    body: h`${block('rulers', t('tl.rulers'), reigns.length ? h`<ol class="rows rulers">${reigns.map((x) => plainRow(hasPage(store, x.rec) ? x.rec.url : undefined, x.rec.label, years(x)))}</ol>` : '')}${
+    body: h`${block('rulers', t('tl.rulers'), reigns.length ? h`<ol class="rows rulers">${reigns.map((x) => plainRow(hasPage(store, x.rec) ? x.rec.url : undefined, x.rec.label, years(x)))}</ol>${groupsOf(v, ['i-ruler_of-person', 'i-ruler_of']).filter((g) => g.rest).map((g) => more(g.url, t('tl.rulers.list')))}` : '')}${
       block('places', t('tl.placesOfState'), places.length ? h`<ul class="rows">${[...new Set(places)].map((x) => row(store, rowOf(store, x, { from: r.id }), seats.has(x.id) ? t('tl.seat') : ''))}</ul>` : '')}`,
     skip: ['i-ruler_of-person', 'i-ruler_of', 'i-capital_of-place', 'i-under_state-place', 'i-related_to-place', 'o-related_to'],
   };

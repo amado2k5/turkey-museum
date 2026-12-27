@@ -31,6 +31,20 @@ test('header, moves, field and footer use the words of the design', () => {
   assert.deepEqual(['about', 'sources', 'data'].map((k) => strings[`tl.foot.${k}`]), design.words.footer);
 });
 
+test('the address, the shop and the ways to give are those of the family, and every page links to them', () => {
+  const giving = JSON.parse(read('site/giving.json'));
+  assert.equal(giving.email, 'turkey@islam.museum');
+  assert.equal(giving.shop, 'https://shop.islam.museum/');
+  assert.deepEqual(giving.ways.map((w) => new URL(w.url).hostname), ['www.paypal.com', 'www.gofundme.com', 'www.launchgood.com', 'buymeacoffee.com', 'www.patreon.com', 'github.com', 'build-islam-museum.raiselysite.com']);
+  assert.deepEqual(['volunteer', 'shop', 'donate'].map((k) => strings[`tl.help.${k}`]), ['Volunteer', 'Shop', 'Donate']);
+  const shell = read('site/theme/shell.ts');
+  for (const part of ['function header', 'function footer']) assert.match(shell.slice(shell.indexOf(part), shell.indexOf('</' + part.slice(9), shell.indexOf(part))), /HELP\.map/, `${part} has no links to help`);
+});
+
+test('the browser tab shows the emblem', () => {
+  assert.equal(read('site/static/favicon.svg'), read('site/static/emblem.svg'), 'run: node tools/static.mjs --drawn');
+});
+
 test('each face of the design has a file, and the sign has one of its own', () => {
   const fonts = JSON.parse(read('site/fonts/fonts.json'));
   for (const face of [design.faces.reading, design.faces.interface, ...design.faces.arabic]) assert.ok(fonts.some((f) => f.family === face), `${face} has no file`);

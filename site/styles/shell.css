@@ -1,12 +1,20 @@
 /* The skip links, the header and the footer. They are the same on every page. */
 .skip { position: absolute; left: var(--space-16); top: var(--space-8); z-index: 3; background: var(--ground); padding: var(--space-8) var(--space-16); font: 600 var(--interface)/1.6 var(--face-interface); transform: translateY(-200%); }
 .skip:focus { transform: none; }
-.site-head { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--space-24); padding: var(--space-4) var(--space-16); border-bottom: 1px solid var(--rule); font-family: var(--face-interface); font-size: var(--interface); }
+.site-head { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--space-8); padding: var(--space-4) var(--space-16); border-bottom: 1px solid var(--rule); font-family: var(--face-interface); font-size: var(--interface); }
 .site-head a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: none; }
 .site-head a:hover { text-decoration: underline; }
-.site-head .home { font: var(--heading) var(--step-1)/1.2 var(--face-reading); }
+.site-head .home { gap: var(--space-8); font: var(--heading) var(--step-1)/1.2 var(--face-reading); }
+/* On a phone the emblem, the name and the link to the field share the first row from 390 px on. */
+@media (max-width: 39.99rem) { .site-head .home { font-size: calc(var(--step-1) * 0.93); } }
+.emblem { flex: none; width: 1.75rem; height: 1.75rem; }
+/* The large emblem stands at the right of the title and adds no height above it. */
+.emblem-large { float: right; width: 5.5rem; height: 5.5rem; margin: 0 0 var(--space-16) var(--space-16); }
+.record-head:has(.emblem-large) { display: flow-root; }
 .site-head nav ul { display: flex; flex-wrap: wrap; }
 .site-head nav a { padding-inline: var(--space-8); min-width: 44px; justify-content: center; }
+.site-head .words { flex: 1 0 100%; }
+.site-head .help { flex: 1 0 100%; border-top: 1px solid var(--rule); }
 .site-head nav li:first-child a { margin-inline-start: calc(-1 * var(--space-8)); }
 .site-head nav a[aria-current],
 .under-dig .to-dig, .under-levels .to-levels, .under-finds .to-finds, .under-people .to-people, .under-scripts .to-scripts, .under-stories .to-stories { box-shadow: inset 0 -3px var(--ink); font-weight: 600; }
@@ -21,9 +29,18 @@
 .foot-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: var(--space-24); }
 .site-foot h2 { font: 600 var(--step-0)/1.2 var(--face-interface); }
 .site-foot a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+.foot-name { display: flex; align-items: center; gap: var(--space-12); margin-bottom: var(--space-24); font: var(--heading) var(--step-1)/1.2 var(--face-reading); }
+.foot-name .emblem { width: 3rem; height: 3rem; }
 .foot-line { max-width: var(--measure); margin-top: var(--space-24); }
 .foot-family { display: flex; flex-wrap: wrap; align-items: center; column-gap: var(--space-16); margin-top: var(--space-16); }
 .site-foot .switch { margin-top: var(--space-24); }
+/* From here on the six words and the three links share one row: the words at the left, the links at the right. */
+@media (min-width: 40rem) {
+  .site-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+  .site-head .words { grid-area: 2 / 1; }
+  .site-head .help { grid-area: 2 / 2; justify-self: end; border-top: 0; }
+  .site-head .find, .site-head .find-link { grid-area: 1 / 2; justify-self: end; }
+}
 @media (min-width: 64rem) {
   .site-head .find { display: flex; align-items: center; }
   .site-head .find-link { display: none; }
@@ -31,4 +48,14 @@
   .own-field .site-head .find-link { display: inline-flex; }
   .site-head .find input { width: 11rem; }
 }
-@media (min-width: 48rem) { .site-head, .site-foot { padding-inline: var(--space-24); } }
+@media (min-width: 48rem) {
+  .site-head, .site-foot { padding-inline: var(--space-24); }
+  .emblem { width: 2rem; height: 2rem; }
+  .emblem-large { width: 8rem; height: 8rem; }
+}
+/* A phone on its side: the two rows of the header together are as high as one row elsewhere, so the page begins as early as it can. */
+@media (max-height: 479px) {
+  .site-head { padding-block: 0; }
+  .site-head a { min-height: 28px; }
+  .site-head .emblem { width: 1.5rem; height: 1.5rem; }
+}

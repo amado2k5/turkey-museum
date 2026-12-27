@@ -206,7 +206,22 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - The header: Dig, Levels, Finds, People, Scripts, Stories. The field in it says "Dig for a place or a name". The
   move words: Down, Up, Across.
 - The caption that says where a thing is kept: "Now in <holder>, <city>". It never has "From here." before it.
-- The footer has this museum's own words: "About this dig", "Sources and licences", "Open data".
+- The footer has this museum's own words: "About this dig", "Sources and licences", "Open data", and "Help this dig" for
+  Volunteer, Shop, Donate and the address for letters.
+
+### 3.2 The emblem
+
+- A trench, cut down in steps through three layers of ground. The drawing is `site/static/emblem.svg`. It stands on a
+  marble tile of its own, so one drawing serves both themes. It is not redrawn, turned, coloured anew or cut.
+- ChatGPT drew it in two rounds. The first drawing showed three sheets, one above the other. The second shows the trench,
+  and it is the one in use.
+- It stands in the header before the name, in the footer above the groups, large on About, Volunteer and Donate, in the
+  browser tab, on the start screen of a phone, and on the preview card.
+- `favicon.svg`, `apple-touch-icon.png` and the emblem on `share.jpg` are made from it: `node tools/static.mjs --drawn`.
+- Sizes: 32 px in the header (28 px on an upright phone, 24 px on a phone on its side), 48 px in the footer, 128 px at the
+  right of the title of About, Volunteer and Donate (88 px on a phone). It adds no height to a page. All sizes are set in
+  `rem` and grow with the text. The browser tab shows it at 16 px.
+- It is decoration beside the name and has an empty text alternative. It is never a pattern and never a button alone.
 
 ## 4. Motion
 
@@ -245,7 +260,8 @@ Running text (step 0) grows with the width of the screen, and every other size g
 
 - The focus ring is 3 px in the `focus` colour, 2 px away from the control, on every control and link. It is never
   removed. On a block of the `accent` colour it takes `focus_on_accent`. It has 3 to 1 on every ground (section 1.1).
-- A control is at least 44 by 44 px. A link in running text is exempt, as WCAG allows.
+- A control is at least 44 by 44 px. A link in running text is exempt, as WCAG allows. On a screen lower than 480 px the
+  links of the header are 28 px high, so that its two rows leave room for the page.
 - A part that a script fills has three designed states: an answer, an empty answer, and the service away. The words
   of each are in `03-information-architecture.md`. In the third state the page gives a plain link that does the
   same work without the service.
@@ -274,8 +290,8 @@ A page about painful history carries `data-tone="quiet"`. On it:
 
 ## 9. The preview card
 
-`/share.jpg`, a JPEG of 1200 by 630 px: Marble ground, the name in Spectral, and a depth scale with five ticks at
-the left edge. A record with a picture that may be shown uses that picture, cut by the engine. A record under a
+`/share.jpg`, a JPEG of 1200 by 630 px: Marble ground, the name in Spectral, the emblem above it, and a depth scale with five
+ticks at the left edge. A record with a picture that may be shown uses that picture, cut by the engine. A record under a
 frame, or with a caution flag, uses `/share.jpg`.
 
 ## 10. What this design does not use

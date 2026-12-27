@@ -45,6 +45,7 @@ instrument: where you are on it is when you are.
 
 Header words: **Dig** (places), **Levels**, **Finds** (objects), **People**, **Scripts**, **Stories**, and the search
 field. The footer has three groups with this museum's own words: "About this dig", "Sources and licences", "Open data".
+A fourth, "Help this dig", and three links in the header lead to Volunteer, Shop and Donate (decision D14).
 
 ## 4. Time: the levels
 
