@@ -1,0 +1,32 @@
+{
+ "by": "Claude Opus 5.6",
+ "written": "2026-12-27",
+ "question": "Where did the Seven Sleepers sleep?",
+ "agreed": "Christians and Muslims both tell of them {cite:hasluck-christianity-islam page 309}, and more than one cave in Turkey is shown as theirs {cite:hasluck-christianity-islam pages 314–318}.",
+ "open": "Which cave the first story meant. No text older than the Syriac one from before 522 is known to Hasluck {cite:hasluck-christianity-islam page 310}.",
+ "readings": [
+  {
+   "label": "Academic debate",
+   "says": "Hasluck reports a shrine at Yarpuz, west of Elbistan. The people called the town Efsus, which was confused with Ephesus {cite:hasluck-christianity-islam page 318}. Tozzi Di Marco places the event behind the story at Ephesus {cite:tozzi-di-marco-three-caves the abstract}.",
+   "sources": [
+    "source/hasluck-christianity-islam",
+    "source/tozzi-di-marco-three-caves"
+   ]
+  },
+  {
+   "label": "As Christian tradition tells it",
+   "says": "In a cave in a mountain by Ephesus, where a church was built over them, writes Michael the Syrian {cite:michael-syrian-chronicle-2 pages 17–21}.",
+   "sources": [
+    "source/michael-syrian-chronicle-2"
+   ]
+  },
+  {
+   "label": "As Islamic tradition tells it",
+   "says": "In Mount Raqim near Amorium {cite:mustawfi-nuzhat-al-qulub page 185}, or in a mountain on the frontier of Tarsus {cite:mustawfi-nuzhat-al-qulub page 263}. Mustawfi gives both. At Tarsus it is told that the cave is the one in the hill north of the town {cite:tarsus-ashab-i-kehf the page}.",
+   "sources": [
+    "source/mustawfi-nuzhat-al-qulub",
+    "source/tarsus-ashab-i-kehf"
+   ]
+  }
+ ]
+}

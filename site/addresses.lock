@@ -44,13 +44,19 @@
 /list/person/kind/person/
 /list/place/
 /list/place/a/
+/list/place/e/
 /list/place/k/
+/list/place/kind/ancient-city/
 /list/place/kind/city/
 /list/place/s/
 /list/route/
 /list/source/
+/list/source/a/
 /list/source/c/
+/list/source/d/
 /list/source/e/
+/list/source/f/
+/list/source/g/
 /list/source/h/
 /list/source/i/
 /list/source/j/
@@ -65,6 +71,7 @@
 /list/source/m/
 /list/source/n/
 /list/source/p/
+/list/source/q/
 /list/source/r/
 /list/source/s/
 /list/source/t/

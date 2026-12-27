@@ -6,7 +6,9 @@
   "Official position of Greece",
   "Official position of Turkey",
   "The Greek Orthodox (Rum) community's own account",
-  "The exchanged Muslims' own account"
+  "The exchanged Muslims' own account",
+  "As Christian tradition tells it",
+  "As Islamic tradition tells it"
  ],
  "frames": {
   "event/exchange-of-populations-1923": {
@@ -27,6 +29,21 @@
     "repatriation"
    ],
    "way_out": "place/konya"
+  },
+  "topic/the-seven-sleepers": {
+   "frame": "places-of-belief",
+   "kind": "E",
+   "order": "ancient",
+   "labels": [
+    "Academic debate",
+    "As Christian tradition tells it",
+    "As Islamic tradition tells it"
+   ],
+   "left_to_others": [
+    "myth",
+    "legend"
+   ],
+   "way_out": "place/ephesus"
   }
  }
 }

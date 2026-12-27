@@ -11,6 +11,12 @@
    "run": "selected",
    "stage": "objects",
    "list": "first"
+  },
+  {
+   "name": "places-of-belief",
+   "run": "selected",
+   "stage": "library",
+   "list": "places-of-belief"
   }
  ]
 }

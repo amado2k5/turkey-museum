@@ -209,6 +209,86 @@
    "url": "https://www.mfa.gov.tr/the-events-of-1915-and-the-turkish-armenian-controversy-over-history_-an-overview.en.mfa",
    "publisher": "Ministry of Foreign Affairs of Turkey",
    "terms": "No licence stated. Read and cited, not copied."
+  },
+  {
+   "id": "source/hasluck-christianity-islam",
+   "kind": "book",
+   "label": "F. W. Hasluck, Christianity and Islam under the Sultans, volume 1 (1929)",
+   "desc": "A study of the holy places of Turkey and of the visitors that they share, put together from the papers of the author",
+   "lic": "pd",
+   "url": "https://archive.org/details/christianityandi032456mbp",
+   "publisher": "Clarendon Press, Oxford",
+   "terms": "Public domain (published before 1931; US)"
+  },
+  {
+   "id": "source/le-strange-eastern-caliphate",
+   "kind": "book",
+   "label": "G. Le Strange, The Lands of the Eastern Caliphate (1905)",
+   "desc": "A geography of the lands of the caliphs after the Arab, Persian and Turkish geographers",
+   "lic": "pd",
+   "url": "https://archive.org/details/landsofeasternca00lest",
+   "publisher": "Cambridge University Press",
+   "terms": "Public domain (published before 1931; US)"
+  },
+  {
+   "id": "source/michael-syrian-chronicle-2",
+   "kind": "book",
+   "label": "Michael the Syrian, Chronicle, translated into French by J.-B. Chabot, volume 2 (1901)",
+   "desc": "The world chronicle of a patriarch of the Syriac church, who wrote in the twelfth century",
+   "lic": "pd",
+   "url": "https://archive.org/details/MichelLeSyrien2",
+   "publisher": "Ernest Leroux, Paris",
+   "terms": "Public domain (published before 1931; US)"
+  },
+  {
+   "id": "source/mustawfi-nuzhat-al-qulub",
+   "kind": "book",
+   "label": "Hamd-Allah Mustawfi, The Geographical Part of the Nuzhat-al-Qulub, translated by G. Le Strange (1919)",
+   "desc": "A geography in Persian by a Muslim author of the fourteenth century",
+   "lic": "pd",
+   "url": "https://archive.org/details/TheGeographicalPartOFTheNuzhatAlQulub",
+   "publisher": "E. J. Brill, Leiden",
+   "terms": "Public domain (published before 1931; US)"
+  },
+  {
+   "id": "source/zimmermann-seven-sleepers",
+   "kind": "article",
+   "label": "Norbert Zimmermann, “The Seven Sleepers of Ephesos: From the First Community Cemetery to a Place of Pilgrimage” (2019)",
+   "desc": "A study of the cemetery near Ephesus, in the volume Ephesos from Late Antiquity until the Late Middle Ages; only the parts that its page on Academia.edu shows as text were read",
+   "lic": "read-only",
+   "url": "https://www.academia.edu/41118540/The_Seven_Sleepers_of_Ephesos_From_the_First_Community_Cemetery_to_a_Place_of_Pilgrimage",
+   "publisher": "Austrian Archaeological Institute and Koç University",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/tozzi-di-marco-three-caves",
+   "kind": "article",
+   "label": "Anna Tozzi Di Marco, “Afşin, Tarsus ve Lice’de Yedi Uyurlar Geleneği (Ashab-ı Kehf)” (2024)",
+   "desc": "A comparison of three caves in Turkey, in the journal Edeb Erkan; the abstract alone was read",
+   "lic": "read-only",
+   "url": "https://edeberkan.com/dergi/article/view/108",
+   "publisher": "Edeb Erkan",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/tarsus-ashab-i-kehf",
+   "kind": "web-page",
+   "label": "District Governorship of Tarsus, “Eshab-ı Kehf”",
+   "desc": "The page of the district on the cave: the place, the mosque and the story as it is told at Tarsus",
+   "lic": "read-only",
+   "url": "https://www.tarsus.gov.tr/eshab-ikehf",
+   "publisher": "Tarsus Kaymakamlığı",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/quran",
+   "kind": "book",
+   "label": "The Qur’an",
+   "desc": "Cited by sura and verse alone; the citation leads to the reader of islam.museum, and no text of it is printed here",
+   "lic": "read-only",
+   "url": "https://islam.museum/",
+   "publisher": "islam.museum",
+   "terms": "Cited by its numbers, not copied."
   }
  ]
 }
