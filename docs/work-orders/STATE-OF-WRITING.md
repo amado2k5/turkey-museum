@@ -40,6 +40,17 @@ The set is not finished: no order may be started while this file is here. The la
 | T-80 | the import run again when the harvest is FINAL |
 | T-81 | the second language (needs the founder's answer) |
 
+## Next step
+
+Stopped by the founder on 27 December 2026. **Unfinished: no order is half written.** The orders that stand here passed the hard-block screen and `strip-held --check`; `check-orders` and `proof.py sources` have not been run, because the README and `proof.py` are missing. No pull request is open.
+
+1. T-55, T-55a, T-55b, in the form of T-50a; then T-30a and T-30b. New evidence for T-55, read in the harvest: the Seven Sleepers in the Christian tradition, Michael the Syrian, `MichelLeSyrien2` (file `michael_the_syrian2_djvu.txt`), p. 17 and 18; Noah's ark in the Islamic tradition, Mustawfi, `TheGeographicalPartOFTheNuzhatAlQulub`, p. 184 by its index (Mount Judi) and p. 190 (Ararat): open the pages first; Ararat in the Armenian Christian tradition, Chamich, `historyarmenia01avdagoog`, the first chapter. Not in hand: an Islamic text on the Seven Sleepers; a Sunni source on 1924; the academic view on the Lydian hoard and on the Pergamon Altar.
+2. T-01 to T-09a, T-31, T-40, T-40a, T-60 to T-81, from Syria's orders with Turkey's data.
+3. `README.md` with the passage on Chrome copied to the letter, `STATE.md`, `QUESTIONS.md`, `proof.py`, `waiting.mjs`. The orders that stand here point to parts of that README.
+4. All checks at 0, this file removed, one pull request.
+
+**For the lead:** `npm run engine` stops in this museum, because `engine.ref` in `museum.json` is a commit and `tools/engine.mjs` asks for a version. The headscarf and Hagia Sophia have no row in the frames: T-54a proposes both and waits for the founder. In the frames no row names the Greeks of 1914 to 1918 as a page of their own. `02-journeys.md`, near line 19, says "Find a place" where D3 says "Dig for a place or a name".
+
 ## Material for the missing orders
 
 Notes of the writer, 27 December 2026. They were read in the harvest, in the design or in Chrome; a row that says a source was not opened means it.

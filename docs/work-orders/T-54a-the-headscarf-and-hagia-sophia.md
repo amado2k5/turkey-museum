@@ -45,7 +45,7 @@ Two subjects that the founder named have no row in the frames. This order holds 
   | `the-headscarf` | `Finding of the European Court of Human Rights` | wished | Leyla Şahin v. Turkey, 10 November 2005: not opened | missing |
   | `the-headscarf` | `Academic debate` | needed | none known: the study that was opened (Nalbant, `https://books.openedition.org/pus/8955`) is silent on it | missing |
   | `the-headscarf` | `Official position of Turkey` | needed | none known. The report of Human Rights Watch of 5 June 2008 on the ruling of the Constitutional Court, `https://www.hrw.org/news/2008/06/05/turkey-constitutional-court-ruling-upholds-headscarf-ban`, was read; it is the word of an outside body and stands in the core | missing |
-  | `the-headscarf` | `The women who wore it: their own account` | needed | none known | missing |
+  | `the-headscarf` | `The excluded women's own account` | needed | none known | missing |
   | `hagia-sophia-after-1453` | `Academic debate` | needed | none known on 1934 and 2020 | missing |
   | `hagia-sophia-after-1453` | `Official position of Turkey` | needed | Ministry of Foreign Affairs, answer QA-68 of 25 July 2020 on the opening of Hagia Sophia for prayer, `https://www.mfa.gov.tr/sc_-68_-ayasofya-i-kebir-camii-i-serifi-nin-ibadete-acilmasina-yunanistan-da-gosterilen-tepkiler-hk-sc.en.mfa` | opened on 27 December 2026: the opening of 24 July 2020 and the answer to Greece |
   | `hagia-sophia-after-1453` | `The Greek Orthodox (Rum) community's own account` | needed | none known: the host of the patriarchate at Istanbul gave no answer | missing |
@@ -67,7 +67,7 @@ Two subjects that the founder named have no row in the frames. This order holds 
    **The frames,** for `frames` of `schema/perspectives.json`, letter by letter, and each label also into `labels`. The labels stand in the order that the engine asks for:
 
    ```json
-   "topic/the-headscarf":{"frame":"headscarf","kind":"A","order":"modern","labels":["Finding of the European Court of Human Rights","Academic debate","Official position of Turkey","The women who wore it: their own account"],"left_to_others":["reaction","symbol of a party"],"way_out":"period/republic"},
+   "topic/the-headscarf":{"frame":"headscarf","kind":"A","order":"modern","labels":["Finding of the European Court of Human Rights","Academic debate","Official position of Turkey","The excluded women's own account"],"left_to_others":["reaction","symbol of a party"],"way_out":"period/republic"},
    "topic/hagia-sophia-after-1453":{"frame":"hagia-sophia","kind":"A","order":"modern","labels":["Academic debate","Official position of Turkey","The Greek Orthodox (Rum) community's own account"],"left_to_others":["reconquest","the sword's right","theft"],"way_out":"monument/hagia-sophia"}
    ```
 
