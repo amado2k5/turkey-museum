@@ -20,12 +20,12 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests (own-manifest.jsonl)
 
-- 1 files, 17 lines, 17 different paths
+- 1 files, 21 lines, 21 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
 - 0 paths wait: their file is not finished
-- 17 paths are left to import
+- 21 paths are left to import
 - 0 lines cannot be read
 
 ## Not copied, by the class of the ground work (own-manifest.jsonl)
 
-- read-only: 12, such as `atelierslesc-1143.html`, `ceb-19978.html`, `ceb-20025.html`, `ceb-20122.html`, `jstor-daily-smyrna.html`, `ladas-exchange-of-minorities.txt`, `lozan-hakkimizda.html`, `lozan-kisaca-mubadele.html`, `lozan-mubadele-muzesi.html`, `lozan-mubadelenin-103-yili.html`
+- read-only: 15, such as `atelierslesc-1143.html`, `ceb-19978.html`, `ceb-20025.html`, `ceb-20122.html`, `jstor-daily-smyrna.html`, `ladas-exchange-of-minorities.txt`, `lozan-hakkimizda.html`, `lozan-kisaca-mubadele.html`, `lozan-mubadele-muzesi.html`, `lozan-mubadele-oykuleri.html`

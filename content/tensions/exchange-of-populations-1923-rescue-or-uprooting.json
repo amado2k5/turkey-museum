@@ -7,23 +7,24 @@
  "readings": [
   {
    "label": "Academic debate",
-   "says": "Ladas holds that nobody at Lausanne tried to find another way {cite:ladas-exchange page 725}. Pitsos and Dalègre write that all the delegations thought compulsion necessary, though they disliked it {cite:pitsos-dalegre paragraph 11}. Vardağlı finds “a consensus on the inadmissibility” of the agreement today {cite:vardagli-exchange paragraph 7}.",
+   "says": "The lesser harm: Nansen, as Pitsos and Dalègre report, held the sacrifices smaller than those that would come without any solution {cite:pitsos-dalegre paragraph 9}. Vardağlı writes that an agreed transfer was meant to secure the lives of refugees {cite:vardagli-exchange paragraph 6}, and Michailidis that Venizelos called the signing a “true redemption” {cite:michailidis-exchange paragraph 6}. An uprooting: Ladas writes of “the uprooting of over two million people”, in which he counts the exchange with Bulgaria too {cite:ladas-exchange page 3}, and holds that nobody at Lausanne tried to find another way {cite:ladas-exchange page 725}. The Greek delegation, Pitsos and Dalègre write, kept protesting against compulsion and gave way before the unbending stance of the Turkish one {cite:pitsos-dalegre paragraph 11}.",
    "sources": [
-    "source/ladas-exchange",
     "source/pitsos-dalegre",
-    "source/vardagli-exchange"
+    "source/vardagli-exchange",
+    "source/michailidis-exchange",
+    "source/ladas-exchange"
    ]
   },
   {
    "label": "The Greek Orthodox (Rum) community's own account",
-   "says": "An uprooting. In the archive of the Centre for Asia Minor Studies the refugees tell of the lost home, and one asks: “Why must we forget and lose all our memories that others ignore?” {cite:kapoli-archive paragraph 20}.",
+   "says": "The loss of a homeland {cite:kapoli-archive paragraph 21}. In the archive of the Centre for Asia Minor Studies one refugee asks: “Why must we forget and lose all our memories that others ignore?” {cite:kapoli-archive paragraph 20}.",
    "sources": [
     "source/kapoli-archive"
    ]
   },
   {
    "label": "The exchanged Muslims' own account",
-   "says": "A departure from the land of their birth, and a new life that had to be fought for {cite:lozan-mubadilleri kisaca-mubadele}. The foundation of the exchanged families asks that such pain may not be lived again, and remembers the exchanged of both sides {cite:lozan-mubadilleri blog/selanikte-ahde-vefa}.",
+   "says": "A compulsory exchange that took people from the land of their birth {cite:lozan-mubadilleri kisaca-mubadele}. They were driven out, the foreword to their foundation's book of stories says, “not because they were Turks, but because they were Muslims” {cite:lozan-mubadilleri yayinlarimiz/mubadele-oykuleri}.",
    "sources": [
     "source/lozan-mubadilleri"
    ]
