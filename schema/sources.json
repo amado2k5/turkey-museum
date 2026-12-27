@@ -101,9 +101,9 @@
    "terms": "Public domain (a publication of the United States government)"
   },
   {
-   "id": "source/johnson-roehr-smyrna",
+   "id": "source/halley-smyrna",
    "kind": "article",
-   "label": "S. N. Johnson-Roehr, “September 1922: The Great Fire of Smyrna”, JSTOR Daily, 22 September 2022",
+   "label": "Catherine Halley, “September 1922: The Great Fire of Smyrna”, JSTOR Daily, 22 September 2022",
    "desc": "A short article on the fire and on the dispute about who set it",
    "lic": "read-only",
    "url": "https://daily.jstor.org/september-1922-the-great-fire-of-smyrna/",
@@ -168,6 +168,26 @@
    "lic": "read-only",
    "url": "https://www.lozanmubadilleri.org.tr/",
    "publisher": "Lozan Mübadilleri Vakfı, Istanbul",
+   "terms": "No licence stated. Read and cited, not copied."
+  },
+  {
+   "id": "source/sabah-karadag",
+   "kind": "article",
+   "label": "Sabah, “90 yıl sonra toprağı öptü”, 27 January 2013",
+   "desc": "A newspaper report on the remembrance at Tuzla ninety years after the exchange, with the words of Lütfü Karadağ, who came from Ioannina as a child",
+   "lic": "read-only",
+   "url": "https://www.sabah.com.tr/yasam/90-yil-sonra-topragi-optu-2327912",
+   "publisher": "Sabah, Istanbul",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/mfa-events-1915",
+   "kind": "web-page",
+   "label": "“The Events of 1915 and the Turkish-Armenian Controversy over History: An Overview”",
+   "desc": "The position of Turkey on the word for the events of 1915, as its Ministry of Foreign Affairs publishes it",
+   "lic": "read-only",
+   "url": "https://www.mfa.gov.tr/the-events-of-1915-and-the-turkish-armenian-controversy-over-history_-an-overview.en.mfa",
+   "publisher": "Ministry of Foreign Affairs of Turkey",
    "terms": "No licence stated. Read and cited, not copied."
   }
  ]

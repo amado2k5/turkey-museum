@@ -1198,13 +1198,13 @@
      "s": 0
     },
     {
-     "k": "moved to Greece under the Mixed Commission, by its own count",
-     "v": 189916,
+     "k": "taken to Greece, by the lists of the Mixed Commission",
+     "v": "189,916, of whom 2,500 left Smyrna without its help",
      "s": 2
     },
     {
-     "k": "moved to Turkey under the Mixed Commission, by its own count",
-     "v": 355635,
+     "k": "taken to Turkey, by the counts of the Mixed Commission",
+     "v": "355,635 to 388,146, of whom 7,500 left Lesbos without its help",
      "s": 2
     }
    ],
@@ -1228,7 +1228,7 @@
     {
      "id": "source/ladas-exchange",
      "line": "ladas-exchange-of-minorities.txt",
-     "loc": "pages 437 to 439; pages 712 to 713",
+     "loc": "pages 437 to 439; pages 711 to 713",
      "url": "https://archive.org/details/in.ernet.dli.2015.212120"
     },
     {
