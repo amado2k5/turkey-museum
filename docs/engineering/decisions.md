@@ -209,6 +209,8 @@ run `node tools/static.mjs --drawn`.
 - A place without a frame now prints its tension cards behind its account, and their sources are numbered after those of
   the page (`cardsOf` in `site/theme/quiet.ts`).
 - A group without a page says “Its page is not written yet.” in the lists, as a line of its row.
+- A link in the line under a name on the About pages has padding (`site/styles/parts.css`): with the new sources, thirteen
+  licence links of `/about/sources/` were too small to tap, and the check of every screen size stopped.
 
 **Why.** The order, and the rule that a manifest line that says otherwise is right.
 

@@ -102,6 +102,8 @@
 }
 .fill p + .rows { margin-top: var(--space-8); }
 .row-text > .row-meta { display: block; }
+/* A licence under the name of a source is a link of its own: it needs a target of at least 24 px. */
+.about .row-meta a { display: inline-block; padding-block: var(--space-4); }
 #texts:not(:empty) { margin-top: var(--space-24); }
 mark { background: var(--ground2); color: var(--ink); font-weight: 600; text-decoration: underline; }
 .ties-form { display: grid; gap: var(--space-16); max-width: 40rem; font-family: var(--face-interface); font-size: var(--interface); }
