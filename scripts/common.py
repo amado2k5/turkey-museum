@@ -3,7 +3,7 @@ the append-only provenance manifest, and the idempotency check.
 
 Everything lives under ROOT: $MUSEUM_RAW (or $EGYPT_RAW), else the current folder. Run the scripts from ROOT.
 """
-import hashlib, json, os, random, threading, time, urllib.error, urllib.request
+import hashlib, http.client, json, os, random, threading, time, urllib.error, urllib.request
 from datetime import datetime, timezone
 
 # Default: the folder above scripts/ (the working tree), never another drive (an Egypt helper once wrote to the microSD).
@@ -60,7 +60,7 @@ def fetch(url, limiter, timeout=60, tries=6, accept=None, data=None, content_typ
             if e.code not in (403, 429) and e.code < 500: raise
             retry_after = e.headers.get("Retry-After") if e.headers else None
             wait = float(retry_after) if retry_after and retry_after.isdigit() else delay
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException) as e:
             wait = delay
         if attempt == tries - 1: raise RuntimeError(f"gave up after {tries} tries: {url}")
         time.sleep(wait + random.uniform(0, 1)); delay = min(delay * 2, 120)
