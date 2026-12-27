@@ -1,0 +1,24 @@
+{
+ "by": "Claude Opus 5.6",
+ "written": "2026-12-27",
+ "question": "Must Muslims have a caliph?",
+ "agreed": "Turkey abolished the office on 3 March 1924 {cite:law-431 article 1}. Sunni scholars had long set conditions for a caliph, such as justice and learning {cite:seyyid-bey-speech the speech}.",
+ "open": "Whether an assembly could end the office, and whether Muslims have a duty to fill it. Scholars argued on both sides in March 1924 {cite:seyyid-bey-speech the speech} {cite:menguc-egyptian-response page 113}.",
+ "readings": [
+  {
+   "label": "As Sunni tradition tells it",
+   "says": "Seyyid Bey: there must be a government, but where nobody meets the conditions there need be no caliph {cite:seyyid-bey-speech the speech}. Scholars of al-Azhar: the caliphate rests on consensus, and only a consensus of scholars could end it {cite:menguc-egyptian-response page 113}.",
+   "sources": [
+    "source/seyyid-bey-speech",
+    "source/menguc-egyptian-response"
+   ]
+  },
+  {
+   "label": "Official position of Turkey",
+   "says": "The caliphate is contained in the meaning of government and of republic, so a separate office is not needed {cite:law-431 article 1}.",
+   "sources": [
+    "source/law-431"
+   ]
+  }
+ ]
+}

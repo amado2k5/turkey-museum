@@ -3,7 +3,13 @@
  "about": "What the import remembers between two runs: the step of each shard, the records that stand under another id, and the edges and pictures that wait for a record. Written by \"museum ingest\"; never by hand.",
  "shards": {
   "schema": "base",
-  "selected-first": "first-records"
+  "selected-communities": "communities",
+  "selected-conflict-since-1984": "conflict-since-1984",
+  "selected-end-of-the-caliphate": "end-of-the-caliphate",
+  "selected-finds-abroad": "finds-abroad",
+  "selected-first": "first-records",
+  "selected-hatay": "hatay",
+  "selected-places-of-belief": "places-of-belief"
  },
  "heirs": {},
  "open": {}

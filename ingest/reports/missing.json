@@ -11,10 +11,18 @@
    "no_second_source": 7
   },
   "event": {
-   "records": 2,
+   "records": 4,
    "no_date": 0,
+   "no_place": 2,
+   "no_picture": 4,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
+  "group": {
+   "records": 1,
+   "no_date": 1,
    "no_place": 1,
-   "no_picture": 2,
+   "no_picture": 1,
    "no_licence": 0,
    "no_second_source": 0
   },
@@ -67,26 +75,34 @@
    "no_second_source": 0
   },
   "place": {
-   "records": 3,
-   "no_date": 3,
+   "records": 5,
+   "no_date": 5,
    "no_place": 0,
-   "no_picture": 3,
+   "no_picture": 5,
    "no_licence": 0,
    "no_second_source": 0
   },
   "source": {
-   "records": 21,
-   "no_date": 21,
-   "no_place": 21,
-   "no_picture": 21,
+   "records": 76,
+   "no_date": 76,
+   "no_place": 76,
+   "no_picture": 76,
    "no_licence": 0,
-   "no_second_source": 21
+   "no_second_source": 76
   },
   "state": {
    "records": 2,
    "no_date": 0,
    "no_place": 0,
    "no_picture": 2,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
+  "topic": {
+   "records": 3,
+   "no_date": 3,
+   "no_place": 0,
+   "no_picture": 3,
    "no_licence": 0,
    "no_second_source": 0
   }

@@ -1,0 +1,107 @@
+{
+ "v": 1,
+ "about": "The record that the page on the armed conflict since 1984 needs (order T-53).",
+ "by": "Claude Opus 5.6",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "event/the-armed-conflict-since-1984",
+   "kind": "war",
+   "label": "The armed conflict since 1984",
+   "imp": 1,
+   "desc": "The conflict between the Turkish state and an armed Kurdish group since 1984.",
+   "start": {
+    "y": 1984,
+    "s": 1
+   },
+   "rel": [
+    [
+     "occurred_at",
+     "area/southeastern-anatolia-region",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "flags": [
+    "contested"
+   ],
+   "x": {
+    "frame": "kurdish-question",
+    "s": {
+     "desc": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/echr-dogan-2004",
+     "loc": "paragraphs 12 to 159"
+    },
+    {
+     "id": "source/jongerden-village-evacuation",
+     "loc": "paragraphs 1 to 14"
+    },
+    {
+     "id": "source/leone-kurdish-question",
+     "loc": "the article"
+    },
+    {
+     "id": "source/tbmm-right-to-life-report",
+     "loc": "pages 60 to 65"
+    },
+    {
+     "id": "source/sabah-commission-report",
+     "loc": "the article"
+    },
+    {
+     "id": "source/mfa-displaced-persons",
+     "loc": "the page"
+    },
+    {
+     "id": "source/mfa-fight-terrorism",
+     "loc": "the page"
+    },
+    {
+     "id": "source/us-state-list",
+     "loc": "the list"
+    },
+    {
+     "id": "source/eu-key-findings-2022",
+     "loc": "the page"
+    },
+    {
+     "id": "source/cfr-turkey-conflict",
+     "loc": "the page"
+    },
+    {
+     "id": "source/kurdish-institute-appeal",
+     "loc": "the appeal"
+    },
+    {
+     "id": "source/kurdish-refugees-rennes",
+     "loc": "paragraph 2"
+    },
+    {
+     "id": "source/echr-benzer-note",
+     "loc": "the summary"
+    },
+    {
+     "id": "source/echr-aksoy-note",
+     "loc": "the summary"
+    },
+    {
+     "id": "source/hrw-displacement-1994",
+     "loc": "pages 3 to 25"
+    },
+    {
+     "id": "source/hafiza-merkezi-disappeared",
+     "loc": "the page"
+    },
+    {
+     "id": "source/alevi-encyclopedia-sivas",
+     "loc": "the entry"
+    }
+   ]
+  }
+ ]
+}

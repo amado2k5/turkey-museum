@@ -240,11 +240,11 @@ its sentences rest on what is there; “A framed page”, step 4, says what beco
 | The laws 2510 of 1934 (settlement) and 2884 of 1935 (Tunceli), in the official text | T-51, T-53 |
 | A word of the Turkish state on Thrace in 1934, on September 1955, on Çorum in 1980 and on the coups; the conclusions of the commission on Sivas | T-51a, T-54 |
 | A word of the Turkish state on the Greeks of the Ottoman Empire from 1914 to 1918; the texts of the scholars and parliaments that call it a genocide | T-50b |
-| The official position of Syria on Hatay; the League of Nations on the Sanjak, Official Journal, July and August 1939, page 356 and what follows | T-52 |
+| A text of Syria on Hatay of 1937 to 1939 and one from after 2023; the League of Nations on the Sanjak, Official Journal, July and August 1939, page 356 and what follows | T-52 |
 | The official positions of the Republic of Cyprus and of Greece on 1974, and an own account of the Greek Cypriots | T-52 |
 | Open studies on the Yazidis, the Circassians, the Laz, the Arab Alawites and the Roma of Turkey, and on the Syriacs | T-30a, T-30b |
-| An open text of Sunni tradition on the end of the caliphate, on the Sufi orders, and on the Seven Sleepers; an open study on 1925 | T-55, T-55a |
-| An open study on the Lydian hoard; a word of the Turkish state on the Pergamon Altar, on finds abroad and on human remains from digs | T-55b |
+| An open text of Sunni tradition on the Sufi orders; an open study on 1925 | T-55, T-55a |
+| A word of the Metropolitan Museum on the Lydian hoard; a word of the Turkish state on the Pergamon Altar, on finds abroad and on human remains from digs | T-55b |
 | **Every other account of the tables “Each account has its document”** that is not in hand. T-09a searches for an open text first | T-30a, T-30b, T-50a to T-55b |
 
 ### A paper of the United Nations

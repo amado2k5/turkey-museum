@@ -11,6 +11,42 @@
    "run": "selected",
    "stage": "objects",
    "list": "first"
+  },
+  {
+   "name": "places-of-belief",
+   "run": "selected",
+   "stage": "library",
+   "list": "places-of-belief"
+  },
+  {
+   "name": "end-of-the-caliphate",
+   "run": "selected",
+   "stage": "library",
+   "list": "end-of-the-caliphate"
+  },
+  {
+   "name": "finds-abroad",
+   "run": "selected",
+   "stage": "library",
+   "list": "finds-abroad"
+  },
+  {
+   "name": "communities",
+   "run": "selected",
+   "stage": "library",
+   "list": "communities"
+  },
+  {
+   "name": "hatay",
+   "run": "selected",
+   "stage": "library",
+   "list": "hatay"
+  },
+  {
+   "name": "conflict-since-1984",
+   "run": "selected",
+   "stage": "library",
+   "list": "conflict-since-1984"
   }
  ]
 }

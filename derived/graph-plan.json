@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "turkey",
- "rev": "ddb44844c3835283",
+ "rev": "8aead29aa32b6683",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,21 +11,23 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 57,
- "nodes": 20,
- "relationships": 43,
+ "records": 120,
+ "nodes": 28,
+ "relationships": 45,
  "used_percent": {
   "nodes": 0.01,
   "relationships": 0.01
  },
  "labels": {
-  "Event": 2,
+  "Event": 4,
+  "Group": 1,
   "Holder": 1,
   "Monument": 2,
   "Object": 5,
   "Person": 5,
-  "Place": 3,
-  "State": 2
+  "Place": 5,
+  "State": 2,
+  "Topic": 3
  },
  "types": {
   "BURIED_IN": 3,
@@ -39,7 +41,7 @@
   "LOCATED_IN": 2,
   "MADE_IN": 1,
   "MINTED_AT": 2,
-  "RELATED_TO": 2,
+  "RELATED_TO": 4,
   "RULER_OF": 6,
   "SUCCESSOR_OF": 1,
   "UNDER_STATE": 9
@@ -47,20 +49,20 @@
  "steps": [
   {
    "name": "states, rulers and what happened",
-   "records": 9,
-   "loaded": 9,
+   "records": 12,
+   "loaded": 12,
    "left_out": 0
   },
   {
    "name": "towns and other places",
-   "records": 3,
-   "loaded": 3,
+   "records": 5,
+   "loaded": 5,
    "left_out": 0
   },
   {
    "name": "monuments, works and subjects",
-   "records": 2,
-   "loaded": 2,
+   "records": 5,
+   "loaded": 5,
    "left_out": 0
   },
   {
@@ -73,15 +75,15 @@
  "left_out": {
   "never": {
    "media": 5,
-   "source": 21
+   "source": 76
   },
   "no_step": 11,
   "cut": 0,
   "cut_by": null,
-  "relationships": 0
+  "relationships": 2
  },
  "properties": {
-  "in_area": 18,
-  "in_period": 22
+  "in_area": 20,
+  "in_period": 23
  }
 }
