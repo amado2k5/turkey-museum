@@ -311,8 +311,8 @@ children. Nobody meets it by chance as decoration.
 5. The sentence "The order of these accounts is fixed and says nothing about their weight." After it, the list of the
    labels, each a link to its block.
 6. The accounts, each in a block of its own with equal room, in the order of the frame:
-   1. Finding of the League of Nations' commission
-   2. Academic consensus
+   1. Finding of the Mixed Commission
+   2. Academic debate
    3. Official position of Greece
    4. Official position of Turkey
    5. Greek Orthodox (Rum) community's own account
