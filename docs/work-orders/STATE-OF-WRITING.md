@@ -2,11 +2,11 @@
 
 The set is not finished: no order may be started while this file is here. The last order writes `README.md`, takes this file away, and runs the checks (`check-orders`, `screen-docs`, `strip-held --check`, `proof.py sources`).
 
-**Done (20):** T-10, T-11, T-12, T-13, T-14, T-15, T-16, T-17, T-18, T-19, T-19a, T-19b, T-19c, T-20, T-21, T-22, T-23, T-24, T-25, T-26.
+**Done (25):** T-10, T-11, T-12, T-13, T-14, T-15, T-16, T-17, T-18, T-19, T-19a, T-19b, T-19c, T-20, T-21, T-22, T-23, T-24, T-25, T-26, T-50, T-50a, T-50b, T-51, T-51a.
 
 **Missing files:** README.md, STATE.md, QUESTIONS.md, proof.py, waiting.mjs.
 
-**Missing orders (38).** The form of each is the order with the same number in the museum of Syria (S- for T-; `docs/work-orders/` there, branch `work-orders`); the content is Turkey's own, from the design in `docs/engineering/` and from the material below.
+**Missing orders (33).** The form of each is the order with the same number in the museum of Syria (S- for T-; `docs/work-orders/` there, branch `work-orders`); the content is Turkey's own, from the design in `docs/engineering/` and from the material below.
 
 | Order | What it must hold |
 |---|---|
@@ -25,11 +25,6 @@ The set is not finished: no order may be started while this file is here. The la
 | T-31 | scripts: Anatolian hieroglyphs, Carian, Lycian, Lydian, Syriac and the shared ones |
 | T-40 | the plan of the stories and the first ones |
 | T-40a | stories, second part |
-| T-50 | the readers' wishes on the page of 1923 |
-| T-50a | 1915, the Armenians; the Syriacs and Assyrians; two cards |
-| T-50b | the war of 1919 to 1922 and the fire of İzmir |
-| T-51 | Dersim 1937 and 1938 |
-| T-51a | Thrace 1934, the tax of 1942, September 1955 |
 | T-52 | Hatay (example of kind B) and Cyprus |
 | T-53 | the Kurdish question and the conflict since 1984 (example of kind C, the founder's sentences word for word) |
 | T-54 | the coups; Maraş 1978, Çorum 1980, Sivas 1993 |
