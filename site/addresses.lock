@@ -19,7 +19,9 @@
 /list/
 /list/event/
 /list/event/b/
+/list/event/e/
 /list/event/kind/battle/
+/list/event/kind/migration/
 /list/group/
 /list/holder/
 /list/holder/kind/museum/
@@ -62,6 +64,8 @@
 /list/source/l/
 /list/source/m/
 /list/source/n/
+/list/source/p/
+/list/source/r/
 /list/source/s/
 /list/source/t/
 /list/source/w/

@@ -25,7 +25,8 @@
   "index": "/list/place/",
   "list": "/list/place/k/",
   "about": "/about/",
-  "method": "/about/method/"
+  "method": "/about/method/",
+  "quiet": "/event/exchange-of-populations-1923/"
  },
  "scripted": [
   {
