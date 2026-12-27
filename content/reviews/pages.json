@@ -20,6 +20,60 @@
    }
   },
   {
+   "id": "event/the-armed-conflict-since-1984",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "71c298797d39cfb8d9334ff4ae924e0fb90b62aecedb73eb26bc8c1039563697",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "only-as-a-named-finding",
+    "hard_block": "described-not-named",
+    "pictures": "no-picture"
+   },
+   "note": "Third look at the changed lines, after the second reading: HRW 1994 pp. 3 and 21-25 as pictures of the pages, Jongerden paragraphs 7-14, CFR, Doğan 2004 paragraphs 19-22 and 141-143 and 153-159, Leone (excerpts), the Kurdish Institute's appeal; the other sources as in the first reading. The scholars stand unlabelled by the lead's decision.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "event/the-end-of-the-caliphate-1924",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "445289611d856a937fa9d84edef010de8096856109bedf9d49bcb89e4ed932c7",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Second reading: Aybak pp. 45-49 and Mengüç pp. 109-116 as pictures of the pages, Law 431 in the harvest (whole); Nutuk chapter 17, Seyyid Bey's speech and Nalbant section 8 as in the first reading.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "group/alevis",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "868b3b66134cfb7a90596031702b6c166270c1d625ac5e73fd8b36b8f0357b98",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "described-not-named",
+    "pictures": "no-picture"
+   },
+   "note": "Third look at the changed lines, after the second reading: the Hacıbektaş declaration (now whole), Alevi Encyclopedia on Dersim and Sivas, the notes on Zengin and Doğan, the judgment of 2016 paragraphs 13-14, bianet 2020, Markussen and Dressler paragraphs 7-19, Demir and Çevik to section 3.2, the Cem foundation's page; saved copies.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
    "id": "tension/exchange-of-populations-1923-rescue-or-uprooting",
    "reader": "Claude Sonnet 5.6, reader A",
    "date": "2026-12-27",
@@ -32,6 +86,96 @@
     "pictures": "no-picture"
    },
    "note": "Ladas, Pitsos-Dalègre, Michailidis, Vardağlı, Kapoli, the foundation's page and foreword, the convention.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "tension/the-end-of-the-caliphate-1924-must-muslims-have-a-caliph",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "c4f064421be640d276bced22e1276b56af066c805459ee90685dc9a30e7d5b69",
+   "answers": {
+    "left_out": "nothing-serious",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Card unchanged since the first reading (same hash): Seyyid Bey's speech, Nalbant section 8, Mengüç pp. 113-116, Aybak pp. 46-49, Law 431; saved copies.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "tension/the-seven-sleepers-where-they-slept",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "0642abdaedaa1b73400ad9fed1a3e3147ab1e5114535c4c955f9207beb37a607",
+   "answers": {
+    "left_out": "nothing-serious",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Card unchanged since the first reading (same hash): Hasluck, Zimmermann, Tozzi (abstract), Le Strange, Michael the Syrian, Mustawfi, the Tarsus page; saved copies.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "topic/hatay-1936-to-1939",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "95a80ee18a8e1a745f683f778c4192639ad6117673140a87071015d5c5f01a87",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Third look at the changed lines, after the second reading: Agos 2021 (whole, with its notes), Khoury, Honvault paragraphs 9-19, FRUS 1938 volume II document 851 and 1939 volume IV document 899, Burgaç, CFR; Mousaler-Anjar and the Syrian reports as in the first reading; saved copies.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "topic/the-lydian-hoard",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "ee60ba295c0670b3138d9420eaf5383f8f93549847184461e7b0612a4be1f77c",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Third look at the changed lines, after the second reading: Stealing History pp. 8-10 as pictures of the pages, the governorship of Uşak's page, the ministry's page, Laflı and Buora (abstract and notes, the open part); saved copies.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "topic/the-seven-sleepers",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "ce4ab6c8e507993e7a56619e319743ad40900b6227c135e143c72edf2ee86f00",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Second reading: Hasluck pp. 309-319 again for every changed sentence; Tozzi (abstract); the other sources (Zimmermann, Tarsus page, Le Strange, Michael the Syrian, Mustawfi) as in the first reading; saved copies.",
    "second": {
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-27"

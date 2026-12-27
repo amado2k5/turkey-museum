@@ -4,7 +4,7 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests
 
-- 55 files, 188961 lines, 96928 different paths
+- 55 files, 192461 lines, 96928 different paths
 - 7812 paths are withdrawn; 226 of them have a live line that lost
 - the files were not looked at (--quick): how many wait is not known
 - 89116 paths are left to import
