@@ -1,0 +1,108 @@
+/* Written by tools/tokens.mjs from site/design.json. Change the design and run the tool; do not change this file by hand. */
+:root {
+  --ground: #E6ECEF;
+  --ground2: #DBDFDB;
+  --ink: #1B1D1F;
+  --ink2: #4A4F54;
+  --rule: #7D837F;
+  --link: #0A6770;
+  --visited: #5B4A84;
+  --accent: #A93420;
+  --on-accent: #FFFFFF;
+  --focus: #0A6770;
+  --mat-obsidian: #2B2E33;
+  --mat-basalt: #4A4D52;
+  --mat-bronze: #3F6B55;
+  --mat-marble: #7D837F;
+  --mat-porphyry: #6E2A4A;
+  --mat-tile: #0A6770;
+  --mat-cobalt: #1F3F8F;
+  --mat-bole: #A93420;
+  --mat-concrete: #6B6F73;
+  --focus-on-accent: #E6ECEF;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #11171C;
+    --ground2: #20262A;
+    --ink: #ECEAE4;
+    --ink2: #B4B6B1;
+    --rule: #7A807D;
+    --link: #62CBD1;
+    --visited: #BCA9E6;
+    --accent: #F07A5E;
+    --on-accent: #15181A;
+    --focus: #62CBD1;
+    --mat-obsidian: #8E949C;
+    --mat-basalt: #9AA0A6;
+    --mat-bronze: #6FB08F;
+    --mat-marble: #D9DCD6;
+    --mat-porphyry: #C77BA0;
+    --mat-tile: #62CBD1;
+    --mat-cobalt: #7FA2F0;
+    --mat-bole: #E8806C;
+    --mat-concrete: #A9ADB0;
+    --focus-on-accent: #11171C;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #11171C;
+  --ground2: #20262A;
+  --ink: #ECEAE4;
+  --ink2: #B4B6B1;
+  --rule: #7A807D;
+  --link: #62CBD1;
+  --visited: #BCA9E6;
+  --accent: #F07A5E;
+  --on-accent: #15181A;
+  --focus: #62CBD1;
+  --mat-obsidian: #8E949C;
+  --mat-basalt: #9AA0A6;
+  --mat-bronze: #6FB08F;
+  --mat-marble: #D9DCD6;
+  --mat-porphyry: #C77BA0;
+  --mat-tile: #62CBD1;
+  --mat-cobalt: #7FA2F0;
+  --mat-bole: #E8806C;
+  --mat-concrete: #A9ADB0;
+  --focus-on-accent: #11171C;
+}
+html {
+  --face-reading: "Spectral", "Spectral Fallback", "Spectral Fallback 2", serif;
+  --face-interface: "Commissioner", "Commissioner Fallback", sans-serif;
+  --face-arabic: "Vazirmatn", "Turkey Layers Sign", "Spectral", "Vazirmatn Fallback", sans-serif;
+  --face-greek: "Noto Serif", "Spectral", serif;
+  --step-less: 0.8333rem;
+  --step-0: 1rem;
+  --step-1: 1.1944rem;
+  --step-2: 1.4444rem;
+  --step-3: 1.7222rem;
+  --step-4: 2.0833rem;
+  --step-5: 2.5rem;
+  --interface: 0.7778rem;
+  --leading: 1.6;
+  --measure: 66ch;
+  --column: 44rem;
+  --heading: 600;
+  --space-4: 0.2222rem;
+  --space-8: 0.4444rem;
+  --space-12: 0.6667rem;
+  --space-16: 0.8889rem;
+  --space-24: 1.3333rem;
+  --space-32: 1.7778rem;
+  --space-48: 2.6667rem;
+  --space-64: 3.5556rem;
+  --space-96: 5.3333rem;
+  --radius-control: 6px;
+  --radius-panel: 0px;
+  --radius-figure: 0px;
+  --across-time: 260ms;
+  --across-curve: cubic-bezier(.45,.05,.15,1);
+  font-size: 112.5%;
+}
+@media (min-width: 1600px) { html { font-size: 118.75%; } }
+@media (min-width: 1920px) { html { font-size: 128.125%; } }
+@media (min-width: 2560px) { html { font-size: 175%; } }
+@media (min-width: 3840px) { html { font-size: 250%; } }
+/* A projector: the layout of a laptop with the type one step up. */
+@media (width: 1280px) and (height: 720px) { html { font-size: 118.75%; } }

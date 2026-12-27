@@ -40,7 +40,14 @@
     "interface": "Commissioner",
     "arabic": [
       "Vazirmatn"
-    ]
+    ],
+    "sign": {
+      "what": "The sign after the Prophet's name",
+      "family": "Turkey Layers Sign",
+      "from": "Scheherazade New 400",
+      "unicodeRange": "U+FDFA",
+      "licence": "SIL Open Font License 1.1"
+    }
   },
   "type": {
     "base": 18,

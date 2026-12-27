@@ -1,0 +1,139 @@
+{
+ "about": "The typefaces of Turkey in Layers and the files from which `museum fonts:subset` cuts them. The files in src/ are those of the @fontsource packages 6.0.0, one for each weight, style and range, each with its licence. \"Turkey Layers Sign\" holds one sign, U+FDFA; tools/sign-font.py cuts it from Scheherazade New 400, whose licence reserves that name for the unchanged font. The faces of the device that stand in until ours arrive are in site/styles/fallback.css. tools/font-sources.py copies them and says what it changes about the space, because the cutter makes a file of a space alone, which a browser refuses.",
+ "faces": [
+  {
+   "family": "Spectral",
+   "file": "spectral/spectral-latin-400-italic.woff2.src",
+   "weight": "400",
+   "style": "italic",
+   "licence": "OFL-spectral.txt"
+  },
+  {
+   "family": "Spectral",
+   "file": "spectral/spectral-latin-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-spectral.txt"
+  },
+  {
+   "family": "Spectral",
+   "file": "spectral/spectral-latin-600-normal.woff2.src",
+   "weight": "600",
+   "style": "normal",
+   "licence": "OFL-spectral.txt"
+  },
+  {
+   "family": "Spectral",
+   "file": "spectral/spectral-latin-ext-400-italic.woff2.src",
+   "weight": "400",
+   "style": "italic",
+   "licence": "OFL-spectral.txt"
+  },
+  {
+   "family": "Spectral",
+   "file": "spectral/spectral-latin-ext-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-spectral.txt"
+  },
+  {
+   "family": "Spectral",
+   "file": "spectral/spectral-latin-ext-600-normal.woff2.src",
+   "weight": "600",
+   "style": "normal",
+   "licence": "OFL-spectral.txt"
+  },
+  {
+   "family": "Commissioner",
+   "file": "commissioner/commissioner-latin-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-commissioner.txt"
+  },
+  {
+   "family": "Commissioner",
+   "file": "commissioner/commissioner-latin-600-normal.woff2.src",
+   "weight": "600",
+   "style": "normal",
+   "licence": "OFL-commissioner.txt"
+  },
+  {
+   "family": "Commissioner",
+   "file": "commissioner/commissioner-latin-ext-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-commissioner.txt"
+  },
+  {
+   "family": "Commissioner",
+   "file": "commissioner/commissioner-latin-ext-600-normal.woff2.src",
+   "weight": "600",
+   "style": "normal",
+   "licence": "OFL-commissioner.txt"
+  },
+  {
+   "family": "Vazirmatn",
+   "file": "vazirmatn/vazirmatn-arabic-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-vazirmatn.txt"
+  },
+  {
+   "family": "Vazirmatn",
+   "file": "vazirmatn/vazirmatn-arabic-600-normal.woff2.src",
+   "weight": "600",
+   "style": "normal",
+   "licence": "OFL-vazirmatn.txt"
+  },
+  {
+   "family": "Noto Serif",
+   "file": "noto-serif/noto-serif-greek-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-noto-serif.txt",
+   "subsets": [
+    "grek"
+   ]
+  },
+  {
+   "family": "Noto Serif",
+   "file": "noto-serif/noto-serif-greek-600-normal.woff2.src",
+   "weight": "600",
+   "style": "normal",
+   "licence": "OFL-noto-serif.txt",
+   "subsets": [
+    "grek"
+   ]
+  },
+  {
+   "family": "Noto Serif",
+   "file": "noto-serif/noto-serif-greek-ext-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-noto-serif.txt",
+   "subsets": [
+    "grek"
+   ]
+  },
+  {
+   "family": "Noto Serif",
+   "file": "noto-serif/noto-serif-greek-ext-600-normal.woff2.src",
+   "weight": "600",
+   "style": "normal",
+   "licence": "OFL-noto-serif.txt",
+   "subsets": [
+    "grek"
+   ]
+  },
+  {
+   "family": "Turkey Layers Sign",
+   "file": "turkey-layers-sign/turkey-layers-sign-400-normal.woff2.src",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-turkey-layers-sign.txt",
+   "subsets": [
+    "arab"
+   ]
+  }
+ ]
+}

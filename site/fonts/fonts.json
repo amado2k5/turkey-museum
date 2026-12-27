@@ -1,0 +1,256 @@
+[
+ {
+  "family": "Spectral",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin",
+  "file": "text/spectral-italic-latin-569e15d54a.woff2",
+  "bytes": 15744,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2026",
+  "scripts": [
+   "latn"
+  ],
+  "source": "015c375cae225cd8"
+ },
+ {
+  "family": "Spectral",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/spectral-regular-latin-2cf739b12c.woff2",
+  "bytes": 15016,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2026",
+  "scripts": [
+   "latn"
+  ],
+  "source": "a37e3f80470888f8"
+ },
+ {
+  "family": "Spectral",
+  "weight": "600",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/spectral-600-latin-7277bc3395.woff2",
+  "bytes": 15784,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2026",
+  "scripts": [
+   "latn"
+  ],
+  "source": "3a64803b13cea394"
+ },
+ {
+  "family": "Spectral",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin-ext",
+  "file": "text/spectral-italic-latin-ext-a4fad93828.woff2",
+  "bytes": 3416,
+  "range": "U+011E-011F, U+015E",
+  "scripts": [
+   "latn"
+  ],
+  "source": "966ee4d13e0720a6"
+ },
+ {
+  "family": "Spectral",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/spectral-regular-latin-ext-d7a698151c.woff2",
+  "bytes": 3376,
+  "range": "U+011E-011F, U+015E",
+  "scripts": [
+   "latn"
+  ],
+  "source": "7d9ea408161e862f"
+ },
+ {
+  "family": "Spectral",
+  "weight": "600",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/spectral-600-latin-ext-697a4b6213.woff2",
+  "bytes": 3364,
+  "range": "U+011E-011F, U+015E",
+  "scripts": [
+   "latn"
+  ],
+  "source": "94de8905c89c7250"
+ },
+ {
+  "family": "Commissioner",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/commissioner-regular-latin-6bbb630d2b.woff2",
+  "bytes": 12124,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2026",
+  "scripts": [
+   "latn"
+  ],
+  "source": "8169664256b3127c"
+ },
+ {
+  "family": "Commissioner",
+  "weight": "600",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/commissioner-600-latin-fd0b922b0b.woff2",
+  "bytes": 11932,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2026",
+  "scripts": [
+   "latn"
+  ],
+  "source": "af4e2069093075e1"
+ },
+ {
+  "family": "Commissioner",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/commissioner-regular-latin-ext-d0edb3615c.woff2",
+  "bytes": 1352,
+  "range": "U+011E-011F, U+015E",
+  "scripts": [
+   "latn"
+  ],
+  "source": "2951a25c41448e0c"
+ },
+ {
+  "family": "Commissioner",
+  "weight": "600",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/commissioner-600-latin-ext-f1a65b61c5.woff2",
+  "bytes": 1356,
+  "range": "U+011E-011F, U+015E",
+  "scripts": [
+   "latn"
+  ],
+  "source": "4b330c7b51637c97"
+ },
+ {
+  "family": "Vazirmatn",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/vazirmatn-regular-latin-d49242bcd7.woff2",
+  "bytes": 484,
+  "range": "U+0020",
+  "scripts": [
+   "arab"
+  ],
+  "source": "62ced473e1cb3dd8"
+ },
+ {
+  "family": "Vazirmatn",
+  "weight": "400",
+  "style": "normal",
+  "subset": "arab",
+  "file": "text/vazirmatn-regular-arab-3f309690c4.woff2",
+  "bytes": 7080,
+  "range": "U+0621-0623, U+0625, U+0627-062C, U+062E-062F, U+0631, U+0633, U+0635, U+0637, U+0639, U+0642-064A, U+06A9, U+06CC, U+200C-200E",
+  "script": "arab",
+  "scripts": [
+   "arab"
+  ],
+  "source": "62ced473e1cb3dd8"
+ },
+ {
+  "family": "Vazirmatn",
+  "weight": "600",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/vazirmatn-600-latin-16dd86cf5b.woff2",
+  "bytes": 492,
+  "range": "U+0020",
+  "scripts": [
+   "arab"
+  ],
+  "source": "29050008d314f085"
+ },
+ {
+  "family": "Vazirmatn",
+  "weight": "600",
+  "style": "normal",
+  "subset": "arab",
+  "file": "text/vazirmatn-600-arab-7596b76237.woff2",
+  "bytes": 7416,
+  "range": "U+0621-0623, U+0625, U+0627-062C, U+062E-062F, U+0631, U+0633, U+0635, U+0637, U+0639, U+0642-064A, U+06A9, U+06CC, U+200C-200E",
+  "script": "arab",
+  "scripts": [
+   "arab"
+  ],
+  "source": "29050008d314f085"
+ },
+ {
+  "family": "Noto Serif",
+  "weight": "400",
+  "style": "normal",
+  "subset": "grek",
+  "file": "text/noto-serif-regular-grek-6bd81a86d6.woff2",
+  "bytes": 2788,
+  "range": "U+0386, U+038C, U+0391-0392, U+0395, U+0399-039B, U+039D, U+039F, U+03A3-03A4, U+03AC, U+03B1-03B2, U+03B5, U+03B9-03BB, U+03BD, U+03BF, U+03C3-03C4, U+03CC",
+  "script": "grek",
+  "scripts": [
+   "grek"
+  ],
+  "source": "d65dabe08e101222"
+ },
+ {
+  "family": "Noto Serif",
+  "weight": "600",
+  "style": "normal",
+  "subset": "grek",
+  "file": "text/noto-serif-600-grek-f2470bcc74.woff2",
+  "bytes": 2872,
+  "range": "U+0386, U+038C, U+0391-0392, U+0395, U+0399-039B, U+039D, U+039F, U+03A3-03A4, U+03AC, U+03B1-03B2, U+03B5, U+03B9-03BB, U+03BD, U+03BF, U+03C3-03C4, U+03CC",
+  "script": "grek",
+  "scripts": [
+   "grek"
+  ],
+  "source": "1ae55e5bea47ed77"
+ },
+ {
+  "family": "Noto Serif",
+  "weight": "400",
+  "style": "normal",
+  "subset": "grek",
+  "file": "text/noto-serif-regular-grek-cb47fa61c3.woff2",
+  "bytes": 680,
+  "range": "U+1F38",
+  "script": "grek",
+  "scripts": [
+   "grek"
+  ],
+  "source": "b1bd65f14ef0893b"
+ },
+ {
+  "family": "Noto Serif",
+  "weight": "600",
+  "style": "normal",
+  "subset": "grek",
+  "file": "text/noto-serif-600-grek-56c9257abe.woff2",
+  "bytes": 692,
+  "range": "U+1F38",
+  "script": "grek",
+  "scripts": [
+   "grek"
+  ],
+  "source": "41fc8782517c04b6"
+ },
+ {
+  "family": "Turkey Layers Sign",
+  "weight": "400",
+  "style": "normal",
+  "subset": "arab",
+  "file": "text/turkey-layers-sign-regular-arab-7a4f027ab5.woff2",
+  "bytes": 2024,
+  "range": "U+FDFA",
+  "script": "arab",
+  "scripts": [
+   "arab"
+  ],
+  "source": "3b016759a8a1809a"
+ }
+]
