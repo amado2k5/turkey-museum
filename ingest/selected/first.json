@@ -62,14 +62,14 @@
     ],
     [
      "in_period",
-     "period/east-roman",
+     "period/seljuks-and-beyliks",
      {
       "s": 1
      }
     ],
     [
      "in_period",
-     "period/seljuks-and-beyliks",
+     "period/east-roman",
      {
       "s": 1
      }
@@ -135,12 +135,6 @@
       "lang": "grc",
       "latin": "Iconium",
       "s": 0
-     },
-     {
-      "period": "period/ottoman",
-      "t": "Konia",
-      "lang": "en",
-      "s": 2
      },
      {
       "period": "period/republic",
