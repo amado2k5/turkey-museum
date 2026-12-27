@@ -2,14 +2,15 @@
 // then, what stood there, what was found, who lived there, and the ways Down, Up and Across (section 2.8 and 2.9).
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { cites, name } from '#engine/site/kit/parts.ts';
-import { chapterYears, rowOf, type RecordView } from '#engine/site/kit/views.ts';
+import { chapterYears, rowOf, sourceRows, type RecordView } from '#engine/site/kit/views.ts';
 import { h, num, type Raw } from '#engine/site/lib/html.ts';
 import { langName } from '#engine/site/lib/labels.ts';
+import { Notes } from '#engine/site/lib/prose.ts';
 import type { R, Store } from '#engine/site/lib/store.ts';
 import { t } from '#engine/site/lib/strings.ts';
 import { bandClass, depth, levelUrl, moves, placeLevels, slugOf, tick, waysOn, type Band } from './levels.ts';
 import { block, citeBlock, creditLines, FEW, glance, homeNotice, idsBlock, keptLine, more, namesBlock, nameLine, nRecords, picture, placeLine, pluralOf, row, rows, rowsOf, sourcesBlock } from './parts.ts';
-import { framedParts } from './quiet.ts';
+import { cardsOf, framedParts } from './quiet.ts';
 import { connectionPages, viewOf } from './record.ts';
 import { page } from './shell.ts';
 
@@ -44,14 +45,18 @@ export function placePage(ctx: Ctx, r: R): void {
   const v = viewOf(store, r);
   // A frame of the kinds D to G: the agreed core and the labelled accounts stand in the place of the account.
   const framed = v.frame ? framedParts(store, v) : undefined;
+  // A place without a frame can have a tension card too. Its sources are numbered behind those of the page.
+  const notes = new Notes();
+  for (const s of v.sources) notes.add({ id: s.id, ...(s.loc ? { loc: s.loc } : {}), ...(s.href ? { url: s.href } : {}) });
+  const cards = framed ? '' : cardsOf(store, v, notes);
   const { bands, loose } = placeLevels(store, r);
   const top = bands[0];
   const map = h`<a href="/map/#${slugOf((bands.find((b) => b.all.length) ?? top)!.level.id)}">${t('tl.onMap')}</a>`;
   const main = h`<header class="record-head">${placeLine(store, r, map)}<h1>${v.title}</h1>${nameLine(v)}<p class="kind-line">${v.kind}</p>${v.desc ? h`<p class="lede">${v.desc}</p>` : ''}</header>
-${homeNotice(v)}${v.pictures.lead ? picture(store, v.pictures.lead, { lead: true, of: r }) : ''}${framed ? h`${framed.text}${framed.words}` : v.account ?? ''}`;
+${homeNotice(v)}${v.pictures.lead ? picture(store, v.pictures.lead, { lead: true, of: r }) : ''}${framed ? h`${framed.text}${framed.words}` : h`${v.account ?? ''}${cards}`}`;
   const after = h`${block('loose', t('tl.looseLevel'), loose.length ? rowsOf(store, loose, { from: r.id }) : '')}
 ${block('near', t('rec.near'), v.near.length ? h`<ul class="rows">${v.near.map((x) => row(store, rowOf(store, x.rec, { from: r.id }), t('rec.near.km', x.km < 10 ? x.km.toFixed(1) : num(Math.round(x.km)))))}</ul>` : '')}
-${framed ? framed.sources : sourcesBlock(v.sources)}${citeBlock(v.citeName, r.url)}`;
+${framed ? framed.sources : sourcesBlock(cards ? sourceRows(store, notes) : v.sources)}${citeBlock(v.citeName, r.url)}`;
   const side = h`${namesBlock(v)}${glance(v)}${v.remarks.map((x) => h`<p class="m-derived">${x}</p>`)}${idsBlock(v)}${creditLines(v)}`;
   const last = bands.find((b) => b.all.length) ?? top;
   const near = v.near.find((x) => x.rec.cls === 'place')?.rec;

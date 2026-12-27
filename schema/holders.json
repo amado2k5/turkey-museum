@@ -8,7 +8,254 @@
    "city": "New York",
    "country": "United States",
    "url": "https://www.metmuseum.org/",
+   "wikidata": "Q160236",
    "source": "source/met"
+  },
+  {
+   "id": "holder/cleveland-museum-of-art",
+   "label": "The Cleveland Museum of Art",
+   "short": "Cleveland",
+   "city": "Cleveland",
+   "country": "United States",
+   "url": "https://www.clevelandart.org/",
+   "wikidata": "Q657415",
+   "source": "source/cleveland"
+  },
+  {
+   "id": "holder/princeton-university-art-museum",
+   "label": "Princeton University Art Museum",
+   "short": "Princeton",
+   "city": "Princeton",
+   "country": "United States",
+   "url": "https://artmuseum.princeton.edu/",
+   "wikidata": "Q2603905",
+   "source": "source/princeton"
+  },
+  {
+   "id": "holder/rijksmuseum",
+   "label": "Rijksmuseum",
+   "short": "Rijksmuseum",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "url": "https://www.rijksmuseum.nl/",
+   "wikidata": "Q190804",
+   "source": "source/rijksmuseum"
+  },
+  {
+   "id": "holder/muenzkabinett-berlin",
+   "label": "Münzkabinett, Staatliche Museen zu Berlin",
+   "short": "Münzkabinett Berlin",
+   "city": "Berlin",
+   "country": "Germany",
+   "url": "https://ikmk.smb.museum/",
+   "source": "source/berlin-muenzkabinett"
+  },
+  {
+   "id": "holder/walters-art-museum",
+   "label": "The Walters Art Museum",
+   "short": "The Walters",
+   "city": "Baltimore",
+   "country": "United States",
+   "url": "https://thewalters.org/",
+   "wikidata": "Q210081",
+   "source": "source/walters"
+  },
+  {
+   "id": "holder/art-institute-of-chicago",
+   "label": "Art Institute of Chicago",
+   "short": "Chicago",
+   "city": "Chicago",
+   "country": "United States",
+   "url": "https://www.artic.edu/",
+   "wikidata": "Q239303",
+   "source": "source/aic"
+  },
+  {
+   "id": "holder/minneapolis-institute-of-art",
+   "label": "Minneapolis Institute of Art",
+   "short": "Minneapolis",
+   "city": "Minneapolis",
+   "country": "United States",
+   "url": "https://www.artsmia.org/",
+   "wikidata": "Q1700481",
+   "source": "source/mia"
+  },
+  {
+   "id": "holder/national-gallery-of-art",
+   "label": "National Gallery of Art",
+   "short": "National Gallery, Washington",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://www.nga.gov/",
+   "wikidata": "Q214867",
+   "source": "source/nga"
+  },
+  {
+   "id": "holder/national-museum-of-american-history",
+   "label": "National Museum of American History",
+   "short": "American History, Washington",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://americanhistory.si.edu/",
+   "wikidata": "Q148584",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/cooper-hewitt",
+   "label": "Cooper Hewitt, Smithsonian Design Museum",
+   "short": "Cooper Hewitt",
+   "city": "New York",
+   "country": "United States",
+   "url": "https://www.cooperhewitt.org/",
+   "wikidata": "Q1129820",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/smithsonian-american-art-museum",
+   "label": "Smithsonian American Art Museum",
+   "short": "American Art, Washington",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://americanart.si.edu/",
+   "wikidata": "Q1192305",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/national-museum-of-asian-art",
+   "label": "National Museum of Asian Art",
+   "short": "Asian Art, Washington",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://asia.si.edu/",
+   "wikidata": "Q105749808",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/wellcome-collection",
+   "label": "Wellcome Collection",
+   "short": "Wellcome",
+   "city": "London",
+   "country": "United Kingdom",
+   "url": "https://wellcomecollection.org/",
+   "wikidata": "Q7981191",
+   "source": "source/wellcome"
+  },
+  {
+   "id": "holder/istanbul-archaeology-museums",
+   "label": "Istanbul Archaeology Museums",
+   "short": "Istanbul Archaeology",
+   "city": "Istanbul",
+   "country": "Turkey",
+   "wikidata": "Q636978",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/museum-of-anatolian-civilizations",
+   "label": "Museum of Anatolian Civilizations",
+   "short": "Anatolian Civilizations, Ankara",
+   "city": "Ankara",
+   "country": "Turkey",
+   "wikidata": "Q754322",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/ephesus-archaeological-museum",
+   "label": "Ephesus Archaeological Museum",
+   "short": "Ephesus Museum",
+   "city": "Selçuk",
+   "country": "Turkey",
+   "wikidata": "Q1346784",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/antalya-museum",
+   "label": "Antalya Museum",
+   "short": "Antalya",
+   "city": "Antalya",
+   "country": "Turkey",
+   "wikidata": "Q843241",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/zeugma-mosaic-museum",
+   "label": "Zeugma Mosaic Museum",
+   "short": "Zeugma, Gaziantep",
+   "city": "Gaziantep",
+   "country": "Turkey",
+   "wikidata": "Q196982",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/hatay-archaeology-museum",
+   "label": "Hatay Archaeology Museum",
+   "short": "Hatay, Antakya",
+   "city": "Antakya",
+   "country": "Turkey",
+   "wikidata": "Q636888",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/topkapi-palace-museum",
+   "label": "Topkapı Palace Museum",
+   "short": "Topkapı",
+   "city": "Istanbul",
+   "country": "Turkey",
+   "wikidata": "Q64682290",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/turkish-and-islamic-arts-museum",
+   "label": "Turkish and Islamic Arts Museum",
+   "short": "Turkish and Islamic Arts, Istanbul",
+   "city": "Istanbul",
+   "country": "Turkey",
+   "wikidata": "Q525939",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/usak-museum-of-archaeology",
+   "label": "Uşak Museum of Archaeology",
+   "short": "Uşak",
+   "city": "Uşak",
+   "country": "Turkey",
+   "wikidata": "Q7905542",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/konya-archaeological-museum",
+   "label": "Konya Archaeological Museum",
+   "short": "Konya Archaeology",
+   "city": "Konya",
+   "country": "Turkey",
+   "wikidata": "Q20988472",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/sakip-sabanci-museum",
+   "label": "Sakıp Sabancı Museum",
+   "short": "Sabancı, Istanbul",
+   "city": "Istanbul",
+   "country": "Turkey",
+   "wikidata": "Q3395851",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/pera-museum",
+   "label": "Pera Museum",
+   "short": "Pera, Istanbul",
+   "city": "Istanbul",
+   "country": "Turkey",
+   "wikidata": "Q1662392",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/bergama-museum",
+   "label": "Bergama Museum",
+   "short": "Bergama",
+   "city": "Bergama",
+   "country": "Turkey",
+   "wikidata": "Q6052546",
+   "source": "source/wikidata"
   }
  ]
 }

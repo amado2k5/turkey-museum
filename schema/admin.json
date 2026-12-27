@@ -1,0 +1,512 @@
+{
+ "about": "The 81 provinces of Turkey: the keys are the codes of the file of shapes of geoBoundaries of 2021 (the provinces as of 2021), and `item` is the item of the province in Wikidata.",
+ "unit_key": "unit",
+ "levels": [
+  {
+   "kind": "country",
+   "rank": 5
+  },
+  {
+   "kind": "province",
+   "rank": 4,
+   "words": [
+    "Province"
+   ]
+  },
+  {
+   "kind": "district",
+   "rank": 3,
+   "words": [
+    "District"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "unit": "TR-01",
+   "kind": "province",
+   "name": "Adana Province",
+   "item": "Q40549"
+  },
+  {
+   "unit": "TR-02",
+   "kind": "province",
+   "name": "Adıyaman Province",
+   "item": "Q43924"
+  },
+  {
+   "unit": "TR-03",
+   "kind": "province",
+   "name": "Afyonkarahisar Province",
+   "item": "Q45220"
+  },
+  {
+   "unit": "TR-04",
+   "kind": "province",
+   "name": "Ağrı Province",
+   "item": "Q80051"
+  },
+  {
+   "unit": "TR-05",
+   "kind": "province",
+   "name": "Amasya Province",
+   "item": "Q80036"
+  },
+  {
+   "unit": "TR-06",
+   "kind": "province",
+   "name": "Ankara Province",
+   "item": "Q2297724"
+  },
+  {
+   "unit": "TR-07",
+   "kind": "province",
+   "name": "Antalya Province",
+   "item": "Q40249"
+  },
+  {
+   "unit": "TR-08",
+   "kind": "province",
+   "name": "Artvin Province",
+   "item": "Q43745"
+  },
+  {
+   "unit": "TR-09",
+   "kind": "province",
+   "name": "Aydın Province",
+   "item": "Q79846"
+  },
+  {
+   "unit": "TR-10",
+   "kind": "province",
+   "name": "Balıkesir Province",
+   "item": "Q47117"
+  },
+  {
+   "unit": "TR-11",
+   "kind": "province",
+   "name": "Bilecik Province",
+   "item": "Q46763"
+  },
+  {
+   "unit": "TR-12",
+   "kind": "province",
+   "name": "Bingöl Province",
+   "item": "Q79760"
+  },
+  {
+   "unit": "TR-13",
+   "kind": "province",
+   "name": "Bitlis Province",
+   "item": "Q83239"
+  },
+  {
+   "unit": "TR-14",
+   "kind": "province",
+   "name": "Bolu Province",
+   "item": "Q82089"
+  },
+  {
+   "unit": "TR-15",
+   "kind": "province",
+   "name": "Burdur Province",
+   "item": "Q80088"
+  },
+  {
+   "unit": "TR-16",
+   "kind": "province",
+   "name": "Bursa Province",
+   "item": "Q43690"
+  },
+  {
+   "unit": "TR-17",
+   "kind": "province",
+   "name": "Çanakkale Province",
+   "item": "Q47813"
+  },
+  {
+   "unit": "TR-18",
+   "kind": "province",
+   "name": "Çankırı Province",
+   "item": "Q272662"
+  },
+  {
+   "unit": "TR-19",
+   "kind": "province",
+   "name": "Çorum Province",
+   "item": "Q272947"
+  },
+  {
+   "unit": "TR-20",
+   "kind": "province",
+   "name": "Denizli Province",
+   "item": "Q82096"
+  },
+  {
+   "unit": "TR-21",
+   "kind": "province",
+   "name": "Diyarbakır Province",
+   "item": "Q83081"
+  },
+  {
+   "unit": "TR-22",
+   "kind": "province",
+   "name": "Edirne Province",
+   "item": "Q83102"
+  },
+  {
+   "unit": "TR-23",
+   "kind": "province",
+   "name": "Elazığ Province",
+   "item": "Q483091"
+  },
+  {
+   "unit": "TR-24",
+   "kind": "province",
+   "name": "Erzincan Province",
+   "item": "Q483173"
+  },
+  {
+   "unit": "TR-25",
+   "kind": "province",
+   "name": "Erzurum Province",
+   "item": "Q376797"
+  },
+  {
+   "unit": "TR-26",
+   "kind": "province",
+   "name": "Eskişehir Province",
+   "item": "Q483053"
+  },
+  {
+   "unit": "TR-27",
+   "kind": "province",
+   "name": "Gaziantep Province",
+   "item": "Q483154"
+  },
+  {
+   "unit": "TR-28",
+   "kind": "province",
+   "name": "Giresun Province",
+   "item": "Q482779"
+  },
+  {
+   "unit": "TR-29",
+   "kind": "province",
+   "name": "Gümüşhane Province",
+   "item": "Q482788"
+  },
+  {
+   "unit": "TR-30",
+   "kind": "province",
+   "name": "Hakkâri Province",
+   "item": "Q93209"
+  },
+  {
+   "unit": "TR-31",
+   "kind": "province",
+   "name": "Hatay Province",
+   "item": "Q83274"
+  },
+  {
+   "unit": "TR-32",
+   "kind": "province",
+   "name": "Isparta Province",
+   "item": "Q268043"
+  },
+  {
+   "unit": "TR-33",
+   "kind": "province",
+   "name": "Mersin Province",
+   "item": "Q132637"
+  },
+  {
+   "unit": "TR-34",
+   "kind": "province",
+   "name": "Istanbul Province",
+   "item": "Q534799"
+  },
+  {
+   "unit": "TR-35",
+   "kind": "province",
+   "name": "İzmir Province",
+   "item": "Q344490"
+  },
+  {
+   "unit": "TR-36",
+   "kind": "province",
+   "name": "Kars Province",
+   "item": "Q83077"
+  },
+  {
+   "unit": "TR-37",
+   "kind": "province",
+   "name": "Kastamonu Province",
+   "item": "Q483191"
+  },
+  {
+   "unit": "TR-38",
+   "kind": "province",
+   "name": "Kayseri Province",
+   "item": "Q483472"
+  },
+  {
+   "unit": "TR-39",
+   "kind": "province",
+   "name": "Kırklareli Province",
+   "item": "Q131597"
+  },
+  {
+   "unit": "TR-40",
+   "kind": "province",
+   "name": "Kırşehir Province",
+   "item": "Q134187"
+  },
+  {
+   "unit": "TR-41",
+   "kind": "province",
+   "name": "Kocaeli Province",
+   "item": "Q83965"
+  },
+  {
+   "unit": "TR-42",
+   "kind": "province",
+   "name": "Konya Province",
+   "item": "Q81551"
+  },
+  {
+   "unit": "TR-43",
+   "kind": "province",
+   "name": "Kütahya Province",
+   "item": "Q126874"
+  },
+  {
+   "unit": "TR-44",
+   "kind": "province",
+   "name": "Malatya Province",
+   "item": "Q131384"
+  },
+  {
+   "unit": "TR-45",
+   "kind": "province",
+   "name": "Manisa Province",
+   "item": "Q130553"
+  },
+  {
+   "unit": "TR-46",
+   "kind": "province",
+   "name": "Kahramanmaraş Province",
+   "item": "Q482834"
+  },
+  {
+   "unit": "TR-47",
+   "kind": "province",
+   "name": "Mardin Province",
+   "item": "Q131293"
+  },
+  {
+   "unit": "TR-48",
+   "kind": "province",
+   "name": "Muğla Province",
+   "item": "Q123934"
+  },
+  {
+   "unit": "TR-49",
+   "kind": "province",
+   "name": "Muş Province",
+   "item": "Q131387"
+  },
+  {
+   "unit": "TR-50",
+   "kind": "province",
+   "name": "Nevşehir Province",
+   "item": "Q430693"
+  },
+  {
+   "unit": "TR-51",
+   "kind": "province",
+   "name": "Niğde Province",
+   "item": "Q155219"
+  },
+  {
+   "unit": "TR-52",
+   "kind": "province",
+   "name": "Ordu Province",
+   "item": "Q483180"
+  },
+  {
+   "unit": "TR-53",
+   "kind": "province",
+   "name": "Rize Province",
+   "item": "Q483481"
+  },
+  {
+   "unit": "TR-54",
+   "kind": "province",
+   "name": "Sakarya Province",
+   "item": "Q83069"
+  },
+  {
+   "unit": "TR-55",
+   "kind": "province",
+   "name": "Samsun Province",
+   "item": "Q483040"
+  },
+  {
+   "unit": "TR-56",
+   "kind": "province",
+   "name": "Siirt Province",
+   "item": "Q482825"
+  },
+  {
+   "unit": "TR-57",
+   "kind": "province",
+   "name": "Sinop Province",
+   "item": "Q134413"
+  },
+  {
+   "unit": "TR-58",
+   "kind": "province",
+   "name": "Sivas Province",
+   "item": "Q483100"
+  },
+  {
+   "unit": "TR-59",
+   "kind": "province",
+   "name": "Tekirdağ Province",
+   "item": "Q129387"
+  },
+  {
+   "unit": "TR-60",
+   "kind": "province",
+   "name": "Tokat Province",
+   "item": "Q483195"
+  },
+  {
+   "unit": "TR-61",
+   "kind": "province",
+   "name": "Trabzon Province",
+   "item": "Q388995"
+  },
+  {
+   "unit": "TR-62",
+   "kind": "province",
+   "name": "Tunceli Province",
+   "item": "Q620742"
+  },
+  {
+   "unit": "TR-63",
+   "kind": "province",
+   "name": "Şanlıurfa Province",
+   "item": "Q388469"
+  },
+  {
+   "unit": "TR-64",
+   "kind": "province",
+   "name": "Uşak Province",
+   "item": "Q483078"
+  },
+  {
+   "unit": "TR-65",
+   "kind": "province",
+   "name": "Van Province",
+   "item": "Q80550"
+  },
+  {
+   "unit": "TR-66",
+   "kind": "province",
+   "name": "Yozgat Province",
+   "item": "Q75445"
+  },
+  {
+   "unit": "TR-67",
+   "kind": "province",
+   "name": "Zonguldak Province",
+   "item": "Q219956"
+  },
+  {
+   "unit": "TR-68",
+   "kind": "province",
+   "name": "Aksaray Province",
+   "item": "Q83073"
+  },
+  {
+   "unit": "TR-69",
+   "kind": "province",
+   "name": "Bayburt Province",
+   "item": "Q483063"
+  },
+  {
+   "unit": "TR-70",
+   "kind": "province",
+   "name": "Karaman Province",
+   "item": "Q482975"
+  },
+  {
+   "unit": "TR-71",
+   "kind": "province",
+   "name": "Kırıkkale Province",
+   "item": "Q484392"
+  },
+  {
+   "unit": "TR-72",
+   "kind": "province",
+   "name": "Batman Province",
+   "item": "Q80370"
+  },
+  {
+   "unit": "TR-73",
+   "kind": "province",
+   "name": "Şırnak Province",
+   "item": "Q647378"
+  },
+  {
+   "unit": "TR-74",
+   "kind": "province",
+   "name": "Bartın Province",
+   "item": "Q83342"
+  },
+  {
+   "unit": "TR-75",
+   "kind": "province",
+   "name": "Ardahan Province",
+   "item": "Q79840"
+  },
+  {
+   "unit": "TR-76",
+   "kind": "province",
+   "name": "Iğdır Province",
+   "item": "Q125506"
+  },
+  {
+   "unit": "TR-77",
+   "kind": "province",
+   "name": "Yalova Province",
+   "item": "Q483083"
+  },
+  {
+   "unit": "TR-78",
+   "kind": "province",
+   "name": "Karabük Province",
+   "item": "Q483168"
+  },
+  {
+   "unit": "TR-79",
+   "kind": "province",
+   "name": "Kilis Province",
+   "item": "Q128978"
+  },
+  {
+   "unit": "TR-80",
+   "kind": "province",
+   "name": "Osmaniye Province",
+   "item": "Q281206"
+  },
+  {
+   "unit": "TR-81",
+   "kind": "province",
+   "name": "Düzce Province",
+   "item": "Q432391"
+  }
+ ]
+}

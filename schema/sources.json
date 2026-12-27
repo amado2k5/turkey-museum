@@ -759,6 +759,296 @@
    "url": "https://www.aleviansiklopedisi.com/en/madde-x/sivas-massacre-2-july-1993-6108/",
    "publisher": "Alevi Ansiklopedisi",
    "terms": "CC BY 4.0. Read and cited, not copied."
+  },
+  {
+   "id": "source/mia",
+   "kind": "museum-collection",
+   "label": "Minneapolis Institute of Art: collection records",
+   "desc": "The open records of the collection of the Minneapolis Institute of Art",
+   "lic": "cc0",
+   "url": "https://collections.artsmia.org/",
+   "publisher": "Minneapolis Institute of Art",
+   "terms": "metadata CC0 1.0"
+  },
+  {
+   "id": "source/nga",
+   "kind": "museum-collection",
+   "label": "National Gallery of Art: open data",
+   "desc": "The open records and pictures of the National Gallery of Art in Washington",
+   "lic": "cc0",
+   "url": "https://www.nga.gov/open-access-images.html",
+   "publisher": "National Gallery of Art",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/rijksmuseum",
+   "kind": "museum-collection",
+   "label": "Rijksmuseum: collection data",
+   "desc": "The open records of the collection of the Rijksmuseum; its pictures are not copied here",
+   "lic": "cc0",
+   "url": "https://data.rijksmuseum.nl/",
+   "publisher": "Rijksmuseum",
+   "terms": "metadata CC0 1.0"
+  },
+  {
+   "id": "source/berlin-muenzkabinett",
+   "kind": "museum-collection",
+   "label": "Münzkabinett Berlin: interactive catalogue",
+   "desc": "The catalogue of the coins of the Staatliche Museen zu Berlin; its pictures carry the Public Domain Mark",
+   "lic": "cc-by-sa",
+   "url": "https://ikmk.smb.museum/",
+   "publisher": "Münzkabinett, Staatliche Museen zu Berlin",
+   "terms": "CC BY-SA 4.0"
+  },
+  {
+   "id": "source/walters",
+   "kind": "museum-collection",
+   "label": "The Walters Art Museum: open data",
+   "desc": "The open records and pictures of the Walters Art Museum",
+   "lic": "cc0",
+   "url": "https://art.thewalters.org/",
+   "publisher": "The Walters Art Museum",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/aic",
+   "kind": "museum-collection",
+   "label": "Art Institute of Chicago: open data",
+   "desc": "The open records of the Art Institute of Chicago",
+   "lic": "cc0",
+   "url": "https://api.artic.edu/docs/",
+   "publisher": "Art Institute of Chicago",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/smithsonian",
+   "kind": "museum-collection",
+   "label": "Smithsonian Open Access",
+   "desc": "The open records of the museums of the Smithsonian Institution",
+   "lic": "cc0",
+   "url": "https://www.si.edu/openaccess",
+   "publisher": "Smithsonian Institution",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/wellcome",
+   "kind": "museum-collection",
+   "label": "Wellcome Collection: catalogue",
+   "desc": "The open records of the Wellcome Collection; each picture has a licence of its own",
+   "lic": "cc0",
+   "url": "https://wellcomecollection.org/collections",
+   "publisher": "Wellcome Collection",
+   "terms": "CC0 1.0 (catalogue data)"
+  },
+  {
+   "id": "source/cleveland",
+   "kind": "museum-collection",
+   "label": "The Cleveland Museum of Art: open access",
+   "desc": "The open records and pictures of the Cleveland Museum of Art",
+   "lic": "cc0",
+   "url": "https://www.clevelandart.org/open-access",
+   "publisher": "The Cleveland Museum of Art",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/pleiades",
+   "kind": "gazetteer",
+   "label": "Pleiades",
+   "desc": "A gazetteer of ancient places, with their names and positions",
+   "lic": "cc-by",
+   "url": "https://atlantides.org/downloads/pleiades/json/",
+   "publisher": "Institute for the Study of the Ancient World",
+   "terms": "CC BY 3.0"
+  },
+  {
+   "id": "source/al-thurayya",
+   "kind": "gazetteer",
+   "label": "al-Thurayya",
+   "desc": "A gazetteer of places of the early Islamic world, after the atlas of Georgette Cornu",
+   "lic": "cc-by",
+   "url": "https://althurayya.github.io/",
+   "publisher": "Masoumeh Seydi and Maxim Romanov",
+   "terms": "CC BY 4.0"
+  },
+  {
+   "id": "source/itiner-e",
+   "kind": "dataset",
+   "label": "Itiner-e",
+   "desc": "A digital atlas of the roads of the Roman Empire",
+   "lic": "cc-by",
+   "url": "https://itiner-e.org/",
+   "publisher": "Itiner-e",
+   "terms": "CC BY 4.0"
+  },
+  {
+   "id": "source/syriaca",
+   "kind": "reference",
+   "label": "Syriaca.org",
+   "desc": "Records of persons, places and works of Syriac history",
+   "lic": "cc-by",
+   "url": "https://syriaca.org/",
+   "publisher": "Syriaca.org",
+   "terms": "CC BY 3.0"
+  },
+  {
+   "id": "source/wikimedia-commons",
+   "kind": "media-collection",
+   "label": "Wikimedia Commons",
+   "desc": "Pictures by many makers, each with a licence of its own",
+   "lic": "link-only",
+   "url": "https://commons.wikimedia.org/",
+   "publisher": "Wikimedia Foundation",
+   "terms": "each file has its own licence"
+  },
+  {
+   "id": "source/gertrude-bell",
+   "kind": "archive",
+   "label": "Gertrude Bell Archive",
+   "desc": "Photographs that Gertrude Bell took on her journeys, with the captions of the archive",
+   "lic": "cc-by-sa",
+   "url": "https://gertrudebell.ncl.ac.uk/",
+   "publisher": "Newcastle University",
+   "terms": "CC BY-SA 4.0"
+  },
+  {
+   "id": "source/nasa",
+   "kind": "media-collection",
+   "label": "NASA: images",
+   "desc": "Pictures of the Earth from space and from the air",
+   "lic": "us-gov",
+   "url": "https://images.nasa.gov/",
+   "publisher": "NASA",
+   "terms": "US government work: NASA material is not protected by copyright unless noted"
+  },
+  {
+   "id": "source/copernicus-dem",
+   "kind": "dataset",
+   "label": "Copernicus DEM GLO-30",
+   "desc": "The heights of the land in squares of 30 metres",
+   "lic": "copernicus",
+   "url": "https://registry.opendata.aws/copernicus-dem/",
+   "publisher": "European Space Agency",
+   "terms": "Copernicus DEM GLO-30 licence"
+  },
+  {
+   "id": "source/esa-worldcover",
+   "kind": "dataset",
+   "label": "ESA WorldCover 2021",
+   "desc": "What covers the land, in squares of 10 metres: fields, trees, steppe, water, houses",
+   "lic": "cc-by",
+   "url": "https://esa-worldcover.org/",
+   "publisher": "ESA WorldCover project",
+   "terms": "CC BY 4.0"
+  },
+  {
+   "id": "source/openstreetmap",
+   "kind": "map",
+   "label": "OpenStreetMap",
+   "desc": "A map of the world that many people make together",
+   "lic": "odbl",
+   "url": "https://www.openstreetmap.org/copyright",
+   "publisher": "OpenStreetMap contributors",
+   "terms": "Open Database License 1.0"
+  },
+  {
+   "id": "source/natural-earth",
+   "kind": "map",
+   "label": "Natural Earth",
+   "desc": "Coasts, rivers and lakes of the world, drawn for small maps",
+   "lic": "pd",
+   "url": "https://www.naturalearthdata.com/",
+   "publisher": "Natural Earth",
+   "terms": "in the public domain, by the statement of the makers"
+  },
+  {
+   "id": "source/zenodo",
+   "kind": "archive",
+   "label": "Zenodo",
+   "desc": "An archive of research data; each set has a licence and a record of its own",
+   "lic": "link-only",
+   "url": "https://zenodo.org/",
+   "publisher": "CERN",
+   "terms": "each set has its own licence"
+  },
+  {
+   "id": "source/islam-museum",
+   "kind": "reference",
+   "label": "islam.museum",
+   "desc": "The records of islam.museum that belong to this land",
+   "lic": "cc-by-sa",
+   "url": "https://islam.museum/",
+   "publisher": "islam.museum",
+   "terms": "CC BY-SA 4.0"
+  },
+  {
+   "id": "source/wikipedia-en",
+   "kind": "encyclopedia",
+   "label": "Wikipedia, the English edition",
+   "desc": "Single articles, each named with its title and its revision where a text cites it",
+   "lic": "cc-by-sa",
+   "url": "https://en.wikipedia.org/",
+   "publisher": "Wikimedia Foundation",
+   "terms": "CC BY-SA 4.0"
+  },
+  {
+   "id": "source/princeton",
+   "kind": "museum-collection",
+   "label": "Princeton University Art Museum: collection records",
+   "desc": "The open records and pictures of the Princeton University Art Museum",
+   "lic": "pd",
+   "url": "https://artmuseum.princeton.edu/",
+   "publisher": "Princeton University Art Museum",
+   "terms": "in the public domain, by the mark on each record that is copied"
+  },
+  {
+   "id": "source/geoboundaries",
+   "kind": "dataset",
+   "label": "geoBoundaries: provinces of Turkey",
+   "desc": "The shapes of the 81 provinces as of 2021, drawn from OpenStreetMap",
+   "lic": "cc-by-sa",
+   "url": "https://www.geoboundaries.org/",
+   "publisher": "geoBoundaries",
+   "terms": "CC BY-SA 2.0"
+  },
+  {
+   "id": "source/oracc",
+   "kind": "dataset",
+   "label": "Oracc: the electronic corpus of Urartian texts",
+   "desc": "Editions of the cuneiform texts of the kings of Urartu",
+   "lic": "cc-by-sa",
+   "url": "https://oracc.museum.upenn.edu/ecut/",
+   "publisher": "Oracc",
+   "terms": "CC BY-SA 3.0"
+  },
+  {
+   "id": "source/periodo",
+   "kind": "dataset",
+   "label": "PeriodO",
+   "desc": "A gazetteer of the definitions that scholars give to periods of time, each with the book and the page that states it",
+   "lic": "cc0",
+   "url": "https://perio.do/",
+   "publisher": "PeriodO",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/edh",
+   "kind": "database",
+   "label": "Epigraphic Database Heidelberg",
+   "desc": "Records and readings of Latin and other inscriptions of the Roman provinces",
+   "lic": "cc-by-sa",
+   "url": "https://edh.ub.uni-heidelberg.de/",
+   "publisher": "Heidelberg Academy of Sciences and Humanities",
+   "terms": "CC BY-SA 4.0"
+  },
+  {
+   "id": "source/iaph2007",
+   "kind": "database",
+   "label": "Inscriptions of Aphrodisias (2007)",
+   "desc": "An edition of the inscriptions found at Aphrodisias, by Joyce Reynolds, Charlotte Roueché and Gabriel Bodard",
+   "lic": "cc-by",
+   "url": "http://insaph.kcl.ac.uk/iaph2007/",
+   "publisher": "King's College London",
+   "terms": "CC BY 2.5"
   }
  ]
 }

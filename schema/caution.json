@@ -1,7 +1,7 @@
 {
- "about": "Words in a raw description of a source that make a tool hold a record back for a reader (engine: tools/ingest/lib/leftout.ts). The thin slice imports no record by rule; the lists grow with the first import that does.",
+ "about": "This museum leaves no person and no event out by the words of a description. “(?!)” matches nothing.",
  "keep": [],
- "person_desc": "\\bconvicted\\b|\\bsentenced\\b|\\baccused\\b",
- "person_occupation": "\\bcriminal\\b",
- "event_desc": "\\bkillings?\\b|\\bmass grave\\b"
+ "person_desc": "(?!)",
+ "person_occupation": "(?!)",
+ "event_desc": "(?!)"
 }

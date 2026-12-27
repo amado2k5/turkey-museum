@@ -22,6 +22,22 @@ const notesIn = (html: string): number[] => [...new Set([...html.matchAll(/href=
 const QUIET_KINDS: ReadonlySet<string> = new Set(['A', 'B', 'C']);
 export const isQuiet = (r: Pick<R, 'id'>): boolean => QUIET_KINDS.has(frameOf(r.id)?.kind ?? '');
 
+/**
+ * The tension cards of a record, drawn; their sources are numbered into `notes`. A framed page holds them among its blocks. A place
+ * without a frame prints them behind its account.
+ */
+export function cardsOf(store: Store, v: RecordView, notes: Notes): Raw | '' {
+  const { r } = v;
+  const cards = [...tensions().keys()].filter((slug) => slug.startsWith(`${r.slug}-`)).flatMap((slug) => {
+    // The engine gives the texts with their citations as numbers. A source of a reading that no citation names stands at the end of the text.
+    const v = tensionView(slug, notes);
+    return v ? [v] : [];
+  });
+  const blocks = cards.map((c) => h`<section class="tension" id="${c.slug}" aria-labelledby="h-${c.slug}"><h3 id="h-${c.slug}">${c.question}</h3><dl class="tension-list"><div><dt>${c.agreed.title}</dt><dd><p>${c.agreed.text}</p></dd></div><div><dt>${c.open.title}</dt><dd><p>${c.open.text}</p></dd></div></dl>
+<h4>${c.readings.title}</h4><dl class="tension-list">${c.readings.list.map((x) => h`<div><dt>${x.label}</dt><dd><p>${x.says}${cites(...x.notes)}</p></dd></div>`)}</dl></section>`);
+  return blocks.length ? block('tensions', t('tension.title'), h`${blocks}`) : '';
+}
+
 /** The blocks of a framed record: the agreed core, the labelled accounts, the cards, what is remembered, the words left to others; and the sources, numbered through all of them. */
 export type Framed = { text: Raw; words: Raw | ''; sources: Raw | '' };
 export function framedParts(store: Store, v: RecordView): Framed {
@@ -31,11 +47,7 @@ export function framedParts(store: Store, v: RecordView): Framed {
   // The cards of the page are numbered with its sources.
   const notes = new Notes();
   for (const s of v.sources) notes.add({ id: s.id, ...(s.loc ? { loc: s.loc } : {}), ...(s.href ? { url: s.href } : {}) });
-  const cards = [...tensions().keys()].filter((slug) => slug.startsWith(`${r.slug}-`)).flatMap((slug) => {
-    // The engine gives the texts with their citations as numbers. A source of a reading that no citation names stands at the end of the text.
-    const v = tensionView(slug, notes);
-    return v ? [v] : [];
-  });
+  const cards = cardsOf(store, v, notes);
   const numbered = sourceRows(store, notes);
   /** "Sources of this account": each source once, with a link to each of its rows at the end of the page. */
   const own = (list: readonly number[], words = t('tl.quiet.sources')): Raw | '' => {
@@ -44,8 +56,6 @@ export function framedParts(store: Store, v: RecordView): Framed {
     return cited.length ? h`<div class="own-sources"><p class="word">${words}</p><ul>${[...new Set(cited.map((x) => x.label))].map(line)}</ul></div>` : '';
   };
   const accounts = frame.accounts.list.map((a, i) => h`<section class="account" id="account-${i + 1}" aria-labelledby="h-account-${i + 1}"><h3 id="h-account-${i + 1}">${a.label}</h3>${a.text}${own(a.notes)}</section>`);
-  const cardBlocks = cards.map((c) => h`<section class="tension" id="${c.slug}" aria-labelledby="h-${c.slug}"><h3 id="h-${c.slug}">${c.question}</h3><dl class="tension-list"><div><dt>${c.agreed.title}</dt><dd><p>${c.agreed.text}</p></dd></div><div><dt>${c.open.title}</dt><dd><p>${c.open.text}</p></dd></div></dl>
-<h4>${c.readings.title}</h4><dl class="tension-list">${c.readings.list.map((x) => h`<div><dt>${x.label}</dt><dd><p>${x.says}${cites(...x.notes)}</p></dd></div>`)}</dl></section>`);
   const review = readPageReviews().entries.find((e) => e.id === r.id);
   const read = review ? h`<p class="small">${t('tl.quiet.read', review.second.reader, date({ y: Number(review.second.date.slice(0, 4)), m: Number(review.second.date.slice(5, 7)), d: Number(review.second.date.slice(8, 10)), p: 'day' }))}</p>` : '';
   const words = frameOf(r.id)?.left_to_others ?? [];
@@ -53,7 +63,7 @@ export function framedParts(store: Store, v: RecordView): Framed {
     text: h`<section class="block" aria-labelledby="h-core"><h2 id="h-core">${frame.core.title}</h2>${frame.core.text}${own(notesIn(frame.core.text.s), t('rec.sources'))}</section>
 <section class="block" aria-labelledby="h-accounts"><h2 id="h-accounts">${frame.accounts.title}</h2><p>${quiet.order} ${quiet.verdict}</p>
 <ol class="labels">${frame.accounts.list.map((a, i) => h`<li><a href="#account-${i + 1}">${a.label}</a></li>`)}</ol>${accounts}</section>
-${cardBlocks.length ? block('tensions', t('tension.title'), h`${cardBlocks}`) : ''}
+${cards}
 ${frame.after ? h`<section class="block" aria-labelledby="h-after"><h2 id="h-after">${t('tl.quiet.after')}</h2>${frame.after}${own(notesIn(frame.after.s), t('rec.sources'))}</section>` : ''}`,
     words: words.length ? block('words', t('tl.quiet.words'), h`<p>${t('tl.quiet.words.text')}</p><ul class="plain">${words.map((w) => h`<li>“${w}”</li>`)}</ul>`) : '',
     sources: sourcesBlock(numbered, t('rec.sources.intro'), h`${read}${frame.written}`),

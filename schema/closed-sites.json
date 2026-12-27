@@ -1,46 +1,61 @@
 {
- "about": "Sites that Turkey in Layers may not read, because their robots.txt names the client or closes the page. Nothing from them is used; some are cited by link only.",
+ "about": "Sites that Turkey in Layers may not read by script, or not at all. A row with “programs” names a site that robots.txt closes to every script; single pages of it may be read in Chrome, and a source from them says so. Nothing is taken from the other sites; some are cited by link only. journals.openedition.org has no row, although a bot check stands before its pages, because five sources of the page of 1923 were saved before and stand (docs/work-orders/QUESTIONS.md).",
  "sites": [
   [
    "www.italaw.com",
-   "robots.txt closes the site to ClaudeBot",
-   "2026-12-26",
+   "closed to every script by robots.txt; single pages may be read in Chrome",
+   "2026-12-27",
    "programs"
   ],
   [
    "islamansiklopedisi.org.tr",
-   "robots.txt closes the site to ClaudeBot",
-   "2026-12-26",
+   "closed to every script by robots.txt; single pages may be read in Chrome",
+   "2026-12-27",
    "programs"
   ],
   [
    "pleiades.stoa.org",
-   "robots.txt closes the site to the client",
-   "2026-12-26",
+   "closed to every script by robots.txt; single pages may be read in Chrome",
+   "2026-12-27",
    "programs"
   ],
   [
    "whc.unesco.org",
-   "robots.txt closes the site to the client",
-   "2026-12-26",
+   "closed to every script by robots.txt; single pages may be read in Chrome",
+   "2026-12-27",
    "programs"
   ],
   [
    "ozguryayinlari.com",
-   "robots.txt closes the site to ClaudeBot",
-   "2026-12-26",
+   "closed to every script by robots.txt; single pages may be read in Chrome",
+   "2026-12-27",
    "programs"
   ],
   [
    "en.kms.org.gr",
-   "robots.txt closes the page",
-   "2026-12-26",
+   "closed to every script by robots.txt; single pages may be read in Chrome",
+   "2026-12-27",
    "programs"
   ],
   [
    "www.mfa.gr",
    "the site answers no automated reader",
    "2026-12-26"
+  ],
+  [
+   "medyascope.tv",
+   "a bot check stands before the pages",
+   "2026-12-27"
+  ],
+  [
+   "casebook.icrc.org",
+   "a bot check stands before the pages",
+   "2026-12-27"
+  ],
+  [
+   "escholarship.org",
+   "the site refuses the page, 403",
+   "2026-12-27"
   ]
  ]
 }
