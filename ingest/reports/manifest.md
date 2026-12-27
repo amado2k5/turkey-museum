@@ -4,15 +4,11 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests
 
-- 55 files, 185961 lines, 96928 different paths
+- 55 files, 188961 lines, 96928 different paths
 - 7812 paths are withdrawn; 226 of them have a live line that lost
-- 222 paths wait: their file is not finished
-- 88894 paths are left to import
+- the files were not looked at (--quick): how many wait is not known
+- 89116 paths are left to import
 - 1 lines cannot be read
-
-## Waiting
-
-- the file has another size: 222, such as `images/commons/old-maps-of-turkey/14677218.json`, `images/commons/old-maps-of-turkey/14677296.json`, `images/commons/old-maps-of-turkey/14680200.json`, `images/commons/old-maps-of-turkey/14681936.json`, `images/commons/old-maps-of-turkey/14683623.json`, `images/commons/old-maps-of-turkey/14688328.json`, `images/commons/old-maps-of-turkey/1469218.json`, `images/commons/old-maps-of-turkey/14693846.json`, `images/commons/old-maps-of-turkey/146995068.json`, `images/commons/old-maps-of-turkey/1475258.json`
 
 ## Lines that cannot be read, by the reason
 
@@ -46,7 +42,7 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 - 1 files, 28 lines, 28 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
-- 0 paths wait: their file is not finished
+- the files were not looked at (--quick): how many wait is not known
 - 28 paths are left to import
 - 0 lines cannot be read
 

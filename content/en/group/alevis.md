@@ -8,9 +8,9 @@ From the sixteenth century many of their forebears were known as Kızılbaş {ci
 
 ## How they worship
 
-The central rite is the cem. Women and men come together for it as equals. Leaders of worship guide it, men who are called dede and women who are called ana {cite:alevi-yol-ve-erkan-2017 the declaration}. To it belong the semah, a turning movement to music, the saz, a lute with a long neck, and the sung poem called deyiş {cite:alevi-yol-ve-erkan-2017 the declaration}. One of its central parts is the miraçlama {cite:markussen-dressler-alevi-pasts paragraph 19}. The house where the cem is held is the cemevi {cite:alevi-yol-ve-erkan-2017 the declaration}.
+The central rite is the cem. Those who gather for it are called "can", souls, women and men alike. The declaration of 2017 holds the two to be equal, and asks that women no longer be treated as less in the rites. Leaders of worship guide it, men who are called dede and women who are called ana {cite:alevi-yol-ve-erkan-2017 the declaration}. To it belong the semah, a turning movement to music, the saz, a lute with a long neck, and the sung poem called deyiş {cite:alevi-yol-ve-erkan-2017 the declaration}. One of its central parts is the miraçlama {cite:markussen-dressler-alevi-pasts paragraph 19}. The house where the cem is held is the cemevi {cite:alevi-yol-ve-erkan-2017 the declaration}.
 
-In worship the people who take part call one another "can", soul. The word makes no difference between a woman and a man {cite:alevi-yol-ve-erkan-2017 the declaration}. The Cem foundation names a rule: to be master of one's hand, one's loins and one's tongue {cite:cem-vakfi-alevilik the page}.
+The Cem foundation names a rule: to be master of one's hand, one's loins and one's tongue {cite:cem-vakfi-alevilik the page}.
 
 Some families keep old documents, and books of teaching called buyruk {cite:markussen-dressler-alevi-pasts paragraph 18}. Much else has been handed on by word and song. Scholars call the cem itself a carrier of memory {cite:demir-cevik-mourning section 1}.
 
@@ -18,7 +18,7 @@ Some families keep old documents, and books of teaching called buyruk {cite:mark
 
 The law of Turkey does not give a cemevi the same standing as a mosque {cite:demir-cevik-mourning section 3.2}. Law no. 677 forbids the title of dede, on pain of prison {cite:echr-dogan-alevi-note the summary}. Lessons in religion are compulsory in schools. In 2007 the European Court of Human Rights held that these lessons left out the Alevi faith and did not respect the convictions of Alevi parents {cite:echr-zengin-note the summary}. In 2016 it held that the state denied the religious nature of the Alevi faith, and treated Alevis less well than Sunnis {cite:echr-dogan-alevi-note the summary}.
 
-Before a court in Ankara the state had said that its Directorate of Religious Affairs serves all Muslims alike, that the place of worship of Muslims is the mosque, and that nobody hinders Alevis from holding their rites in a cemevi. In July 2007 that court dismissed the case {cite:echr-dogan-alevi-2016 paragraphs 13–14}. To the European Court the government said that it was neutral, and that Alevis themselves do not agree on what Alevism is {cite:echr-dogan-alevi-note the summary}. In 2022 the president set up an office for cemevis, in the ministry of culture {cite:iletisim-alevi-office-2022 the page}.
+Before an administrative court the state had said that its Directorate of Religious Affairs serves all Muslims alike, that the place of worship of Muslims is the mosque, and that nobody hinders Alevis from holding their rites in a cemevi. In July 2007 that court dismissed the case {cite:echr-dogan-alevi-2016 paragraphs 13–14}. To the European Court the government said that it was neutral, and that Alevis themselves do not agree on what Alevism is {cite:echr-dogan-alevi-note the summary}. In 2022 the president set up an office for cemevis, in the ministry of culture {cite:iletisim-alevi-office-2022 the page}.
 
 ## Those who were killed
 

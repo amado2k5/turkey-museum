@@ -24,23 +24,23 @@
   },
   {
    "name": "finds-abroad",
-   "inputs": "d0f47d2d7df2b22950a240f0228c84d312531211a0638504b284771c13787b87",
+   "inputs": "f5f88ac40855784db1dd5e1e47469926295bd3d32f7e34ff5cf3a94c2939b678",
    "after": "324feb12fdd93113c42296a14c3c9bc02cde94b079cc3ebfe06c0219b2d3d6f1"
   },
   {
    "name": "communities",
    "inputs": "cfa9a3a3b1358cba8ac1252b9bf7d270d034e318b9cd043e4ccd454856bcf919",
-   "after": "03114240d7e207c4da7322dfc1e7e929003262b61c8e493bd89259650fd40e41"
+   "after": "3ca114756f68070393ab1f4cb248b38ac98d7b04940b60badbe50ed14d49771f"
   },
   {
    "name": "hatay",
    "inputs": "8c63c9e6af0790cdb10b2548630bd7816ac0418561e88a04f9e6ff7fa8a5edf6",
-   "after": "6ad8ac1c496de6b4cde5aa361b2136e3dc7471a187c83062fdd7289098f66ebb"
+   "after": "752103aa584eac9d18b19e4589ab522efee29ef8ba6f23ca10d246a966a7aff4"
   },
   {
    "name": "conflict-since-1984",
    "inputs": "28fdcdedbd9e47c5b8f66e6c3d58f1bad3f5b5f57dd73f9e3b14a87aa9ee79a9",
-   "after": "1f67c2904c1d1432198f2bc09fd235115ee1810c10db2fb1465bbbfdb334af85"
+   "after": "4c3df29c06dbdeaa4f2276ea56a56ef94efadbfa3d36932c6808cebd9c32cceb"
   }
  ]
 }
