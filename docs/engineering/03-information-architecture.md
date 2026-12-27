@@ -77,6 +77,7 @@ About the museum
 /about/privacy/                      privacy
 /about/colophon/                     colophon
 /about/data/                         open data
+/about/api/                          the open API, and MCP for AI
 
 Files that are not pages for reading
 /404.html                            the page for a wrong address
@@ -834,6 +835,7 @@ Pages under the frames of kinds D, E, F and G are not quiet pages. They keep the
 | `/about/privacy/` | No cookies, no accounts; what the browser keeps; the script that the host adds; what happens with a letter, and on the pages of the shop and the services for gifts |
 | `/about/colophon/` | Who built it, the AI models included; where the emblem comes from; the typefaces and their licences; the code |
 | `/about/data/` | The files to download, each with its class, count, size and terms |
+| `/about/api/` | Open API: the records as JSON, the MCP server for AI, the questions to the graph, the terms. The engine writes the words (`site/kit/api-page.ts`); each heading keeps the id of the engine, because the footer leads to `#mcp` |
 
 - **Blocks of each:** the title, one sentence, the parts of the table, "Ways on".
 - **Data:** `config`; `family`; `licenceName`, `textLicence` and `dataTermsLine` (`site/lib/licence.ts`);
@@ -912,7 +914,7 @@ In this order:
 |---|---|
 | About this dig | About, How it was made, How to cite, Accessibility, Privacy, Colophon |
 | Sources and licences | Sources, Licences and credits, All sources from A to Z |
-| Open data | Download the records, Source code, Every list, The map, Ties |
+| Open data | Download the records, Open API and MCP for AI (put in by the engine), Source code, Every list, The map, Ties |
 | Help this dig | Volunteer, Shop, Donate, turkey@islam.museum |
 
 The emblem and the name of the museum stand above the groups.
