@@ -58,6 +58,10 @@
     {
      "id": "source/turkey-museum",
      "loc": "schema/periods.json: the period in which the record lies"
+    },
+    {
+     "id": "source/aybak-letters-2026",
+     "loc": "pages 46 to 51"
     }
    ]
   }

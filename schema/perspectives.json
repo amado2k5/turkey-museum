@@ -11,7 +11,9 @@
   "As Islamic tradition tells it",
   "As Sunni tradition tells it",
   "The Alevi community's own account",
-  "Official position of Syria"
+  "Official position of Syria",
+  "The Armenian community's own account",
+  "The Arab Alawite community's own account"
  ],
  "frames": {
   "event/exchange-of-populations-1923": {
@@ -98,7 +100,9 @@
    "labels": [
     "Academic debate",
     "Official position of Syria",
-    "Official position of Turkey"
+    "Official position of Turkey",
+    "The Armenian community's own account",
+    "The Arab Alawite community's own account"
    ],
    "left_to_others": [
     "annexation",

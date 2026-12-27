@@ -37,6 +37,38 @@
     {
      "id": "source/demir-cevik-mourning",
      "loc": "the article"
+    },
+    {
+     "id": "source/echr-dogan-alevi-2016",
+     "loc": "paragraph 13"
+    },
+    {
+     "id": "source/echr-dogan-alevi-note",
+     "loc": "the summary"
+    },
+    {
+     "id": "source/echr-zengin-note",
+     "loc": "the summary"
+    },
+    {
+     "id": "source/iletisim-alevi-office-2022",
+     "loc": "the page"
+    },
+    {
+     "id": "source/aa-sivas-report-2014",
+     "loc": "the report"
+    },
+    {
+     "id": "source/bianet-maras-2020",
+     "loc": "the article"
+    },
+    {
+     "id": "source/alevi-encyclopedia-sivas",
+     "loc": "the entry"
+    },
+    {
+     "id": "source/alevi-encyclopedia-dersim",
+     "loc": "the entry"
     }
    ]
   }

@@ -6,17 +6,19 @@ On 3 March 1924 the Grand National Assembly of Turkey passed Law no. 431. It dep
 
 ## How the law was made
 
+The Assembly had ended the sultanate on 1 November 1922, and on 19 November it had chosen Abdülmecid as caliph. In December 1923 newspapers in Istanbul printed a letter in favour of the caliph, by two leaders of the Muslims of India. The journalists were tried and acquitted. On 1 March 1924 Abdülmecid telegraphed to the Assembly that to end the caliphate was to cut the bond with the Muslim world {cite:aybak-letters-2026 pages 46–47}.
+
 Mustafa Kemal, the first president, told of it in a speech in 1927. By that account the step was settled at İzmir early in 1924, in talks with İsmet, Kâzım and Fevzi {cite:nutuk chapter 17}. On 1 March the president said to the Assembly that religion must be freed from being a tool of politics {cite:nutuk chapter 17}.
 
-Three bills came before the Assembly on 3 March. The one on the caliphate was brought in by Şeyh Saffet Efendi and fifty other members. Halit Bey, member for Kastamonu, spoke against it first, and one or two others joined. The debate on the three bills took about five hours and ended at a quarter to seven in the evening {cite:nutuk chapter 17}.
+Three bills came before the Assembly on 3 March. The one on the caliphate was brought in by Şeyh Saffet Efendi and fifty other members. Halit Bey, member for Kastamonu, spoke against it first, and one or two others joined {cite:nutuk chapter 17}. The debate on the three bills took about five hours and ended at a quarter to seven in the evening {cite:nutuk chapter 17}.
 
 They became laws 429, 430 and 431. The ministry that had cared for religious law and pious foundations was abolished. The religious schools passed to the ministry of education {cite:nutuk chapter 17}.
 
 ## What the law says
 
-The first article gives the reason in one sentence. The caliphate is held to be contained in the meaning of government and of republic, and so the office is abolished {cite:law-431 article 1}. The members of the Ottoman family had to leave Turkey {cite:law-431 the title and article 2}. The palaces, goods and lands of the sultans passed to the nation {cite:law-431 articles 8 to 10}.
+The first article gives the reason in one sentence. The caliphate is held to be contained in the meaning of government and of republic, and so the office is abolished {cite:law-431 article 1}. The members of the Ottoman family had to leave Turkey {cite:law-431 the title and article 2}. They had ten days to go, and lost their citizenship {cite:aybak-letters-2026 page 47}. They had one year to sell their land and houses {cite:law-431 article 7}. The palaces, goods and lands of the sultans passed to the nation {cite:law-431 articles 8 to 10}.
 
-Abdülmecid was told to leave a few hours after the vote {cite:menguc-egyptian-response page 111}. In 1952 the women of the family were permitted to come back. The articles that kept the family out were repealed in 1974 {cite:law-431 the notes to articles 2 to 5}.
+Abdülmecid was told to leave a few hours after the vote {cite:menguc-egyptian-response page 111}. He asked for two days and was refused. The next morning he and his family were put on a train at Çatalca {cite:aybak-letters-2026 pages 47–48}. From Switzerland, on 12 March, Abdülmecid declared the vote void and against religion, and called for a congress of Muslims. Turkey asked Switzerland to stop such acts {cite:aybak-letters-2026 page 49}. In 1952 the women of the family were permitted to come back. The articles that kept the family out were repealed in 1974 {cite:law-431 the notes to articles 2 to 5}.
 
 ## Beyond Turkey
 
@@ -32,11 +34,9 @@ A group of scholars of al-Azhar held the vote to be without effect in the law of
 
 :: view Academic debate
 
-Scholars place the law in different settings. Nalbant reads it as a step in the making of a secular state. The Ottoman caliph was a ruler with worldly power, and had no separate role in matters of the spirit. For this reason, Nalbant writes, the new state ended the office. That was in 1924, and in 1928 the words that made Islam the religion of the state were taken out of the constitution {cite:nalbant-secularism paragraph 8}.
+Scholars differ on what was ended in 1924. For Nalbant it was a worldly power. The Ottoman caliph had no role of his own in matters of the spirit, and for this reason the new state ended the office. It was a step in the making of a secular state: in 1928 the words that made Islam the religion of the state were taken out of the constitution {cite:nalbant-secularism paragraph 8}.
 
-Hilal Livaoğlu Mengüç (2019) looks from Cairo. In the Egyptian press the law was the beginning of a dispute, not the end of one {cite:menguc-egyptian-response pages 111–116}. Amin al-Rafi'i and Rashid Rida blamed Turks who wished to follow the West {cite:menguc-egyptian-response pages 114–115}. Others asked who should be caliph now, or whether Abdülmecid still was {cite:menguc-egyptian-response pages 113–116}.
-
-The one study asks what the law did to the state of Turkey, the other what it meant to Muslims elsewhere.
+Others show an office that still had a meaning without the sultanate. Sebile Yıldız Aybak (2026) shows from the letters that Abdülmecid held it to be a religious trust from all Muslims {cite:aybak-letters-2026 page 49}. Muslims answered the law in many ways: some rejected it, others praised it {cite:aybak-letters-2026 page 48}. Hilal Livaoğlu Mengüç (2019) looks from Cairo. In the Egyptian press the law began a dispute {cite:menguc-egyptian-response pages 111–116}. Amin al-Rafi'i and Rashid Rida blamed Turks who wished to follow the West {cite:menguc-egyptian-response pages 114–115}. Others asked who should be caliph now, or whether Abdülmecid still was {cite:menguc-egyptian-response pages 113–116}.
 
 :: view Official position of Turkey
 
@@ -48,4 +48,4 @@ In the same speech the president calls those who still busy the Muslims with a c
 
 :: end
 
-The museum read the speech of Seyyid Bey in a copy on a website, not in the minutes of the Assembly {cite:turkey-museum the sources of this page}. It has read the scholars of al-Azhar only through the study of Mengüç {cite:turkey-museum the sources of this page}.
+The museum read the speech of Seyyid Bey in a copy on a website, not in the minutes of the Assembly {cite:turkey-museum the sources of this page}. It has read the caliph's telegrams and declaration only through the study of Aybak, and has found no count of the family members who were sent away {cite:turkey-museum the sources of this page}. It has read the scholars of al-Azhar only through the study of Mengüç {cite:turkey-museum the sources of this page}.

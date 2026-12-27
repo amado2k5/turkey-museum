@@ -16,9 +16,19 @@ Some families keep old documents, and books of teaching called buyruk {cite:mark
 
 ## The state and the Alevis
 
-The law of Turkey does not give a cemevi the same standing as a mosque {cite:demir-cevik-mourning the article}. The state now has an office for Alevi and Bektashi culture and for the cemevis. Some Alevis welcomed it, and others rejected it {cite:markussen-dressler-alevi-pasts paragraph 10}.
+The law of Turkey does not give a cemevi the same standing as a mosque {cite:demir-cevik-mourning the article}. Lessons in religion are compulsory in schools. In 2007 the European Court of Human Rights held that these lessons left out the Alevi faith and did not respect the convictions of Alevi parents {cite:echr-zengin-note the summary}. In 2016 it held that the state denied the religious nature of the Alevi faith, and treated Alevis less well than Sunnis {cite:echr-dogan-alevi-note the summary}.
 
-Many Alevis were killed in Kahramanmaraş in 1978, in Çorum in 1980 and in Sivas in 1993. The memory of these deaths is handed on in the families, also to those who were born later. In talks with two researchers, Alevis spoke of a mourning that has not ended, because they feel that the courts and the state have not fully answered for these deaths {cite:demir-cevik-mourning the article}.
+The state answered the Court that its Directorate of Religious Affairs serves all Muslims alike, that the place of worship of Muslims is the mosque, and that nobody hinders Alevis from holding their rites in a cemevi {cite:echr-dogan-alevi-2016 paragraph 13}. In 2022 the president set up an office for cemevis, in the ministry of culture {cite:iletisim-alevi-office-2022 the page}.
+
+## Those who were killed
+
+In 1937 and 1938 the army carried out the operations in Dersim (Tunceli), where many Alevis live. It killed men, women and children, and destroyed villages. Official papers, which the prime minister quoted in 2011, count 13,806 killed and 11,683 moved away by force. Other estimates reach 50,000 to 70,000 dead {cite:alevi-encyclopedia-dersim the entry}.
+
+In December 1978, at Kahramanmaraş, Sunni residents attacked their Alevi neighbours for days. The official count is 111 dead and 552 houses burned or damaged; unofficial counts exceed 500 dead. Of 804 people brought to court, 29 were sentenced to death {cite:bianet-maras-2020 the article}. In Çorum, too, Alevis were killed, in 1980 {cite:demir-cevik-mourning the article}.
+
+On 2 July 1993, at Sivas, a crowd set fire to the Madımak Hotel, where guests of an Alevi festival were staying. Soldiers and police were there, but did not step in in time. Thirty-three guests, two of the staff and two people from the crowd died. In 2014 a board of the presidency found the state gravely negligent; no official had been disciplined {cite:aa-sivas-report-2014 the report}. In 2012 the case against five of the accused lapsed, because too much time had passed {cite:alevi-encyclopedia-sivas the entry}.
+
+Three days after the fire, armed militants killed 33 civilians in the Sunni village of Başbağlar {cite:alevi-encyclopedia-sivas the entry}.
 
 :: view The Alevi community's own account
 
@@ -34,8 +44,8 @@ Where the Alevis come from is the most disputed question, write Markussen and Dr
 
 Two newer answers rest on documents. Ayfer Karakaya-Stump traces families of dedes to a Sufi brotherhood, the Vefai, that is older than the Kızılbaş. Rıza Yıldırım holds that the community took its form in the network of the Kızılbaş and the Safavids {cite:markussen-dressler-alevi-pasts paragraphs 15–16}. Newer work also finds times of living side by side, not only of persecution {cite:markussen-dressler-alevi-pasts paragraph 17}.
 
-Markussen and Dressler speak of Alevi traditions in the plural, and study them in their relation to the traditions of Islam {cite:markussen-dressler-alevi-pasts paragraph 19}. Demir and Çevik (2026) ask less about origins. They study how the memory of violence holds the community together {cite:demir-cevik-mourning the article}.
+Markussen and Dressler speak of Alevi traditions in the plural, and study them in their relation to the traditions of Islam {cite:markussen-dressler-alevi-pasts paragraph 19}. Demir and Çevik (2026) ask less about origins. For them it is the memory of violence, and a mourning that has not ended, that holds the community together {cite:demir-cevik-mourning the article}.
 
 :: end
 
-The museum has not read a text of a Sunni scholar of Turkey on the Alevis {cite:turkey-museum the sources of this page}. It has two Alevi voices here, and there are more {cite:turkey-museum the sources of this page}.
+The museum has not read a text of a Sunni scholar of Turkey on the Alevis {cite:turkey-museum the sources of this page}. It ends the account of the killings with 1993, though the encyclopedia on the Alevis tells of more dead in Istanbul in 1995 {cite:alevi-encyclopedia-sivas the entry}. It has two Alevi voices here on the faith, and there are more: some welcomed the new office, and others reject it as control {cite:markussen-dressler-alevi-pasts paragraph 10}. The sources that it read give no count of the dead of Çorum, and it has not read the judgments on Maraş and Sivas {cite:turkey-museum the sources of this page}.

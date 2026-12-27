@@ -58,6 +58,18 @@
     {
      "id": "source/turkey-museum",
      "loc": "schema/areas.json: the region in which the province lies"
+    },
+    {
+     "id": "source/agos-hatay-archives-2021",
+     "loc": "the article"
+    },
+    {
+     "id": "source/mousaler-anjar-1939",
+     "loc": "the page"
+    },
+    {
+     "id": "source/burgac-1939-memory",
+     "loc": "the article"
     }
    ]
   }
