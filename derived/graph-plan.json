@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "turkey",
- "rev": "ddb44844c3835283",
+ "rev": "f06073773c148b23",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,8 +11,8 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 57,
- "nodes": 20,
+ "records": 114,
+ "nodes": 22,
  "relationships": 43,
  "used_percent": {
   "nodes": 0.01,
@@ -24,7 +24,7 @@
   "Monument": 2,
   "Object": 5,
   "Person": 5,
-  "Place": 3,
+  "Place": 5,
   "State": 2
  },
  "types": {
@@ -53,8 +53,8 @@
   },
   {
    "name": "towns and other places",
-   "records": 3,
-   "loaded": 3,
+   "records": 5,
+   "loaded": 5,
    "left_out": 0
   },
   {
@@ -73,7 +73,7 @@
  "left_out": {
   "never": {
    "media": 5,
-   "source": 21
+   "source": 76
   },
   "no_step": 11,
   "cut": 0,
@@ -81,7 +81,7 @@
   "relationships": 0
  },
  "properties": {
-  "in_area": 18,
+  "in_area": 20,
   "in_period": 22
  }
 }

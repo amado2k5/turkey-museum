@@ -1,9 +1,10 @@
 {"v":1,"cites":[
 {"s":"source/aa-sivas-report-2014","loc":"the report","hash":"8c634b18e0f29a25","status":"unverifiable-by-index"},
 {"s":"source/alevi-encyclopedia-dersim","loc":"the entry","hash":"3592079bf358e67a","status":"unverifiable-by-index"},
-{"s":"source/alevi-encyclopedia-sivas","loc":"the entry","hash":"05628f9bceedf609","status":"unverifiable-by-index"},
+{"s":"source/alevi-encyclopedia-dersim","loc":"the entry","hash":"a1dd04b6a841e57e","status":"unverifiable-by-index"},
 {"s":"source/alevi-encyclopedia-sivas","loc":"the entry","hash":"3345615ccfcf3fe1","status":"unverifiable-by-index"},
 {"s":"source/alevi-encyclopedia-sivas","loc":"the entry","hash":"3379ff0ac24dc140","status":"unverifiable-by-index"},
+{"s":"source/alevi-encyclopedia-sivas","loc":"the entry","hash":"77cf899891e1aad5","status":"unverifiable-by-index"},
 {"s":"source/alevi-yol-ve-erkan-2017","loc":"the declaration","hash":"173011e9d0412ebc","status":"unverifiable-by-index"},
 {"s":"source/alevi-yol-ve-erkan-2017","loc":"the declaration","hash":"6c7013072d4ecb31","status":"unverifiable-by-index"},
 {"s":"source/alevi-yol-ve-erkan-2017","loc":"the declaration","hash":"a0b3c8f7fe3bd052","status":"unverifiable-by-index"},
@@ -37,5 +38,6 @@
 {"s":"source/markussen-dressler-alevi-pasts","loc":"paragraph 9","hash":"e9722b97a43d4cdf","status":"unverifiable-by-index"},
 {"s":"source/markussen-dressler-alevi-pasts","loc":"paragraphs 15–16","hash":"96635c2265822b3f","status":"unverifiable-by-index"},
 {"s":"source/turkey-museum","loc":"the sources of this page","hash":"1d24fb7b4b6952ad","status":"unverifiable-by-index"},
+{"s":"source/turkey-museum","loc":"the sources of this page","hash":"eb6a036db0485dc5","status":"unverifiable-by-index"},
 {"s":"source/turkey-museum","loc":"the sources of this page","hash":"f7af5dbe383e95cf","status":"unverifiable-by-index"}
 ]}
