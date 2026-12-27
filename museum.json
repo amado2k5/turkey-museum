@@ -60,7 +60,7 @@
   "same_point": 3,
   "min_pages": 60,
   "max_writes": 20000,
-  "min_nodes": 20,
+  "min_nodes": 15,
   "chapter_words": 300,
   "chapter_citations": 5,
   "chapter_pages": 20,

@@ -315,8 +315,8 @@ children. Nobody meets it by chance as decoration.
    2. Academic debate
    3. Official position of Greece
    4. Official position of Turkey
-   5. Greek Orthodox (Rum) community's own account
-   6. The own account of the Muslims who came in the exchange
+   5. The Greek Orthodox (Rum) community's own account
+   6. The exchanged Muslims' own account
 7. The sources of each account, directly under that account.
 8. The tension card "Was 1923 a rescue or an uprooting", with its readings. None is marked right.
 9. How it is remembered.
@@ -341,11 +341,13 @@ that the event touched. Beside it stands Across, to the level.
 
 ### 4.5 When the hard block applies
 
-On the armed part of the Kurdish question, and on attacks in the cities in this century, the page says "an armed
-group" or "militants". It gives the date, the place and the number of the dead from an official or UN source. It does
-not name the group and says openly: "This museum does not name armed groups of the modern period that an official
-list holds." The page on the armed conflict since 1984 is written only after the founder has seen its sentences.
-Until then no link leads to it.
+On the armed part of the Kurdish question the page says "an armed Kurdish group"; on attacks in the cities in this
+century it says "an armed group" or "militants". It gives the date, the place and the number of the dead from an
+official or UN source. It does not name the group and says openly: "This museum names an armed group of the modern
+period only if it became a government, an army or a legal party, or signed a published agreement with a state, and no
+official list of terrorist organisations holds it. For every other group it tells what was done, where, when and to
+whom." The founder decided the sentences of the page on the armed conflict since 1984 on 26 December 2026
+(`05-editorial-frames.md`, section 4). Until a second reader has read the page, no link leads to it.
 
 ## 5. Journeys between museums
 

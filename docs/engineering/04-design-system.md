@@ -142,7 +142,7 @@ characters that the records use. No page fetches a font from another host.
 | Cuneiform | Noto Sans Cuneiform |
 | Lydian, Lycian, Carian | Noto Sans Lydian, Noto Sans Lycian, Noto Sans Carian |
 | Phrygian | Greek letters, as the editions print it |
-| Greek | the reading face if `check fonts` passes it; otherwise Noto Serif |
+| Greek | Noto Serif, because the reading face holds no Greek letters |
 | Armenian | Noto Serif Armenian |
 | Syriac | Noto Sans Syriac |
 | Hebrew | Noto Serif Hebrew |
