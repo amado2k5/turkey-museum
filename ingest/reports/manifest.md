@@ -20,10 +20,10 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 
 ## The manifests (own-manifest.jsonl)
 
-- 1 files, 23 lines, 23 different paths
+- 1 files, 25 lines, 25 different paths
 - 0 paths are withdrawn; 0 of them have a live line that lost
 - 0 paths wait: their file is not finished
-- 23 paths are left to import
+- 25 paths are left to import
 - 0 lines cannot be read
 
 ## Not copied, by the class of the ground work (own-manifest.jsonl)
