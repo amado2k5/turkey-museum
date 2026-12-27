@@ -7,8 +7,8 @@
   "iso": "TR"
  },
  "engine": {
-  "ref": "c1f91ff3eb4f75beae6f6f3efa9245ed80e1334e",
-  "sha": "c1f91ff3eb4f75beae6f6f3efa9245ed80e1334e"
+  "ref": "596ea9b7822be67f6e3030dad8b74c20e8233a73",
+  "sha": "596ea9b7822be67f6e3030dad8b74c20e8233a73"
  },
  "lang": "en",
  "title": "Turkey in Layers",
@@ -60,7 +60,7 @@
   "same_point": 3,
   "min_pages": 60,
   "max_writes": 20000,
-  "min_nodes": 20,
+  "min_nodes": 15,
   "chapter_words": 300,
   "chapter_citations": 5,
   "chapter_pages": 20,

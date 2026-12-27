@@ -12,7 +12,7 @@ import { t } from '#engine/site/lib/strings.ts';
 import { bandClass, depth, levelLine, levelsOf, levelUrl, moves, newestFirst, waysOn } from './levels.ts';
 import { block, citeBlock, classIndex, creditLines, FEW, glance, homeNotice, idsBlock, keptLine, linked, more, namesBlock, nameLine, nRecords, partOf, picture, placeLine, plainRow, row, rows, sourcesBlock, tieLine, ties } from './parts.ts';
 import { placePage } from './place.ts';
-import { quietPage } from './quiet.ts';
+import { framedParts, isQuiet, quietPage } from './quiet.ts';
 import { page, wordOf } from './shell.ts';
 
 /** The order of the groups of ties: places first, then what stands and happened there, then people and things. */
@@ -119,9 +119,11 @@ const provenance = (v: RecordView): Raw | '' => {
 
 export function recordPage(ctx: Ctx, r: R): void {
   const { store } = ctx;
+  if (isQuiet(r)) { quietPage(ctx, viewOf(store, r)); return; }
   if (r.cls === 'place') { placePage(ctx, r); return; }
   const v = viewOf(store, r);
-  if (v.quiet && v.frame) { quietPage(ctx, v); return; }
+  // A frame of the kinds D to G: the page keeps the look of its class, and the agreed core and the labelled accounts stand in the place of the account.
+  const framed = v.frame ? framedParts(store, v) : undefined;
   const own = r.cls === 'state' ? stateBlock(store, v) : r.cls === 'event' ? eventBlock(store, v) : r.cls === 'person' ? personBlock(v)
     : r.cls === 'group' ? groupBlock(store, v) : r.cls === 'holder' ? holderBlock(store, v) : r.cls === 'source' ? sourceBlock(store, v) : NOTHING;
   const plain = r.cls === 'holder' || r.cls === 'source';
@@ -131,11 +133,11 @@ export function recordPage(ctx: Ctx, r: R): void {
     : r.cls === 'source' ? h`<p class="place-line"><a href="/about/sources/">${t('foot.sources')}</a></p>` : placeLine(store, r);
   const lead = v.pictures.lead ? picture(store, v.pictures.lead, { lead: true, of: r }) : '';
   const main = h`<header class="record-head">${levelLine(store, levels)}${line}<h1>${v.title}</h1>${nameLine(v)}<p class="kind-line">${[v.kind, v.when].filter(Boolean).join(', ')}</p>${v.desc && r.cls !== 'holder' ? h`<p class="lede">${v.desc}</p>` : ''}</header>
-${tieLine(v)}${homeNotice(v)}${lead}${own.first ? own.body : ''}${v.account ?? ''}${own.first ? '' : own.body}${r.cls === 'object' ? provenance(v) : ''}
+${tieLine(v)}${homeNotice(v)}${lead}${own.first ? own.body : ''}${framed ? h`${framed.text}${framed.words}` : v.account ?? ''}${own.first ? '' : own.body}${r.cls === 'object' ? provenance(v) : ''}
 ${ties(store, v, v.groups.filter((g) => !own.skip.includes(g.key)), t('tl.tiedTo'))}
 ${block('near', t('rec.near'), v.near.length ? h`<ul class="rows">${v.near.map((x) => row(store, rowOf(store, x.rec, { from: r.id }), t('rec.near.km', x.km < 10 ? x.km.toFixed(1) : num(Math.round(x.km)))))}</ul>` : '')}
 ${v.pictures.more.map((id) => picture(store, id, { of: r }))}
-${sourcesBlock(v.sources)}${citeBlock(v.citeName, r.url)}`;
+${framed ? framed.sources : sourcesBlock(v.sources)}${citeBlock(v.citeName, r.url)}`;
   const side = h`${glance(v, ['offices', ...(r.cls === 'object' ? ["where it comes from, in the holder's words", 'credit line'] : [])])}${v.remarks.map((x) => h`<p class="m-derived">${x}</p>`)}${namesBlock(v)}${idsBlock(v)}${creditLines(v)}`;
   const word = wordOf(r);
   const careful = r.flags?.includes('contested') || Boolean(frameOf(r.id));

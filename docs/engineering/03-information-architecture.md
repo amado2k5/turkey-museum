@@ -192,8 +192,8 @@ absent).
 
 **Without scripts.** Where a subsection says "complete", the page has no part that a script fills.
 
-**Own kit code.** A view marked "museum's own" is not in `site/kit/`. The museum writes it in `site/templates/`, from
-the store.
+**Own kit code.** A view marked "museum's own" is not in `site/kit/`. The museum writes it in `site/theme/`, from the
+store.
 
 ### 2.1 The country's section (home)
 
@@ -319,7 +319,8 @@ the store.
 - **Address:** `/place/<slug>/`. One band has the address `/place/<slug>/#<level>`.
 - **For:** the main page of the museum: one place, read from the newest level down.
 - **Blocks:**
-  1. The place line: district, province, region, each a link; then "On the map" (`/map/?place=<slug>`).
+  1. The place line: district, province, region, each a link; then "On the map" (`/map/#<level>`, at the newest level
+     of the place that has records).
   2. The name used now (`<h1>`), the kind of place, and one sentence.
   3. The home notice, when a sister museum owns the record.
   4. The lead picture, when there is one.
@@ -351,8 +352,9 @@ the store.
   place, and those whose `within` holds the place, and groups them by `chapter`. `v.groups` is not printed, because
   the bands show the same records. `v.through` is not printed, because it counts the region and not the place.
 - **Fields:** `label`, `names`, `kind`, `desc`, `geo`, `geop`, `within`, `area`, `img`, `facts`, `src`, `ext`. For the
-  name of a band: `x.level_names`, a list of `{ "name": <index in names>, "level": "period/<slug>" }`. A name stands
-  in a band only when a source ties it to that level.
+  name of a band: `x.level_names`, a list of `{ "period": "period/<slug>", "t": <the name>, "lang": <its language>,
+  "latin": <in Latin letters, optional>, "s": <index in src> }`. A name stands in a band only when a source ties it to
+  that level.
 - **Without scripts:** complete. Down and Up are links to the next band of the page. The depth scale has its ticks and
   years. The mark of the level in view is absent.
 - **Three states:** no part is filled by a script. The script only marks the level in view and moves the focus.
@@ -545,16 +547,18 @@ the store.
   13. The way out: "Leave this subject: go to <a place> and its levels."
 - **Data:** `recordView` for names, dates, sources and rows; `prose` and `Notes` (`site/lib/prose.ts`) for blocks 4 to
   9, one block for each label. The labels come from `schema/perspectives.json`, the cards from
-  `content/tensions/<slug>.json` through `tensionView`. The method document names both; neither is in the engine yet
-  (section 8).
+  `content/tensions/<slug>.json` through `tensionView`.
 - **Fields:** those of a record, and `x.frame`, the slug of its frame.
 - **The line on the second reader** stands with the sources: "A second reader read this page." It says that this reader
   is an AI model.
-- **When the page exists:** only when a second reader has read it (`content/reviews/<page>.json`). A page on the armed
-  part of the Kurdish question also waits until the founder has seen its sentences. Until then the record carries the
-  flag `below-floor`: it has no page, its rows are plain text and no link leads to it.
-- **Names:** an armed group is "an armed group" or "militants". The page says: "This museum does not name armed groups
-  of the modern period that an official list holds."
+- **When the page exists:** only when a second reader has read it (its line in `content/reviews/pages.json`). The
+  founder decided the sentences on the armed part of the Kurdish question on 26 December 2026. Until the second reader
+  has read a page, the record carries the flag `below-floor`: it has no page, its rows are plain text and no link
+  leads to it.
+- **Names:** the group of the armed part of the Kurdish question is "an armed Kurdish group"; any other is "an armed
+  group" or "militants". The page says: "This museum names an armed group of the modern period only if it became a
+  government, an army or a legal party, or signed a published agreement with a state, and no official list of
+  terrorist organisations holds it. For every other group it tells what was done, where, when and to whom."
 - **Pictures:** below the accounts only. Never the dead, the wounded or the detained. No picture of war as decoration.
   No lead picture.
 - **Without scripts:** complete.
@@ -676,7 +680,7 @@ Pages under the frames of kinds D, E, F and G are not quiet pages. They keep the
 
 ### 2.21 Find
 
-- **Address:** `/find/`, with the query in `?q=`. `/search/` redirects to `/find/`.
+- **Address:** `/find/`, with the query in `#q=`, which never reaches a server. `/search/` redirects to `/find/`.
 - **For:** finding a place, a person or a thing by any of its names, in any spelling or script.
 - **Blocks:**
   1. Title "Find" and one sentence: "Type a name in any spelling or script: a town, a person, a monument, a find, a
@@ -724,7 +728,7 @@ Pages under the frames of kinds D, E, F and G are not quiet pages. They keep the
 
 ### 2.22 The map
 
-- **Address:** `/map/`, with `?place=<slug>` or `?level=<level>`.
+- **Address:** `/map/`, with `#<level>` for one level.
 - **For:** seeing where places lie, at one level at a time.
 - **Blocks:**
   1. Title "The map" and one sentence: "The places of one level. Down goes to the older level, Up to the newer one."
@@ -733,6 +737,18 @@ Pages under the frames of kinds D, E, F and G are not quiet pages. They keep the
   4. The regions, each with a still map and its places at that level, as links. This block is always there.
 - **Data:** the engine's map tiles; points from the museum's own files `/map/points/<level>/<region>.json`; the
   locator drawing of each region; `store.inCrossing`.
+- **The moving map** is the engine's part of order E-15: `site/kit/atlas.ts` prints its element, and
+  `site/scripts/atlas.js` fills it, with the colours of `site/map-styles.json` (`04-design-system.md`, section 12).
+  The still map and the lists stand first, and the page is complete with them. The script lays the moving map over the
+  still one only when the tiles, the index and the points are there. Nothing is asked of another host.
+- **Its files.** The index is `/map/index.json`: `{ "frame", "tiles": { "light", "dark" }, "first", "files": [{
+  "file", "box", "group" }], "groups", "notes", "credits" }`. A point is `[lat, lon, id, name, group, step 1 to 3,
+  rank 0 to 99, name in its own script or null, its language or null]`. There is one file for each level and region,
+  `/map/points/<level>/<region>.json`. No file is above 100 KB. The files hold only records with a sure position, and
+  none that `no_points` of `ingest/maps.json` names.
+- **Its address** is `#<zoom>/<lat>/<lon>`. A function of the museum reads its own form, `#<level>`.
+- **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
+  date. The museum's sentence on borders and the full credit stand under the map and are always visible.
 - **Fields:** `place` and `monument`: `geo`, `geop`, `label`, `chapter`, `area`, `flags`.
 - **Without scripts:** blocks 1 and 4, for all levels together. The words: "The moving map needs a script. The regions
   and their places are listed here."
@@ -744,7 +760,7 @@ Pages under the frames of kinds D, E, F and G are not quiet pages. They keep the
 
 ### 2.23 Ties
 
-- **Address:** `/ties/`, with `?from=<id>&to=<id>`.
+- **Address:** `/ties/`, with `#from=<id>&to=<id>`; a record page links to it with `#q=<id>&name=<name>`.
 - **For:** one question to the graph: how are two records tied?
 - **Blocks:**
   1. Title "Ties" and one sentence: "Choose two records. The museum looks for the shortest way between them."
@@ -857,10 +873,10 @@ In this order:
 | 7 | Stories | `/story/` |
 | 8 | Dig for a place or a name (field) | `/find/` |
 
-- The word of the current page has `aria-current="page"`. On a record page, the word of its class has
-  `aria-current="true"`: Dig for places, regions and monuments; Levels for levels, states and events; Finds for
-  objects and holders; People for people and groups; Scripts for scripts; Stories for stories. A route, a work, a
-  subject or a source marks no word.
+- The word of the current page has `aria-current="page"`. On a record page, the word of its class has the mark by a
+  class on the body, `under-<word>`, because the engine's check knows `aria-current="page"` alone: Dig for places,
+  regions and monuments; Levels for levels, states and events; Finds for objects and holders; People for people and
+  groups; Scripts for scripts; Stories for stories. A route, a work, a subject or a source marks no word.
 - The field is always labelled "Dig for a place or a name" in full, so that nobody confuses it with the word Finds. It also finds
   people and things, and `/find/` says so.
 - **The field in the header is a plain form** that leads to `/find/`. It gives no answers of its own, so no script
@@ -1062,12 +1078,6 @@ in. So this choice is made before the first deploy.
 
 **What the engine must have for these pages**
 
-- A permanent redirect from a class address to the museum's own address. The engine writes redirects for former ids,
-  records without a page and bare class words, and not for this case.
-- The final address in `r.url` of `period` records and of scripts, so that search, lists and JSON-LD do not point at a
-  redirect.
-- `tensionView`, `schema/perspectives.json` and the check `reviewed`, which the method document names. The engine has
-  none of them yet.
 - A place for the level of a name. This document uses `x.level_names`, which needs a check of its own.
 - A level for records of years in which two levels overlap. The engine gives a year to the shortest level that holds
   it. An East Roman record of such a year would fall to the Seljuks of Rum, so the ingest must state `in_period` for
