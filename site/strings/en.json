@@ -293,6 +293,7 @@
  "tl.about.accessibility.not.1": "No person who uses a screen reader has tested the museum yet. The map is a set of still drawings and cannot be moved; the lists beside the drawings name every place. The museum is in English only.",
  "tl.about.accessibility.report": "Report a barrier in the repository of the museum",
  "tl.about.accessibility.write": "You can also write to {0}.",
+ "tl.about.api.line": "The records of this museum for programs and for AI, free and without a key.",
  "tl.about.privacy.line": "No cookies, no accounts, no counting of visitors by the museum.",
  "tl.about.privacy.1": "The browser keeps one thing on your device: the theme, if you choose one in the footer.",
  "tl.about.privacy.2": "What you type in Find stays in your browser. The page loads small files of names and looks the word up there. The word stands behind the sign # of the address, which a browser does not send.",

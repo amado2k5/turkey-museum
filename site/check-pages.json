@@ -28,6 +28,9 @@
   "method": "/about/method/",
   "quiet": "/event/exchange-of-populations-1923/"
  },
+ "also": [
+  "/about/api/"
+ ],
  "scripted": [
   {
    "fills": "names",

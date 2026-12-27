@@ -4,6 +4,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join as path } from 'node:path';
 import { config, family } from '#engine/tools/lib/config.mjs';
 import { ROOT } from '#engine/tools/lib/paths.ts';
+import { apiPage } from '#engine/site/kit/api-page.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { honorific } from '#engine/site/kit/parts.ts';
 import { repositoryUrl } from '#engine/site/kit/views.ts';
@@ -19,7 +20,7 @@ import { bandClass, depth, levelUrl, waysOn } from './levels.ts';
 import { block, claim, cut, linked, of, plainRow, pluralOf, total } from './parts.ts';
 import { emblem, GIVING, page } from './shell.ts';
 
-const PAGES = ['', 'volunteer', 'donate', 'method', 'sources', 'licences', 'cite', 'accessibility', 'privacy', 'colophon', 'data'] as const;
+const PAGES = ['', 'volunteer', 'donate', 'method', 'sources', 'licences', 'cite', 'accessibility', 'privacy', 'colophon', 'data', 'api'] as const;
 const titleOf = (key: string): string => t(key ? `about.${key}.title` : 'about.title');
 const urlOf = (key: string): string => (key ? `/about/${key}/` : '/about/');
 
@@ -96,4 +97,7 @@ ${part('donate.other', '', { 1: (x: string) => cut(x, h`<a href="/about/voluntee
   const roles: Record<string, string> = JSON.parse(t('tl.about.colophon.faces.roles'));
   write('colophon', h`<p>${cut(t('tl.about.colophon.1'), parentLink)}</p><p>${t('tl.about.colophon.2')}</p><p>${t('tl.about.colophon.emblem')}</p>${block('faces', t('tl.about.colophon.faces'), h`<ul class="rows">${[...new Set(faces.map((f) => f.family))].map((f) => plainRow(undefined, f, t('tl.about.colophon.ofl'), roles[f] ?? ''))}</ul>`)}${part('colophon.map')}${block('code', t('foot.code'), h`<p><a href="${repositoryUrl()}" rel="external">${t('tl.about.colophon.code')}</a></p>`)}`);
   write('data', h`${text('data')}<p>${dataTermsLine(store)}</p><ul class="rows">${dataFiles(store).filter((f) => f.ids.size).map((f) => plainRow(`/data/${f.name}`, f.name, `${pluralOf(store, f.cls)}, ${f.licence}`))}</ul>`);
+  // The engine writes the words of this page. Each heading keeps the id of the engine: the footer leads to #mcp.
+  const api = apiPage(store);
+  write('api', h`${api.intro}${api.sections.map((s) => h`<section class="block" aria-labelledby="${s.id}"><h2 id="${s.id}">${s.title}</h2>${s.body}</section>`)}`);
 }
