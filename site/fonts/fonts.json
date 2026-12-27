@@ -4,253 +4,261 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/spectral-italic-latin-9df4bd9cf2.woff2",
-  "bytes": 15772,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/spectral-italic-latin-11e22b88fb.woff2",
+  "bytes": 15812,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
-  "source": "015c375cae225cd8"
+  "source": "015c375cae225cd8",
+  "licence": "text/OFL-spectral.txt",
+  "copyright": "Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)"
  },
  {
   "family": "Spectral",
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/spectral-regular-latin-40a18604db.woff2",
-  "bytes": 14964,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/spectral-regular-latin-76830e17c6.woff2",
+  "bytes": 15044,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
-  "source": "a37e3f80470888f8"
+  "source": "a37e3f80470888f8",
+  "licence": "text/OFL-spectral.txt",
+  "copyright": "Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)"
  },
  {
   "family": "Spectral",
   "weight": "600",
   "style": "normal",
   "subset": "latin",
-  "file": "text/spectral-600-latin-3c9562d197.woff2",
-  "bytes": 15832,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/spectral-600-latin-cbdd47dc55.woff2",
+  "bytes": 15908,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
-  "source": "3a64803b13cea394"
+  "source": "3a64803b13cea394",
+  "licence": "text/OFL-spectral.txt",
+  "copyright": "Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)"
  },
  {
   "family": "Spectral",
   "weight": "400",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/spectral-italic-latin-ext-13286b2dd1.woff2",
-  "bytes": 3756,
-  "range": "U+011E-011F, U+0130, U+015E-015F",
+  "file": "text/spectral-italic-latin-ext-26c1830a23.woff2",
+  "bytes": 3616,
+  "range": "U+011E-011F, U+0130, U+015E",
   "scripts": [
    "latn"
   ],
-  "source": "966ee4d13e0720a6"
+  "source": "966ee4d13e0720a6",
+  "licence": "text/OFL-spectral.txt",
+  "copyright": "Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)"
  },
  {
   "family": "Spectral",
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/spectral-regular-latin-ext-e37882281c.woff2",
-  "bytes": 3688,
-  "range": "U+011E-011F, U+0130, U+015E-015F",
+  "file": "text/spectral-regular-latin-ext-7f27c65e6d.woff2",
+  "bytes": 3576,
+  "range": "U+011E-011F, U+0130, U+015E",
   "scripts": [
    "latn"
   ],
-  "source": "7d9ea408161e862f"
+  "source": "7d9ea408161e862f",
+  "licence": "text/OFL-spectral.txt",
+  "copyright": "Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)"
  },
  {
   "family": "Spectral",
   "weight": "600",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/spectral-600-latin-ext-8aafbf6683.woff2",
-  "bytes": 3700,
-  "range": "U+011E-011F, U+0130, U+015E-015F",
+  "file": "text/spectral-600-latin-ext-677087d1ef.woff2",
+  "bytes": 3560,
+  "range": "U+011E-011F, U+0130, U+015E",
   "scripts": [
    "latn"
   ],
-  "source": "94de8905c89c7250"
+  "source": "94de8905c89c7250",
+  "licence": "text/OFL-spectral.txt",
+  "copyright": "Copyright 2017 The Spectral Project Authors (https://github.com/productiontype/Spectral)"
  },
  {
   "family": "Commissioner",
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/commissioner-regular-latin-c2b1332ce6.woff2",
-  "bytes": 12152,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/commissioner-regular-latin-6123499c8c.woff2",
+  "bytes": 12196,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
-  "source": "8169664256b3127c"
+  "source": "8169664256b3127c",
+  "licence": "text/OFL-commissioner.txt",
+  "copyright": "Copyright 2019 The Commissioner Project Authors (https://github.com/kosbarts/Commissioner)"
  },
  {
   "family": "Commissioner",
   "weight": "600",
   "style": "normal",
   "subset": "latin",
-  "file": "text/commissioner-600-latin-bf827a26b7.woff2",
-  "bytes": 12008,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/commissioner-600-latin-cd29c180e5.woff2",
+  "bytes": 11980,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7-00C9, U+00CB, U+00D6, U+00DC, U+00E2, U+00E7-00E9, U+00EB, U+00F6, U+00FC, U+0131, U+2013, U+2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
-  "source": "af4e2069093075e1"
+  "source": "af4e2069093075e1",
+  "licence": "text/OFL-commissioner.txt",
+  "copyright": "Copyright 2019 The Commissioner Project Authors (https://github.com/kosbarts/Commissioner)"
  },
  {
   "family": "Commissioner",
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/commissioner-regular-latin-ext-9915994025.woff2",
-  "bytes": 1588,
-  "range": "U+011E-011F, U+0130, U+015E-015F",
+  "file": "text/commissioner-regular-latin-ext-30f2a71c33.woff2",
+  "bytes": 1504,
+  "range": "U+011E-011F, U+0130, U+015E",
   "scripts": [
    "latn"
   ],
-  "source": "2951a25c41448e0c"
+  "source": "2951a25c41448e0c",
+  "licence": "text/OFL-commissioner.txt",
+  "copyright": "Copyright 2019 The Commissioner Project Authors (https://github.com/kosbarts/Commissioner)"
  },
  {
   "family": "Commissioner",
   "weight": "600",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/commissioner-600-latin-ext-7631eb9b39.woff2",
-  "bytes": 1596,
-  "range": "U+011E-011F, U+0130, U+015E-015F",
+  "file": "text/commissioner-600-latin-ext-d976934e6a.woff2",
+  "bytes": 1528,
+  "range": "U+011E-011F, U+0130, U+015E",
   "scripts": [
    "latn"
   ],
-  "source": "4b330c7b51637c97"
- },
- {
-  "family": "Vazirmatn",
-  "weight": "400",
-  "style": "normal",
-  "subset": "latin",
-  "file": "text/vazirmatn-regular-latin-d49242bcd7.woff2",
-  "bytes": 484,
-  "range": "U+0020",
-  "scripts": [
-   "arab"
-  ],
-  "source": "62ced473e1cb3dd8"
+  "source": "4b330c7b51637c97",
+  "licence": "text/OFL-commissioner.txt",
+  "copyright": "Copyright 2019 The Commissioner Project Authors (https://github.com/kosbarts/Commissioner)"
  },
  {
   "family": "Vazirmatn",
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/vazirmatn-regular-arab-3f309690c4.woff2",
-  "bytes": 7080,
-  "range": "U+0621-0623, U+0625, U+0627-062C, U+062E-062F, U+0631, U+0633, U+0635, U+0637, U+0639, U+0642-064A, U+06A9, U+06CC, U+200C-200E",
+  "file": "text/vazirmatn-regular-arab-eb65c023e2.woff2",
+  "bytes": 7144,
+  "range": "U+0020, U+0621-0623, U+0625, U+0627-062C, U+062E-062F, U+0631, U+0633, U+0635, U+0637, U+0639, U+0642-064A, U+06A9, U+06CC, U+200C-200E",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "62ced473e1cb3dd8"
- },
- {
-  "family": "Vazirmatn",
-  "weight": "600",
-  "style": "normal",
-  "subset": "latin",
-  "file": "text/vazirmatn-600-latin-16dd86cf5b.woff2",
-  "bytes": 492,
-  "range": "U+0020",
-  "scripts": [
-   "arab"
-  ],
-  "source": "29050008d314f085"
+  "source": "62ced473e1cb3dd8",
+  "licence": "text/OFL-vazirmatn.txt",
+  "copyright": "Copyright 2015 The Vazirmatn Project Authors (https://github.com/rastikerdar/vazirmatn)"
  },
  {
   "family": "Vazirmatn",
   "weight": "600",
   "style": "normal",
   "subset": "arab",
-  "file": "text/vazirmatn-600-arab-7596b76237.woff2",
-  "bytes": 7416,
-  "range": "U+0621-0623, U+0625, U+0627-062C, U+062E-062F, U+0631, U+0633, U+0635, U+0637, U+0639, U+0642-064A, U+06A9, U+06CC, U+200C-200E",
+  "file": "text/vazirmatn-600-arab-826c7faa4a.woff2",
+  "bytes": 7544,
+  "range": "U+0020, U+0621-0623, U+0625, U+0627-062C, U+062E-062F, U+0631, U+0633, U+0635, U+0637, U+0639, U+0642-064A, U+06A9, U+06CC, U+200C-200E",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "29050008d314f085"
+  "source": "29050008d314f085",
+  "licence": "text/OFL-vazirmatn.txt",
+  "copyright": "Copyright 2015 The Vazirmatn Project Authors (https://github.com/rastikerdar/vazirmatn)"
  },
  {
   "family": "Noto Serif",
   "weight": "400",
   "style": "normal",
   "subset": "grek",
-  "file": "text/noto-serif-regular-grek-6bd81a86d6.woff2",
-  "bytes": 2788,
+  "file": "text/noto-serif-regular-grek-0023cf0a1d.woff2",
+  "bytes": 2888,
   "range": "U+0386, U+038C, U+0391-0392, U+0395, U+0399-039B, U+039D, U+039F, U+03A3-03A4, U+03AC, U+03B1-03B2, U+03B5, U+03B9-03BB, U+03BD, U+03BF, U+03C3-03C4, U+03CC",
   "script": "grek",
   "scripts": [
    "grek"
   ],
-  "source": "d65dabe08e101222"
+  "source": "d65dabe08e101222",
+  "licence": "text/OFL-noto-serif.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  },
  {
   "family": "Noto Serif",
   "weight": "600",
   "style": "normal",
   "subset": "grek",
-  "file": "text/noto-serif-600-grek-f2470bcc74.woff2",
-  "bytes": 2872,
+  "file": "text/noto-serif-600-grek-e5e2743e7f.woff2",
+  "bytes": 2960,
   "range": "U+0386, U+038C, U+0391-0392, U+0395, U+0399-039B, U+039D, U+039F, U+03A3-03A4, U+03AC, U+03B1-03B2, U+03B5, U+03B9-03BB, U+03BD, U+03BF, U+03C3-03C4, U+03CC",
   "script": "grek",
   "scripts": [
    "grek"
   ],
-  "source": "1ae55e5bea47ed77"
+  "source": "1ae55e5bea47ed77",
+  "licence": "text/OFL-noto-serif.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  },
  {
   "family": "Noto Serif",
   "weight": "400",
   "style": "normal",
   "subset": "grek",
-  "file": "text/noto-serif-regular-grek-cb47fa61c3.woff2",
-  "bytes": 680,
+  "file": "text/noto-serif-regular-grek-56b9c253cb.woff2",
+  "bytes": 780,
   "range": "U+1F38",
   "script": "grek",
   "scripts": [
    "grek"
   ],
-  "source": "b1bd65f14ef0893b"
+  "source": "b1bd65f14ef0893b",
+  "licence": "text/OFL-noto-serif.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  },
  {
   "family": "Noto Serif",
   "weight": "600",
   "style": "normal",
   "subset": "grek",
-  "file": "text/noto-serif-600-grek-56c9257abe.woff2",
-  "bytes": 692,
+  "file": "text/noto-serif-600-grek-8d9a66cd94.woff2",
+  "bytes": 788,
   "range": "U+1F38",
   "script": "grek",
   "scripts": [
    "grek"
   ],
-  "source": "41fc8782517c04b6"
+  "source": "41fc8782517c04b6",
+  "licence": "text/OFL-noto-serif.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  },
  {
   "family": "Turkey Layers Sign",
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/turkey-layers-sign-regular-arab-7a4f027ab5.woff2",
-  "bytes": 2024,
+  "file": "text/turkey-layers-sign-regular-arab-93ec700075.woff2",
+  "bytes": 2088,
   "range": "U+FDFA",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "3b016759a8a1809a"
+  "source": "3b016759a8a1809a",
+  "licence": "text/OFL-turkey-layers-sign.txt",
+  "copyright": "Copyright (c) 1994-2026, SIL Global (https://www.sil.org/), with Reserved Font Names \"Scheherazade\" and \"SIL\"."
  }
 ]

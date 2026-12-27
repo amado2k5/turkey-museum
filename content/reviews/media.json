@@ -1,4 +1,45 @@
 {
  "v": 1,
- "reviewed": []
+ "reviewed": [
+  {
+   "id": "media/met-445345",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "Two glazed tiles with leaves and white interlacing bands on a grey ground; no person is in the photograph.",
+   "saw": "2bae71f919fe716a2c321f1e75baa788ceed25968d9fd953e6f7b9b85a6ffd2c"
+  },
+  {
+   "id": "media/met-452817",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "A six-sided panel of tiles with a painted sphinx, an animal with a human head, in the star; no real person is in the photograph.",
+   "saw": "2a401d21c05d04f300957b8aec5dc02fbda4753f3d8e7be4113c0479771791f6"
+  },
+  {
+   "id": "media/met-453249",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "Four broken strips of stucco with running animals in relief on a black ground; no person is in the photograph.",
+   "saw": "3e8ff5e1c0c44e019602fadbb85d8b4f90b4400df29792d54fb345bb54be0cc8"
+  },
+  {
+   "id": "media/met-453444",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "A small silver coin above a measuring scale, with a sun that has a face over a lion; no person is in the photograph.",
+   "saw": "6ac19617d0121ccc3a1858c716596441fc31df46eba8658a0704e0b7e62f4168"
+  },
+  {
+   "id": "media/met-454764",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "One coin that fills the frame, with a rayed sun that has a face over a walking lion and Arabic letters; no person is in the photograph.",
+   "saw": "638a4a2c60284e3cdf62805af1fa17da631b9578424ccf0c01c11a98b9f624d2"
+  }
+ ]
 }

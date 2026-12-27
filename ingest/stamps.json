@@ -4,43 +4,13 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "3dd8dc3a424eed76da5aff8b7b2ff3a84921f973f6536b865b0c7fa8b2c38a60",
+   "inputs": "783146cce02954b0c9226cb14a57fdd833cd73e1143adb14e3e9442ddec83a98",
    "after": ""
   },
   {
    "name": "first-records",
-   "inputs": "8ed3e8198e179fa53285b6c9445cfb7242fcfd9f136cc71ed52950e256d8ead8",
-   "after": "2311ab1b43198a58aab92ad77748b4bfdb4b192cc140833be5e07dbd37221486"
-  },
-  {
-   "name": "places-of-belief",
-   "inputs": "668508dba534e262dc2b2679001171b63078f32f7fd5e2d5b949144a29cbd4bd",
-   "after": "a9009b180f758d188533d3e0b268db8e251812517bcaa84d4b76d7d606bf1a84"
-  },
-  {
-   "name": "end-of-the-caliphate",
-   "inputs": "3284523accd01278705cf994d080ccc5ebf3dfdf6280dfb1dd179670a7107339",
-   "after": "823da3a8a1a17541d80dc1b07c5c12cf021ede1ec914e2159fe12213c1023019"
-  },
-  {
-   "name": "finds-abroad",
-   "inputs": "a8f14e47323324a63b9b9d90a91a546003480e44d51514db02cd76f59567a6b4",
-   "after": "b2c38a71228c5791132d68c740464e11513562baab0671c49567d0c15d6db52a"
-  },
-  {
-   "name": "communities",
-   "inputs": "6848d03c6663c4ad4b004de8124577e77b25056ae49b74d070924a99502f1eec",
-   "after": "617cadaac689f111bff95770628f178ced7c258618923aa3f98423f7c7961560"
-  },
-  {
-   "name": "hatay",
-   "inputs": "8f3acd68a8f69fb09ac6089837a7baab2247968e341977d1a397646a75075032",
-   "after": "d4195b4e0c9bda41d88fdc0f6572652b012f6a2ac3df119c664fd783d42ba28e"
-  },
-  {
-   "name": "conflict-since-1984",
-   "inputs": "9c8fa52c64ef79a015a1afb80b8344819f2bbbc9f86c0dbaff91e870ff062512",
-   "after": "0939b5a1520c2018c087e1107c48e427675d06c913a11f28ce637c0981d1b6fc"
+   "inputs": "ccdac140d0f4bbbcdd2be7244466f115e07810c493ff7ed42c2fb542c5242293",
+   "after": "74afa08778d96d19c120bfe95d5698066afc195ddde168caeb0264bd9bdd5f6c"
   }
  ]
 }

@@ -152,3 +152,24 @@ engine against the other seven.
 
 **To reverse.** Change the document that the choice belongs to, then the page; a label also changes in
 `schema/perspectives.json`, in the text and on the card.
+
+## D13 · Three rows of the frames, two labels, and the words of the search field
+
+**Decided** on 27 December 2026 by Claude Opus 5.6 as the lead of phase A; the founder has not looked at it.
+
+- The frames have a row for the headscarf at universities and in public offices, and one for Hagia Sophia after 1453.
+  The second has two wished labels, "Finding of UNESCO" and "Official position of Greece".
+- The frames have a row for the Greeks of the Ottoman Empire, 1914 to 1918, of kind A, in the form of the row on 1923.
+  "Genocide" is left to those who use it: the page says who does, and that Turkey rejects it.
+- Section 1 of the frames has the label "As ancient Greek tradition tells it", for the page on Troy and Homer.
+- `02-journeys.md`, section 1.1, has the words of D3 for the field: "Dig for a place or a name".
+- No line is drawn for the Sanjak of Alexandretta before 1939: the museum draws no disputed line (decision E30 of the
+  engine). The words "the Sanjak of Alexandretta, today's Hatay" say what is meant.
+
+**Why.** Each subject is painful or contested, and without a row it could have no page. The page on 1923 tells the years
+from 1912 to 1918 in a few sentences only, and the expulsions and deportations of those years have victims of their own.
+Troy is told by a Greek of this land, and no label had a place for Strabo. The journey and D3 said two things.
+
+**To reverse.** Take the row or the label out of `05-editorial-frames.md`, and the page with its frame in
+`schema/perspectives.json`, its card and its line in `content/reviews/pages.json`; put the old words back into the
+journey. A line on the map needs a new decision in the engine first.

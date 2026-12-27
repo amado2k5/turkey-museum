@@ -1,4 +1,4 @@
-# T-54a · The headscarf, and Hagia Sophia after 1453: two pages that wait for their frame
+# T-54a · The headscarf, and Hagia Sophia after 1453: two pages under their frames
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@
 
 ## Goal
 
-Two subjects that the founder named have no row in the frames. This order holds the rows that are proposed, the documents that were found, and everything that is needed to write the two pages on the day the rows stand.
+Who was kept out of universities and offices for a headscarf, by which rules and until when, and how Hagia Sophia became a mosque, a museum and a mosque again, are told by laws, judgments and dates, with the voices of the women, of scholars, of states and of the Greek Orthodox beside them.
 
 ## Read
 
@@ -23,17 +23,17 @@ Two subjects that the founder named have no row in the frames. This order holds 
 
 - **The frames of this order:**
 
-1. **Proposed row “The headscarf at universities and in public offices”** (it does not stand in the frames yet).
+1. **The row “The headscarf at universities and in public offices”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A.
-   - The agreed core is taken from: laws and decisions of courts with their numbers and days; counts of women kept out, each with who counted.
+   - The agreed core is taken from: Laws and decisions of courts with their numbers and days; counts of women kept out, each with who counted.
    - Perspectives, in this order: Finding of the European Court of Human Rights; Academic debate; Official position of Turkey, by year; the account of the women who wore it.
    - The museum's own words: banned, kept out, permitted.
    - Left to those who use them: "reaction"; "symbol of a party".
 
-2. **Proposed row “Hagia Sophia after 1453”** (it does not stand in the frames yet).
+2. **The row “Hagia Sophia after 1453”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A.
-   - The agreed core is taken from: the decrees of 1934 and 2020, the judgment of the Council of State, the building's own dates.
-   - Perspectives, in this order: Academic debate; Official position of Turkey; Greek Orthodox account.
+   - The agreed core is taken from: The decrees of 1934 and 2020, the judgment of the Council of State, the building's own dates.
+   - Perspectives, in this order: Finding of UNESCO; Academic debate; Official position of Turkey; Official position of Greece; Greek Orthodox account.
    - The museum's own words: became a mosque, became a museum, was opened for prayer.
    - Left to those who use them: "reconquest"; "the sword's right"; "theft".
 
@@ -46,11 +46,13 @@ Two subjects that the founder named have no row in the frames. This order holds 
   | `the-headscarf` | `Academic debate` | needed | none known: the study that was opened (Nalbant, `https://books.openedition.org/pus/8955`) is silent on it | missing |
   | `the-headscarf` | `Official position of Turkey` | needed | none known. The report of Human Rights Watch of 5 June 2008 on the ruling of the Constitutional Court, `https://www.hrw.org/news/2008/06/05/turkey-constitutional-court-ruling-upholds-headscarf-ban`, was read; it is the word of an outside body and stands in the core | missing |
   | `the-headscarf` | `The excluded women's own account` | needed | none known | missing |
+  | `hagia-sophia-after-1453` | `Finding of UNESCO` | wished | the words of UNESCO of July 2020 on the change, and the decision of the World Heritage Committee of 2021: not opened. `whc.unesco.org` is closed to programs and may be read in Chrome | missing |
   | `hagia-sophia-after-1453` | `Academic debate` | needed | none known on 1934 and 2020 | missing |
   | `hagia-sophia-after-1453` | `Official position of Turkey` | needed | Ministry of Foreign Affairs, answer QA-68 of 25 July 2020 on the opening of Hagia Sophia for prayer, `https://www.mfa.gov.tr/sc_-68_-ayasofya-i-kebir-camii-i-serifi-nin-ibadete-acilmasina-yunanistan-da-gosterilen-tepkiler-hk-sc.en.mfa` | opened on 27 December 2026: the opening of 24 July 2020 and the answer to Greece |
+  | `hagia-sophia-after-1453` | `Official position of Greece` | wished | none known: the answer QA-68 of Turkey says that Greece protested, and a report is no statement. `www.mfa.gr` answers no automated reader; a statement of the prime minister or of the ministry of culture of July 2020 is looked for in Chrome | missing |
   | `hagia-sophia-after-1453` | `The Greek Orthodox (Rum) community's own account` | needed | none known: the host of the patriarchate at Istanbul gave no answer | missing |
 
-  **What is not in hand today,** by `proof.py sources`: **Both pages wait,** for the frame and for documents. `the-headscarf`: nothing that is needed is in hand. `hagia-sophia-after-1453`: without the academic view and without the Greek Orthodox account. T-09a looks for all of them, so that the pages can be written once the rows stand. A wished account that is missing leaves the row of its page, and the closing part names it.
+  **What is not in hand today,** by `proof.py sources`: **Both pages wait, for documents alone.** `the-headscarf`: nothing that is needed is in hand. `hagia-sophia-after-1453`: without the academic view and without the Greek Orthodox account. T-09a looks for all of them, and step 1 looks again; a page is written when the rule of “A framed page”, step 4, lets it: `the-headscarf` needs its academic account, `hagia-sophia-after-1453` its academic and its Greek Orthodox one, because these can have no stated gap; and at most one other needed account is missing, with two that have a source. A wished account that is missing leaves the row of its page, and the closing part names it.
 - **Example, for the form:** `content/en/event/exchange-of-populations-1923.md` with its `.cites.json`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/exchange-of-populations-1923-rescue-or-uprooting.json`, its lines in `content/reviews/pages.json`. Two readers have passed it.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; `ingest/frames.json` and `schema/record-fixes.json`; `site/addresses.lock`; `ingest/reports/private-lists.json`; for a new source `schema/sources.json` and what `ingest base` makes of it. A page without a record gets it by “Records by hand”, in `ingest/selected/the-headscarf-and-hagia-sophia.json` with the step `{ "name": "the-headscarf-and-hagia-sophia", "run": "selected", "stage": "library", "list": "the-headscarf-and-hagia-sophia" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
 
@@ -68,10 +70,10 @@ Two subjects that the founder named have no row in the frames. This order holds 
 
    ```json
    "topic/the-headscarf":{"frame":"headscarf","kind":"A","order":"modern","labels":["Finding of the European Court of Human Rights","Academic debate","Official position of Turkey","The excluded women's own account"],"left_to_others":["reaction","symbol of a party"],"way_out":"period/republic"},
-   "topic/hagia-sophia-after-1453":{"frame":"hagia-sophia","kind":"A","order":"modern","labels":["Academic debate","Official position of Turkey","The Greek Orthodox (Rum) community's own account"],"left_to_others":["reconquest","the sword's right","theft"],"way_out":"monument/hagia-sophia"}
+   "topic/hagia-sophia-after-1453":{"frame":"hagia-sophia","kind":"A","order":"modern","labels":["Finding of UNESCO","Academic debate","Official position of Turkey","Official position of Greece","The Greek Orthodox (Rum) community's own account"],"left_to_others":["reconquest","the sword's right","theft"],"way_out":"monument/hagia-sophia"}
    ```
 
-   What becomes of a label without a source of its holder is said in “A framed page”, step 4: one needed account may stand open with its one sentence; a wished one without a source leaves the row; with two needed ones missing the page waits, and nothing of it is committed but its record.
+   What becomes of a label without a source of its holder is said in “A framed page”, step 4: one needed account may stand open with its one sentence; a wished one without a source leaves the row; with two needed ones missing the page waits, and so it does when the missing one is the academic account or that of the Greek Orthodox (Rum) community, which can have no such sentence. Nothing of a page that waits is committed but its record.
 
    **The records:**
 
@@ -80,9 +82,7 @@ Two subjects that the founder named have no row in the frames. This order holds 
    {"id":"topic/hagia-sophia-after-1453","kind":"political","label":"Hagia Sophia: church, mosque, museum, mosque","desc":"What Hagia Sophia was made in 1453, in 1934 and in 2020, and what is said of it.","tie":"Hagia Sophia in Istanbul became a mosque in 1453, a museum in 1934 and a mosque again in 2020.","imp":2,"flags":["contested"],"x":{"frame":"hagia-sophia"}}
    ```
 
-   “A frame on a record” of this folder's README says where they go. A record that no import made: the row, as it stands here, goes into `ingest/selected/the-headscarf-and-hagia-sophia.json`, and “Records by hand” says what you add. A record that an import made (a Q number stands in the first table; look in `data/` by it, and take the id from there): the frame goes into `ingest/frames.json`, the label into `labels` and the `desc` into `descs` of `schema/record-fixes.json`, the flag into `contested` where T-04 has not written it, and the kind stays as the import has it. Where an import made the record under another id, that id stands here, in `frames`, in `ingest/frames.json` and in the name of the text.
-
-   **Nothing of step 2 is written before the two rows stand in `docs/engineering/05-editorial-frames.md`** by the answer to the question in this folder's README, “Open for the founder”. If the rows come with other words or labels, those stand and the JSON above follows them. Until then this order does step 1 alone, writes what it found into `docs/work-orders/accounts-found.md`, and sets one row for each page in `docs/work-orders/QUESTIONS.md`.
+   “A frame on a record” of this folder's README says where they go. A record that no import made: the row, as it stands here, goes into `ingest/selected/the-headscarf-and-hagia-sophia.json`, and “Records by hand” says what you add. A record that an import made (a Q number stands in the first table; look in `data/` by it, and take the id from there): the frame goes into `ingest/frames.json`, the label into `labels` and the `desc` into `descs` of `schema/record-fixes.json`, the flag into `contested` where T-04 has not written it, and the kind stays as the import has it. **By the types of 27 December 2026 no import makes a record of Q4822567:** its row by hand, as printed here, is the record, and nothing about it goes into `schema/record-fixes.json`, where a row that finds nothing stops the run. Where an import made the record under another id, that id stands here, in `frames`, in `ingest/frames.json` and in the name of the text.
 3. No tension card belongs to this order by section 5 of the frames.
 4. **What binds each record to this land.** A record without `tie`, a level, a region or an edge to a place gets no page, and no check says so. Look at the record that an import made; where it is missing, write it by hand; where it has none of these, write the row:
 
@@ -92,8 +92,8 @@ Two subjects that the founder named have no row in the frames. This order holds 
    | `topic/hagia-sophia-after-1453` | `tie`: “Hagia Sophia in Istanbul became a mosque in 1453, a museum in 1934 and a mosque again in 2020.” |
 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
-5. Count the needed accounts that are still missing, by “A framed page”, step 4: write the sentence of the one gap, or let the page wait. Ask `ground-work` once for the sources that are missing. A page with one gap does not wait for the answer.
-6. Two fresh readers for each page and each card, one after the other, named by model and role. Repair, read again, and write the lines into `content/reviews/pages.json`. Then run the import once more, because it takes `below-floor` from the records of `ingest/frames.json`; then `private:check`, build and `addresses:lock`.
+5. Count the needed accounts that are still missing, by “A framed page”, step 4: write the sentence of the one gap where the label can have one, or let the page wait and write its row, “`<class>/<slug>` waits: <reason>”, into `docs/work-orders/QUESTIONS.md`. Ask `ground-work` once for the sources that are missing. A page with one gap does not wait for the answer.
+6. The writer answers the four questions of “A framed page”, step 17, for each page. Then two fresh readers for each page and each card, one after the other, named by model and role. Repair, read again, and write the lines into `content/reviews/pages.json`. Then run the import once more, because it takes `below-floor` from the records of `ingest/frames.json`; then `private:check`, build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -102,13 +102,13 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - The words of the row are the museum's words. No synonym is chosen for them.
 - No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
 - One study alone is no consensus: the label is then `Academic debate`. An official position never rests on a text that is silent on the matter.
-- Until the rows stand, the stricter reading holds: no page, no card and no account on either subject. The account of the building Hagia Sophia (T-19) has one dated line for 1453, one for 1934 and one for 2020.
+- While a page waits, no other page says more of its subject than one dated fact. The account of the building Hagia Sophia (T-19) has one dated line for 1453, one for 1934 and one for 2020.
 - Women speak for themselves: those who wore the headscarf and were kept out, and, if a text is found, women who argued for the ban.
 - UNESCO's and Greece's words of 2020 are positions with their dates.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
-- the rows stand and one of their labels has no holder that can be named;
+- a label of the rows has no holder that can be named;
 - the two readers give different answers to one of the five questions, twice in a row.
 
 ## Done when
@@ -118,13 +118,13 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check safety` | passes |
-| `node .engine/tools/check/second-reader.ts <id>` for each page of this order | the line in `content/reviews/pages.json` holds for the present words; a page that waits has a row in `docs/work-orders/QUESTIONS.md` instead |
-| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/topic/the-headscarf.md content/en/topic/hagia-sophia-after-1453.md` | core 300 to 600 words; two accounts or more, each with a citation and at most 200 words, and at most one that stands open; a WARNING on a short account or on the measure 1.5 is answered by the sentence of “A framed page”, step 3. A page that waits has its id in `docs/work-orders/QUESTIONS.md` and is passed over |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/T-54a-five.md 5 content/en/topic/the-headscarf.md content/en/topic/hagia-sophia-after-1453.md` | 0 open, 5 rows for each page: one for each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 2: the opening for prayer in 2020 is tied to the judgment of the Council of State by the decree that names it. |
+| `node .engine/tools/check/second-reader.ts <id>` for each page of this order | the `saw` that it prints equals `saw` and `second.saw` of the page's line in `content/reviews/pages.json`: compare the three, because the command ends without a fault when there is no line too. A page that waits ends with 2 and has a row in `docs/work-orders/QUESTIONS.md` instead |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/topic/the-headscarf.md content/en/topic/hagia-sophia-after-1453.md` | core 300 to 600 words; two accounts or more, each with a citation and at most 200 words, and at most one that stands open; a WARNING on a short account or on the measure 1.5 is answered by the sentence of “A framed page”, step 3. A page that waits has its row in `docs/work-orders/QUESTIONS.md` and is listed with its reason, not as done |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/T-54a-five.md 9 content/en/topic/the-headscarf.md content/en/topic/hagia-sophia-after-1453.md` | “0 faults”: 0 open and 9 rows for each ready page, which the first cell names, and each page that waits is listed by name with its reason, not as done. The 9 rows: four with the answers that the writer gives before the readers come (“A framed page”, step 17), and one for each of the five tests of step 13, with the reader's answer: page, question or test, the sentence that was looked at, and last the answer. Test 2: the opening for prayer in 2020 is tied to the judgment of the Council of State by the decree that names it. |
 | `for p in topic/the-headscarf topic/hagia-sophia-after-1453; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where an import made the record, use its id |
 | `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the quiet page, without a card with a picture and without a picture as decoration |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: for each page: its accounts, each with its source; for each account that is missing where you looked, with address and day; which page waits and for what; the answers of both readers; the last page read of each source that ends in a judgment or a count. While the order waits: what step 1 found, and that nothing else was written.
+“Hand back, in every order” of this folder's README. Also: for each page: its accounts, each with its source; for each account that is missing where you looked, with address and day; which page waits and for what; the answers of both readers; the last page read of each source that ends in a judgment or a count.

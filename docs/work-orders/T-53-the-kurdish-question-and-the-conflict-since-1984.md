@@ -65,7 +65,7 @@ Two pages: how the Kurds of Turkey have been treated and what they have asked fo
    "event/the-armed-conflict-since-1984":{"frame":"kurdish-question","kind":"C","order":"modern","labels":["Finding of the European Court of Human Rights","Academic debate","Official position of Turkey","The Kurdish community's own account"],"left_to_others":["separatist","guerrilla","a name for the region that a party uses"],"way_out":"place/diyarbakir"}
    ```
 
-   What becomes of a label without a source of its holder is said in “A framed page”, step 4: one needed account may stand open with its one sentence; a wished one without a source leaves the row; with two needed ones missing the page waits, and nothing of it is committed but its record.
+   What becomes of a label without a source of its holder is said in “A framed page”, step 4: one needed account may stand open with its one sentence; a wished one without a source leaves the row; with two needed ones missing the page waits, and so it does when the missing one is the academic account, which can have no such sentence. Nothing of a page that waits is committed but its record.
 
    **The records:**
 
@@ -91,11 +91,11 @@ Two pages: how the Kurds of Turkey have been treated and what they have asked fo
    | Record | Carries |
    |---|---|
    | `topic/the-kurdish-question` | `tie`: “Most Kurds of Turkey have lived in its eastern and south-eastern provinces.” |
-   | `event/the-armed-conflict-since-1984` | `start` 1984, `["occurred_in","area/southeastern-anatolia-region"]` |
+   | `event/the-armed-conflict-since-1984` | `start` 1984 (the item in the data begins in 1921, and T-04 imports it with that year: a row of `dates` in `schema/record-fixes.json`, with a source that says 1984, and the wrong year in `leftOut`), `["in_area","area/southeastern-anatolia-region"]` |
 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
-5. Count the needed accounts that are still missing, by “A framed page”, step 4: write the sentence of the one gap, or let the page wait. Ask `ground-work` once for the sources that are missing. A page with one gap does not wait for the answer.
-6. Two fresh readers for each page and each card, one after the other, named by model and role. Repair, read again, and write the lines into `content/reviews/pages.json`. Then run the import once more, because it takes `below-floor` from the records of `ingest/frames.json`; then `private:check`, build and `addresses:lock`.
+5. Count the needed accounts that are still missing, by “A framed page”, step 4: write the sentence of the one gap where the label can have one, or let the page wait and write its row, “`<class>/<slug>` waits: <reason>”, into `docs/work-orders/QUESTIONS.md`. Ask `ground-work` once for the sources that are missing. A page with one gap does not wait for the answer.
+6. The writer answers the four questions of “A framed page”, step 17, for each page. Then two fresh readers for each page and each card, one after the other, named by model and role. Repair, read again, and write the lines into `content/reviews/pages.json`. Then run the import once more, because it takes `below-floor` from the records of `ingest/frames.json`; then `private:check`, build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -124,12 +124,12 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check safety` | passes |
-| `node .engine/tools/check/second-reader.ts <id>` for each page of this order | the line in `content/reviews/pages.json` holds for the present words; a page that waits has a row in `docs/work-orders/QUESTIONS.md` instead |
-| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/topic/the-kurdish-question.md content/en/event/the-armed-conflict-since-1984.md` | core 300 to 600 words; two accounts or more, each with a citation and at most 200 words, and at most one that stands open; a WARNING on a short account or on the measure 1.5 is answered by the sentence of “A framed page”, step 3. A page that waits has its id in `docs/work-orders/QUESTIONS.md` and is passed over |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/T-53-five.md 5 content/en/topic/the-kurdish-question.md content/en/event/the-armed-conflict-since-1984.md` | 0 open, 5 rows for each page: one for each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 2: the emptying of a village is tied to the army only by a court, a commission or the state itself. |
+| `node .engine/tools/check/second-reader.ts <id>` for each page of this order | the `saw` that it prints equals `saw` and `second.saw` of the page's line in `content/reviews/pages.json`: compare the three, because the command ends without a fault when there is no line too. A page that waits ends with 2 and has a row in `docs/work-orders/QUESTIONS.md` instead |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/topic/the-kurdish-question.md content/en/event/the-armed-conflict-since-1984.md` | core 300 to 600 words; two accounts or more, each with a citation and at most 200 words, and at most one that stands open; a WARNING on a short account or on the measure 1.5 is answered by the sentence of “A framed page”, step 3. A page that waits has its row in `docs/work-orders/QUESTIONS.md` and is listed with its reason, not as done |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/T-53-five.md 9 content/en/topic/the-kurdish-question.md content/en/event/the-armed-conflict-since-1984.md` | “0 faults”: 0 open and 9 rows for each ready page, which the first cell names, and each page that waits is listed by name with its reason, not as done. The 9 rows: four with the answers that the writer gives before the readers come (“A framed page”, step 17), and one for each of the five tests of step 13, with the reader's answer: page, question or test, the sentence that was looked at, and last the answer. Test 2: the emptying of a village is tied to the army only by a court, a commission or the state itself. |
 | `for p in topic/the-kurdish-question event/the-armed-conflict-since-1984; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where an import made the record, use its id |
 | `node /Volumes/country-build/work/design/screen-docs.mjs content/en/topic/the-kurdish-question.md content/en/event/the-armed-conflict-since-1984.md`, and the same for the two `.cites.json` | hits 0 |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/T-53-sentences.md 5 content/en/event/the-armed-conflict-since-1984.md` | 0 open: for each of the five sentences of the founder its place in the text, the figure, its source with the page, and the reader's answer; the closing one is the same to the letter |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/T-53-sentences.md 5 content/en/event/the-armed-conflict-since-1984.md` | “0 faults”, 5 rows: for each of the five sentences of the founder the page in the first cell, its place in the text, the figure, its source with the page, and the reader's answer; the closing one is the same to the letter |
 | `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the quiet page, without a card with a picture and without a picture as decoration |
 | “The proof of a content order” of this folder's README | all rows |
 

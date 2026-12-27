@@ -8,11 +8,11 @@ The army had taken power in Turkey in 1980, and a new constitution followed in 1
 
 ## The dead
 
-By the count of a commission of the Turkish parliament, about 35,576 people were killed between 1984 and 2012: soldiers and police, members of the armed group, and civilians {cite:sabah-commission-report the article}. The commission counted 7,918 officials of the state, 22,101 members of armed groups and 5,557 civilians {cite:tbmm-right-to-life-report pages 60–65} {cite:sabah-commission-report the article}. Killings whose authors are unknown, and that stand in no statistics, are not in the total {cite:sabah-commission-report the article}. A later estimate, from outside Turkey, is about forty thousand dead {cite:cfr-turkey-conflict the page}.
+By the count of a commission of the Turkish parliament, about 35,576 people were killed between 1984 and 2012: soldiers and police, members of the armed group, and civilians {cite:sabah-commission-report the article}. The commission counted 7,918 officials of the state, 22,101 members of armed groups and 5,557 civilians {cite:tbmm-right-to-life-report pages 60–65} {cite:sabah-commission-report the article}. Killings whose authors are unknown, and that stand in no statistics, are not in the total {cite:sabah-commission-report the article}. In 1994 the president of Turkey counted 2,682 dead of the security forces, 3,299 civilians and 6,790 members of the group, as Human Rights Watch reports {cite:hrw-displacement-1994 page 3}. A later estimate, from outside Turkey, is about forty thousand dead {cite:cfr-turkey-conflict the page}.
 
 ## What was done to civilians
 
-Soldiers emptied villages, burned houses and took or shot the cattle {cite:jongerden-village-evacuation paragraphs 12–13}. In July 1993, a witness said, they shot seven villagers of Çelik {cite:hrw-displacement-1994 pages 21–22}. In 1994 aircraft of the air force bombed two villages and killed 33 people {cite:echr-benzer-note the summary}. In 1996 a court found that a prisoner had been tortured {cite:echr-aksoy-note the summary}. The association Hafıza Merkezi counts 1,353 people who disappeared since September 1980 through forces tied to the state {cite:hafiza-merkezi-disappeared the page}.
+Soldiers emptied villages, burned houses and took or shot the cattle {cite:jongerden-village-evacuation paragraphs 12–13}. In July 1993, a witness said, they shot seven villagers of Çelik {cite:hrw-displacement-1994 pages 21–22}. In 1994 aircraft of the air force bombed two villages and killed 33 people {cite:echr-benzer-note the summary}. In 1996 a court found that a prisoner had been tortured {cite:echr-aksoy-note the summary}. The association Hafıza Merkezi counts 1,353 people who disappeared since September 1980 through forces tied to the state {cite:hafiza-merkezi-disappeared the page}. It says that the bodies of 67 in every 100 have never been found, and that one case in 100 ended with a punishment {cite:hafiza-merkezi-disappeared the page}.
 
 The armed group killed civilians too. In January 1994 it killed six children, nine women and four village guards at Akyürek and Ormancık, and in May nine people aged from 3 to 80 at Edebük {cite:hrw-displacement-1994 page 24}. It killed fourteen teachers within a month in the autumn of 1994 {cite:hrw-displacement-1994 page 23}. On 5 July 1993 militants killed 33 civilians at Başbağlar {cite:alevi-encyclopedia-sivas the entry}.
 
@@ -28,6 +28,16 @@ A law of 27 July 2004 lets people ask the state to pay for what they lost {cite:
 
 Talks between the state and the group were held from 2013 to 2015 {cite:cfr-turkey-conflict the page}. Then the fighting began again, also inside cities of the south-east {cite:cfr-turkey-conflict the page}. In 2025 the group announced that it would lay down its arms and dissolve. In August 2026 parliament passed a law for that {cite:cfr-turkey-conflict the page}.
 
+## What two scholars write
+
+The museum has read two scholars, and they are not opposed: both see the measures of the state as part of the cause of what followed. They differ only on the root of the conflict in the villages.
+
+Joost Jongerden (2010) sees it in the control of land. The emptying of the villages, for Jongerden, was neither a punishment nor an accident of war but a method: the armed group lived from the countryside, and the army took the countryside away from it. The plans to rebuild the villages followed the same wish to control {cite:jongerden-village-evacuation paragraphs 1–7}.
+
+Gabriele Leone (2025) sees it earlier, in the denial of Kurdish language and culture and in poverty. The state treated a question of rights as one of security. Destroyed villages, arrests and torture then brought the group more support {cite:leone-kurdish-question the article}.
+
+The museum has read no scholar who defends the emptying of the villages {cite:turkey-museum the sources of this page}.
+
 ## Why the group has no name here
 
 Turkey, the United States and the European Union list this group as a terrorist organisation {cite:mfa-fight-terrorism the page} {cite:us-state-list the list} {cite:eu-key-findings-2022 the page}. This museum names an armed group of the modern period only if it became a government, an army or a legal party, or signed a published agreement with a state, and no official list of terrorist organisations holds it. For every other group it tells what was done, where, when and to whom {cite:turkey-museum docs/engineering/05-editorial-frames.md, section 4}.
@@ -39,14 +49,6 @@ In 1996 the Court found that a prisoner had been hung up by the arms until both 
 In 2004 it judged the case of people from Boydaş, in the province of Tunceli. It could not establish who had made them leave, because there had been no independent inquiry {cite:echr-dogan-2004 paragraph 143}. It found that violence by both sides had made many people in the region flee, and that the authorities had emptied settlements {cite:echr-dogan-2004 paragraph 142}. For almost nine years these villagers could not go home. This broke their rights {cite:echr-dogan-2004 paragraphs 143 and 155 to 159}.
 
 In 2013 it found that the air force had bombed two villages in 1994, and had killed 33 relatives of those who complained. The government and the prosecutors had blamed the armed group; the Court found no basis for that. There had been no effective inquiry {cite:echr-benzer-note the summary}.
-
-:: view Academic debate
-
-Scholars ask what the emptying of the villages was for. Joost Jongerden (2010) holds that it was neither a punishment nor an accident of war. It was a method. The armed group lived from the countryside, and the army took the countryside away from it. The plans to rebuild the villages, Jongerden argues, followed the same wish to control {cite:jongerden-village-evacuation paragraphs 1–7}.
-
-Gabriele Leone (2025) looks beyond the army. For Leone the conflict grew from the denial of Kurdish language and culture and from poverty in the region. The state treated a question of rights as one of security. Destroyed villages, arrests and torture then brought the group more support, and each side kept the other going {cite:leone-kurdish-question the article}.
-
-Both see the measures of the state as part of the cause of what followed. They differ on the root of the conflict in the villages: for Jongerden the control of land in a war, for Leone the denial of a people's rights before it. The museum has read no scholar who defends the emptying of the villages {cite:turkey-museum the sources of this page}.
 
 :: view Official position of Turkey
 
