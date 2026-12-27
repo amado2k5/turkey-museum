@@ -1,0 +1,99 @@
+/* The section: full-width bands, the newest on top. At the left the depth scale with a tick at each boundary, then an edge of 12 px
+   in the material of the time with its hatching. On a phone the edge is a strip of 4 px and the level is named in words. */
+.band { --mat: var(--rule); position: relative; display: grid; grid-template-columns: 4px minmax(0, 1fr); }
+.mat-concrete { --mat: var(--mat-concrete); }
+.mat-cobalt { --mat: var(--mat-cobalt); }
+.mat-tile { --mat: var(--mat-tile); }
+.mat-porphyry { --mat: var(--mat-porphyry); }
+.scale { display: none; font: 400 var(--interface)/1 var(--face-interface); font-variant-numeric: tabular-nums; color: var(--ink2); }
+.edge { grid-column: 1; grid-row: 1; background-color: var(--mat); }
+.in { grid-column: 2; grid-row: 1; min-width: 0; padding: var(--space-24) var(--space-16); }
+.section { border-top: 1px solid var(--rule); }
+.section > .band, .story-part { border-bottom: 1px solid var(--rule); }
+.thick-1, .thick-2, .thick-3, .thick-4 { --thick: 7rem; }
+.thick-5 { --thick: 8rem; } .thick-6 { --thick: 9.6rem; } .thick-7 { --thick: 11.2rem; } .thick-8 { --thick: 12.8rem; }
+.thick-9 { --thick: 14.4rem; } .thick-10 { --thick: 16rem; } .thick-11 { --thick: 17.6rem; } .thick-12 { --thick: 19.2rem; }
+.band[class*="thick-"] { min-height: var(--thick); }
+
+.band-head { background: var(--ground); }
+.section .band-head, .story-part .band-head { position: sticky; top: 0; z-index: 1; padding-block: var(--space-4); }
+.band-name { font-size: var(--step-2); }
+.band-level { display: block; font-size: var(--step-1); }
+.band-note, .band-facts, .years, .count { font: 400 var(--interface)/1.6 var(--face-interface); color: var(--ink2); font-variant-numeric: tabular-nums; }
+.band-facts > * + *::before { content: "· "; }
+.band-facts a { font-weight: 600; }
+.band-moves { display: none; }
+.band-moves + *, .band-body, .band-head + * { margin-top: var(--space-16); }
+.part + .part { margin-top: var(--space-24); }
+.move { display: inline-flex; align-items: center; gap: 0.35em; min-height: 44px; font: 400 var(--interface)/1.3 var(--face-interface); }
+.move-word { font-weight: 600; }
+.move-to { font-family: var(--face-reading); font-size: var(--step-0); }
+.move-row, .foot-moves { display: flex; flex-wrap: wrap; column-gap: var(--space-24); row-gap: var(--space-8); }
+.move-row { margin-top: var(--space-16); }
+.foot-moves { gap: var(--space-8); width: 100%; }
+.foot-moves .move { flex: 1 1 8rem; justify-content: center; padding: var(--space-4) var(--space-12); border: 1px solid var(--rule); border-radius: var(--radius-control); }
+.ways { border-top: 1px solid var(--rule); }
+
+@media (min-width: 48rem) {
+  .band { --edge: 12px; --scale: 72px; grid-template-columns: var(--scale) var(--edge) minmax(0, 1fr); }
+  .edge { grid-column: 2; background-color: transparent; border-inline-start: 2px solid var(--mat); }
+  .in { grid-column: 3; padding: var(--space-24) var(--space-32); }
+  .scale { display: block; position: relative; grid-column: 1; grid-row: 1; }
+  .tick { position: absolute; right: 0; bottom: 0; width: 100%; padding: 0 var(--space-12) var(--space-4) 0; text-align: right; }
+  .tick::after { content: ""; position: absolute; right: 0; bottom: -1px; width: var(--space-8); border-bottom: 1px solid var(--ink2); }
+  .tick-top { bottom: auto; top: 0; padding-block: var(--space-4) 0; }
+  .tick-top::after { bottom: auto; top: -1px; }
+  /* The hatchings of a section drawing: stone, mud brick, ash, fill. They stand in the edge and never behind text. */
+  .hatch-stone > .edge { background-image: repeating-linear-gradient(45deg, var(--mat) 0 2px, transparent 2px 7px); }
+  .hatch-brick > .edge { background-image: repeating-linear-gradient(0deg, var(--mat) 0 2px, transparent 2px 9px), linear-gradient(90deg, transparent 45%, var(--mat) 45% 62%, transparent 62%); background-size: auto, 100% 18px; }
+  .hatch-ash > .edge { background-image: radial-gradient(circle, var(--mat) 0 1.5px, transparent 1.8px); background-size: 5px 6px; }
+  .hatch-fill > .edge { background-image: repeating-linear-gradient(45deg, var(--mat) 0 1px, transparent 1px 6px), repeating-linear-gradient(-45deg, var(--mat) 0 1px, transparent 1px 6px); }
+  .hatch-brick > .edge { background-repeat: repeat; }
+  [data-here] > .scale > .tick:last-child { color: var(--ink); font-weight: 600; }
+  [data-here] > .scale::before { content: ""; position: absolute; right: 0; inset-block: 0; border-inline-end: 4px solid var(--accent); }
+  /* The whole section, small, beside a page that stands at one level. */
+  .depth { position: sticky; top: var(--space-16); display: flex; flex-direction: column; height: min(20rem, 80vh); margin-top: var(--space-24); border-top: 1px solid var(--ink2); }
+  .seg { position: relative; flex: 3 1 0; border-inline-end: 4px solid transparent; }
+  .seg.thick-5, .seg.thick-6 { flex-grow: 5; } .seg.thick-7 { flex-grow: 7; } .seg.thick-8 { flex-grow: 8; } .seg.thick-9, .seg.thick-10 { flex-grow: 10; } .seg.thick-11, .seg.thick-12 { flex-grow: 11; }
+  .seg.here { border-inline-end-color: var(--accent); }
+  .seg.here .tick { color: var(--ink); font-weight: 600; }
+
+  .section .band-head, .story-part .band-head, .level-page .band-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--space-24); align-items: center; }
+  .band-head h1, .band-head h2 { grid-column: 1; grid-row: 1; }
+  .band-head .band-facts { grid-column: 1; grid-row: 2; margin: 0; }
+  .band-moves { grid-column: 2; grid-row: 1 / span 2; display: flex; flex-wrap: wrap; justify-content: end; column-gap: var(--space-24); margin: 0; }
+  .band-level { display: inline; }
+  .band-level::before { content: "· "; }
+  .foot-moves { display: none; }
+}
+/* A phone on its side: the heading that stays is one line, and nothing fixed is higher than 48 px. */
+@media (max-height: 479px) {
+  html { scroll-padding-top: 52px; }
+  .in { padding-block: var(--space-12); }
+  .section .band-head, .story-part .band-head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-16); height: 46px; padding: 0; }
+  .section .band-head h2, .story-part .band-head h2 { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: var(--step-0); }
+  .section .band-head .band-name, .section .band-head .band-level { font-size: var(--step-0); }
+  .section .band-head .band-facts, .story-part .band-head .band-facts, .section .band-head .band-note { display: none; }
+  .section .band-head .band-moves, .story-part .band-head .band-moves { display: flex; flex: none; flex-wrap: nowrap; margin: 0; }
+  .section .band-head .move-to, .story-part .band-head .move-to { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .band-head .move { min-width: 44px; }
+  .foot-moves { display: none; }
+}
+@media (min-width: 80rem) {
+  .two { display: grid; grid-template-columns: minmax(0, var(--column)) minmax(0, 24rem); column-gap: var(--space-48); align-items: start; }
+}
+@media (min-width: 120rem) {
+  .band { grid-template-columns: minmax(var(--scale), 1fr) var(--edge) minmax(0, 75rem) minmax(0, 1fr); }
+  .scale { justify-self: end; width: var(--scale); }
+}
+@media (min-width: 160rem) { .band { --scale: 120px; } }
+
+/* Across: the level slides sideways to the next region. Down has no movement. move.js skips every other passage. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-group(root), ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+  html:active-view-transition-type(across)::view-transition-old(root) { animation: across-out var(--across-time) var(--across-curve) both; }
+  html:active-view-transition-type(across)::view-transition-new(root) { animation: across-in var(--across-time) var(--across-curve) both; }
+}
+@keyframes across-out { to { transform: translateX(-100%); } }
+@keyframes across-in { from { transform: translateX(100%); } }

@@ -1,0 +1,135 @@
+/* The parts of the pages: heads, rows, names, facts, pictures, accounts, lists, the finder and the drawings. */
+.lede { font-size: var(--step-1); line-height: 1.45; max-width: var(--column); margin-top: var(--space-12); }
+.in p, .in li, .in dd { max-width: min(var(--measure), var(--column)); }
+.word, .kind-line, .account-label, .small, .m-derived, .names-of, .row-meta, .forms-lang { font-family: var(--face-interface); }
+.word, .kind-line, .account-label, .small, .m-derived, .names-of, .row-meta, .forms-lang { font-size: var(--interface); }
+.kind-line, .m-derived, .names-of, .row-meta, .forms-lang, .small, .none { color: var(--ink2); }
+.kind-line, .forms, .record-head .level-line:last-child { margin-top: var(--space-8); }
+.record-head { margin-bottom: var(--space-24); }
+.story-text { margin-top: var(--space-16); }
+.level-line, .place-line { font-size: var(--step-less); }
+.level-line + .place-line, .record-head p + h1, .place-line + h1 { margin-top: var(--space-4); }
+.level-line a, .place-line a { display: inline-block; padding-block: var(--space-4); }
+.forms { font-size: var(--step-1); }
+.form { display: inline-block; margin-inline-end: var(--space-16); }
+.block, .m-account, .account, .tension, .tie, .home-notice, .m-fig, .place-line + .block { margin-top: var(--space-32); }
+.block > h2 + *, .m-account > h2 + *, .account > h3 + *, .block h3 + * { margin-top: var(--space-12); }
+.block h3, .in h3 { margin-top: var(--space-24); }
+.band-body h3 { margin-top: 0; margin-bottom: var(--space-8); }
+.plain li, .names li, .ids li { padding-block: var(--space-4); }
+.more a, .rows.short a { display: inline-flex; align-items: center; min-height: 44px; }
+.more { margin-top: var(--space-8); }
+.none { font-size: var(--step-0); }
+.notice, .quiet-notice { margin-top: var(--space-24); padding-block: var(--space-12); border-block: 1px solid var(--rule); font-family: var(--face-interface); font-size: var(--step-less); }
+
+.rows { max-width: 60rem; }
+.row { display: flex; gap: var(--space-16); border-top: 1px solid var(--rule); padding-block: var(--space-8); }
+.in .row { max-width: none; }
+.m-written { font: 400 var(--interface)/1.6 var(--face-interface); color: var(--ink2); }
+.m-account h3 { margin-bottom: var(--space-8); }
+.row-text { min-width: 0; flex: 1; }
+.row-name { display: inline-block; padding-block: var(--space-4); font-weight: 600; }
+.row-line { display: block; max-width: min(var(--measure), var(--column)); }
+.row-pic { flex: none; width: 5.5rem; }
+.m-thumb { width: 100%; height: 5.5rem; object-fit: contain; background: var(--ground2); border-radius: var(--radius-figure); }
+.rulers { counter-reset: ruler; }
+
+.facts > div { display: grid; grid-template-columns: minmax(0, 1fr); padding-block: var(--space-8); border-top: 1px solid var(--rule); }
+.facts dt { font: 600 var(--interface)/1.6 var(--face-interface); color: var(--ink2); }
+.facts dt::first-letter { text-transform: uppercase; }
+.m-derived { display: inline-block; }
+.sources { list-style: decimal; padding-inline-start: 2.2em; font-size: var(--step-less); margin-top: var(--space-12); }
+.sources li { padding-block: var(--space-4); }
+.sources li:target, .account:target, .region:target { background: var(--ground2); }
+.m-cite { font: 400 var(--interface)/1 var(--face-interface); white-space: nowrap; }
+.m-cite a { padding-inline: 0.15em; }
+.cite-line { overflow-wrap: anywhere; }
+.m-fig img { max-height: 34rem; width: auto; max-width: 100%; border-radius: var(--radius-figure); }
+.m-fig > a { display: block; width: fit-content; max-width: 100%; }
+.m-fig figcaption { margin-top: var(--space-8); font-size: var(--step-less); line-height: 1.5; max-width: var(--column); }
+.m-cap { display: block; }
+
+.own-sources { margin-top: var(--space-16); font-size: var(--step-less); }
+.own-sources li { padding-block: var(--space-4); }
+.labels { counter-reset: label; margin-top: var(--space-16); }
+.labels a { display: inline-flex; align-items: center; min-height: 44px; }
+.account, .tension { border-top: 1px solid var(--rule); padding-top: var(--space-16); }
+.account h3, .tension h3, .tension h4 { margin-top: 0; margin-bottom: var(--space-12); }
+.tension h4 { margin-top: var(--space-16); }
+.tension-list > div { padding-block: var(--space-8); }
+.tension-list dt { font: 600 var(--interface)/1.6 var(--face-interface); }
+.way-out { margin-top: var(--space-32); font-size: var(--step-1); }
+.way-out a { display: inline-block; padding-block: var(--space-8); }
+
+.drawing + .regions, .drawing + .map-names, .account-label + .rows, .record-head + p.small { margin-top: var(--space-16); }
+.map-names + .rows { margin-top: var(--space-24); }
+.regions { display: grid; gap: var(--space-24) var(--space-48); }
+.region { border-top: 1px solid var(--rule); padding-top: var(--space-8); }
+.region h3 { margin-top: 0; }
+.region h3 a { display: inline-block; padding-block: var(--space-4); }
+.level-page .row-pic { width: 4.5rem; }
+
+.home-top .in { display: grid; gap: var(--space-24); }
+.museum-name { font-size: var(--step-4); }
+.home-band { display: flex; gap: var(--space-24); justify-content: space-between; align-items: start; }
+.home-text h2 a, .levels h2 a { display: inline-block; padding-block: var(--space-4); }
+.home-text p { margin-top: var(--space-4); }
+.home-pic { flex: none; width: 7rem; }
+.home-pic .m-thumb { height: 7rem; }
+.levels .band { display: grid; grid-template-columns: 4px minmax(0, 1fr); padding: 0; }
+.levels .edge { grid-column: 1; }
+.levels .row-text { grid-column: 2; padding: var(--space-16); }
+
+.find-main { flex-wrap: wrap; }
+.find-main label { flex: 1 0 100%; font-size: var(--step-0); }
+.find-main input { flex: 1 1 12rem; max-width: 28rem; }
+.block + .find, .record-head + .find, .record-head + .ties-form { margin-top: var(--space-24); }
+.fill { font-family: var(--face-reading); }
+#names { min-height: 3rem; padding-top: var(--space-8); }
+#names p, .fill h2 + p { font: 400 var(--step-less)/1.6 var(--face-interface); color: var(--ink2); }
+.fill p + .rows { margin-top: var(--space-8); }
+.row-text > .row-meta { display: block; }
+#texts:not(:empty) { margin-top: var(--space-24); }
+mark { background: var(--ground2); color: var(--ink); font-weight: 600; text-decoration: underline; }
+.ties-form { display: grid; gap: var(--space-16); max-width: 40rem; font-family: var(--face-interface); font-size: var(--interface); }
+.end { display: grid; gap: var(--space-4); }
+.end label { font-weight: 600; }
+.choice { margin: var(--space-8) var(--space-8) 0 0; background: var(--ground); color: var(--ink); font-weight: 400; }
+.ties-form > button { justify-self: start; }
+#ties { min-height: 3rem; margin-block: var(--space-24); }
+
+.letters ul { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-16); margin-top: var(--space-16); }
+.letters a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; font: 600 var(--step-1)/1 var(--face-reading); }
+.letters a[aria-current] { box-shadow: inset 0 -3px var(--ink); }
+.letters + .rows, .letters + .small { margin-top: var(--space-16); }
+.pager { margin-top: var(--space-24); font-family: var(--face-interface); }
+.pager a, .pager span { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+
+.drawing { width: 100%; max-width: 60rem; margin-top: var(--space-16); border: 1px solid var(--rule); }
+.land { fill: var(--ground2); }
+.coast { fill: none; stroke: var(--ink2); stroke-width: 1.5; }
+.river { fill: none; stroke: var(--rule); stroke-width: 1; }
+.mark circle { r: 17px; fill: var(--ink); }
+.mark text { fill: var(--ground); font: 600 21px/1 var(--face-interface); text-anchor: middle; }
+.map-names a { display: inline-block; padding-block: var(--space-8); }
+.map-n { display: inline-block; min-width: 1.6em; font: 600 var(--interface)/1 var(--face-interface); }
+
+@media (max-width: 47.99rem) { .mark circle { r: 26px; } .mark text { font-size: 34px; } }
+@media (min-width: 48rem) {
+  .museum-name { font-size: var(--step-5); }
+  .regions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .finds { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-32); }
+  .levels .band { grid-template-columns: 12px minmax(0, 1fr); }
+}
+@media (min-width: 64rem), (max-height: 479px) and (min-width: 40rem) {
+  .home-top .in { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+}
+@media (max-height: 479px) and (min-width: 40rem) {
+  .m-fig img { max-height: 80vh; }
+  .museum-name { font-size: var(--step-3); }
+}
+@media (min-width: 80rem) {
+  .col-side > .block:first-child { margin-top: 0; }
+  .regions { gap: var(--space-24) var(--space-64); }
+}
+@media print { .site-head nav, .site-head .find, .find-link, .switch, .ways, .band-moves, .foot-moves { display: none; } .band-head { position: static !important; } }
