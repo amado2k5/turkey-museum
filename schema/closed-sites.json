@@ -1,0 +1,40 @@
+{
+ "about": "Sites that Turkey in Layers may not read, because their robots.txt names the client or closes the page. Nothing from them is used; some are cited by link only.",
+ "sites": [
+  [
+   "www.italaw.com",
+   "robots.txt closes the site to ClaudeBot",
+   "2026-12-26"
+  ],
+  [
+   "islamansiklopedisi.org.tr",
+   "robots.txt closes the site to ClaudeBot",
+   "2026-12-26"
+  ],
+  [
+   "pleiades.stoa.org",
+   "robots.txt closes the site to the client",
+   "2026-12-26"
+  ],
+  [
+   "whc.unesco.org",
+   "robots.txt closes the site to the client",
+   "2026-12-26"
+  ],
+  [
+   "ozguryayinlari.com",
+   "robots.txt closes the site to ClaudeBot",
+   "2026-12-26"
+  ],
+  [
+   "en.kms.org.gr",
+   "robots.txt closes the page",
+   "2026-12-26"
+  ],
+  [
+   "www.mfa.gr",
+   "the site answers no automated reader",
+   "2026-12-26"
+  ]
+ ]
+}

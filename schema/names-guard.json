@@ -1,0 +1,18 @@
+{
+ "about": "The guard of names of Turkey in Layers (engine: tools/ingest/lib/names-guard.ts). Words stand here as hashes only. The thin slice takes no alias from Wikidata without reading it, so the lists are empty; they are filled before the first import that takes aliases by rule.",
+ "salt": "turkey",
+ "insults": [],
+ "slurs": [],
+ "reviewed": {
+  "person/kaykhusraw-i": [
+   "کیخسرو یکم"
+  ],
+  "person/kayqubad-i": [
+   "کیقباد یکم"
+  ],
+  "person/kaykhusraw-ii": [
+   "کیخسرو دوم"
+  ]
+ },
+ "wrong": {}
+}

@@ -1,0 +1,48 @@
+{
+ "about": "The order in which the records of Turkey in Layers are loaded into the graph, most important first (engine: docs/engineering/05-graph.md, section 3). Media and sources are never loaded.",
+ "steps": [
+  {
+   "name": "states, rulers and what happened",
+   "where": {
+    "cls": [
+     "state",
+     "person",
+     "event",
+     "group"
+    ]
+   }
+  },
+  {
+   "name": "towns and other places",
+   "where": {
+    "cls": [
+     "place"
+    ]
+   }
+  },
+  {
+   "name": "monuments, works and subjects",
+   "where": {
+    "cls": [
+     "monument",
+     "work",
+     "topic",
+     "route"
+    ]
+   }
+  },
+  {
+   "name": "finds and their holders",
+   "where": {
+    "cls": [
+     "object",
+     "holder"
+    ]
+   }
+  }
+ ],
+ "never": [
+  "media",
+  "source"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "about": "The review of the pictures that the first selected list publishes: five photographs of the Metropolitan Museum of Art, New York, of things from Konya.",
+ "looked": [
+  {
+   "set": "selected-first",
+   "pictures": 5,
+   "how": "The slice builder, an AI agent (Claude Opus 5.6), opened each of the five photographs at 700 pixels and looked at the whole picture: two silver coins with a sun and a lion, a group of tiles with a sphinx, four pieces of stucco with animals, two glazed tiles, each alone on a plain ground. None shows a person, human remains, a prophet or a Companion, or a scene of the modern period.",
+   "at": "2026-12-26"
+  }
+ ],
+ "flag": [],
+ "clear": [],
+ "drop": [],
+ "seen": []
+}

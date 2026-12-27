@@ -1,0 +1,21 @@
+{
+ "about": "The words of Turkey in Layers for four classes (docs/engineering/03-information-architecture.md, section 1). A label changes words on a page and never an address.",
+ "classes": {
+  "period": {
+   "label": "level",
+   "plural": "levels"
+  },
+  "area": {
+   "label": "region",
+   "plural": "regions"
+  },
+  "group": {
+   "label": "people or community",
+   "plural": "peoples and communities"
+  },
+  "object": {
+   "label": "find",
+   "plural": "finds"
+  }
+ }
+}

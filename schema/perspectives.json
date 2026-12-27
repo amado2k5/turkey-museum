@@ -1,0 +1,32 @@
+{
+ "about": "The labels and the frames of Turkey in Layers (docs/engineering/05-editorial-frames.md). `labels` is the closed list of the labels that a page of this museum may carry; it grows only with a frame of that document. `frames` names each framed record. The commission of the first label is the Mixed Commission for the Exchange of Greek and Turkish Populations, three of whose members the Council of the League of Nations chose.",
+ "labels": [
+  "Finding of the League of Nations' commission",
+  "Academic consensus",
+  "Official position of Greece",
+  "Official position of Turkey",
+  "The Greek Orthodox (Rum) community's own account",
+  "The exchanged Muslims' own account"
+ ],
+ "frames": {
+  "event/exchange-of-populations-1923": {
+   "frame": "exchange-of-populations-1923",
+   "kind": "A",
+   "order": "modern",
+   "labels": [
+    "Finding of the League of Nations' commission",
+    "Academic consensus",
+    "Official position of Greece",
+    "Official position of Turkey",
+    "The Greek Orthodox (Rum) community's own account",
+    "The exchanged Muslims' own account"
+   ],
+   "left_to_others": [
+    "catastrophe",
+    "liberation",
+    "repatriation"
+   ],
+   "way_out": "place/konya"
+  }
+ }
+}

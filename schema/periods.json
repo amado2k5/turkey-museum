@@ -1,0 +1,82 @@
+{
+ "about": "The levels of Turkey in Layers that the thin slice needs, with the source of each boundary year. docs/engineering/01-concept.md, section 4, lists thirteen working levels; the others are added with their sources when their records are imported. Levels overlap where history did. The newest has the highest number.",
+ "first_sure_year": 1500,
+ "first_dated_year": 1000,
+ "chapters": [
+  {
+   "n": 1,
+   "id": "period/east-roman",
+   "label": "East Roman",
+   "long": "East Roman (Byzantine): the time in which the emperors at Constantinople ruled much of this land.",
+   "start": 330,
+   "end": 1453,
+   "src": {
+    "start": {
+     "wikidata": "Q12544",
+     "label": "Byzantine Empire",
+     "note": "Wikidata gives 330 as one of two years in which the Byzantine Empire began."
+    },
+    "end": {
+     "wikidata": "Q12544",
+     "label": "Byzantine Empire",
+     "note": "Wikidata gives 1453 as the year in which the Byzantine Empire ended."
+    }
+   }
+  },
+  {
+   "n": 2,
+   "id": "period/seljuks-and-beyliks",
+   "label": "Seljuks of Rum and the beyliks",
+   "long": "The sultans of Rum at Konya, and the principalities, the beyliks, that followed them.",
+   "start": 1077,
+   "end": 1466,
+   "src": {
+    "start": {
+     "wikidata": "Q975405",
+     "label": "Sultanate of Rum",
+     "note": "The year is that of the first sultan in the table of J. H. Löytved, Konia (Berlin 1907), page 4, which gives Süleyman I the years 1077 to 1086."
+    },
+    "end": {
+     "wikidata": "Q1469100",
+     "label": "Karamanids",
+     "note": "The year is that in which the Ottomans ended the rule of the Karamanids at Konya in J. H. Löytved, Konia (Berlin 1907), page 11."
+    }
+   }
+  },
+  {
+   "n": 3,
+   "id": "period/ottoman",
+   "label": "Ottoman",
+   "long": "The time of the Ottoman Empire.",
+   "start": 1299,
+   "end": 1922,
+   "src": {
+    "start": {
+     "wikidata": "Q12560",
+     "label": "Ottoman Empire",
+     "note": "Wikidata gives 1299 as the year in which the Ottoman Empire began."
+    },
+    "end": {
+     "wikidata": "Q12560",
+     "label": "Ottoman Empire",
+     "note": "Wikidata gives 1922 as the year in which the Ottoman Empire ended."
+    }
+   }
+  },
+  {
+   "n": 4,
+   "id": "period/republic",
+   "label": "The Republic",
+   "long": "The time of the Republic of Turkey.",
+   "start": 1923,
+   "end": null,
+   "src": {
+    "start": {
+     "wikidata": "Q43",
+     "label": "Turkey",
+     "note": "Wikidata gives 29 October 1923 as the day on which the Republic of Turkey began."
+    }
+   }
+  }
+ ]
+}

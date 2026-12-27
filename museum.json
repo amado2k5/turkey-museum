@@ -1,0 +1,78 @@
+{
+ "about": "Turkey in Layers, the museum of Turkey in the family of islam.museum. The engine reads this file; the design is in site/design.json and docs/engineering/.",
+ "country": {
+  "slug": "turkey",
+  "name": "Turkey",
+  "wikidata": "Q43",
+  "iso": "TR"
+ },
+ "engine": {
+  "ref": "c1f91ff3eb4f75beae6f6f3efa9245ed80e1334e",
+  "sha": "c1f91ff3eb4f75beae6f6f3efa9245ed80e1334e"
+ },
+ "lang": "en",
+ "title": "Turkey in Layers",
+ "short_title": "Turkey in Layers",
+ "tagline": "The newest level is on top. Go down to go back in time.",
+ "themes": {
+  "dark": "Obsidian",
+  "light": "Marble"
+ },
+ "scripts": [
+  {
+   "id": "latn",
+   "lang": "en",
+   "letters": "çğıöşüÇĞİÖŞÜâîûÂÎÛ"
+  },
+  {
+   "id": "arab",
+   "lang": "ar",
+   "font": "Vazirmatn",
+   "note": "Arabic, Persian and Ottoman Turkish are set in Vazirmatn (docs/engineering/04-design-system.md, section 2.1)."
+  },
+  {
+   "id": "grek",
+   "lang": "el",
+   "font": "Noto Serif",
+   "note": "Greek is set in Noto Serif, because the reading face holds no Greek letters (docs/engineering/04-design-system.md, section 2.1)."
+  }
+ ],
+ "map": {
+  "frame": [
+   25.5,
+   35.5,
+   45.0,
+   42.5
+  ],
+  "known": {
+   "north_of": [
+    "place/sivas",
+    "place/konya"
+   ],
+   "east_of": [
+    "place/sivas",
+    "place/antalya"
+   ]
+  }
+ },
+ "floors": {
+  "connections": 2,
+  "same_point": 3,
+  "min_pages": 60,
+  "max_writes": 20000,
+  "min_nodes": 20,
+  "chapter_words": 300,
+  "chapter_citations": 5,
+  "chapter_pages": 20,
+  "cornerstone_accounts": 1,
+  "major_accounts": 0.5,
+  "stories": 3,
+  "guides": 1,
+  "start_people": 12,
+  "typed_queries": 20
+ },
+ "budgets": {
+  "scripts": 60000,
+  "fonts": 200000
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "about": "The law under which Turkey in Layers copies official texts (engine: schema/licences.json, class official).",
+ "classes": {
+  "official": {
+   "law": "Law no. 5846 on intellectual and artistic works, article 31: laws, regulations and court decisions that are officially published may be reproduced",
+   "law_source": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.5846.pdf"
+  }
+ }
+}

@@ -45,8 +45,7 @@ node_modules/
 .wrangler/
 *.tsbuildinfo
 __pycache__/
-# Font sources are fetched by tools/fonts; only the subsets in site/fonts/ are committed
-/site/fonts/src/
+# The full typeface files stand in site/fonts/src/ with their licences: `museum fonts:subset` cuts from them, and the check `fonts` asks for them
 # Local environment files never enter git
 .env
 .env.*
@@ -64,3 +63,11 @@ __pycache__/
 !/index/wikidata/
 /index/wikidata/*
 !/index/wikidata/compact-summary.json
+
+# The settings of the museum and the lists of the import
+!/museum.json
+!/ingest/
+# The engine is fetched by tools/engine.mjs. No slash at the end: .engine may also be a symbolic link.
+/.engine
+# The Python of `museum fonts:subset`.
+/.venv/

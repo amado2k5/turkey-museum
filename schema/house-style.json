@@ -1,0 +1,17 @@
+{
+ "about": "The peoples and lands that have a capital in English (engine: tools/ingest/lib/house-style.ts).",
+ "proper": [
+  "seljuk",
+  "seljuks",
+  "karamanid",
+  "karamanids",
+  "anatolian",
+  "ottoman",
+  "byzantine",
+  "mongol",
+  "mongols",
+  "greek",
+  "turkish",
+  "rum"
+ ]
+}

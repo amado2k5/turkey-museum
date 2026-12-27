@@ -1,0 +1,134 @@
+{
+ "about": "The sources of Turkey in Layers. Every record names one or more of them. `lic` is the class of the engine's schema/licences.json; `terms` is the statement of the provider as the harvest manifest or the museum keeps it.",
+ "sources": [
+  {
+   "id": "source/turkey-museum",
+   "kind": "reference",
+   "label": "Turkey in Layers",
+   "desc": "The museum's own choices: the levels, the regions, and where a record lies among them",
+   "lic": "cc0",
+   "url": "https://turkey.islam.museum/",
+   "publisher": "islam.museum"
+  },
+  {
+   "id": "source/wikidata",
+   "kind": "dataset",
+   "label": "Wikidata",
+   "desc": "The free knowledge base; the museum reads names, years, positions and ties from it",
+   "lic": "cc0",
+   "url": "https://www.wikidata.org/",
+   "publisher": "Wikimedia Foundation",
+   "terms": "CC0 1.0 (Wikidata)"
+  },
+  {
+   "id": "source/met",
+   "kind": "museum-collection",
+   "label": "The Met Open Access",
+   "desc": "The open records and pictures of the Metropolitan Museum of Art, New York",
+   "lic": "cc0",
+   "url": "https://www.metmuseum.org/",
+   "publisher": "The Metropolitan Museum of Art",
+   "terms": "CC0 1.0 (The Met Open Access, isPublicDomain=true)"
+  },
+  {
+   "id": "source/loytved-konia",
+   "kind": "book",
+   "label": "J. H. Löytved, Konia: Inschriften der seldschukischen Bauten (1907)",
+   "desc": "A book on the inscriptions of the Seljuk buildings of Konya, with a short history of the sultans, in German",
+   "lic": "pd",
+   "url": "https://archive.org/details/Konia",
+   "publisher": "Printed as a manuscript, Berlin",
+   "terms": "Public domain (published before 1931; US)"
+  },
+  {
+   "id": "source/luke-dervishes",
+   "kind": "book",
+   "label": "Harry Charles Lukach, The City of Dancing Dervishes and Other Sketches and Studies from the Near East (1914)",
+   "desc": "Travel sketches; the first describes Konya",
+   "lic": "pd",
+   "url": "https://archive.org/details/cityofdancingder00lukeuoft",
+   "publisher": "Macmillan, London",
+   "terms": "Public domain (published before 1931; US)"
+  },
+  {
+   "id": "source/law-340",
+   "kind": "document",
+   "label": "Law no. 340 of 1923, approving the treaty and the conventions of Lausanne",
+   "desc": "The Turkish law by which the Grand National Assembly approved the convention on the exchange",
+   "lic": "official",
+   "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.340.pdf",
+   "publisher": "Republic of Turkey, legislation information system",
+   "terms": "Official document: a law of the Republic, which article 31 of Law no. 5846 of 1951 leaves free to copy"
+  },
+  {
+   "id": "source/lausanne-convention",
+   "kind": "document",
+   "label": "Convention concerning the Exchange of Greek and Turkish Populations, signed at Lausanne on 30 January 1923",
+   "desc": "The English text of the convention, as the Turkish Ministry of Foreign Affairs publishes it",
+   "lic": "read-only",
+   "url": "https://www.mfa.gov.tr/lausanne-peace-treaty-vi_-convention-concerning-the-exchange-of-greek-and-turkish-populations-signed-at-lausanne_.en.mfa",
+   "publisher": "Ministry of Foreign Affairs of Turkey",
+   "terms": "No licence stated. Read and cited, not copied."
+  },
+  {
+   "id": "source/ladas-exchange",
+   "kind": "book",
+   "label": "Stephen P. Ladas, The Exchange of Minorities: Bulgaria, Greece and Turkey (New York 1932)",
+   "desc": "A study of the two exchanges, with the figures of the Mixed Commission and of the League of Nations",
+   "lic": "read-only",
+   "url": "https://archive.org/details/in.ernet.dli.2015.212120",
+   "publisher": "Macmillan, New York",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/pitsos-dalegre",
+   "kind": "article",
+   "label": "Nicolas Pitsos and Joëlle Dalègre, “Introduction : un traité pas comme les autres…”, Cahiers balkaniques 50 (2024), pages 7–28",
+   "desc": "The introduction to a journal issue on the exchange of populations, in French",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/ceb/20025",
+   "publisher": "Inalco, Paris",
+   "terms": "CC BY-NC 4.0. Read and cited, not copied."
+  },
+  {
+   "id": "source/michailidis-exchange",
+   "kind": "article",
+   "label": "Iakovos D. Michailidis, “Perceptions of the Lausanne Treaty in the Greek public sphere”, Cahiers balkaniques 50 (2024), pages 87–103",
+   "desc": "A research article on the exchange and the refugees in Greece",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/ceb/19978",
+   "publisher": "Inalco, Paris",
+   "terms": "CC BY-NC 4.0. Read and cited, not copied."
+  },
+  {
+   "id": "source/vardagli-exchange",
+   "kind": "article",
+   "label": "Emine Tutku Vardağlı, “Recent Resonances of a Century Old Treaty: The Foundation of Lausanne Treaty Emigrants and Civic Diplomacy in the Turkish-Greek Realm”, Cahiers balkaniques 50 (2024), pages 107–124",
+   "desc": "A research article on how the exchange is remembered in Turkey and Greece",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/ceb/20122",
+   "publisher": "Inalco, Paris",
+   "terms": "CC BY-NC 4.0. Read and cited, not copied."
+  },
+  {
+   "id": "source/kapoli-archive",
+   "kind": "article",
+   "label": "Evi Kapoli, “Archive of oral tradition of the Centre for Asia Minor Studies: its formation and its contribution to research”, Ateliers du LESC 32 (2008)",
+   "desc": "An article from the Centre for Asia Minor Studies, Athens, on its archive, with words of the refugees",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/atelierslesc/1143",
+   "publisher": "Laboratoire d’ethnologie et de sociologie comparative, Nanterre",
+   "terms": "CC BY-NC-ND 4.0. Read and cited, not copied."
+  },
+  {
+   "id": "source/lozan-mubadilleri",
+   "kind": "web-page",
+   "label": "Lozan Mübadilleri Vakfı (Foundation of Lausanne Treaty Emigrants)",
+   "desc": "The pages of the foundation of the exchanged families in Turkey: its history, its museum and its days of remembrance, in Turkish",
+   "lic": "read-only",
+   "url": "https://www.lozanmubadilleri.org.tr/",
+   "publisher": "Lozan Mübadilleri Vakfı, Istanbul",
+   "terms": "No licence stated. Read and cited, not copied."
+  }
+ ]
+}
