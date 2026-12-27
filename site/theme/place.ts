@@ -34,7 +34,7 @@ function band(store: Store, v: RecordView, all: readonly Band[], i: number): Raw
   const finds = b.finds.slice(0, FEW).map((x) => row(store, { ...rowOf(store, x, { from: r.id }), where: '', desc: '' }, keptLine(store, x, r.id)));
   return h`<section class="${bandClass(b.level, true)}" id="${id}" aria-labelledby="h-${id}" data-level>${tick(b.level)}<div class="in">
 <div class="band-head"><h2 id="h-${id}">${bandName(b, r, v)} <span class="band-level">${b.level.label}</span></h2><p class="band-facts"><span class="years">${chapterYears(b.level)}</span>${b.all.length ? h` <span class="count">${nRecords(b.all.length)}</span>` : ''}</p><p class="band-moves">${ways}</p></div>
-${b.all.length ? h`<div class="band-body">${part('stood', b.stood.length ? rowsOf(store, b.stood.slice(0, FEW), { from: r.id }) : '')}${part('finds', finds.length ? h`<ul class="rows finds">${finds}</ul>` : '')}${part('people', b.people.length ? rowsOf(store, b.people.slice(0, FEW), { from: r.id }) : '')}</div>${isLong(b) ? more(allUrl(r, b), t('tl.band.all', num(b.all.length))) : ''}` : h`<p class="none">${t('tl.band.empty')}</p>`}
+${b.all.length ? h`<div class="band-body">${part(b.stood.every((x) => x.cls === 'event') ? 'happened' : b.stood.some((x) => x.cls === 'event') ? 'both' : 'stood', b.stood.length ? rowsOf(store, b.stood.slice(0, FEW), { from: r.id }) : '')}${part('finds', finds.length ? h`<ul class="rows finds">${finds}</ul>` : '')}${part('people', b.people.length ? rowsOf(store, b.people.slice(0, FEW), { from: r.id }) : '')}</div>${isLong(b) ? more(allUrl(r, b), t('tl.band.all', num(b.all.length))) : ''}` : h`<p class="none">${t('tl.band.empty')}</p>`}
 <p class="move-row band-foot"><span class="foot-moves">${ways}</span>${across}</p></div></section>`;
 }
 

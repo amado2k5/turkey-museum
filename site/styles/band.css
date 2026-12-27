@@ -76,6 +76,7 @@
   .section .band-head .band-facts, .story-part .band-head .band-facts, .section .band-head .band-note { display: none; }
   .section .band-head .band-moves, .story-part .band-head .band-moves { display: flex; flex: none; flex-wrap: nowrap; margin: 0; }
   .section .band-head .move-to, .story-part .band-head .move-to { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .section .band-head h2 a:focus-visible, .story-part .band-head h2 a:focus-visible { outline-offset: -3px; }
   .band-head .move { min-width: 44px; }
   .foot-moves { display: none; }
 }

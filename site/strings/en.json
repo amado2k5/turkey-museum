@@ -114,6 +114,8 @@
  "tl.noName": "no name is recorded for this level",
  "tl.band.empty": "nothing is recorded here for this level",
  "tl.band.stood": "What stood here",
+ "tl.band.happened": "What happened here",
+ "tl.band.both": "What stood and happened here",
  "tl.band.finds": "Found and made here",
  "tl.band.people": "Who lived here",
  "tl.band.all": "All {0} records of this band",

@@ -21,6 +21,8 @@
   i, em, cite { font-style: italic; }
   button, input { font: inherit; color: inherit; border-radius: var(--radius-control); }
   :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  /* The ring lies on top of its neighbours. */
+  :is(a, button, input, summary):focus-visible { position: relative; z-index: 2; }
   main:focus { outline: none; }
   :lang(ar), :lang(fa), :lang(ota), :lang(ckb), :lang(ur) { font-family: var(--face-arabic); font-style: normal; }
   :lang(el), :lang(grc) { font-family: var(--face-greek); }

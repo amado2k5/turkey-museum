@@ -88,7 +88,7 @@ export function placeLine(store: Store, r: R, more: Raw | '' = ''): Raw | '' {
   const area = seen(store, r.area);
   const list = [...new Set([at, ...within, area])].filter((x): x is R => Boolean(x) && x !== r);
   const chapter = r.chapter ? `#${slugOf(r.chapter)}` : '';
-  return list.length || more ? h`<p class="place-line">${list.length ? h`<span class="word">${t('tl.place')}</span> ${list.map((x, i) => h`${i ? ', ' : ''}<a href="${x.url}${x.cls === 'place' && r.cls !== 'place' ? chapter : ''}">${x.label}</a>`)}` : ''}${more ? h` ${more}` : ''}</p>` : '';
+  return list.length || more ? h`<p class="place-line">${list.length ? h`<span class="word">${t('tl.place')}</span> ${list.map((x, i) => h`${i ? ', ' : ''}<a href="${x.url}${x.cls === 'place' && r.cls !== 'place' ? chapter : ''}">${x.label}</a>`)}` : ''}${more ? h`${list.length ? ' · ' : ''}${more}` : ''}</p>` : '';
 }
 
 // ---- The parts of a record's page ---------------------------------------------------------------------------------

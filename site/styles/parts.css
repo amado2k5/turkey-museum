@@ -11,7 +11,9 @@
 .level-line + .place-line, .record-head p + h1, .place-line + h1 { margin-top: var(--space-4); }
 .level-line a, .place-line a { display: inline-block; padding-block: var(--space-4); }
 .forms { font-size: var(--step-1); }
-.form { display: inline-block; margin-inline-end: var(--space-16); }
+/* One name on a line: no line breaks anew when the face of another script arrives. */
+.form { display: block; line-height: 1.6; }
+.form > * { line-height: 1; }
 .block, .m-account, .account, .tension, .tie, .home-notice, .m-fig, .place-line + .block { margin-top: var(--space-32); }
 .block > h2 + *, .m-account > h2 + *, .account > h3 + *, .block h3 + * { margin-top: var(--space-12); }
 .block h3, .in h3 { margin-top: var(--space-24); }
@@ -44,7 +46,8 @@
 .m-cite { font: 400 var(--interface)/1 var(--face-interface); white-space: nowrap; }
 .m-cite a { padding-inline: 0.15em; }
 .cite-line { overflow-wrap: anywhere; }
-.m-fig img { max-height: 34rem; width: auto; max-width: 100%; border-radius: var(--radius-figure); }
+/* The width comes from the attribute, so that the space is kept before the picture is there. */
+.m-fig img { max-height: 34rem; max-width: 100%; object-fit: contain; object-position: left top; border-radius: var(--radius-figure); }
 .m-fig > a { display: block; width: fit-content; max-width: 100%; }
 .m-fig figcaption { margin-top: var(--space-8); font-size: var(--step-less); line-height: 1.5; max-width: var(--column); }
 .m-cap { display: block; }
@@ -87,6 +90,14 @@
 .fill { font-family: var(--face-reading); }
 #names { min-height: 3rem; padding-top: var(--space-8); }
 #names p, .fill h2 + p { font: 400 var(--step-less)/1.6 var(--face-interface); color: var(--ink2); }
+/* The answers push nothing that is in view: on a phone they have a screen of their own, from a tablet on the lists stand beside them. */
+.answers { min-height: 75svh; }
+@media (min-width: 48rem) {
+  .find-page { display: grid; grid-template-columns: minmax(0, 1fr) 16rem; column-gap: var(--space-48); }
+  .answers { min-height: 0; }
+  .find-page > .block { margin-top: 0; }
+  .to-lists { display: none; }
+}
 .fill p + .rows { margin-top: var(--space-8); }
 .row-text > .row-meta { display: block; }
 #texts:not(:empty) { margin-top: var(--space-24); }

@@ -27,10 +27,11 @@ const listLinks = (store: Store): Raw => h`<ul class="rows short">${LISTED.filte
 export function findPage(ctx: Ctx): void {
   const { store } = ctx;
   const body = h`<div class="${bandClass(undefined)}">${depth(store)}<div class="in"><header class="record-head"><h1>${t('tl.find')}</h1><p class="lede">${t('tl.find.line')}</p></header>
-${findField('find')}
+<p class="to-lists small"><a href="#h-lists">${t('tl.find.lists')}</a></p>
+<div class="find-page"><div class="answers">${findField('find')}
 <noscript><p class="notice">${t('tl.find.noscript')}</p></noscript>
-<div class="fill" id="texts" data-fills="texts" role="status" data-words="${words(['texts.title', 'texts.some', 'texts.one', 'texts.none', 'texts.away'])}"></div>
-${block('lists', t('tl.find.lists'), listLinks(store))}</div></div>`;
+<div class="fill" id="texts" data-fills="texts" role="status" data-words="${words(['texts.title', 'texts.some', 'texts.one', 'texts.none', 'texts.away'])}"></div></div>
+${block('lists', t('tl.find.lists'), listLinks(store))}</div></div></div>`;
   ctx.page('/find/', page(store, { url: '/find/', title: t('tl.find'), desc: t('tl.find.line'), field: true, scripts: ['/assets/find.js'] }, body), { family: 'find' });
 
   // The level of an old name: "Ikonion: its name at the level East Roman". One small file for each two first letters.
