@@ -19,7 +19,7 @@
    "Nineveh",
    "Tell Leilan"
   ],
-  "rulers_found": 117
+  "rulers_found": 120
  },
  {
   "id": "Q178665",
@@ -38,7 +38,7 @@
   "capital": [
    "Tell el Fakhariya"
   ],
-  "rulers_found": 0
+  "rulers_found": 3
  },
  {
   "id": "Q649262",
@@ -72,7 +72,7 @@
   "capital": [
    "Hattusa"
   ],
-  "rulers_found": 0
+  "rulers_found": 27
  },
  {
   "id": "Q12406731",
@@ -170,7 +170,7 @@
   ],
   "from": -1321,
   "to": -900,
-  "rulers_found": 0
+  "rulers_found": 1
  },
  {
   "id": "Q1108112",
@@ -235,7 +235,7 @@
   "capital": [
    "Sardis"
   ],
-  "rulers_found": 5
+  "rulers_found": 10
  },
  {
   "id": "Q17080982",
@@ -290,7 +290,7 @@
    "Tushpa",
    "Arzashkun"
   ],
-  "rulers_found": 0
+  "rulers_found": 15
  },
  {
   "id": "Q450736",
@@ -323,7 +323,7 @@
    "Pella",
    "Aigai"
   ],
-  "rulers_found": 36
+  "rulers_found": 42
  },
  {
   "id": "Q3272890",
@@ -369,7 +369,7 @@
   ],
   "from": -322,
   "to": -74,
-  "rulers_found": 1
+  "rulers_found": 9
  },
  {
   "id": "Q29654286",
@@ -434,7 +434,7 @@
    "Tbilisi",
    "Q180810"
   ],
-  "rulers_found": 0
+  "rulers_found": 4
  },
  {
   "id": "Q321029",
@@ -491,7 +491,7 @@
   "capital": [
    "Edessa"
   ],
-  "rulers_found": 0
+  "rulers_found": 3
  },
  {
   "id": "Q136884",
@@ -534,7 +534,7 @@
    "Ravenna",
    "ancient Roma"
   ],
-  "rulers_found": 9
+  "rulers_found": 117
  },
  {
   "id": "Q704151",
@@ -572,7 +572,7 @@
   "capital": [
    "Constantinople"
   ],
-  "rulers_found": 1462
+  "rulers_found": 1572
  },
  {
   "id": "Q199389",
@@ -615,7 +615,7 @@
    "Damascus",
    "Harran"
   ],
-  "rulers_found": 37
+  "rulers_found": 38
  },
  {
   "id": "Q2981019",
@@ -702,7 +702,7 @@
   "capital": [
    "Heraklion"
   ],
-  "rulers_found": 0
+  "rulers_found": 1
  },
  {
   "id": "Q2622868",
@@ -852,7 +852,7 @@
    "Isfahan",
    "Q28587"
   ],
-  "rulers_found": 4
+  "rulers_found": 24
  },
  {
   "id": "Q125675829",
@@ -887,7 +887,7 @@
   "capital": [
    "Sivas"
   ],
-  "rulers_found": 0
+  "rulers_found": 2
  },
  {
   "id": "Q4147015",
@@ -1134,7 +1134,7 @@
   "capital": [
    "Constantinople"
   ],
-  "rulers_found": 0
+  "rulers_found": 4
  },
  {
   "id": "Q178913",
@@ -1153,7 +1153,7 @@
   "capital": [
    "Trabzon"
   ],
-  "rulers_found": 3
+  "rulers_found": 22
  },
  {
   "id": "Q181254",
@@ -1298,7 +1298,7 @@
    "Kastamonu",
    "Sinop"
   ],
-  "rulers_found": 0
+  "rulers_found": 1
  },
  {
   "id": "Q2830724",
@@ -1357,7 +1357,7 @@
    "Edirne",
    "Constantinople"
   ],
-  "rulers_found": 1328
+  "rulers_found": 1336
  },
  {
   "id": "Q193383",
@@ -1371,7 +1371,7 @@
    "Q164950"
   ],
   "from": 1299,
-  "rulers_found": 316
+  "rulers_found": 323
  },
  {
   "id": "Q717112",
@@ -1509,7 +1509,7 @@
    "Sivas",
    "Kayseri"
   ],
-  "rulers_found": 0
+  "rulers_found": 1
  },
  {
   "id": "Q1264808",
@@ -1588,7 +1588,7 @@
    "Erciş",
    "Mosul"
   ],
-  "rulers_found": 4
+  "rulers_found": 8
  },
  {
   "id": "Q555994",
@@ -1609,7 +1609,7 @@
    "Tabriz",
    "Baghdad"
   ],
-  "rulers_found": 2
+  "rulers_found": 5
  },
  {
   "id": "Q4834782",
@@ -1854,7 +1854,7 @@
    "Q1620908",
    "Q3502482"
   ],
-  "rulers_found": 0
+  "rulers_found": 3
  },
  {
   "id": "Q32579",
@@ -1883,7 +1883,7 @@
    "Q1620908",
    "Q28171280"
   ],
-  "rulers_found": 0
+  "rulers_found": 1
  },
  {
   "id": "Q372292",
@@ -1899,7 +1899,7 @@
    "Q417175",
    "Q65064889"
   ],
-  "rulers_found": 0
+  "rulers_found": 1
  },
  {
   "id": "Q951484",
@@ -1937,7 +1937,7 @@
   "kind": [
    "Q3024240"
   ],
-  "rulers_found": 0
+  "rulers_found": 1
  },
  {
   "id": "Q2096441",

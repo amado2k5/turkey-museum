@@ -3230,6 +3230,18 @@
     "died": 1100
    },
    {
+    "id": "Q30594",
+    "en": "Konstantinos IX Monomachos",
+    "ar": "قسطنطين التاسع",
+    "fr": "Constantin IX",
+    "desc": "Byzantine emperor (1000-1055)",
+    "sitelinks": 56,
+    "wiki_en": "Constantine IX Monomachos",
+    "born": 1000,
+    "died": 1055,
+    "linked_by": "description"
+   },
+   {
     "id": "Q2995009",
     "en": "Konstantinos Opos",
     "fr": "Constantin Opos",
@@ -3251,6 +3263,42 @@
     "position_id": "Q1176737",
     "born": 1001,
     "died": 1200
+   },
+   {
+    "id": "Q41689",
+    "en": "Nikephoros III Botaneiates",
+    "ar": "نقفور الثالث بوتانياتيس",
+    "fr": "Nicéphore III Botaniatès",
+    "desc": "Byzantine emperor",
+    "sitelinks": 50,
+    "wiki_en": "Nikephoros III Botaneiates",
+    "born": 1001,
+    "died": 1081,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41660",
+    "en": "Konstantinos X Doukas",
+    "ar": "قسطنطين العاشر دوكاس",
+    "fr": "Constantin X Doukas",
+    "desc": "Byzantine emperor",
+    "sitelinks": 52,
+    "wiki_en": "Constantine X Doukas",
+    "born": 1006,
+    "died": 1067,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41643",
+    "en": "Isaac I Komnenos",
+    "ar": "إسحاق الأول كومنين",
+    "fr": "Isaac Ier",
+    "desc": "Byzantine Emperor",
+    "sitelinks": 53,
+    "wiki_en": "Isaac I Komnenos",
+    "born": 1007,
+    "died": 1060,
+    "linked_by": "description"
    },
    {
     "id": "Q311879",
@@ -3314,6 +3362,18 @@
     "born": 101
    },
    {
+    "id": "Q41654",
+    "en": "Michael IV the Paphlagonian",
+    "ar": "ميخائيل الرابع البافلاغوني",
+    "fr": "Michel IV",
+    "desc": "Byzantine emperor",
+    "sitelinks": 46,
+    "wiki_en": "Michael IV the Paphlagonian",
+    "born": 1010,
+    "died": 1041,
+    "linked_by": "description"
+   },
+   {
     "id": "Q3767041",
     "en": "John Komnenos",
     "fr": "Jean Comnène",
@@ -3324,6 +3384,30 @@
     "position_id": "Q5290188",
     "born": 1015,
     "died": 1067
+   },
+   {
+    "id": "Q41838",
+    "en": "Michael V Kalaphates",
+    "ar": "ميخائيل الخامس الجلفاط",
+    "fr": "Michel V",
+    "desc": "Byzantine emperor",
+    "sitelinks": 48,
+    "wiki_en": "Michael V Kalaphates",
+    "born": 1015,
+    "died": 1042,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41834",
+    "en": "Romanos IV Diogenes",
+    "ar": "رومانوس الرابع ديوجينيس",
+    "fr": "Romain IV Diogène",
+    "desc": "Byzantine emperor",
+    "sitelinks": 53,
+    "wiki_en": "Romanos IV Diogenes",
+    "born": 1030,
+    "died": 1072,
+    "linked_by": "description"
    },
    {
     "id": "Q3286784",
@@ -3350,6 +3434,18 @@
     "died": 1071
    },
    {
+    "id": "Q41600",
+    "en": "Alexios I Komnenos",
+    "ar": "ألكسيوس الأول كومنين",
+    "fr": "Alexis Ier Comnène",
+    "desc": "Byzantine emperor (1048–1118)",
+    "sitelinks": 71,
+    "wiki_en": "Alexios I Komnenos",
+    "born": 1048,
+    "died": 1118,
+    "linked_by": "description"
+   },
+   {
     "id": "Q3290300",
     "en": "Marcus Sedatius Severianus",
     "fr": "Marcus Sedatius Severianus",
@@ -3369,6 +3465,29 @@
     "position": "curopalates",
     "position_id": "Q1141099",
     "born": 1050
+   },
+   {
+    "id": "Q210564",
+    "en": "Michael VII Doukas",
+    "ar": "ميخائيل السابع دوكاس",
+    "fr": "Michel VII Doukas",
+    "desc": "Byzantine emperor",
+    "sitelinks": 49,
+    "wiki_en": "Michael VII Doukas",
+    "born": 1050,
+    "died": 1090,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q4759496",
+    "en": "Andronikos Doukas",
+    "ar": "أندرونيقوس دوكاس",
+    "fr": "Andronic Doukas",
+    "desc": "Byzantine emperor",
+    "sitelinks": 19,
+    "wiki_en": "Andronikos Doukas (co-emperor)",
+    "born": 1058,
+    "linked_by": "description"
    },
    {
     "id": "Q6829943",
@@ -3395,6 +3514,17 @@
     "died": 1136
    },
    {
+    "id": "Q3341215",
+    "en": "Nikephoros Diogenes",
+    "fr": "Nicéphore Diogène",
+    "desc": "Byzantine emperor from 1070 to 1071",
+    "sitelinks": 16,
+    "wiki_en": "Nikephoros Diogenes",
+    "born": 1070,
+    "died": 1094,
+    "linked_by": "description"
+   },
+   {
     "id": "Q1089423",
     "en": "John Axouch",
     "fr": "Jean Axouch",
@@ -3405,6 +3535,18 @@
     "position_id": "Q14646418",
     "born": 1087,
     "died": 1150
+   },
+   {
+    "id": "Q41628",
+    "en": "John II Komnenos",
+    "ar": "يوحنا الثاني كومنينوس",
+    "fr": "Jean II Comnène",
+    "desc": "Byzantine Emperor from 1118 to 1144",
+    "sitelinks": 57,
+    "wiki_en": "John II Komnenos",
+    "born": 1087,
+    "died": 1143,
+    "linked_by": "description"
    },
    {
     "id": "Q538805",
@@ -3506,6 +3648,42 @@
     "died": 1187
    },
    {
+    "id": "Q1226606",
+    "en": "Alexios Komnenos",
+    "ar": "ألكسيوس كومنين",
+    "fr": "Alexis Comnène",
+    "desc": "Byzantine junior emperor; (1106-1142)",
+    "sitelinks": 25,
+    "wiki_en": "Alexios Komnenos (co-emperor)",
+    "born": 1106,
+    "died": 1142,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41610",
+    "en": "Manuel I Komnenos",
+    "ar": "عمانوئيل كومنينوس",
+    "fr": "Manuel Ier Comnène",
+    "desc": "Byzantine Emperor",
+    "sitelinks": 72,
+    "wiki_en": "Manuel I Komnenos",
+    "born": 1118,
+    "died": 1180,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41830",
+    "en": "Andronikos I Komnenos",
+    "ar": "أندرونيقوس الأول كومنين",
+    "fr": "Andronic Ier Comnène",
+    "desc": "Byzantine emperor (1118–1185)",
+    "sitelinks": 57,
+    "wiki_en": "Andronikos I Komnenos",
+    "born": 1118,
+    "died": 1185,
+    "linked_by": "description"
+   },
+   {
     "id": "Q1376479",
     "en": "Gnaeus Julius Verus",
     "desc": "Roman senator, general and governor (died 179)",
@@ -3527,6 +3705,18 @@
     "position_id": "Q40779",
     "born": 112,
     "died": 200
+   },
+   {
+    "id": "Q79789",
+    "en": "Frederick Barbarossa",
+    "ar": "فريدرش الأول بربروسا",
+    "fr": "Frédéric Barberousse",
+    "desc": "Holy Roman Emperor from 1155 to 1190",
+    "sitelinks": 101,
+    "wiki_en": "Frederick Barbarossa",
+    "born": 1122,
+    "died": 1190,
+    "linked_by": "description"
    },
    {
     "id": "Q717647",
@@ -3551,6 +3741,18 @@
     "position_id": "Q14646418",
     "born": 1132,
     "died": 1182
+   },
+   {
+    "id": "Q37076",
+    "en": "Alexios V Doukas",
+    "ar": "ألكسيوس الخامس دوكاس",
+    "fr": "Alexis V Doukas Murzuphle",
+    "desc": "Byzantine emperor",
+    "sitelinks": 50,
+    "wiki_en": "Alexios V Doukas",
+    "born": 1140,
+    "died": 1204,
+    "linked_by": "description"
    },
    {
     "id": "Q7596674",
@@ -3599,6 +3801,102 @@
     "position_id": "Q3279980",
     "born": 1150,
     "died": 1200
+   },
+   {
+    "id": "Q37065",
+    "en": "Alexios III Angelos",
+    "ar": "ألكسيوس الثالث أنجيلوس",
+    "fr": "Alexis III Ange",
+    "desc": "Byzantine emperor",
+    "sitelinks": 51,
+    "wiki_en": "Alexios III Angelos",
+    "born": 1153,
+    "died": 1211,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q37135",
+    "en": "Isaac II Angelos",
+    "ar": "إسحاق الثاني",
+    "fr": "Isaac II Ange",
+    "desc": "Byzantine emperor (1155-1204)",
+    "sitelinks": 49,
+    "wiki_en": "Isaac II Angelos",
+    "born": 1155,
+    "died": 1204,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q150953",
+    "en": "Henry VI",
+    "ar": "هنري السادس",
+    "fr": "Henri VI du Saint-Empire",
+    "desc": "Holy Roman Emperor from 1191 to 1197",
+    "sitelinks": 58,
+    "wiki_en": "Henry VI, Holy Roman Emperor",
+    "born": 1165,
+    "died": 1197,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41849",
+    "en": "Alexios II Komnenos",
+    "ar": "ألكسيوس الثاني كومنين",
+    "fr": "Alexis II Comnène",
+    "desc": "Byzantine emperor",
+    "sitelinks": 49,
+    "wiki_en": "Alexios II Komnenos",
+    "born": 1169,
+    "died": 1183,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q37092",
+    "en": "Konstantinos Laskaris",
+    "ar": "قسطنطين لسقاريس",
+    "fr": "Constantin Lascaris",
+    "desc": "13th-century Byzantine emperor",
+    "sitelinks": 36,
+    "wiki_en": "Constantine Laskaris",
+    "born": 1170,
+    "died": 1205,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q37086",
+    "en": "Theodore I Laskaris",
+    "ar": "تيودور الأول لسقاريس",
+    "fr": "Théodore Ier Lascaris",
+    "desc": "13th-century emperor of Nicaea",
+    "sitelinks": 47,
+    "wiki_en": "Theodore I Laskaris",
+    "born": 1174,
+    "died": 1221,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q119431",
+    "en": "Irene Angelina",
+    "ar": "إيرين أنجيلينا",
+    "fr": "Irène Ange",
+    "desc": "Byzantine queen (1180-1208)",
+    "sitelinks": 30,
+    "wiki_en": "Irene Angelina",
+    "born": 1181,
+    "died": 1208,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q37069",
+    "en": "Alexios IV Angelos",
+    "ar": "ألكسيوس الرابع أنجيلوس",
+    "fr": "Alexis IV Ange",
+    "desc": "Byzantine emperor; (1192-1204)",
+    "sitelinks": 55,
+    "wiki_en": "Alexios IV Angelos",
+    "born": 1182,
+    "died": 1204,
+    "linked_by": "description"
    },
    {
     "id": "Q709817",
@@ -3756,6 +4054,38 @@
     "position_id": "Q62037185",
     "born": 1200,
     "died": 1200
+   },
+   {
+    "id": "Q381230",
+    "en": "Nicholas Kanabos",
+    "fr": "Nicolas Kanabos",
+    "desc": "Emperor of The Byzantine Empire",
+    "sitelinks": 26,
+    "wiki_en": "Nicholas Kanabos",
+    "born": 1200,
+    "died": 1204,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q3983876",
+    "en": "Theodoros Kantakouzinos",
+    "fr": "Théodore Cantacuzène",
+    "desc": "Byzantine nobleman who rebelled against emperor Andronicos I in 1184",
+    "sitelinks": 5,
+    "born": 1200,
+    "died": 1183,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q22343002",
+    "en": "Nicholas Laskaris",
+    "fr": "Nicolas Ier Lascaris",
+    "desc": "Byzantine junior emperor",
+    "sitelinks": 5,
+    "wiki_en": "Nicholas Laskaris",
+    "born": 1200,
+    "died": 1210,
+    "linked_by": "description"
    },
    {
     "id": "Q248347",
@@ -3938,6 +4268,29 @@
     "died": 1327
    },
    {
+    "id": "Q2614074",
+    "en": "John Komnenos Doukas",
+    "fr": "Jean Comnène Doukas",
+    "desc": "Byzantine emperor",
+    "sitelinks": 16,
+    "wiki_en": "John Komnenos Doukas",
+    "born": 1250,
+    "died": 1244,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q37067",
+    "en": "Andronikos II Palaiologos",
+    "ar": "أندرونيقوس الثاني باليولوج",
+    "fr": "Andronic II Paléologue",
+    "desc": "Byzantine Emperor from 1282 to 1328",
+    "sitelinks": 55,
+    "wiki_en": "Andronikos II Palaiologos",
+    "born": 1259,
+    "died": 1332,
+    "linked_by": "description"
+   },
+   {
     "id": "Q7782061",
     "en": "Theodore Synadenos",
     "fr": "Théodore Synadénos",
@@ -3960,6 +4313,30 @@
     "position_id": "Q2976954",
     "born": 1290,
     "died": 1339
+   },
+   {
+    "id": "Q37084",
+    "en": "John VI Kantakouzenos",
+    "ar": "يوحنا السادس قانتاقوزن",
+    "fr": "Jean VI Cantacuzène",
+    "desc": "Byzantine emperor from 1347 to 1354 (1292–1383)",
+    "sitelinks": 56,
+    "wiki_en": "John VI Kantakouzenos",
+    "born": 1292,
+    "died": 1383,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q37063",
+    "en": "Andronikos III Palaiologos",
+    "ar": "أندرونيقوس الثالث باليولوج",
+    "fr": "Andronic III Paléologue",
+    "desc": "Byzantine emperor (r. 1328–1341)",
+    "sitelinks": 54,
+    "wiki_en": "Andronikos III Palaiologos",
+    "born": 1297,
+    "died": 1341,
+    "linked_by": "description"
    },
    {
     "id": "Q285517",
@@ -4056,6 +4433,18 @@
     "died": 1344
    },
    {
+    "id": "Q329708",
+    "en": "Matthew Kantakouzenos",
+    "ar": "متى قانتاقوزن",
+    "fr": "Mathieu Cantacuzène",
+    "desc": "emperor and autocrat of the Romans",
+    "sitelinks": 33,
+    "wiki_en": "Matthew Asen Kantakouzenos",
+    "born": 1325,
+    "died": 1383,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
     "id": "Q717806",
     "en": "Gnaeus Claudius Severus",
     "fr": "Cnaeus Claudius Severus",
@@ -4067,6 +4456,18 @@
     "born": 133
    },
    {
+    "id": "Q37070",
+    "en": "John V Palaiologos",
+    "ar": "يوحنا الخامس باليولوج",
+    "fr": "Jean V Paléologue",
+    "desc": "Byzantine emperor",
+    "sitelinks": 55,
+    "wiki_en": "John V Palaiologos",
+    "born": 1332,
+    "died": 1391,
+    "linked_by": "description"
+   },
+   {
     "id": "Q5255256",
     "en": "Demetrios Tzamplakon",
     "desc": "Byzantine aristocrat and official",
@@ -4076,6 +4477,18 @@
     "position_id": "Q5290188",
     "born": 1345,
     "died": 1301
+   },
+   {
+    "id": "Q37078",
+    "en": "Andronikos IV Palaiologos",
+    "ar": "أندرونيقوس الرابع باليولوج",
+    "fr": "Andronic IV Paléologue",
+    "desc": "Byzantine emperor",
+    "sitelinks": 47,
+    "wiki_en": "Andronikos IV Palaiologos",
+    "born": 1348,
+    "died": 1385,
+    "linked_by": "description"
    },
    {
     "id": "Q201053",
@@ -4103,6 +4516,30 @@
     "died": 1453
    },
    {
+    "id": "Q37097",
+    "en": "Manuel II Palaiologos",
+    "ar": "عمانوئيل الثاني",
+    "fr": "Manuel II Paléologue",
+    "desc": "Byzantine emperor (1350-1425)",
+    "sitelinks": 61,
+    "wiki_en": "Manuel II Palaiologos",
+    "born": 1350,
+    "died": 1425,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q37074",
+    "en": "John VII Palaiologos",
+    "ar": "يوحنا السابع باليولوج",
+    "fr": "Jean VII Paléologue",
+    "desc": "Byzantine emperor",
+    "sitelinks": 50,
+    "wiki_en": "John VII Palaiologos",
+    "born": 1370,
+    "died": 1408,
+    "linked_by": "description"
+   },
+   {
     "id": "Q26471",
     "desc": "Roman senator and consul (138-182)",
     "sitelinks": 17,
@@ -4111,6 +4548,18 @@
     "position_id": "Q40779",
     "born": 138,
     "died": 182
+   },
+   {
+    "id": "Q37062",
+    "en": "John VIII Palaiologos",
+    "ar": "يوحنا الثامن باليولوج",
+    "fr": "Jean VIII Paléologue",
+    "desc": "Byzantine emperor",
+    "sitelinks": 52,
+    "wiki_en": "John VIII Palaiologos",
+    "born": 1392,
+    "died": 1448,
+    "linked_by": "description"
    },
    {
     "id": "Q704842",
@@ -4161,6 +4610,18 @@
     "position_id": "Q40779",
     "born": 140,
     "died": 200
+   },
+   {
+    "id": "Q37142",
+    "en": "Konstantinos XI Palaiologos",
+    "ar": "قسطنطين الحادي عشر",
+    "fr": "Constantin XI Paléologue",
+    "desc": "last Byzantine emperor, from 1449 to 1453",
+    "sitelinks": 77,
+    "wiki_en": "Constantine XI Palaiologos",
+    "born": 1404,
+    "died": 1453,
+    "linked_by": "description"
    },
    {
     "id": "Q59879",
@@ -6389,6 +6850,16 @@
     "died": 300
    },
    {
+    "id": "Q715237",
+    "en": "Sponsianus",
+    "fr": "Sponsianus",
+    "desc": "possible ancient Roman regional ruler/imperial usurper (probably in Dacia, circa 240s-260s) only known from a few Roman coins of disputed authenticity the first of which were found in Transylvania circa 1713",
+    "sitelinks": 24,
+    "wiki_en": "Sponsianus",
+    "born": 200,
+    "linked_by": "description"
+   },
+   {
     "id": "Q603233",
     "en": "Julius Asclepiodotus",
     "fr": "Julius Asclepiodotus",
@@ -7317,6 +7788,16 @@
     "died": 400
    },
    {
+    "id": "Q454317",
+    "en": "Amandus",
+    "fr": "Amandus",
+    "desc": "rebel against Roman emperor Diocletian in 285 AD",
+    "sitelinks": 7,
+    "wiki_en": "Amandus (rebel)",
+    "born": 300,
+    "linked_by": "description"
+   },
+   {
     "id": "Q649960",
     "en": "Claudius Mamertinus",
     "fr": "Claudius Mamertinus",
@@ -8042,6 +8523,42 @@
     "died": 437
    },
    {
+    "id": "Q201905",
+    "en": "Constantius III",
+    "ar": "قسطنطينيوس الثالث",
+    "fr": "Constance III",
+    "desc": "Western Roman Emperor (370-421)",
+    "sitelinks": 55,
+    "wiki_en": "Constantius III",
+    "born": 370,
+    "died": 421,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q46846",
+    "en": "Valentinian II",
+    "ar": "فالنتينيان الثاني",
+    "fr": "Valentinien II",
+    "desc": "Roman emperor from 375 to 392",
+    "sitelinks": 56,
+    "wiki_en": "Valentinian II",
+    "born": 371,
+    "died": 392,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q159369",
+    "en": "Arcadius",
+    "ar": "آركاديوس",
+    "fr": "Arcadius",
+    "desc": "Roman Emperor from 395–408 (377–408)",
+    "sitelinks": 74,
+    "wiki_en": "Arcadius",
+    "born": 377,
+    "died": 408,
+    "linked_by": "description"
+   },
+   {
     "id": "Q159798",
     "en": "Honorius",
     "ar": "هونوريوس",
@@ -8493,6 +9010,40 @@
     "born": 400
    },
    {
+    "id": "Q255143",
+    "en": "Gratian",
+    "fr": "Gratien",
+    "desc": "Roman usurper who was proclaimed emperor in 406 in Roman Britain",
+    "sitelinks": 17,
+    "wiki_en": "Gratian (usurper)",
+    "born": 400,
+    "died": 407,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q255453",
+    "en": "Marcus",
+    "fr": "Marcus",
+    "desc": "Roman usurper who was proclaimed emperor in 406 in Roman Britain",
+    "sitelinks": 17,
+    "wiki_en": "Marcus (usurper)",
+    "born": 400,
+    "died": 406,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q560559",
+    "en": "Constans II",
+    "ar": "قسطنطين الثاني (ابن قسطنطين الثالث)",
+    "fr": "Constant",
+    "desc": "Western Roman Emperor from 409 to 411",
+    "sitelinks": 29,
+    "wiki_en": "Constans II (son of Constantine III)",
+    "born": 400,
+    "died": 411,
+    "linked_by": "description"
+   },
+   {
     "id": "Q3617461",
     "en": "Anicius Probus Faustus",
     "fr": "Anicius Probus Faustus",
@@ -8516,6 +9067,42 @@
     "born": 401
    },
    {
+    "id": "Q160353",
+    "en": "Theodosius II",
+    "ar": "ثيودوسيوس الثاني",
+    "fr": "Théodose II",
+    "desc": "Byzantine Emperor (401–450)",
+    "sitelinks": 75,
+    "wiki_en": "Theodosius II",
+    "born": 401,
+    "died": 450,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q183776",
+    "en": "Leo I",
+    "ar": "لاون الأول",
+    "fr": "Léon Ier",
+    "desc": "Eastern Roman emperor from 457 to 474",
+    "sitelinks": 60,
+    "wiki_en": "Leo I (emperor)",
+    "born": 401,
+    "died": 474,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q170026",
+    "en": "Valentinian III",
+    "ar": "فالنتينيان الثالث",
+    "fr": "Valentinien III",
+    "desc": "emperor of the Western Roman Empire (419-455)",
+    "sitelinks": 67,
+    "wiki_en": "Valentinian III",
+    "born": 419,
+    "died": 455,
+    "linked_by": "description"
+   },
+   {
     "id": "Q211772",
     "en": "Anthemius",
     "ar": "أنثيميوس",
@@ -8527,6 +9114,30 @@
     "position_id": "Q40779",
     "born": 420,
     "died": 472
+   },
+   {
+    "id": "Q191956",
+    "en": "Majorian",
+    "ar": "ماجوريان",
+    "fr": "Majorien",
+    "desc": "Western Roman Emperor (420-461)",
+    "sitelinks": 61,
+    "wiki_en": "Majorian",
+    "born": 420,
+    "died": 461,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q207121",
+    "en": "Libius Severus",
+    "ar": "ليبيوس سيفيروس",
+    "fr": "Libius Severus",
+    "desc": "Western Roman Emperor (420-465)",
+    "sitelinks": 52,
+    "wiki_en": "Libius Severus",
+    "born": 420,
+    "died": 465,
+    "linked_by": "description"
    },
    {
     "id": "Q2271852",
@@ -8552,6 +9163,30 @@
     "position_id": "Q40779",
     "born": 425,
     "died": 491
+   },
+   {
+    "id": "Q103860",
+    "en": "Julius Nepos",
+    "ar": "يوليوس نيبوس",
+    "fr": "Julius Nepos",
+    "desc": "Roman emperor (430-480)",
+    "sitelinks": 71,
+    "wiki_en": "Julius Nepos",
+    "born": 430,
+    "died": 480,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q173470",
+    "en": "Anastasius I",
+    "ar": "أناستاسيوس الأول",
+    "fr": "Anastase Ier",
+    "desc": "Byzantine Emperor from 491 to 518",
+    "sitelinks": 61,
+    "wiki_en": "Anastasius I Dicorus",
+    "born": 430,
+    "died": 518,
+    "linked_by": "description"
    },
    {
     "id": "Q1159574",
@@ -8807,6 +9442,29 @@
     "born": 450
    },
    {
+    "id": "Q183445",
+    "en": "Justin I",
+    "ar": "جستين الأول",
+    "fr": "Justin Ier",
+    "desc": "Emperor of the Byzantine Empire from 518 to 527 (450-527)",
+    "sitelinks": 64,
+    "wiki_en": "Justin I",
+    "born": 450,
+    "died": 527,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q336937",
+    "en": "Aegidius",
+    "fr": "Ægidius",
+    "desc": "Gallo-Roman general and ruler of the short-lived Kingdom of Soissons from 461 to 465",
+    "sitelinks": 33,
+    "wiki_en": "Aegidius",
+    "born": 450,
+    "died": 464,
+    "linked_by": "description"
+   },
+   {
     "id": "Q105105",
     "en": "Theodoric the Great",
     "ar": "ثيودوريك العظيم",
@@ -8832,6 +9490,18 @@
     "died": 136
    },
    {
+    "id": "Q130601",
+    "en": "Romulus Augustus",
+    "ar": "رومولوس أوغستولوس",
+    "fr": "Romulus Augustule",
+    "desc": "last emperor of the Western Roman Empire (475–476)",
+    "sitelinks": 86,
+    "wiki_en": "Romulus Augustulus",
+    "born": 462,
+    "died": 510,
+    "linked_by": "description"
+   },
+   {
     "id": "Q82339",
     "en": "Clovis I",
     "ar": "كلوفيس الأول",
@@ -8843,6 +9513,18 @@
     "position_id": "Q40779",
     "born": 466,
     "died": 511
+   },
+   {
+    "id": "Q191707",
+    "en": "Leo II",
+    "ar": "لاون الثاني",
+    "fr": "Léon II",
+    "desc": "Byzantine emperor (467-474)",
+    "sitelinks": 55,
+    "wiki_en": "Leo II (emperor)",
+    "born": 467,
+    "died": 474,
+    "linked_by": "description"
    },
    {
     "id": "Q982066",
@@ -8867,6 +9549,18 @@
     "position_id": "Q40779",
     "born": 480,
     "died": 600
+   },
+   {
+    "id": "Q41866",
+    "en": "Justinian I",
+    "ar": "جستينيان الأول",
+    "fr": "Justinien",
+    "desc": "Eastern Roman Emperor who ruled from 527 to 565 (482-565)",
+    "sitelinks": 120,
+    "wiki_en": "Justinian I",
+    "born": 482,
+    "died": 565,
+    "linked_by": "description"
    },
    {
     "id": "Q1439413",
@@ -10934,6 +11628,17 @@
     "died": 200
    },
    {
+    "id": "Q1639311",
+    "en": "Sohaemus of Emesa",
+    "ar": "سهيموس الإيمساني",
+    "fr": "Sohaemus d'Émèse",
+    "desc": "Roman Client Priest King of the Emesan kingdom (ruled AD 54-73)",
+    "sitelinks": 13,
+    "wiki_en": "Sohaemus of Emesa",
+    "born": 50,
+    "linked_by": "description"
+   },
+   {
     "id": "Q193056",
     "en": "Basiliscus",
     "ar": "باسيليسكيوس",
@@ -10983,6 +11688,17 @@
     "died": 488
    },
    {
+    "id": "Q5163826",
+    "en": "Konstantinos Lardys",
+    "fr": "Constantin Lardys",
+    "desc": "Byzantine emperor",
+    "sitelinks": 6,
+    "wiki_en": "Constantine Lardys",
+    "born": 501,
+    "died": 602,
+    "linked_by": "description"
+   },
+   {
     "id": "Q174943",
     "en": "Belisarius",
     "ar": "بيليساريوس",
@@ -11009,6 +11725,30 @@
     "died": 96
    },
    {
+    "id": "Q31491",
+    "en": "Tiberius II Constantine",
+    "ar": "تيبريوس الثاني",
+    "fr": "Tibère II Constantin",
+    "desc": "Byzantine Emperor (520-582)",
+    "sitelinks": 57,
+    "wiki_en": "Tiberius II Constantine",
+    "born": 520,
+    "died": 582,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q183813",
+    "en": "Justin II",
+    "ar": "جستين الثاني",
+    "fr": "Justin II",
+    "desc": "Emperor of the Byzantine Empire from 565 to 574 (520-578)",
+    "sitelinks": 59,
+    "wiki_en": "Justin II",
+    "born": 520,
+    "died": 578,
+    "linked_by": "description"
+   },
+   {
     "id": "Q1425",
     "en": "Trajan",
     "ar": "طريانوس",
@@ -11020,6 +11760,30 @@
     "position_id": "Q40779",
     "born": 53,
     "died": 117
+   },
+   {
+    "id": "Q181764",
+    "en": "Maurice",
+    "ar": "موريقيوس",
+    "fr": "Maurice",
+    "desc": "Byzantine Emperor (539-602)",
+    "sitelinks": 68,
+    "wiki_en": "Maurice (emperor)",
+    "born": 539,
+    "died": 602,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q31556",
+    "en": "Phocas",
+    "ar": "فوقاس",
+    "fr": "Phocas",
+    "desc": "emperor of Byzantine Empire (547-610)",
+    "sitelinks": 59,
+    "wiki_en": "Phocas",
+    "born": 547,
+    "died": 610,
+    "linked_by": "description"
    },
    {
     "id": "Q1239465",
@@ -11067,6 +11831,30 @@
     "position_id": "Q40779",
     "born": 56,
     "died": 120
+   },
+   {
+    "id": "Q41852",
+    "en": "Heraclius",
+    "ar": "هرقل",
+    "fr": "Héraclius",
+    "desc": "Byzantine emperor from 610 to 641",
+    "sitelinks": 90,
+    "wiki_en": "Heraclius",
+    "born": 575,
+    "died": 641,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q354997",
+    "en": "Theodosius",
+    "ar": "ثيودوسيوس",
+    "fr": "Théodose",
+    "desc": "Byzantine emperor; son of Byzantine Emperor Maurice",
+    "sitelinks": 24,
+    "wiki_en": "Theodosius (son of Maurice)",
+    "born": 583,
+    "died": 602,
+    "linked_by": "description"
    },
    {
     "id": "Q547354",
@@ -11137,6 +11925,30 @@
     "born": 600
    },
    {
+    "id": "Q41615",
+    "en": "Heraclius Constantine",
+    "ar": "قسطنطين الثالث",
+    "fr": "Constantin III",
+    "desc": "Byzantine Emperor in 641",
+    "sitelinks": 57,
+    "wiki_en": "Heraclius Constantine",
+    "born": 612,
+    "died": 641,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q31513",
+    "en": "Heraklonas",
+    "ar": "هرقلوناس",
+    "fr": "Héraclonas",
+    "desc": "emperor of Byzantine Empire",
+    "sitelinks": 51,
+    "wiki_en": "Heraclonas",
+    "born": 618,
+    "died": 641,
+    "linked_by": "description"
+   },
+   {
     "id": "Q99767782",
     "en": "Platon",
     "desc": "cura palatii urbis Romae",
@@ -11160,6 +11972,54 @@
     "died": 668
    },
    {
+    "id": "Q41605",
+    "en": "Constantine IV",
+    "ar": "قسطنطين الرابع",
+    "fr": "Constantin IV",
+    "desc": "Byzantine emperor from 668 to 685",
+    "sitelinks": 58,
+    "wiki_en": "Constantine IV",
+    "born": 652,
+    "died": 685,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q44386",
+    "en": "Leontius",
+    "ar": "ليونتيوس",
+    "fr": "Léonce",
+    "desc": "Byzantine emperor from 695 to 698",
+    "sitelinks": 52,
+    "wiki_en": "Leontius",
+    "born": 660,
+    "died": 706,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q42021",
+    "en": "Justinian II",
+    "ar": "جستنيان الثاني",
+    "fr": "Justinien II",
+    "desc": "Byzantine Emperor from 685 to 695 and from 705 to 711",
+    "sitelinks": 63,
+    "wiki_en": "Justinian II",
+    "born": 669,
+    "died": 711,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q31755",
+    "en": "Leo III the Syrian",
+    "ar": "لاون الثالث الإيساوري",
+    "fr": "Léon III l'Isaurien",
+    "desc": "emperor of Byzantine Empire",
+    "sitelinks": 69,
+    "wiki_en": "Leo III the Isaurian",
+    "born": 675,
+    "died": 741,
+    "linked_by": "description"
+   },
+   {
     "id": "Q284747",
     "en": "Philopappos",
     "ar": "فيلوبابوس",
@@ -11171,6 +12031,65 @@
     "position_id": "Q40779",
     "born": 70,
     "died": 126
+   },
+   {
+    "id": "Q41620",
+    "en": "Anastasios II",
+    "ar": "أرتيميوس أناستاسيوس الثاني",
+    "fr": "Anastase II",
+    "desc": "Byzantine Emperor",
+    "sitelinks": 51,
+    "wiki_en": "Anastasius II (emperor)",
+    "born": 700,
+    "died": 719,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41637",
+    "en": "Tiberios III",
+    "ar": "طيباريوس الثالث",
+    "fr": "Tibère III",
+    "desc": "Byzantine emperor from 698 to 705",
+    "sitelinks": 54,
+    "wiki_en": "Tiberius III",
+    "born": 700,
+    "died": 706,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41836",
+    "en": "Theodosios III",
+    "ar": "ثيودوسيوس الثالث",
+    "fr": "Théodose III",
+    "desc": "Byzantine Emperor",
+    "sitelinks": 51,
+    "wiki_en": "Theodosius III",
+    "born": 700,
+    "died": 722,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q44560",
+    "en": "Philippikos Bardanes",
+    "ar": "فيليبيكوس باردانيس",
+    "fr": "Philippicos",
+    "desc": "Byzantine emperor",
+    "sitelinks": 52,
+    "wiki_en": "Philippicus",
+    "born": 700,
+    "died": 714,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1905644",
+    "en": "Martinus",
+    "ar": "مارتينوس",
+    "desc": "Byzantine emperor",
+    "sitelinks": 8,
+    "wiki_en": "Martinus (son of Heraclius)",
+    "born": 700,
+    "died": 641,
+    "linked_by": "description"
    },
    {
     "id": "Q3286990",
@@ -11230,6 +12149,30 @@
     "born": 750
    },
    {
+    "id": "Q41645",
+    "en": "Leo IV the Khazar",
+    "ar": "لاون الرابع",
+    "fr": "Léon IV le Khazar",
+    "desc": "Byzantine emperor",
+    "sitelinks": 53,
+    "wiki_en": "Leo IV the Khazar",
+    "born": 750,
+    "died": 780,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q208754",
+    "en": "Nikephoros I",
+    "ar": "نقفور الأول",
+    "fr": "Nicéphore Ier",
+    "desc": "Byzantine emperor",
+    "sitelinks": 59,
+    "wiki_en": "Nikephoros I",
+    "born": 750,
+    "died": 811,
+    "linked_by": "description"
+   },
+   {
     "id": "Q41640",
     "en": "Michael II",
     "ar": "ميخائيل الثاني",
@@ -11243,6 +12186,30 @@
     "died": 829
    },
    {
+    "id": "Q41652",
+    "en": "Michael I Rangabe",
+    "ar": "ميخائيل الأول رانجابي",
+    "fr": "Michel Ier Rhangabé",
+    "desc": "Byzantine emperor",
+    "sitelinks": 55,
+    "wiki_en": "Michael I Rangabe",
+    "born": 770,
+    "died": 844,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41661",
+    "en": "Konstantinos VI",
+    "ar": "قسطنطين السادس",
+    "fr": "Constantin VI",
+    "desc": "Byzantine Emperor (771-802)",
+    "sitelinks": 53,
+    "wiki_en": "Constantine VI",
+    "born": 771,
+    "died": 798,
+    "linked_by": "description"
+   },
+   {
     "id": "Q41641",
     "en": "Leo V the Armenian",
     "ar": "لاون الخامس الأرمني",
@@ -11254,6 +12221,18 @@
     "position_id": "Q3279980",
     "born": 775,
     "died": 820
+   },
+   {
+    "id": "Q237587",
+    "en": "Stauracius",
+    "ar": "ستوراكيوس",
+    "fr": "Staurakios",
+    "desc": "Byzantine emperor (775-812)",
+    "sitelinks": 52,
+    "wiki_en": "Staurakios",
+    "born": 775,
+    "died": 812,
+    "linked_by": "description"
    },
    {
     "id": "Q1271912",
@@ -11279,6 +12258,28 @@
     "position_id": "Q5290188",
     "born": 800,
     "died": 801
+   },
+   {
+    "id": "Q3960993",
+    "en": "Constantine",
+    "ar": "قسطنطين",
+    "fr": "Constantin",
+    "desc": "9th-century Byzantine emperor",
+    "sitelinks": 20,
+    "wiki_en": "Constantine (son of Leo V)",
+    "born": 800,
+    "died": 801,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q134078998",
+    "en": "Staurakios",
+    "desc": "Byzantine junior emperor",
+    "sitelinks": 4,
+    "wiki_en": "Staurakios (son of Michael I)",
+    "born": 800,
+    "died": 813,
+    "linked_by": "description"
    },
    {
     "id": "Q1281522",
@@ -11365,6 +12366,18 @@
     "died": 901
    },
    {
+    "id": "Q60199",
+    "en": "Theophilos",
+    "ar": "ثيوفيلوس",
+    "fr": "Théophile",
+    "desc": "Byzantine emperor from 829 to 842",
+    "sitelinks": 53,
+    "wiki_en": "Theophilos (emperor)",
+    "born": 813,
+    "died": 842,
+    "linked_by": "description"
+   },
+   {
     "id": "Q712594",
     "en": "Bardas",
     "ar": "بارداس",
@@ -11376,6 +12389,18 @@
     "position_id": "Q5290188",
     "born": 816,
     "died": 866
+   },
+   {
+    "id": "Q41622",
+    "en": "Michael III",
+    "ar": "ميخائيل الثالث",
+    "fr": "Michel III",
+    "desc": "Byzantine emperor from 842 to 867",
+    "sitelinks": 55,
+    "wiki_en": "Michael III",
+    "born": 840,
+    "died": 867,
+    "linked_by": "description"
    },
    {
     "id": "Q2724168",
@@ -11464,6 +12489,42 @@
     "died": 161
    },
    {
+    "id": "Q41618",
+    "en": "Leo VI the Wise",
+    "ar": "لاون السادس الحكيم",
+    "fr": "Léon VI le Sage",
+    "desc": "Byzantine Emperor",
+    "sitelinks": 61,
+    "wiki_en": "Leo VI the Wise",
+    "born": 866,
+    "died": 912,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41646",
+    "en": "Romanos I Lekapenos",
+    "ar": "رومانوس الأول",
+    "fr": "Romain Ier Lécapène",
+    "desc": "Byzantine emperor from 919/920 to 944",
+    "sitelinks": 53,
+    "wiki_en": "Romanos I Lekapenos",
+    "born": 870,
+    "died": 948,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q294425",
+    "en": "Alexander",
+    "ar": "إسكندر",
+    "fr": "Alexandre",
+    "desc": "Byzantine emperor from 912 to 913",
+    "sitelinks": 47,
+    "wiki_en": "Alexander (Byzantine emperor)",
+    "born": 872,
+    "died": 913,
+    "linked_by": "description"
+   },
+   {
     "id": "Q807993",
     "en": "Bardas Phokas the Elder",
     "ar": "بارداس فوقاس الأكبر",
@@ -11488,6 +12549,18 @@
     "position_id": "Q40779",
     "born": 89,
     "died": 175
+   },
+   {
+    "id": "Q2191351",
+    "en": "Christopher Lekapenos",
+    "ar": "كريستوفر ليكابينوس",
+    "fr": "Christophe Lécapène",
+    "desc": "Byzantine emperor",
+    "sitelinks": 27,
+    "wiki_en": "Christopher Lekapenos",
+    "born": 890,
+    "died": 931,
+    "linked_by": "description"
    },
    {
     "id": "Q6524169",
@@ -11585,6 +12658,42 @@
     "died": 1100
    },
    {
+    "id": "Q1291408",
+    "en": "Stephen Lekapenos",
+    "ar": "أسطفان ليكابينوس",
+    "fr": "Étienne Lécapène",
+    "desc": "Byzantine emperor",
+    "sitelinks": 25,
+    "wiki_en": "Stephen Lekapenos",
+    "born": 901,
+    "died": 963,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41608",
+    "en": "Konstantinos VII",
+    "ar": "قسطنطين السابع",
+    "fr": "Constantin VII Porphyrogénète",
+    "desc": "Byzantine emperor",
+    "sitelinks": 71,
+    "wiki_en": "Constantine VII",
+    "born": 905,
+    "died": 959,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41625",
+    "en": "Nikephoros II Phokas",
+    "ar": "نقفور الثاني",
+    "fr": "Nicéphore II Phocas",
+    "desc": "Byzantine emperor from 963 to 969",
+    "sitelinks": 54,
+    "wiki_en": "Nikephoros II Phokas",
+    "born": 912,
+    "died": 969,
+    "linked_by": "description"
+   },
+   {
     "id": "Q546750",
     "en": "Vasilios Lekapenos",
     "ar": "باسيل ليكابينوس",
@@ -11596,6 +12705,30 @@
     "position_id": "Q2976954",
     "born": 925,
     "died": 985
+   },
+   {
+    "id": "Q41603",
+    "en": "John I Tzimiskes",
+    "ar": "يوحنا زيمسكي",
+    "fr": "Jean Ier Tzimiskès",
+    "desc": "Byzantine emperor",
+    "sitelinks": 57,
+    "wiki_en": "John I Tzimiskes",
+    "born": 925,
+    "died": 976,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41847",
+    "en": "Romanos II",
+    "ar": "رومانوس الثاني",
+    "fr": "Romain II",
+    "desc": "10th century Byzantine Emperor",
+    "sitelinks": 50,
+    "wiki_en": "Romanos II",
+    "born": 938,
+    "died": 963,
+    "linked_by": "description"
    },
    {
     "id": "Q6697482",
@@ -11633,6 +12766,30 @@
     "died": 1010
    },
    {
+    "id": "Q150512",
+    "en": "Otto II",
+    "ar": "أوتو الثاني",
+    "fr": "Otton II du Saint-Empire",
+    "desc": "Holy Roman Emperor from 973 to 983 and King of Italy from 980 to 983",
+    "sitelinks": 65,
+    "wiki_en": "Otto II, Holy Roman Emperor",
+    "born": 955,
+    "died": 983,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41833",
+    "en": "Basil II",
+    "ar": "باسيل الثاني",
+    "fr": "Basile II",
+    "desc": "Byzantine Emperor from the Macedonian dynasty",
+    "sitelinks": 70,
+    "wiki_en": "Basil II",
+    "born": 958,
+    "died": 1025,
+    "linked_by": "description"
+   },
+   {
     "id": "Q723481",
     "en": "Lucius Minicius Natalis Quadronius Verus",
     "fr": "Lucius Minicius Natalis Quadronius Verus",
@@ -11643,6 +12800,30 @@
     "position_id": "Q40779",
     "born": 96,
     "died": 200
+   },
+   {
+    "id": "Q41663",
+    "en": "Konstantinos VIII",
+    "ar": "قسطنطين الثامن",
+    "fr": "Constantin VIII",
+    "desc": "Byzantine emperor",
+    "sitelinks": 52,
+    "wiki_en": "Constantine VIII",
+    "born": 960,
+    "died": 1028,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q41657",
+    "en": "Romanos III Argyros",
+    "ar": "رومانوس الثالث أرغيروس",
+    "fr": "Romain III Argyre",
+    "desc": "Byzantine emperor",
+    "sitelinks": 50,
+    "wiki_en": "Romanos III Argyros",
+    "born": 968,
+    "died": 1034,
+    "linked_by": "description"
    },
    {
     "id": "Q3131727",
@@ -11669,6 +12850,18 @@
     "died": 1100
    },
    {
+    "id": "Q151090",
+    "en": "Otto III",
+    "ar": "أوتو الثالث",
+    "fr": "Otton III du Saint-Empire",
+    "desc": "Holy Roman Emperor from 996 to 1002",
+    "sitelinks": 65,
+    "wiki_en": "Otto III, Holy Roman Emperor",
+    "born": 980,
+    "died": 1002,
+    "linked_by": "description"
+   },
+   {
     "id": "Q19894687",
     "en": "Romanos Dalassenos",
     "fr": "Romain Dalassène",
@@ -11679,6 +12872,18 @@
     "position_id": "Q169955",
     "born": 990,
     "died": 1050
+   },
+   {
+    "id": "Q41681",
+    "en": "Michael VI Bringas",
+    "ar": "ميخائيل السادس برينغاس",
+    "fr": "Michel VI",
+    "desc": "Byzantine emperor",
+    "sitelinks": 46,
+    "wiki_en": "Michael VI Bringas",
+    "born": 995,
+    "died": 1059,
+    "linked_by": "description"
    },
    {
     "id": "Q367718",
@@ -13906,6 +15111,77 @@
     "sitelinks": 0,
     "position": "Roman consul",
     "position_id": "Q40779"
+   },
+   {
+    "id": "Q235097",
+    "en": "Artabasdos",
+    "ar": "أرتاباسدوس",
+    "fr": "Artabasde",
+    "desc": "8th-century Byzantine emperor",
+    "sitelinks": 47,
+    "wiki_en": "Artabasdos",
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1281912",
+    "en": "Konstantinos Lekapenos",
+    "ar": "قسطنطين ليكابينوس",
+    "fr": "Constantin Lécapène",
+    "desc": "Byzantine emperor",
+    "sitelinks": 24,
+    "wiki_en": "Constantine Lekapenos",
+    "died": 950,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q3082415",
+    "en": "John Gabalas",
+    "fr": "Jean Gabalas",
+    "desc": "Byzantine Greek magnate and hereditary ruler of the island of Rhodes",
+    "sitelinks": 9,
+    "wiki_en": "John Gabalas",
+    "died": 1250,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q4944281",
+    "en": "Boraides",
+    "desc": "Byzantine emperor's cousin",
+    "sitelinks": 6,
+    "wiki_en": "Boraides",
+    "died": 548,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q60365953",
+    "en": "Arisiaghi",
+    "desc": "seljuk emir and Byzantine official",
+    "sitelinks": 3,
+    "wiki_en": "Chrysoskoulos",
+    "linked_by": "description"
+   },
+   {
+    "id": "Q105964539",
+    "en": "Giannakos Karoglou",
+    "desc": "the founder of the Ioanian Phalanx military body which took part in the Greek revolution",
+    "sitelinks": 1,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q141943192",
+    "en": "Sohaemus of Armenia",
+    "desc": "king of Armenia, Roman senator and consul from the Emesene dynasty",
+    "sitelinks": 0,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q2499623",
+    "en": "Socrates Chrestus",
+    "fr": "Socratès Chrestos",
+    "desc": "Greek prince and king of Bithynia",
+    "sitelinks": 15,
+    "wiki_en": "Socrates Chrestus",
+    "linked_by": "description"
    }
   ]
  },
@@ -87535,6 +88811,30 @@
   "state": "Macedonia",
   "rulers": [
    {
+    "id": "Q292317",
+    "en": "Eurydice II of Macedon",
+    "ar": "يوريديكا الثانية المقدونية",
+    "fr": "Eurydice",
+    "desc": "Macedonian queen (c. 337–317 BC)",
+    "sitelinks": 28,
+    "wiki_en": "Eurydice II of Macedon",
+    "born": -336,
+    "died": -317,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q230258",
+    "en": "Cleopatra of Macedon",
+    "ar": "كليوباترا المقدونية",
+    "fr": "Cléopâtre de Macédoine",
+    "desc": "4th-century BC Macedonian princess and queen regent of Epirus",
+    "sitelinks": 34,
+    "wiki_en": "Cleopatra of Macedon",
+    "born": -350,
+    "died": -308,
+    "linked_by": "description"
+   },
+   {
     "id": "Q359583",
     "en": "Orestes of Macedon",
     "ar": "أوريستيس المقدوني",
@@ -87546,6 +88846,17 @@
     "position_id": "Q622602",
     "born": -410,
     "died": -396
+   },
+   {
+    "id": "Q242295",
+    "en": "Eurydice I of Macedon",
+    "fr": "Eurydice",
+    "desc": "queen of Macedon from 393 to 369 BC",
+    "sitelinks": 24,
+    "wiki_en": "Eurydice I of Macedon",
+    "born": -410,
+    "died": -365,
+    "linked_by": "description"
    },
    {
     "id": "Q26846",
@@ -87663,6 +88974,18 @@
     "position_id": "Q622602",
     "born": -700,
     "died": -600
+   },
+   {
+    "id": "Q318476",
+    "en": "Aeropus I of Macedon",
+    "ar": "أيروبوس الأول المقدوني",
+    "fr": "Aéropos Ier de Macédoine",
+    "desc": "Macedonian monarch",
+    "sitelinks": 28,
+    "wiki_en": "Aeropus I of Macedon",
+    "born": -700,
+    "died": -600,
+    "linked_by": "description"
    },
    {
     "id": "Q207363",
@@ -88030,6 +89353,26 @@
     "position": "king of Macedonia",
     "position_id": "Q622602",
     "died": -454
+   },
+   {
+    "id": "Q975639",
+    "en": "Ophellas",
+    "ar": "أوفيلاس ملك مملكة قورينائية",
+    "fr": "Ophellas",
+    "desc": "Macedonian ruler of the Cyrenaica",
+    "sitelinks": 15,
+    "wiki_en": "Ophellas",
+    "died": -308,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1567598",
+    "en": "Meda of Odessos",
+    "desc": "Thracian princess and Macedonian queen (died 336 BC)",
+    "sitelinks": 10,
+    "wiki_en": "Meda of Odessos",
+    "died": -336,
+    "linked_by": "description"
    }
   ]
  },
@@ -99872,6 +101215,16 @@
     "died": 1685
    },
    {
+    "id": "Q50886488",
+    "en": "Husayn Ma'an",
+    "ar": "حسين بن فخر الدين المعني",
+    "desc": "Ottoman Emir, author and diplomat. Son of Emir Fakhr Al-Din II",
+    "sitelinks": 1,
+    "born": 1620,
+    "died": 1697,
+    "linked_by": "description"
+   },
+   {
     "id": "Q110104477",
     "en": "Çavuşzade Mehmed Paşa",
     "desc": "politician",
@@ -100750,6 +102103,26 @@
     "position_id": "Q754089",
     "born": 1819,
     "died": 1853
+   },
+   {
+    "id": "Q12272777",
+    "en": "Ahmed Agha Timirski",
+    "desc": "Pomak leader and Ottoman ruler of the Rupços region in the 19th century",
+    "sitelinks": 1,
+    "born": 1820,
+    "died": 1895,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q18712898",
+    "en": "Bibë Dodë Pasha",
+    "fr": "Bibë Dodë Pasha",
+    "desc": "Ottoman ruler",
+    "sitelinks": 5,
+    "wiki_en": "Bib Dod Pasha",
+    "born": 1820,
+    "died": 1868,
+    "linked_by": "description"
    },
    {
     "id": "Q12240921",
@@ -102235,6 +103608,50 @@
     "position": "kapudan pasha",
     "position_id": "Q1068364",
     "died": 1684
+   },
+   {
+    "id": "Q5989195",
+    "en": "Ahmad Pasha Baban",
+    "ar": "أحمد باشا بابان",
+    "desc": "Baban emir and Ottoman politician",
+    "sitelinks": 2,
+    "died": 1875,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q6932339",
+    "en": "Muhammad Abu Nabbut",
+    "ar": "محمد أبو نبوت",
+    "desc": "19th-century Ottoman Empire governor",
+    "sitelinks": 5,
+    "wiki_en": "Muhammad Abu Nabbut",
+    "linked_by": "description"
+   },
+   {
+    "id": "Q20988645",
+    "en": "Mansur ibn Furaykh",
+    "ar": "منصور بن فريخ",
+    "desc": "Ottoman Emir of the Biqa'a, Safad and Ajlun districts (died 1593)",
+    "sitelinks": 3,
+    "wiki_en": "Mansur ibn Furaykh",
+    "died": 1593,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q61740760",
+    "en": "Muhammad Hurshid Pasha",
+    "ar": "محمد خورشيد باشا",
+    "desc": "Ottoman official during Sultan Abdulmajid reign",
+    "sitelinks": 1,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q135438992",
+    "en": "Yusuf Ağa",
+    "desc": "Ottoman gentleman-in-waiting on sultan",
+    "sitelinks": 0,
+    "died": 1656,
+    "linked_by": "description"
    }
   ]
  },
@@ -108551,6 +109968,17 @@
     "died": -700
    },
    {
+    "id": "Q60197915",
+    "en": "Libbāli-šarrat",
+    "ar": "ليبالي شرات",
+    "fr": "Libbāli-šarrat",
+    "desc": "ancient Assyrian queen",
+    "sitelinks": 10,
+    "wiki_en": "Libbāli-šarrat",
+    "born": -700,
+    "linked_by": "description"
+   },
+   {
     "id": "Q2174785",
     "en": "Naqi'a",
     "ar": "نقيعة",
@@ -109646,6 +111074,24 @@
     "wiki_en": "Sharezer",
     "position": "King of Assyria",
     "position_id": "Q28124026"
+   },
+   {
+    "id": "Q110275966",
+    "en": "Hama",
+    "ar": "حماة (ملكة)",
+    "desc": "ancient Assyrian queen",
+    "sitelinks": 6,
+    "wiki_en": "Hama (queen)",
+    "linked_by": "description"
+   },
+   {
+    "id": "Q110639878",
+    "en": "Ana-Tašmētum-taklāk",
+    "ar": "أن تشميتم تكلاك",
+    "desc": "ancient Assyrian queen",
+    "sitelinks": 4,
+    "wiki_en": "Ana-Tašmētum-taklāk",
+    "linked_by": "description"
    }
   ]
  },
@@ -110375,6 +111821,40 @@
   "state": "Lydia",
   "rulers": [
    {
+    "id": "Q299551",
+    "en": "Alyattes of Lydia",
+    "ar": "ألياتس الثاني",
+    "fr": "Alyatte II",
+    "desc": "King of Lydia",
+    "sitelinks": 37,
+    "wiki_en": "Alyattes",
+    "born": -640,
+    "died": -560,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q374756",
+    "en": "Sadyattes",
+    "fr": "Sadyattès",
+    "desc": "ancient king of Lydia",
+    "sitelinks": 25,
+    "wiki_en": "Sadyattes",
+    "born": -700,
+    "died": -617,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q640203",
+    "en": "Ardys II",
+    "fr": "Ardys II",
+    "desc": "twenty-seventh king of Lydia",
+    "sitelinks": 26,
+    "wiki_en": "Ardys of Lydia",
+    "born": -750,
+    "died": -629,
+    "linked_by": "description"
+   },
+   {
     "id": "Q434217",
     "en": "Candaules",
     "fr": "Candaule",
@@ -110429,6 +111909,24 @@
     "sitelinks": 3,
     "position": "king of Lydia",
     "position_id": "Q27926942"
+   },
+   {
+    "id": "Q7263911",
+    "en": "Pythius",
+    "desc": "wealthy king of Lydia (5th c. BCE)",
+    "sitelinks": 4,
+    "wiki_en": "Pythius",
+    "linked_by": "description"
+   },
+   {
+    "id": "Q2573783",
+    "en": "Meles of Lydia",
+    "fr": "Mélès de Lydie",
+    "desc": "king of Lydia",
+    "sitelinks": 15,
+    "wiki_en": "Meles of Lydia",
+    "died": -733,
+    "linked_by": "description"
    }
   ]
  },
@@ -111355,6 +112853,18 @@
     "position_id": "Q99482844",
     "born": 595,
     "died": 675
+   },
+   {
+    "id": "Q181154",
+    "en": "Mu'awiya I",
+    "ar": "معاوية بن أبي سفيان",
+    "fr": "Muʿāwiya Ier",
+    "desc": "founder and first caliph of the Umayyad Caliphate (r. 661–680)",
+    "sitelinks": 91,
+    "wiki_en": "Mu'awiya I",
+    "born": 603,
+    "died": 680,
+    "linked_by": "description"
    }
   ]
  },
@@ -111418,6 +112928,695 @@
     "died": 353
    },
    {
+    "id": "Q1411",
+    "en": "Claudius",
+    "ar": "كلوديوس",
+    "fr": "Claude",
+    "desc": "fourth Roman emperor (41–54)",
+    "sitelinks": 110,
+    "wiki_en": "Claudius",
+    "born": -10,
+    "died": 54,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1414",
+    "en": "Galba",
+    "ar": "غالبا",
+    "fr": "Galba",
+    "desc": "sixth Roman Emperor (68–69)",
+    "sitelinks": 92,
+    "wiki_en": "Galba",
+    "born": -3,
+    "died": 69,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1407",
+    "en": "Tiberius",
+    "ar": "طيباريوس",
+    "fr": "Tibère",
+    "desc": "second Roman Emperor from 14 to 37 AD",
+    "sitelinks": 120,
+    "wiki_en": "Tiberius",
+    "born": -42,
+    "died": 37,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1405",
+    "en": "Augustus",
+    "ar": "أغسطس قيصر",
+    "fr": "Auguste",
+    "desc": "first emperor of the Roman Empire and founder of the Julio-Claudian dynasty",
+    "sitelinks": 248,
+    "wiki_en": "Augustus",
+    "born": -63,
+    "died": 14,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1409",
+    "en": "Caligula",
+    "ar": "كاليغولا",
+    "fr": "Caligula",
+    "desc": "third Roman emperor (37–41)",
+    "sitelinks": 132,
+    "wiki_en": "Caligula",
+    "born": 12,
+    "died": 41,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1430",
+    "en": "Marcus Aurelius",
+    "ar": "ماركوس أوريليوس",
+    "fr": "Marc Aurèle",
+    "desc": "16th Roman Emperor from 161 to 180 and Stoic philosopher",
+    "sitelinks": 178,
+    "wiki_en": "Marcus Aurelius",
+    "born": 121,
+    "died": 180,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1433",
+    "en": "Lucius Verus",
+    "ar": "لوسيوس أورليوس فيروس",
+    "fr": "Lucius Verus",
+    "desc": "joint Roman Emperor with Marcus Aurelius (161–169)",
+    "sitelinks": 75,
+    "wiki_en": "Lucius Verus",
+    "born": 130,
+    "died": 169,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q201053",
+    "en": "Pescennius Niger",
+    "ar": "بيشينيوس نيجر",
+    "fr": "Pescennius Niger",
+    "desc": "Roman emperor (135-194)",
+    "sitelinks": 52,
+    "wiki_en": "Pescennius Niger",
+    "born": 135,
+    "died": 194,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1442",
+    "en": "Septimius Severus",
+    "ar": "سيبتيموس سيفيروس",
+    "fr": "Septime Sévère",
+    "desc": "Roman emperor from 193 to 211",
+    "sitelinks": 93,
+    "wiki_en": "Septimius Severus",
+    "born": 146,
+    "died": 211,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1417",
+    "en": "Vitellius",
+    "ar": "فيتليوس",
+    "fr": "Vitellius",
+    "desc": "eighth Roman Emperor (69)",
+    "sitelinks": 86,
+    "wiki_en": "Vitellius",
+    "born": 15,
+    "died": 69,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1782",
+    "en": "Gordian I",
+    "ar": "جورديان الأول",
+    "fr": "Gordien Ier",
+    "desc": "Roman Emperor",
+    "sitelinks": 69,
+    "wiki_en": "Gordian I",
+    "born": 159,
+    "died": 238,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q441706",
+    "en": "Annia Cornificia Faustina Minor",
+    "fr": "Annia Cornificia Faustina la jeune",
+    "desc": "Roman emperor Marcus Aurelius' daughter (160-212)",
+    "sitelinks": 15,
+    "wiki_en": "Annia Cornificia Faustina Minor",
+    "born": 160,
+    "died": 212,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1434",
+    "en": "Commodus",
+    "ar": "كومودوس",
+    "fr": "Commode",
+    "desc": "17th Roman Emperor (180–192)",
+    "sitelinks": 85,
+    "wiki_en": "Commodus",
+    "born": 161,
+    "died": 192,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1752",
+    "en": "Macrinus",
+    "ar": "ماكرينوس",
+    "fr": "Macrin",
+    "desc": "Roman emperor from 217 to 218",
+    "sitelinks": 80,
+    "wiki_en": "Macrinus",
+    "born": 164,
+    "died": 218,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1797",
+    "en": "Pupienus",
+    "ar": "بابينوس",
+    "fr": "Maxime Pupien",
+    "desc": "Roman Emperor",
+    "sitelinks": 65,
+    "wiki_en": "Pupienus",
+    "born": 170,
+    "died": 238,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1777",
+    "en": "Maximinus Thrax",
+    "ar": "مكسيمينوس ثراكس",
+    "fr": "Maximin Ier le Thrace",
+    "desc": "Roman Emperor (173-238)",
+    "sitelinks": 73,
+    "wiki_en": "Maximinus Thrax",
+    "born": 173,
+    "died": 238,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1805",
+    "en": "Balbinus",
+    "ar": "بلبنوس",
+    "fr": "Balbin",
+    "desc": "Roman Emperor (178-238)",
+    "sitelinks": 64,
+    "wiki_en": "Balbinus",
+    "born": 178,
+    "died": 238,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1446",
+    "en": "Caracalla",
+    "ar": "كاراكلا",
+    "fr": "Caracalla",
+    "desc": "Roman emperor from 198 to 217",
+    "sitelinks": 89,
+    "wiki_en": "Caracalla",
+    "born": 188,
+    "died": 217,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q183089",
+    "en": "Geta",
+    "ar": "غيتا",
+    "fr": "Publius Septimius Geta",
+    "desc": "Roman emperor from 209 to 211",
+    "sitelinks": 67,
+    "wiki_en": "Geta (emperor)",
+    "born": 189,
+    "died": 211,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1803",
+    "en": "Gordian II",
+    "ar": "كورديان الثاني",
+    "fr": "Gordien II",
+    "desc": "Roman Emperor in 238 AD",
+    "sitelinks": 63,
+    "wiki_en": "Gordian II",
+    "born": 190,
+    "died": 238,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q5517437",
+    "en": "Gaius Julius Alexion",
+    "ar": "جايوس يوليوس ألكسيون",
+    "fr": "Caius Julius Alexion",
+    "desc": "1st century Roman Client Priest King of Emesa",
+    "sitelinks": 5,
+    "wiki_en": "Gaius Julius Alexion",
+    "born": 20,
+    "died": 78,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q46750",
+    "en": "Valerian",
+    "ar": "فاليريان",
+    "fr": "Valérien",
+    "desc": "Roman emperor",
+    "sitelinks": 74,
+    "wiki_en": "Valerian (emperor)",
+    "born": 200,
+    "died": 260,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q177988",
+    "en": "Tacitus",
+    "ar": "ماركوس كلاوديوس تاسيتس",
+    "fr": "Marcus Claudius Tacite",
+    "desc": "Roman emperor from 275 to 276",
+    "sitelinks": 64,
+    "wiki_en": "Tacitus (emperor)",
+    "born": 200,
+    "died": 276,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q442570",
+    "en": "Silbannacus",
+    "fr": "Silbannacus",
+    "desc": "3rd century Roman emperor or usurper",
+    "sitelinks": 24,
+    "wiki_en": "Silbannacus",
+    "born": 200,
+    "died": 300,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q715237",
+    "en": "Sponsianus",
+    "fr": "Sponsianus",
+    "desc": "possible ancient Roman regional ruler/imperial usurper (probably in Dacia, circa 240s-260s) only known from a few Roman coins of disputed authenticity the first of which were found in Transylvania circa 1713",
+    "sitelinks": 24,
+    "wiki_en": "Sponsianus",
+    "born": 200,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1830",
+    "en": "Decius",
+    "ar": "دقيانوس",
+    "fr": "Dèce",
+    "desc": "Roman Emperor (201-251)",
+    "sitelinks": 79,
+    "wiki_en": "Decius",
+    "born": 201,
+    "died": 251,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1762",
+    "en": "Elagabalus",
+    "ar": "إيل جبل",
+    "fr": "Héliogabale",
+    "desc": "Roman Emperor (218-222)",
+    "sitelinks": 85,
+    "wiki_en": "Elagabalus",
+    "born": 203,
+    "died": 222,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1817",
+    "en": "Philip the Arab",
+    "ar": "فيليب العربي",
+    "fr": "Philippe l'Arabe",
+    "desc": "Roman Emperor (204-249)",
+    "sitelinks": 76,
+    "wiki_en": "Philip the Arab",
+    "born": 204,
+    "died": 249,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q171023",
+    "en": "Trebonianus Gallus",
+    "ar": "تريبونيانوس غالوس",
+    "fr": "Trébonien Galle",
+    "desc": "Roman Emperor from 251 to 253 (206-253)",
+    "sitelinks": 64,
+    "wiki_en": "Trebonianus Gallus",
+    "born": 206,
+    "died": 253,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q177980",
+    "en": "Aemilian",
+    "ar": "إميليانوس",
+    "fr": "Émilien",
+    "desc": "Roman emperor (207-253)",
+    "sitelinks": 65,
+    "wiki_en": "Aemilianus",
+    "born": 207,
+    "died": 253,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1769",
+    "en": "Severus Alexander",
+    "ar": "سيفيروس ألكسندر",
+    "fr": "Sévère Alexandre",
+    "desc": "Roman Emperor (208-235)",
+    "sitelinks": 81,
+    "wiki_en": "Severus Alexander",
+    "born": 208,
+    "died": 235,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q46840",
+    "en": "Diadumenian",
+    "ar": "ديادومينيان",
+    "fr": "Diaduménien",
+    "desc": "Roman emperor (218)",
+    "sitelinks": 60,
+    "wiki_en": "Diadumenian",
+    "born": 208,
+    "died": 218,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q46762",
+    "en": "Claudius Gothicus",
+    "ar": "كلاوديوس الثاني",
+    "fr": "Claude II le Gothique",
+    "desc": "Roman Emperor from 268 to 270 (213–270)",
+    "sitelinks": 70,
+    "wiki_en": "Claudius Gothicus",
+    "born": 214,
+    "died": 270,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q46780",
+    "en": "Aurelian",
+    "ar": "أوريليان",
+    "fr": "Aurélien",
+    "desc": "Roman Emperor (C.E.214-275)",
+    "sitelinks": 86,
+    "wiki_en": "Aurelian",
+    "born": 214,
+    "died": 275,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q104475",
+    "en": "Gallienus",
+    "ar": "غالينوس",
+    "fr": "Gallien",
+    "desc": "Roman emperor (218-268)",
+    "sitelinks": 68,
+    "wiki_en": "Gallienus",
+    "born": 218,
+    "died": 268,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q187004",
+    "en": "Carus",
+    "ar": "ماركوس أوريليوس كاروس",
+    "fr": "Carus",
+    "desc": "Roman emperor",
+    "sitelinks": 60,
+    "wiki_en": "Carus",
+    "born": 222,
+    "died": 283,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1812",
+    "en": "Gordian III",
+    "ar": "غورديان الثالث",
+    "fr": "Gordien III",
+    "desc": "Roman emperor (225-244)",
+    "sitelinks": 69,
+    "wiki_en": "Gordian III",
+    "born": 225,
+    "died": 244,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q273253",
+    "en": "Herennius Etruscus",
+    "ar": "هيرينيوس إيتروسكوس",
+    "fr": "Herennius Etruscus",
+    "desc": "Roman emperor (220-251)",
+    "sitelinks": 51,
+    "wiki_en": "Herennius Etruscus",
+    "born": 227,
+    "died": 251,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q185844",
+    "en": "Quintillus",
+    "ar": "قريطاليوس",
+    "fr": "Quintillus",
+    "desc": "Roman emperor (270)",
+    "sitelinks": 64,
+    "wiki_en": "Quintillus",
+    "born": 229,
+    "died": 270,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q46837",
+    "en": "Hostilian",
+    "ar": "هوستيليان",
+    "fr": "Hostilien",
+    "desc": "Roman emperor in 251",
+    "sitelinks": 57,
+    "wiki_en": "Hostilian",
+    "born": 230,
+    "died": 251,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q202222",
+    "en": "Volusian",
+    "ar": "فولوسيانوس",
+    "fr": "Volusien",
+    "desc": "3rd-century Roman emperor",
+    "sitelinks": 55,
+    "wiki_en": "Volusianus",
+    "born": 230,
+    "died": 253,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q187068",
+    "en": "Probus",
+    "ar": "بروبوس",
+    "fr": "Probus",
+    "desc": "3rd-century Roman Emperor (232-282)",
+    "sitelinks": 65,
+    "wiki_en": "Probus (emperor)",
+    "born": 232,
+    "died": 282,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q199946",
+    "en": "Florian",
+    "ar": "فلوريانوس",
+    "fr": "Florien",
+    "desc": "Roman emperor (276)",
+    "sitelinks": 59,
+    "wiki_en": "Florianus",
+    "born": 232,
+    "died": 276,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q318865",
+    "en": "Philippus II",
+    "ar": "فيليب الثاني",
+    "fr": "Philippe II",
+    "desc": "Roman emperor from 247-249",
+    "sitelinks": 37,
+    "wiki_en": "Philip II (Roman emperor)",
+    "born": 237,
+    "died": 249,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q46768",
+    "en": "Maximian",
+    "ar": "مكسيميانوس",
+    "fr": "Maximien Hercule",
+    "desc": "Roman emperor",
+    "sitelinks": 66,
+    "wiki_en": "Maximian",
+    "born": 240,
+    "died": 310,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q297494",
+    "en": "Saloninus",
+    "ar": "سالونينوس",
+    "fr": "Salonin",
+    "desc": "Roman nobleman and briefly emperor (c. 242 – 260)",
+    "sitelinks": 47,
+    "wiki_en": "Saloninus",
+    "born": 242,
+    "died": 260,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q131195",
+    "en": "Constantius Chlorus",
+    "ar": "قسطنطيوس كلوروس",
+    "fr": "Constance Chlore",
+    "desc": "Roman emperor (250-306)",
+    "sitelinks": 76,
+    "wiki_en": "Constantius Chlorus",
+    "born": 250,
+    "died": 306,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q172168",
+    "en": "Galerius",
+    "ar": "غاليريوس",
+    "fr": "Galère",
+    "desc": "Roman emperor (250-311)",
+    "sitelinks": 65,
+    "wiki_en": "Galerius",
+    "born": 250,
+    "died": 311,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q190097",
+    "en": "Carinus",
+    "ar": "كارينوس",
+    "fr": "Carin",
+    "desc": "Roman emperor from 283 to 285",
+    "sitelinks": 58,
+    "wiki_en": "Carinus",
+    "born": 250,
+    "died": 285,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q310442",
+    "en": "Marcus Aurelius Marius",
+    "ar": "ماركوس أوريليوس ماريوس",
+    "fr": "Marius",
+    "desc": "emperor of the Roman Gallic empire in 269",
+    "sitelinks": 35,
+    "wiki_en": "Marcus Aurelius Marius",
+    "born": 250,
+    "died": 269,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q333799",
+    "en": "Regalianus",
+    "fr": "Regalianus",
+    "desc": "Roman emperor or usurper (died 260/261)",
+    "sitelinks": 31,
+    "wiki_en": "Regalian",
+    "born": 250,
+    "died": 260,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q552224",
+    "en": "Valerian II",
+    "fr": "Valérien II",
+    "desc": "Roman emperor",
+    "sitelinks": 24,
+    "wiki_en": "Valerian II",
+    "born": 250,
+    "died": 257,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q2998633",
+    "en": "Tiberius Julius Cotys III",
+    "fr": "Cotys III du Bosphore",
+    "desc": "King of Roman client state Bosporus from 228 to 234",
+    "sitelinks": 10,
+    "wiki_en": "Tiberius Julius Cotys III",
+    "born": 250,
+    "died": 235,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q46821",
+    "en": "Numerian",
+    "ar": "نومريان",
+    "fr": "Numérien",
+    "desc": "Roman emperor (r. 283–284)",
+    "sitelinks": 55,
+    "wiki_en": "Numerian",
+    "born": 254,
+    "died": 284,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q189095",
+    "en": "Maximinus Daza",
+    "ar": "مكسيمينوس دايا",
+    "fr": "Maximin II Daïa",
+    "desc": "Roman emperor from 310 to 313",
+    "sitelinks": 57,
+    "wiki_en": "Maximinus Daza",
+    "born": 270,
+    "died": 313,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q8413",
+    "en": "Constantine the Great",
+    "ar": "قسطنطين العظيم",
+    "fr": "Constantin Ier",
+    "desc": "Roman emperor from 306 to 337 and first to convert to Christianity (272–337)",
+    "sitelinks": 161,
+    "wiki_en": "Constantine the Great",
+    "born": 272,
+    "died": 337,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q182070",
+    "en": "Maxentius",
+    "ar": "مكسنتيوس",
+    "fr": "Maxence",
+    "desc": "Roman emperor (r. 306–312)",
+    "sitelinks": 64,
+    "wiki_en": "Maxentius",
+    "born": 278,
+    "died": 312,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1424",
+    "en": "Nerva",
+    "ar": "نارواس",
+    "fr": "Nerva",
+    "desc": "12th Roman Emperor (96–98)",
+    "sitelinks": 84,
+    "wiki_en": "Nerva",
+    "born": 30,
+    "died": 98,
+    "linked_by": "description"
+   },
+   {
     "id": "Q380788",
     "en": "Aelianus",
     "fr": "Pomponius Élien",
@@ -111428,6 +113627,182 @@
     "position_id": "Q11161560",
     "born": 300,
     "died": 286
+   },
+   {
+    "id": "Q46814",
+    "en": "Severus",
+    "ar": "فاليريوس سيفيروس",
+    "fr": "Sévère",
+    "desc": "early 4th century Roman emperor",
+    "sitelinks": 58,
+    "wiki_en": "Severus II",
+    "born": 300,
+    "died": 307,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q311274",
+    "en": "Valerius Valens",
+    "fr": "Valerius Valens",
+    "desc": "Roman emperor from 316 to 317",
+    "sitelinks": 39,
+    "wiki_en": "Valerius Valens",
+    "born": 300,
+    "died": 317,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q333770",
+    "en": "Victorinus",
+    "ar": "فكتورينوس",
+    "fr": "Victorin",
+    "desc": "Roman emperor in Gaul from 268/269 to 270/271",
+    "sitelinks": 34,
+    "wiki_en": "Victorinus",
+    "born": 300,
+    "died": 271,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q454317",
+    "en": "Amandus",
+    "fr": "Amandus",
+    "desc": "rebel against Roman emperor Diocletian in 285 AD",
+    "sitelinks": 7,
+    "wiki_en": "Amandus (rebel)",
+    "born": 300,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q511623",
+    "en": "Maternus of Cologne",
+    "fr": "Materne de Cologne",
+    "desc": "Roman-Catholic saint and Bishop and founder of the diocese of Tongeren.",
+    "sitelinks": 16,
+    "wiki_en": "Maternus of Cologne",
+    "born": 300,
+    "died": 328,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q579522",
+    "en": "Achilleus",
+    "ar": "أوريليوس أخيليوس",
+    "fr": "Achilleus",
+    "desc": "rebel against the Roman emperor Diocletian in Egypt in 297 AD",
+    "sitelinks": 15,
+    "wiki_en": "Aurelius Achilleus",
+    "born": 300,
+    "died": 298,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q46734",
+    "en": "Constantine II",
+    "ar": "قسطنطين الثاني",
+    "fr": "Constantin II",
+    "desc": "Roman emperor (316-340)",
+    "sitelinks": 68,
+    "wiki_en": "Constantine II (emperor)",
+    "born": 316,
+    "died": 340,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q46418",
+    "en": "Constantius II",
+    "ar": "قنسطانطيوس الثاني",
+    "fr": "Constance II",
+    "desc": "Roman emperor (317-361)",
+    "sitelinks": 76,
+    "wiki_en": "Constantius II",
+    "born": 317,
+    "died": 361,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1416",
+    "en": "Otho",
+    "ar": "أوثو",
+    "fr": "Othon",
+    "desc": "seventh Roman Emperor (69)",
+    "sitelinks": 87,
+    "wiki_en": "Otho",
+    "born": 32,
+    "died": 69,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q185538",
+    "en": "Constans",
+    "ar": "قنسطنس",
+    "fr": "Constant Ier",
+    "desc": "Roman emperor from 337 to 350",
+    "sitelinks": 58,
+    "wiki_en": "Constans",
+    "born": 320,
+    "died": 350,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q46720",
+    "en": "Valentinian I",
+    "ar": "فالنتينيان الأول",
+    "fr": "Valentinien Ier",
+    "desc": "Roman emperor from 364 to 375",
+    "sitelinks": 74,
+    "wiki_en": "Valentinian I",
+    "born": 321,
+    "died": 375,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q352506",
+    "en": "Constantius Gallus",
+    "ar": "قنسطانطيوس غالوس",
+    "fr": "Constantius Gallus",
+    "desc": "Junior Roman emperor from 351 to 354",
+    "sitelinks": 33,
+    "wiki_en": "Constantius Gallus",
+    "born": 325,
+    "died": 354,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q172471",
+    "en": "Valens",
+    "ar": "فالنس",
+    "fr": "Valens",
+    "desc": "Roman emperor from 364 to 378",
+    "sitelinks": 71,
+    "wiki_en": "Valens",
+    "born": 328,
+    "died": 378,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q33941",
+    "en": "Julian",
+    "ar": "يوليان المرتد",
+    "fr": "Julien",
+    "desc": "last Pagan Roman emperor, reigned 361 to 363",
+    "sitelinks": 94,
+    "wiki_en": "Julian (emperor)",
+    "born": 331,
+    "died": 363,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q34074",
+    "en": "Jovian",
+    "ar": "جوفيان",
+    "fr": "Jovien",
+    "desc": "Roman emperor from 363 to 364",
+    "sitelinks": 64,
+    "wiki_en": "Jovian (emperor)",
+    "born": 331,
+    "died": 364,
+    "linked_by": "description"
    },
    {
     "id": "Q211396",
@@ -111443,6 +113818,126 @@
     "died": 388
    },
    {
+    "id": "Q46696",
+    "en": "Theodosius I",
+    "ar": "ثيودوسيوس الأول",
+    "fr": "Théodose Ier",
+    "desc": "Roman emperor from 379 to 395",
+    "sitelinks": 95,
+    "wiki_en": "Theodosius I",
+    "born": 347,
+    "died": 395,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q189108",
+    "en": "Gratian",
+    "ar": "جراتيان",
+    "fr": "Gratien",
+    "desc": "Roman emperor from 367 to 383",
+    "sitelinks": 61,
+    "wiki_en": "Gratian",
+    "born": 359,
+    "died": 383,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1413",
+    "en": "Nero",
+    "ar": "نيرون",
+    "fr": "Néron",
+    "desc": "fifth and last Roman Emperor of Julio-Claudian dynasty (54–68)",
+    "sitelinks": 138,
+    "wiki_en": "Nero",
+    "born": 37,
+    "died": 68,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q201905",
+    "en": "Constantius III",
+    "ar": "قسطنطينيوس الثالث",
+    "fr": "Constance III",
+    "desc": "Western Roman Emperor (370-421)",
+    "sitelinks": 55,
+    "wiki_en": "Constantius III",
+    "born": 370,
+    "died": 421,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q46846",
+    "en": "Valentinian II",
+    "ar": "فالنتينيان الثاني",
+    "fr": "Valentinien II",
+    "desc": "Roman emperor from 375 to 392",
+    "sitelinks": 56,
+    "wiki_en": "Valentinian II",
+    "born": 371,
+    "died": 392,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q159369",
+    "en": "Arcadius",
+    "ar": "آركاديوس",
+    "fr": "Arcadius",
+    "desc": "Roman Emperor from 395–408 (377–408)",
+    "sitelinks": 74,
+    "wiki_en": "Arcadius",
+    "born": 377,
+    "died": 408,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q159798",
+    "en": "Honorius",
+    "ar": "هونوريوس",
+    "fr": "Flavius Honorius",
+    "desc": "4th and 5th-century Roman emperor",
+    "sitelinks": 76,
+    "wiki_en": "Honorius",
+    "born": 384,
+    "died": 423,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1421",
+    "en": "Titus",
+    "ar": "طيطوس",
+    "fr": "Titus",
+    "desc": "tenth Roman Emperor (79–81)",
+    "sitelinks": 103,
+    "wiki_en": "Titus",
+    "born": 39,
+    "died": 81,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q203198",
+    "en": "Avitus",
+    "ar": "أفيتوس",
+    "fr": "Eparchus Avitus",
+    "desc": "Roman Emperor (455–456) (395-457)",
+    "sitelinks": 57,
+    "wiki_en": "Avitus",
+    "born": 395,
+    "died": 457,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q191940",
+    "en": "Petronius Maximus",
+    "ar": "بيترونيوس مكسيموس",
+    "fr": "Pétrone Maxime",
+    "desc": "5th century western Roman emperor (396-455)",
+    "sitelinks": 57,
+    "wiki_en": "Petronius Maximus",
+    "born": 396,
+    "died": 455,
+    "linked_by": "description"
+   },
+   {
     "id": "Q531014",
     "en": "Firmus",
     "ar": "فرموس",
@@ -111454,6 +113949,239 @@
     "position_id": "Q11161560",
     "born": 400,
     "died": 375
+   },
+   {
+    "id": "Q209793",
+    "en": "Constantine III",
+    "ar": "قسطنطين الثالث",
+    "fr": "Constantin III",
+    "desc": "Western Roman Emperor from 407 to 411",
+    "sitelinks": 47,
+    "wiki_en": "Constantine III (Western Roman emperor)",
+    "born": 400,
+    "died": 411,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q255143",
+    "en": "Gratian",
+    "fr": "Gratien",
+    "desc": "Roman usurper who was proclaimed emperor in 406 in Roman Britain",
+    "sitelinks": 17,
+    "wiki_en": "Gratian (usurper)",
+    "born": 400,
+    "died": 407,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q255453",
+    "en": "Marcus",
+    "fr": "Marcus",
+    "desc": "Roman usurper who was proclaimed emperor in 406 in Roman Britain",
+    "sitelinks": 17,
+    "wiki_en": "Marcus (usurper)",
+    "born": 400,
+    "died": 406,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q507675",
+    "en": "Flavius Victor",
+    "fr": "Flavius Victor",
+    "desc": "emperor of the Western Roman Empire",
+    "sitelinks": 27,
+    "wiki_en": "Victor (emperor)",
+    "born": 400,
+    "died": 388,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q560559",
+    "en": "Constans II",
+    "ar": "قسطنطين الثاني (ابن قسطنطين الثالث)",
+    "fr": "Constant",
+    "desc": "Western Roman Emperor from 409 to 411",
+    "sitelinks": 29,
+    "wiki_en": "Constans II (son of Constantine III)",
+    "born": 400,
+    "died": 411,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q183776",
+    "en": "Leo I",
+    "ar": "لاون الأول",
+    "fr": "Léon Ier",
+    "desc": "Eastern Roman emperor from 457 to 474",
+    "sitelinks": 60,
+    "wiki_en": "Leo I (emperor)",
+    "born": 401,
+    "died": 474,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q170026",
+    "en": "Valentinian III",
+    "ar": "فالنتينيان الثالث",
+    "fr": "Valentinien III",
+    "desc": "emperor of the Western Roman Empire (419-455)",
+    "sitelinks": 67,
+    "wiki_en": "Valentinian III",
+    "born": 419,
+    "died": 455,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q191956",
+    "en": "Majorian",
+    "ar": "ماجوريان",
+    "fr": "Majorien",
+    "desc": "Western Roman Emperor (420-461)",
+    "sitelinks": 61,
+    "wiki_en": "Majorian",
+    "born": 420,
+    "died": 461,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q207121",
+    "en": "Libius Severus",
+    "ar": "ليبيوس سيفيروس",
+    "fr": "Libius Severus",
+    "desc": "Western Roman Emperor (420-465)",
+    "sitelinks": 52,
+    "wiki_en": "Libius Severus",
+    "born": 420,
+    "died": 465,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q211772",
+    "en": "Anthemius",
+    "ar": "أنثيميوس",
+    "fr": "Anthémius",
+    "desc": "Western Roman Emperor from 467 to 472 (420-472)",
+    "sitelinks": 54,
+    "wiki_en": "Anthemius",
+    "born": 420,
+    "died": 472,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q103860",
+    "en": "Julius Nepos",
+    "ar": "يوليوس نيبوس",
+    "fr": "Julius Nepos",
+    "desc": "Roman emperor (430-480)",
+    "sitelinks": 71,
+    "wiki_en": "Julius Nepos",
+    "born": 430,
+    "died": 480,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q336937",
+    "en": "Aegidius",
+    "fr": "Ægidius",
+    "desc": "Gallo-Roman general and ruler of the short-lived Kingdom of Soissons from 461 to 465",
+    "sitelinks": 33,
+    "wiki_en": "Aegidius",
+    "born": 450,
+    "died": 464,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q130601",
+    "en": "Romulus Augustus",
+    "ar": "رومولوس أوغستولوس",
+    "fr": "Romulus Augustule",
+    "desc": "last emperor of the Western Roman Empire (475–476)",
+    "sitelinks": 86,
+    "wiki_en": "Romulus Augustulus",
+    "born": 462,
+    "died": 510,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1639311",
+    "en": "Sohaemus of Emesa",
+    "ar": "سهيموس الإيمساني",
+    "fr": "Sohaemus d'Émèse",
+    "desc": "Roman Client Priest King of the Emesan kingdom (ruled AD 54-73)",
+    "sitelinks": 13,
+    "wiki_en": "Sohaemus of Emesa",
+    "born": 50,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q3624250",
+    "en": "Gaius Julius Alexander",
+    "fr": "Caius Julius Alexander",
+    "desc": "king of Cilicia and Roman consul",
+    "sitelinks": 6,
+    "wiki_en": "Gaius Julius Alexander",
+    "born": 50,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q193056",
+    "en": "Basiliscus",
+    "ar": "باسيليسكيوس",
+    "fr": "Basiliscus",
+    "desc": "Eastern Roman Emperor from 475 to 476 († 476)",
+    "sitelinks": 56,
+    "wiki_en": "Basiliscus",
+    "born": 500,
+    "died": 476,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q193678",
+    "en": "Olybrius",
+    "ar": "أوليبريوس",
+    "fr": "Olybrius",
+    "desc": "5th-century Western Roman Emperor",
+    "sitelinks": 53,
+    "wiki_en": "Olybrius",
+    "born": 500,
+    "died": 472,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1423",
+    "en": "Domitian",
+    "ar": "دومطيانوس",
+    "fr": "Domitien",
+    "desc": "11th Roman Emperor (81–96)",
+    "sitelinks": 99,
+    "wiki_en": "Domitian",
+    "born": 51,
+    "died": 96,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1425",
+    "en": "Trajan",
+    "ar": "طريانوس",
+    "fr": "Trajan",
+    "desc": "13th Roman Emperor (98–117)",
+    "sitelinks": 116,
+    "wiki_en": "Trajan",
+    "born": 53,
+    "died": 117,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1427",
+    "en": "Hadrian",
+    "ar": "هادريان",
+    "fr": "Hadrien",
+    "desc": "14th Roman Emperor (117–138)",
+    "sitelinks": 113,
+    "wiki_en": "Hadrian",
+    "born": 76,
+    "died": 138,
+    "linked_by": "description"
    },
    {
     "id": "Q232716",
@@ -111469,6 +114197,30 @@
     "died": 136
    },
    {
+    "id": "Q1429",
+    "en": "Antoninus Pius",
+    "ar": "أنطونيوس بيوس",
+    "fr": "Antonin le Pieux",
+    "desc": "15th Roman Emperor (138–161)",
+    "sitelinks": 94,
+    "wiki_en": "Antoninus Pius",
+    "born": 86,
+    "died": 161,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1419",
+    "en": "Vespasian",
+    "ar": "إسفسيانوس",
+    "fr": "Vespasien",
+    "desc": "ninth Roman Emperor and founder of the Flavian dynasty (69–79)",
+    "sitelinks": 114,
+    "wiki_en": "Vespasian",
+    "born": 9,
+    "died": 79,
+    "linked_by": "description"
+   },
+   {
     "id": "Q578338",
     "en": "Calocaerus",
     "fr": "Calocaerus",
@@ -111478,6 +114230,33 @@
     "position": "Roman usurper",
     "position_id": "Q11161560",
     "died": 334
+   },
+   {
+    "id": "Q314828",
+    "en": "Vetranio",
+    "fr": "Vétranion",
+    "desc": "Roman emperor",
+    "sitelinks": 42,
+    "wiki_en": "Vetranio",
+    "died": 356,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q884904",
+    "en": "Valentinus",
+    "fr": "Valentinus",
+    "desc": "Roman usurper against Emperor Valentinian I",
+    "sitelinks": 6,
+    "wiki_en": "Valentinus (rebel)",
+    "died": 368,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q141943192",
+    "en": "Sohaemus of Armenia",
+    "desc": "king of Armenia, Roman senator and consul from the Emesene dynasty",
+    "sitelinks": 0,
+    "linked_by": "description"
    }
   ]
  },
@@ -111944,6 +114723,233 @@
     "end": "+1342-00-00T00:00:00Z",
     "born": 1300,
     "died": 1342
+   },
+   {
+    "id": "Q250140",
+    "en": "Andronikos I of Trebizond",
+    "ar": "أندرونيكوس الأول من طرابزون",
+    "fr": "Andronic Ier Gidos",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 29,
+    "wiki_en": "Andronikos I of Trebizond",
+    "born": 1101,
+    "died": 1235,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q314442",
+    "en": "Alexios I of Trebizond",
+    "ar": "ألكسيوس الأول من طرابزون",
+    "fr": "Alexis Ier de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 35,
+    "wiki_en": "Alexios I of Trebizond",
+    "born": 1182,
+    "died": 1222,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q447439",
+    "en": "David I of Trebizond",
+    "ar": "ديفيد الأول من طرابزون",
+    "fr": "David Ier de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 23,
+    "wiki_en": "David Komnenos",
+    "born": 1184,
+    "died": 1212,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q303302",
+    "en": "John I of Trebizond",
+    "ar": "يوحنا الأول من طرابزون",
+    "fr": "Jean Ier de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 32,
+    "wiki_en": "John I of Trebizond",
+    "born": 1214,
+    "died": 1238,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q366036",
+    "en": "Manuel I of Trebizond",
+    "ar": "مانويل الأول من طرابزون",
+    "fr": "Manuel Ier de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 33,
+    "wiki_en": "Manuel I of Trebizond",
+    "born": 1218,
+    "died": 1263,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q452010",
+    "en": "Andronikos II of Trebizond",
+    "ar": "أندرونيكوس الثاني الطرابزوني",
+    "fr": "Andronic II de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 29,
+    "wiki_en": "Andronikos II of Trebizond",
+    "born": 1240,
+    "died": 1266,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q452001",
+    "en": "George, Emperor of Trebizond",
+    "ar": "جورج من طرابزون",
+    "fr": "Georges Ier de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 29,
+    "wiki_en": "George, Emperor of Trebizond",
+    "born": 1255,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q452041",
+    "en": "John II of Trebizond",
+    "ar": "يوحنا الثاني الطرابزوني",
+    "fr": "Jean II de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 28,
+    "wiki_en": "John II of Trebizond",
+    "born": 1262,
+    "died": 1297,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q365710",
+    "en": "Alexios II of Trebizond",
+    "ar": "ألكسيوس الثاني الطربزوني",
+    "fr": "Alexis II de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 29,
+    "wiki_en": "Alexios II of Trebizond",
+    "born": 1283,
+    "died": 1330,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1240084",
+    "en": "Michael of Trebizond",
+    "ar": "ميخائيل الطربزوني",
+    "fr": "Michel Ier de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 26,
+    "wiki_en": "Michael of Trebizond",
+    "born": 1285,
+    "died": 1355,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q365659",
+    "en": "Andronikos III of Trebizond",
+    "ar": "أندرونيكوس الثالث الطربزوني",
+    "fr": "Andronic III de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 28,
+    "wiki_en": "Andronikos III of Trebizond",
+    "born": 1310,
+    "died": 1332,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q472224",
+    "en": "Basil of Trebizond",
+    "ar": "باسيل الطربزوني",
+    "fr": "Basile Ier de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 29,
+    "wiki_en": "Basil of Trebizond",
+    "born": 1315,
+    "died": 1340,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q729502",
+    "en": "John III of Trebizond",
+    "ar": "يوحنا الثالث الطرابزوني",
+    "fr": "Jean III de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 25,
+    "wiki_en": "John III of Trebizond",
+    "born": 1321,
+    "died": 1362,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q433712",
+    "en": "Manuel II of Trebizond",
+    "ar": "مانويل الثاني الطربزوني",
+    "fr": "Manuel II de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 29,
+    "wiki_en": "Manuel II of Trebizond",
+    "born": 1324,
+    "died": 1333,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q537742",
+    "en": "Alexios III of Trebizond",
+    "ar": "ألكسيوس الثالث الطربزوني",
+    "fr": "Alexis III de Trébizonde",
+    "desc": "emperor of Trebizond",
+    "sitelinks": 26,
+    "wiki_en": "Alexios III of Trebizond",
+    "born": 1338,
+    "died": 1390,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q682194",
+    "en": "Manuel III of Trebizond",
+    "ar": "مانويل الثالث من طرابزون",
+    "fr": "Manuel III de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 24,
+    "wiki_en": "Manuel III of Trebizond",
+    "born": 1364,
+    "died": 1417,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q709495",
+    "en": "Alexios IV of Trebizond",
+    "ar": "ألكسيوس الرابع الطربزوني",
+    "fr": "Alexis IV de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 25,
+    "wiki_en": "Alexios IV of Trebizond",
+    "born": 1379,
+    "died": 1429,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q536820",
+    "en": "John IV of Trebizond",
+    "ar": "يوحنا الرابع الطربزوني",
+    "fr": "Jean IV de Trébizonde",
+    "desc": "Emperor of Trebizond",
+    "sitelinks": 30,
+    "wiki_en": "John IV of Trebizond",
+    "born": 1404,
+    "died": 1460,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q503069",
+    "en": "David II of Trebizond",
+    "ar": "داود الطربزوني",
+    "fr": "David II de Trébizonde",
+    "desc": "last Emperor of Trebizond",
+    "sitelinks": 35,
+    "wiki_en": "David of Trebizond",
+    "born": 1408,
+    "died": 1463,
+    "linked_by": "description"
    }
   ]
  },
@@ -112971,6 +115977,126 @@
     "died": 1097
    },
    {
+    "id": "Q200193",
+    "en": "Alp Arslan",
+    "ar": "ألب أرسلان",
+    "fr": "Alp Arslan",
+    "desc": "second sultan of the Seljuk Empire (1063–1072)",
+    "sitelinks": 68,
+    "wiki_en": "Alp Arslan",
+    "born": 1029,
+    "died": 1072,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q730338",
+    "en": "Suleiman ibn Qutulmish",
+    "ar": "سليمان بن قتلمش",
+    "fr": "Suleiman Ier",
+    "desc": "Sultan of Rum",
+    "sitelinks": 36,
+    "wiki_en": "Suleiman ibn Qutalmish",
+    "born": 1041,
+    "died": 1086,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q311482",
+    "en": "Malik-Shah I",
+    "ar": "جلال الدولة ملك شاه",
+    "fr": "Malik Chah Ier",
+    "desc": "During his rule as the Sultan of the Seljuk Empire from 1072 to 1092, Sultan Malik-Shah I played a crucial role in the history of medieval Islam.",
+    "sitelinks": 57,
+    "wiki_en": "Malik-Shah I",
+    "born": 1055,
+    "died": 1092,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q512593",
+    "en": "Tutush I",
+    "ar": "تتش بن ألب أرسلان",
+    "fr": "Tutuş",
+    "desc": "Sultan of Aleppo",
+    "sitelinks": 26,
+    "wiki_en": "Tutush I",
+    "born": 1066,
+    "died": 1095,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q345544",
+    "en": "Kilij Arslan I",
+    "ar": "قلج أرسلان الأول",
+    "fr": "Kılıç Arslan Ier",
+    "desc": "Seljuk sultan (1079–1107)",
+    "sitelinks": 39,
+    "wiki_en": "Kilij Arslan I",
+    "born": 1079,
+    "died": 1107,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q387011",
+    "en": "Barkiyaruq",
+    "ar": "بركياروق بن ملكشاه",
+    "fr": "Barkyaruq",
+    "desc": "The fourth sultan of the Seljuk Empire (1094–1105)",
+    "sitelinks": 37,
+    "wiki_en": "Berkyaruq",
+    "born": 1079,
+    "died": 1104,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1296751",
+    "en": "Muhammad I Tapar",
+    "ar": "محمد بن ملكشاه",
+    "fr": "Muhammad Ier",
+    "desc": "The fifth Sultan of the Seljuk Empire (1105–1118)",
+    "sitelinks": 30,
+    "wiki_en": "Muhammad I Tapar",
+    "born": 1082,
+    "died": 1118,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q337506",
+    "en": "Ahmad Sanjar",
+    "ar": "أحمد سنجر",
+    "fr": "Ahmad Sanjar",
+    "desc": "Seljuk sultan (1097–1157)",
+    "sitelinks": 47,
+    "wiki_en": "Ahmad Sanjar",
+    "born": 1084,
+    "died": 1157,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1252100",
+    "en": "Mahmud I of Great Seljuk",
+    "ar": "محمود بن ملكشاه",
+    "fr": "Mahmud Ier",
+    "desc": "nominal seljuk Sultan (1092–1094)",
+    "sitelinks": 29,
+    "wiki_en": "Mahmud I (Seljuk sultan)",
+    "born": 1088,
+    "died": 1094,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q1378402",
+    "en": "Malik-Shah II",
+    "ar": "ملكشاه الثاني بن بركياروق",
+    "fr": "Malik Shah II",
+    "desc": "The temporary ruler of the Seljuk Empire (1105)",
+    "sitelinks": 23,
+    "wiki_en": "Malik-Shah II",
+    "born": 1099,
+    "died": 1105,
+    "linked_by": "description"
+   },
+   {
     "id": "Q2859106",
     "en": "Aq Sunqur al-Bursuqi",
     "ar": "آق سنقر البرسقي",
@@ -112982,6 +116108,126 @@
     "position_id": "Q3817148",
     "born": 1100,
     "died": 1126
+   },
+   {
+    "id": "Q1658770",
+    "en": "Mahmud II of Great Seljuq",
+    "ar": "محمود بن محمد بن ملكشاه",
+    "fr": "Mahmud II",
+    "desc": "The sixth and last Sultan of the Seljuk Empire (1118–1131)",
+    "sitelinks": 25,
+    "wiki_en": "Mahmud II (Seljuk sultan)",
+    "born": 1104,
+    "died": 1131,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q981706",
+    "en": "Ghiyath ad-Din Mas'ud",
+    "ar": "مسعود بن محمد بن ملكشاه",
+    "fr": "Ghiyath ad-Din Mas'ud",
+    "desc": "Seljuk sultan (1134–1152)",
+    "sitelinks": 15,
+    "wiki_en": "Ghiyath ad-Din Mas'ud",
+    "born": 1109,
+    "died": 1152,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q3530371",
+    "en": "Toghrul II",
+    "ar": "طغرل الثاني",
+    "fr": "Toghrul II",
+    "desc": "Seljuk sultan (1132–1134)",
+    "sitelinks": 16,
+    "wiki_en": "Tughril II",
+    "born": 1109,
+    "died": 1134,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q21932460",
+    "en": "Suleiman-Shah",
+    "ar": "سليمان شاه بن محمد",
+    "fr": "Suleiman-Shah",
+    "desc": "Seljuk sultan",
+    "sitelinks": 11,
+    "wiki_en": "Suleiman of the Seljuk Empire",
+    "born": 1117,
+    "died": 1161,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q3104911",
+    "en": "Daud I ibn Mahmud",
+    "ar": "داود بن محمود السلجوقي",
+    "fr": "Ghiyath ad-Din Dawud",
+    "desc": "Seljuk sultan (1131–1132)",
+    "sitelinks": 13,
+    "wiki_en": "Dawud (Seljuk sultan)",
+    "born": 1120,
+    "died": 1143,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q11937804",
+    "en": "Muhammad II of Great Seljuq",
+    "ar": "محمد الثاني بن محمود",
+    "fr": "Muhammad II ibn Mahmud",
+    "desc": "Seljuk sultan",
+    "sitelinks": 13,
+    "wiki_en": "Muhammad II ibn Mahmud",
+    "born": 1128,
+    "died": 1159,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q16201172",
+    "en": "Malik-Shah III",
+    "ar": "ملكشاه الثالث",
+    "fr": "Malik Shah III",
+    "desc": "Seljuk Sultan (1152–1153)",
+    "sitelinks": 12,
+    "wiki_en": "Malik-Shah III",
+    "born": 1128,
+    "died": 1160,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q28478392",
+    "en": "Arslan-Shah",
+    "ar": "أرسلان شاه",
+    "fr": "Mu'izz ad-Din Arslan II",
+    "desc": "Seljuk sultan (r. 1160–1177)",
+    "sitelinks": 14,
+    "wiki_en": "Arslan-Shah",
+    "born": 1133,
+    "died": 1176,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q280697",
+    "en": "Toghrul III",
+    "ar": "طغرل الثالث",
+    "fr": "Toghrul III",
+    "desc": "the last Seljuk Sultan (1192–1193)",
+    "sitelinks": 19,
+    "wiki_en": "Tughril III",
+    "born": 1169,
+    "died": 1194,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q144565",
+    "en": "Tughril I",
+    "ar": "طغرل بك",
+    "fr": "Toghrul Ier Beg",
+    "desc": "Founder of the Seljuk Empire (1037–1063)",
+    "sitelinks": 55,
+    "wiki_en": "Tughril I",
+    "born": 990,
+    "died": 1063,
+    "linked_by": "description"
    },
    {
     "id": "Q11910188",
@@ -114620,7 +117866,91 @@
  },
  "Q373189": {
   "state": "Bithynia",
-  "rulers": []
+  "rulers": [
+   {
+    "id": "Q315480",
+    "en": "Nicomedes IV of Bithynia",
+    "fr": "Nicomède IV",
+    "desc": "king of Bithynia",
+    "sitelinks": 33,
+    "wiki_en": "Nicomedes IV of Bithynia",
+    "born": -200,
+    "died": -74,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q353702",
+    "en": "Nicomedes III of Bithynia",
+    "fr": "Nicomède III",
+    "desc": "King of Bithynia",
+    "sitelinks": 29,
+    "wiki_en": "Nicomedes III of Bithynia",
+    "born": -200,
+    "died": -160,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q465838",
+    "en": "Nicomedes II of Bithynia",
+    "fr": "Nicomède II",
+    "desc": "king of Bithynia",
+    "sitelinks": 25,
+    "wiki_en": "Nicomedes II of Bithynia",
+    "born": -200,
+    "died": -160,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q372361",
+    "en": "Prusias I of Bithynia",
+    "fr": "Prusias Ier",
+    "desc": "king of Bithynia",
+    "sitelinks": 31,
+    "wiki_en": "Prusias I of Bithynia",
+    "born": -300,
+    "died": -182,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q198293",
+    "en": "Ziaelas of Bithynia",
+    "fr": "Zélas",
+    "desc": "King of Bithynia",
+    "sitelinks": 18,
+    "wiki_en": "Ziaelas of Bithynia",
+    "born": -300,
+    "died": -228,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q359222",
+    "en": "Prusias II of Bithynia",
+    "fr": "Prusias II",
+    "desc": "Bithynian king",
+    "sitelinks": 25,
+    "wiki_en": "Prusias II of Bithynia",
+    "born": -300,
+    "died": -149,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q28836567",
+    "en": "Prusias III",
+    "fr": "Prusias III",
+    "desc": "king of Bithynia",
+    "sitelinks": 2,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q2499623",
+    "en": "Socrates Chrestus",
+    "fr": "Socratès Chrestos",
+    "desc": "Greek prince and king of Bithynia",
+    "sitelinks": 15,
+    "wiki_en": "Socrates Chrestus",
+    "linked_by": "description"
+   }
+  ]
  },
  "family:Q827510": {
   "state": "Racoviță",
@@ -115288,6 +118618,37 @@
     "start": "+1422-00-00T00:00:00Z",
     "end": "+1435-00-00T00:00:00Z",
     "born": 1400
+   },
+   {
+    "id": "Q374468",
+    "en": "Uzun Hassan",
+    "ar": "أوزون حسن",
+    "fr": "Ouzoun Hassan",
+    "desc": "greatest shah of the Turkoman Aq Qoyunlu dynasty (r. 1453–1478)",
+    "sitelinks": 41,
+    "wiki_en": "Uzun Hasan",
+    "born": 1423,
+    "died": 1478,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q134571036",
+    "en": "Hamza Bey Bayandur",
+    "ar": "حمزة بيك بيندر",
+    "fr": "Hamza Bey Bayandur",
+    "sitelinks": 5,
+    "wiki_en": "Hamza Bey Bayandur",
+    "linked_by": "description"
+   },
+   {
+    "id": "Q12838327",
+    "en": "Ali bin Qara Yoluq Osman",
+    "ar": "علي بن قرة يولوق عثمان",
+    "desc": "ruler of the Aq Qoyunlu",
+    "sitelinks": 15,
+    "wiki_en": "Ali Aq Qoyunlu",
+    "died": 1444,
+    "linked_by": "description"
    }
   ]
  },
@@ -116225,6 +119586,1043 @@
     "sitelinks": 1,
     "born": 1500,
     "died": 1514
+   }
+  ]
+ },
+ "region:Q23725": {
+  "state": "Byzantium",
+  "rulers": [
+   {
+    "id": "Q41635",
+    "en": "Konstantinos V",
+    "ar": "قسطنطين الخامس",
+    "fr": "Constantin V",
+    "desc": "emperor of Byzantium",
+    "sitelinks": 59,
+    "wiki_en": "Constantine V",
+    "born": 718,
+    "died": 775,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q4496560": {
+  "state": "Hatti",
+  "rulers": [
+   {
+    "id": "Q268887",
+    "en": "Puduhepa",
+    "ar": "بودوخيبا",
+    "fr": "Puduhepa",
+    "desc": "Hittite queen",
+    "sitelinks": 24,
+    "wiki_en": "Puduḫepa",
+    "born": -1289,
+    "died": -1300,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q278756",
+    "en": "Arnuwanda III",
+    "fr": "Arnuwanda III",
+    "desc": "King of the Hittite empire",
+    "sitelinks": 29,
+    "wiki_en": "Arnuwanda III",
+    "born": -1300,
+    "died": -1207,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q297588",
+    "en": "Hattusili III",
+    "ar": "خاتوشيلي الثالث",
+    "fr": "Hattushili III",
+    "desc": "Hittite king",
+    "sitelinks": 40,
+    "wiki_en": "Ḫattušili III",
+    "born": -1300,
+    "died": -1300,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q314361",
+    "en": "Tudhaliya IV",
+    "fr": "Tudhaliya IV",
+    "desc": "Hittite King",
+    "sitelinks": 32,
+    "wiki_en": "Tudḫaliya IV",
+    "born": -1300,
+    "died": -1300,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q316078",
+    "en": "Suppiluliuma II",
+    "fr": "Suppiluliuma II",
+    "desc": "Hittite king",
+    "sitelinks": 37,
+    "wiki_en": "Šuppiluliuma II",
+    "born": -1300,
+    "died": -1200,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q579727",
+    "en": "Hattusili II",
+    "fr": "Hattushili II",
+    "desc": "Hittite king",
+    "sitelinks": 25,
+    "wiki_en": "Ḫattušili II",
+    "born": -1350,
+    "died": -1400,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q355656",
+    "en": "Tudhaliya II",
+    "ar": "تودخاليا الثاني",
+    "fr": "Tudhaliya II",
+    "desc": "Hittite king",
+    "sitelinks": 25,
+    "wiki_en": "Tudhaliya II",
+    "born": -1350,
+    "died": -1355,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q354903",
+    "en": "Suppiluliuma I",
+    "ar": "سابيليوليوما الأول",
+    "fr": "Suppiluliuma Ier",
+    "desc": "Hittite king",
+    "sitelinks": 41,
+    "wiki_en": "Šuppiluliuma I",
+    "born": -1375,
+    "died": -1335,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q342524",
+    "en": "Arnuwanda II",
+    "fr": "Arnuwanda II",
+    "desc": "King of the Hittite empire",
+    "sitelinks": 28,
+    "wiki_en": "Arnuwanda II",
+    "born": -1400,
+    "died": -1400,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q314378",
+    "en": "Mursili II",
+    "ar": "مورشيلي الثاني",
+    "fr": "Mursili II",
+    "desc": "Hittite king",
+    "sitelinks": 38,
+    "wiki_en": "Muršili II",
+    "born": -1400,
+    "died": -1300,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1157024",
+    "en": "Daduhepa",
+    "fr": "Daduhepa",
+    "desc": "Hittite queen",
+    "sitelinks": 9,
+    "wiki_en": "Daduhepa",
+    "born": -1400,
+    "died": -1400,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1217995",
+    "en": "Malnigal",
+    "fr": "Malnigal",
+    "desc": "Hittite queen",
+    "sitelinks": 6,
+    "born": -1400,
+    "died": -1400,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1619860",
+    "en": "Henti",
+    "fr": "Henti",
+    "desc": "Hittite queen",
+    "sitelinks": 9,
+    "wiki_en": "Henti",
+    "born": -1400,
+    "died": -1400,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q360181",
+    "en": "Hantili I",
+    "fr": "Hantili Ier",
+    "desc": "Hittite king",
+    "sitelinks": 30,
+    "wiki_en": "Hantili I",
+    "born": -1550,
+    "died": -1560,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q742087",
+    "en": "Ḫarapšili",
+    "fr": "Ḫarapšili",
+    "desc": "Hittite Queen",
+    "sitelinks": 3,
+    "wiki_en": "Ḫarapšili",
+    "born": -1550,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1103512",
+    "en": "Kalis",
+    "desc": "Hittite queen, wife of Mursilis I",
+    "sitelinks": 1,
+    "born": -1550,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1479985",
+    "en": "(…)-tavanna",
+    "fr": "(…)-tavanna",
+    "desc": "Hittite queen",
+    "sitelinks": 1,
+    "born": -1550,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q198487",
+    "en": "Zidanta I",
+    "fr": "Zidanta Ier",
+    "desc": "Hittite king",
+    "sitelinks": 31,
+    "wiki_en": "Zidanta I",
+    "born": -1600,
+    "died": -1600,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q222536",
+    "en": "Mursili I",
+    "ar": "مورشيلي الأول",
+    "fr": "Mursili Ier",
+    "desc": "Hittite king",
+    "sitelinks": 37,
+    "wiki_en": "Mursili I",
+    "born": -1600,
+    "died": -1590,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q360209",
+    "en": "Ammuna",
+    "fr": "Ammuna",
+    "desc": "Hittite king",
+    "sitelinks": 29,
+    "wiki_en": "Ammuna",
+    "born": -1600,
+    "died": -1530,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q370229",
+    "en": "Huzziya I",
+    "fr": "Huzziya Ier",
+    "desc": "Hittite king",
+    "sitelinks": 26,
+    "wiki_en": "Huzziya I",
+    "born": -1600,
+    "died": -1600,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q357111",
+    "en": "Telepinu",
+    "ar": "تيلبينو",
+    "fr": "Télépinu",
+    "desc": "Hittite king",
+    "sitelinks": 30,
+    "wiki_en": "Telipinu",
+    "born": -1600,
+    "died": -1600,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q313312",
+    "en": "Labarna I",
+    "ar": "لابارنة",
+    "fr": "Labarna Ier",
+    "desc": "Hittite king",
+    "sitelinks": 32,
+    "wiki_en": "Labarna I",
+    "born": -1650,
+    "died": -1600,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q299472",
+    "en": "Hattusili I",
+    "ar": "خاتوشيلي الأول",
+    "fr": "Hattusili Ier",
+    "desc": "Hittite king",
+    "sitelinks": 36,
+    "wiki_en": "Ḫattušili I",
+    "born": -1700,
+    "died": -1620,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q15764706",
+    "en": "Tudhaliya",
+    "desc": "Hittite king",
+    "sitelinks": 8,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1103194",
+    "en": "Hayastar",
+    "desc": "Hittite queen",
+    "sitelinks": 1,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q136659397",
+    "en": "Šuppiluliuma",
+    "desc": "Neo-Hittite king of Kummuh",
+    "sitelinks": 1,
+    "wiki_en": "Šuppiluliuma (Kummuh)",
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q185068": {
+  "state": "Urartu",
+  "rulers": [
+   {
+    "id": "Q541989",
+    "en": "Rusa III",
+    "fr": "Rusa III",
+    "desc": "king of Urartu",
+    "sitelinks": 23,
+    "wiki_en": "Rusa III",
+    "born": -650,
+    "died": -585,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q673022",
+    "en": "Rusa IV",
+    "fr": "Rusa IV",
+    "desc": "King of Urartu, 590 BC-585 BC",
+    "sitelinks": 19,
+    "wiki_en": "Rusa IV",
+    "born": -650,
+    "died": -585,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q353497",
+    "en": "Sarduri II",
+    "fr": "Sarduri II",
+    "desc": "King of Urartu",
+    "sitelinks": 31,
+    "wiki_en": "Sarduri II",
+    "born": -800,
+    "died": -735,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q380815",
+    "en": "Argishti II",
+    "fr": "Argishti II",
+    "desc": "King of Urartu from 714 BC to 680 BC",
+    "sitelinks": 26,
+    "wiki_en": "Argišti II",
+    "born": -800,
+    "died": -685,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q460078",
+    "en": "Rusa II",
+    "fr": "Rusa II",
+    "desc": "King of Urartu",
+    "sitelinks": 25,
+    "wiki_en": "Rusa II",
+    "born": -800,
+    "died": -639,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q317030",
+    "en": "Argishti I of Urartu",
+    "fr": "Argishti Ier",
+    "desc": "King of Urartu",
+    "sitelinks": 40,
+    "wiki_en": "Argišti I",
+    "born": -827,
+    "died": -764,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q766247",
+    "en": "Lutipri",
+    "fr": "Lutipri",
+    "desc": "King of Urartu",
+    "sitelinks": 19,
+    "wiki_en": "Lutipri",
+    "born": -850,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q336087",
+    "en": "Arame of Urartu",
+    "fr": "Arame",
+    "desc": "King of Urartu",
+    "sitelinks": 31,
+    "wiki_en": "Arame of Urartu",
+    "born": -900,
+    "died": -844,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q369780",
+    "en": "Ishpuini of Urartu",
+    "fr": "Ishpuhini",
+    "desc": "King of Urartu",
+    "sitelinks": 26,
+    "wiki_en": "Ishpuini",
+    "born": -900,
+    "died": -810,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q381947",
+    "en": "Menua",
+    "fr": "Menua",
+    "desc": "King of Urartu",
+    "sitelinks": 32,
+    "wiki_en": "Menua",
+    "born": -900,
+    "died": -786,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q352690",
+    "en": "Rusa I",
+    "fr": "Rusa Ier",
+    "desc": "King of Urartu",
+    "sitelinks": 28,
+    "wiki_en": "Rusa I",
+    "died": -714,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q363475",
+    "en": "Sarduri I",
+    "fr": "Sarduri Ier",
+    "desc": "King of Urartu",
+    "sitelinks": 29,
+    "wiki_en": "Sarduri I",
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1060531",
+    "en": "Sarduri III",
+    "fr": "Sarduri III",
+    "desc": "king of Urartu between 639 BC and 635 BC",
+    "sitelinks": 20,
+    "wiki_en": "Sarduri III",
+    "died": -625,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1060828",
+    "en": "Sarduri IV",
+    "fr": "Sarduri IV",
+    "desc": "King of Urartu",
+    "sitelinks": 18,
+    "wiki_en": "Sarduri IV",
+    "died": -620,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q18982321",
+    "en": "Tariria",
+    "fr": "Tariria",
+    "desc": "queen of Urartu",
+    "sitelinks": 2,
+    "wiki_en": "Tariria",
+    "died": -800,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "region:Q217265": {
+  "state": "Cappadocia",
+  "rulers": [
+   {
+    "id": "Q359573",
+    "en": "Ariarathes VI of Cappadocia",
+    "fr": "Ariarathe VI",
+    "desc": "King of Cappadocia from 130 BC to 116 BC",
+    "sitelinks": 27,
+    "wiki_en": "Ariarathes VI of Cappadocia",
+    "born": -200,
+    "died": -200,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q380368",
+    "en": "Ariarathes IV of Cappadocia",
+    "fr": "Ariarathe IV",
+    "desc": "King of Cappadocia",
+    "sitelinks": 24,
+    "wiki_en": "Ariarathes IV of Cappadocia",
+    "born": -300,
+    "died": -200,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q380378",
+    "en": "Ariarathes III of Cappadocia",
+    "fr": "Ariarathe III",
+    "desc": "3rd-century BC king of Cappadocia",
+    "sitelinks": 23,
+    "wiki_en": "Ariarathes III of Cappadocia",
+    "born": -300,
+    "died": -220,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q318445",
+    "en": "Ariarathes I of Cappadocia",
+    "fr": "Ariarathe Ier",
+    "desc": "4th-century BC king of Cappadocia",
+    "sitelinks": 30,
+    "wiki_en": "Ariarathes I of Cappadocia",
+    "died": -322,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q237234": {
+  "state": "Osroene",
+  "rulers": [
+   {
+    "id": "Q320168",
+    "en": "Abgar V",
+    "ar": "أبجر الخامس",
+    "fr": "Abgar d'Édesse",
+    "desc": "1st century AD King of Osroene",
+    "sitelinks": 36,
+    "wiki_en": "Abgar V",
+    "born": -1,
+    "died": 50,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q320149",
+    "en": "Abgar VIII",
+    "ar": "أبجر الثامن",
+    "fr": "Abgar VIII",
+    "desc": "King of Osroene",
+    "sitelinks": 8,
+    "wiki_en": "Abgar VIII",
+    "born": 200,
+    "died": 212,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q3603524",
+    "en": "Abgar VI",
+    "ar": "أبجر السادس",
+    "desc": "ruler of Osroene from 71 to 91 CE",
+    "sitelinks": 6,
+    "wiki_en": "Abgar VI",
+    "born": 50,
+    "died": 116,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q178897": {
+  "state": "Latin Empire",
+  "rulers": [
+   {
+    "id": "Q354672",
+    "en": "Peter II of Courtenay",
+    "ar": "بيتر الثاني من كورتيناي",
+    "fr": "Pierre II de Courtenay",
+    "desc": "Latin Emperor of Constantinople",
+    "sitelinks": 34,
+    "wiki_en": "Peter II of Courtenay",
+    "born": 1155,
+    "died": 1219,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q332704",
+    "en": "John of Brienne",
+    "ar": "جان دي بريين",
+    "fr": "Jean de Brienne",
+    "desc": "King of Jerusalem and Emperor of Latin Empire of Constantinople (c.1170-1237)",
+    "sitelinks": 40,
+    "wiki_en": "John of Brienne",
+    "born": 1158,
+    "died": 1237,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q298896",
+    "en": "Baldwin I of Constantinople",
+    "ar": "بالدوين الأول، إمبراطور القسطنطينية اللاتينية",
+    "fr": "Baudouin Ier de Constantinople",
+    "desc": "Latin Emperor of Constantinople (1172 - c.1205)",
+    "sitelinks": 44,
+    "wiki_en": "Baldwin I, Latin Emperor",
+    "born": 1172,
+    "died": 1205,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q365620",
+    "en": "Robert of Courtenay",
+    "ar": "روبرت دي كورتيناي",
+    "fr": "Robert de Courtenay",
+    "desc": "Latin Emperor of Constantinople",
+    "sitelinks": 33,
+    "wiki_en": "Robert of Courtenay",
+    "born": 1201,
+    "died": 1228,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "region:Q13415123": {
+  "state": "Syria",
+  "rulers": [
+   {
+    "id": "Q350246",
+    "en": "Ptolemy Philadelphus",
+    "ar": "بطليموس فيلادلفوس",
+    "fr": "Ptolémée Philadelphe",
+    "desc": "King of Syria from 34 to 30 BC",
+    "sitelinks": 33,
+    "wiki_en": "Ptolemy Philadelphus (son of Cleopatra)",
+    "born": -36,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "region:Q103251": {
+  "state": "Macedonia",
+  "rulers": [
+   {
+    "id": "Q441885",
+    "en": "Nicaea of Macedon",
+    "fr": "Nikaia",
+    "desc": "queen of Macedonia",
+    "sitelinks": 18,
+    "wiki_en": "Nicaea of Macedon",
+    "born": -400,
+    "died": -302,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q346476",
+    "en": "Aeropus II of Macedon",
+    "ar": "أيروبوس الثاني المقدوني",
+    "fr": "Aéropos II de Macédoine",
+    "desc": "king of Macedonia from 398/7 until 394/3 BC",
+    "sitelinks": 29,
+    "wiki_en": "Aeropus II of Macedon",
+    "born": -500,
+    "died": -393,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q178665": {
+  "state": "Mitanni",
+  "rulers": [
+   {
+    "id": "Q461520",
+    "en": "Gilukhipa",
+    "ar": "جليوخيبا",
+    "fr": "Giloukhepa",
+    "desc": "ancient Egyptian queen, Princess of Mitanni",
+    "sitelinks": 21,
+    "wiki_en": "Gilukhipa",
+    "born": -1390,
+    "died": -1400,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1157024",
+    "en": "Daduhepa",
+    "fr": "Daduhepa",
+    "desc": "Hittite queen",
+    "sitelinks": 9,
+    "wiki_en": "Daduhepa",
+    "born": -1400,
+    "died": -1400,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q317205",
+    "en": "Tushratta",
+    "ar": "توشراتا",
+    "fr": "Tushratta",
+    "desc": "14th-century BCE king of Mitanni",
+    "sitelinks": 32,
+    "wiki_en": "Tushratta",
+    "born": -1500,
+    "died": -1340,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q324470": {
+  "state": "Qara Qoyunlu",
+  "rulers": [
+   {
+    "id": "Q730299",
+    "en": "Qara Yusuf",
+    "ar": "قره يوسف",
+    "fr": "Kara Youssouf",
+    "desc": "The first sultan of Qara Qoyunlu dynasty (1389–1420)",
+    "sitelinks": 27,
+    "wiki_en": "Qara Yusuf",
+    "born": 1357,
+    "died": 1420,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q1763700",
+    "en": "Qara Iskander",
+    "ar": "قره إسكندر",
+    "fr": "Iskandar",
+    "desc": "The second sultan of Qara Qoyunlu dynasty (1420–1435)",
+    "sitelinks": 12,
+    "wiki_en": "Iskandar (Qara Qoyunlu)",
+    "died": 1436,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q611383",
+    "en": "Hasan Ali",
+    "ar": "حسن علي بك",
+    "fr": "Hasan Ali",
+    "desc": "Last ruler of the Kara Koyunlu Turkmen tribal federation",
+    "sitelinks": 12,
+    "wiki_en": "Hasan Ali (Qara Qoyunlu)",
+    "died": 1469,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q11904002",
+    "en": "Mirza Yusuf",
+    "ar": "ميرزا يوسف",
+    "desc": "sultan of Kara Koyunlu",
+    "sitelinks": 9,
+    "wiki_en": "Mirza Yusuf",
+    "died": 1469,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q11767": {
+  "state": "Mesopotamia",
+  "rulers": [
+   {
+    "id": "Q165936",
+    "en": "Necmeddin İlgazi",
+    "ar": "إيلغازي بن أرتق",
+    "fr": "Il Ghazi ibn Ortoq",
+    "desc": "Artuqid ruler of Mardin, Turkey (1104–1122)",
+    "sitelinks": 21,
+    "wiki_en": "Ilghazi",
+    "born": 1066,
+    "died": 1122,
+    "linked_by": "father or son of a listed ruler"
+   },
+   {
+    "id": "Q1301749",
+    "en": "Artuk Bey",
+    "ar": "أرتق بن أكسب",
+    "fr": "Ortoq ibn Aksab",
+    "desc": "11th-century founder of Turkmen Artukid dynasty in Mesopotamia; governor of Jerusalem under Seljuks",
+    "sitelinks": 16,
+    "wiki_en": "Artuk Bey",
+    "born": 1100,
+    "died": 1091,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q6661244",
+    "en": "Hüsameddin Timurtaş",
+    "ar": "حسام الدين التيمورشي",
+    "fr": "Husâm ad-Dîn Temür Tash",
+    "desc": "Artuqid ruler of Mardin, Turkey (1122–1154)",
+    "sitelinks": 9,
+    "wiki_en": "Husam al-Din Timurtash",
+    "born": 1105,
+    "died": 1154,
+    "linked_by": "father or son of a listed ruler"
+   }
+  ]
+ },
+ "Q846670": {
+  "state": "Danishmendid dynasty",
+  "rulers": [
+   {
+    "id": "Q2627708",
+    "en": "Emir Gazi",
+    "fr": "Gumuchtegin",
+    "desc": "Danishmendid ruler",
+    "sitelinks": 7,
+    "wiki_en": "Emir Gazi",
+    "died": 1134,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q20473921",
+    "en": "Gazi Gümüshtigin",
+    "ar": "كمشتكين بن دانشمند",
+    "fr": "Gumuchtegin",
+    "desc": "second ruler of the Danishmendids",
+    "sitelinks": 11,
+    "wiki_en": "Gazi Gümüshtigin",
+    "died": 1104,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q193383": {
+  "state": "Ottoman dynasty",
+  "rulers": [
+   {
+    "id": "Q50886488",
+    "en": "Husayn Ma'an",
+    "ar": "حسين بن فخر الدين المعني",
+    "desc": "Ottoman Emir, author and diplomat. Son of Emir Fakhr Al-Din II",
+    "sitelinks": 1,
+    "born": 1620,
+    "died": 1697,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q12272777",
+    "en": "Ahmed Agha Timirski",
+    "desc": "Pomak leader and Ottoman ruler of the Rupços region in the 19th century",
+    "sitelinks": 1,
+    "born": 1820,
+    "died": 1895,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q18712898",
+    "en": "Bibë Dodë Pasha",
+    "fr": "Bibë Dodë Pasha",
+    "desc": "Ottoman ruler",
+    "sitelinks": 5,
+    "wiki_en": "Bib Dod Pasha",
+    "born": 1820,
+    "died": 1868,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q5989195",
+    "en": "Ahmad Pasha Baban",
+    "ar": "أحمد باشا بابان",
+    "desc": "Baban emir and Ottoman politician",
+    "sitelinks": 2,
+    "died": 1875,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q20988645",
+    "en": "Mansur ibn Furaykh",
+    "ar": "منصور بن فريخ",
+    "desc": "Ottoman Emir of the Biqa'a, Safad and Ajlun districts (died 1593)",
+    "sitelinks": 3,
+    "wiki_en": "Mansur ibn Furaykh",
+    "died": 1593,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q61740760",
+    "en": "Muhammad Hurshid Pasha",
+    "ar": "محمد خورشيد باشا",
+    "desc": "Ottoman official during Sultan Abdulmajid reign",
+    "sitelinks": 1,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q135438992",
+    "en": "Yusuf Ağa",
+    "desc": "Ottoman gentleman-in-waiting on sultan",
+    "sitelinks": 0,
+    "died": 1656,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q583057": {
+  "state": "Eretnids",
+  "rulers": [
+   {
+    "id": "Q16370824",
+    "en": "Giyath al-Din Muhammad",
+    "ar": "محمد الأول الآرتيني",
+    "fr": "Giyath al-Din Muhammad",
+    "desc": "sultan of Eretnids",
+    "sitelinks": 5,
+    "wiki_en": "Muhammad I of the Eretnids",
+    "died": 1365,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q2096678": {
+  "state": "Candar dynasty",
+  "rulers": [
+   {
+    "id": "Q20949771",
+    "en": "Yaman Candar",
+    "ar": "يمان جاندار",
+    "desc": "Founder and first bey of the Candar dynasty",
+    "sitelinks": 7,
+    "wiki_en": "Yaman Candar",
+    "died": 1309,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q372292": {
+  "state": "Kussara",
+  "rulers": [
+   {
+    "id": "Q332541",
+    "en": "Anitta",
+    "ar": "أنيتا",
+    "fr": "Anitta",
+    "desc": "King of Kussara",
+    "sitelinks": 36,
+    "wiki_en": "Anitta (king)",
+    "born": -1800,
+    "died": -1740,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q19083": {
+  "state": "Kingdom of Iberia",
+  "rulers": [
+   {
+    "id": "Q1262514",
+    "en": "Artaxias I of Iberia",
+    "fr": "Artaxias Ier",
+    "desc": "king of Iberia",
+    "sitelinks": 18,
+    "wiki_en": "Artaxias I of Iberia",
+    "born": -150,
+    "died": -78,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q2715033",
+    "en": "Trdat of Iberia",
+    "fr": "Tiridate Ier d'Ibérie",
+    "desc": "King of Iberia",
+    "sitelinks": 10,
+    "wiki_en": "Trdat of Iberia",
+    "born": 301,
+    "died": 406,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q2096913",
+    "en": "Rev I of Iberia",
+    "fr": "Rev Ier d'Ibérie",
+    "desc": "King of Iberia from 189 to 216",
+    "sitelinks": 10,
+    "wiki_en": "Rev I",
+    "died": 216,
+    "linked_by": "description"
+   },
+   {
+    "id": "Q2745704",
+    "en": "Sauromaces II of Iberia",
+    "fr": "Sauromace II d'Ibérie",
+    "desc": "king of Iberia",
+    "sitelinks": 11,
+    "wiki_en": "Sauromaces II",
+    "died": 378,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q283680": {
+  "state": "Carchemish",
+  "rulers": [
+   {
+    "id": "Q1294634",
+    "en": "Sangara",
+    "desc": "king of Carchemish",
+    "sitelinks": 8,
+    "wiki_en": "Sangara (king)",
+    "born": -850,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q41741": {
+  "state": "Thrace",
+  "rulers": [
+   {
+    "id": "Q3111688",
+    "en": "Rhescuporis II",
+    "fr": "Rhescuporis III",
+    "desc": "king of the Odrysian kingdom of Thrace (ruled c.12-c.18 AD)",
+    "sitelinks": 11,
+    "wiki_en": "Rhescuporis II (Sapaean)",
+    "born": -50,
+    "died": 18,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q603771": {
+  "state": "Emirate of Crete",
+  "rulers": [
+   {
+    "id": "Q15664017",
+    "en": "Àhmad ibn Úmar",
+    "ar": "أحمد بن عمر",
+    "desc": "the seventh Emir of Crete",
+    "sitelinks": 7,
+    "wiki_en": "Ahmad ibn Umar",
+    "died": 940,
+    "linked_by": "description"
+   }
+  ]
+ },
+ "Q1792017": {
+  "state": "Kummuh",
+  "rulers": [
+   {
+    "id": "Q136659397",
+    "en": "Šuppiluliuma",
+    "desc": "Neo-Hittite king of Kummuh",
+    "sitelinks": 1,
+    "wiki_en": "Šuppiluliuma (Kummuh)",
+    "linked_by": "description"
    }
   ]
  }
