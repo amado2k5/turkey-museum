@@ -28,7 +28,7 @@ The records of islam.museum that belong to this land stand in this museum too, u
 
 ## Steps
 
-1. Read the state of the harvest. Run `node .engine/bin/museum.ts private:check --on <today>`. An import without the lists stops, and that is right.
+1. **The tool first:** `for t in .engine/tools/ingest/im.ts; do if ! test -f $t; then echo $t; fi; done` prints nothing. If it names a file, the pin does not yet hold the version with E-02: stop, write one row into `docs/work-orders/QUESTIONS.md`, and take another order. Read the state of the harvest. Run `node .engine/bin/museum.ts private:check --on <today>`. An import without the lists stops, and that is right.
 2. Write `ingest/im.json`: `v` 1; `commit` as above; `review` ["published"]; `lived_in` true; `max_records` 5000; `keep` empty; `expect` {"records": 472, "within": 0.15}; `leave_out` with a row for each state that the plan brings and that the table “The shared subjects” gives to T-04: `["polity/<id>","<label>","shared subject state/<slug>"]`. T-04 writes the short record of these.
 3. Add the step `im` after `places` in `ingest/order.json`. Plan. Read the counts by class and by the relation that brought each record in. Then import.
 4. Read the list of flags in `ingest/reports/im.md`. The person with a protected role keeps `no-depiction`; look at that record by its id, and look that no picture stands on it. The 72 who may be living keep the engine's test of the living.

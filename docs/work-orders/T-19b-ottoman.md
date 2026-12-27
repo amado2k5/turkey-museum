@@ -53,7 +53,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - No year comes from the working table of the concept: each is read in its source.
 - A region of which little is known gets its heading and one plain sentence that says so. It is never left out and never filled with what happened elsewhere.
 - 1915 belongs to T-50a: here one dated line, “the deportations and killings of 1915”, and the link once the page is read. The accounts of Enver, Talaat and Djemal say in one dated line, with a source, what office each held in 1915, and link there.
-- The war of 1919 to 1922 and the fire of İzmir belong to T-50b, the end of the caliphate and the Sufi orders to T-55a.
+- The Greeks of the Ottoman Empire from 1914 to 1918, the war of 1919 to 1922 and the fire of İzmir belong to T-50b, the end of the caliphate and the Sufi orders to T-55a.
 - The killings of Armenians of 1894 to 1896 and at Adana in 1909 have no row of their own in the frames: one dated line with the source, in the words “killings of Armenians”, the link to the page on 1915, and no number without its counter. No account of its own is written.
 - “Golden age”, “decline” and “sick man of Europe” stand with those who say them.
 - A traveller's judgment of a people, and a court writer's, is not repeated.

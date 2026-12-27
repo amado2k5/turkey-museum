@@ -9,7 +9,7 @@ its words are used to the letter. An order that begins writes its line in `STATE
 ## All orders, in the order of work
 
 “Needs” names orders of this folder (T), orders of the engine (E), and answers. The full wording stands in the head of each order. Phase B starts
-when the engine has its first version and this museum is pinned to it.
+when the lead has moved this museum to the engine's version v0.1.0 (“The engine”).
 
 | ID | Title | Needs | May run beside | Model | Second reader | Size |
 |---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ when the engine has its first version and this museum is pinned to it.
 | T-07 | [Roads, pilgrims, sea ways and railways](T-07-routes.md) | T-02; E-12 | T-03 to T-06 | Sonnet | no | Measured on 27 December 2026: Itiner-e has 2,359 segments inside Turkey; `contracts/routes.md` counts 277 … |
 | T-08 | [The library: books, articles, inscriptions](T-08-library.md) | T-02, which makes the outline; E-10; E-11 | T-03 to T-07 | Sonnet | no | Measured on 27 December 2026: `archive-org` 578 items (426 lines for reading only), 255 volumes with a page … |
 | T-09 | [Flags, gaps, and the sharing out of the accounts](T-09-flags-and-gaps.md) | T-03; T-04; T-05; T-06; T-07; T-08 | T-09a, which touches no record; no other, because it reads every record | Sonnet; the second reader Opus | yes | every record of `data/`, counted with `wc -l data/*/*.jsonl`; the plan of the engine's contracts gives about … |
-| T-09a | [Open sources for the framed pages](T-09a-open-sources-for-the-framed-pages.md) | T-01 | every other order of group A: it reads the harvest and the web, and changes no record. It shares … | Opus | yes | 25 pages with 33 needed accounts that are not in hand; at most 20 minutes a page, so 8 hours and 20 minutes … |
+| T-09a | [Open sources for the framed pages](T-09a-open-sources-for-the-framed-pages.md) | T-01 | every other order of group A: it reads the harvest and the web, and changes no record. It shares … | Opus | yes | 26 pages with 34 needed accounts that are not in hand; at most 20 minutes a page, so 8 hours and 40 minutes … |
 | T-10 | [Level 1: Before farming](T-10-before-farming.md) | T-09 | every other order of group B | Opus | no | estimated: 15 to 25 accounts, almost all of caves, sites and finds; the check list holds no person of this … |
 | T-11 | [Level 2: First villages](T-11-first-villages.md) | T-09 | every other order of group B | Opus | no | estimated: 25 to 40 accounts of sites, finds and works; the check list holds no person of this level. The … |
 | T-12 | [Level 3: Copper Age](T-12-copper-age.md) | T-09 | every other order of group B | Opus | no | estimated: 15 to 25 accounts of sites and finds; the check list holds no person of this level. The estimate … |
@@ -50,13 +50,13 @@ when the engine has its first version and this museum is pinned to it.
 | T-40a | [Stories 10 to 19](T-40a-stories-10-to-19.md) | T-40 | every other order of group B | Opus | no | 10 stories of 600 to 1,200 words, each with five to eight parts. Counted from the list of T-40 |
 | T-50 | [The page of 1923: what its two readers still wished](T-50-the-readers-wishes-on-the-page-of-1923.md) | T-09 | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 1 page, two or three sentences. Counted from the notes of the two readers |
 | T-50a | [1915: the Armenians, the Syriacs and the Assyrians](T-50a-the-deportations-and-killings-of-1915.md) | T-09; T-09a | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 2 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames |
-| T-50b | [The war of 1919 to 1922 and the fire of İzmir](T-50b-the-war-of-1919-to-1922.md) | T-09; T-09a | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 2 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames |
+| T-50b | [The Greeks of the Ottoman Empire, 1914 to 1918, the war of 1919 to 1922, and the fire of İzmir](T-50b-the-war-of-1919-to-1922.md) | T-09; T-09a | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 3 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames |
 | T-51 | [Dersim, 1937 and 1938](T-51-dersim-1937-and-1938.md) | T-09; T-09a | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 1 page; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames |
 | T-51a | [Thrace in 1934, the tax of 1942, and 6 and 7 September 1955](T-51a-thrace-1934-the-tax-of-1942-and-september-1955.md) | T-09; T-09a | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 3 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames |
 | T-52 | [Hatay, 1936 to 1939 (the example of kind B), and Cyprus, 1974](T-52-hatay-and-cyprus.md) | T-09; T-09a | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 2 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames |
 | T-53 | [The Kurdish question, and the armed conflict since 1984 (the example of kind C)](T-53-the-kurdish-question-and-the-conflict-since-1984.md) | T-09; T-09a | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 2 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames |
 | T-54 | [The army and the government, 1960 to 1980; Maraş 1978, Çorum 1980, Sivas 1993](T-54-the-army-and-the-government-maras-corum-sivas.md) | T-09; T-09a | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 4 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames |
-| T-54a | [The headscarf, and Hagia Sophia after 1453: two pages that wait for their frame](T-54a-the-headscarf-and-hagia-sophia.md) | T-09; T-09a | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 2 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames |
+| T-54a | [The headscarf, and Hagia Sophia after 1453: two pages under their frames](T-54a-the-headscarf-and-hagia-sophia.md) | T-09; T-09a | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 2 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames |
 | T-55 | [The Seven Sleepers, Abraham at Urfa, the ark and Ararat, the house of Mary, Troy](T-55-places-of-belief.md) | T-09; T-09a | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 5 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames |
 | T-55a | [The end of the caliphate, the Sufi orders in 1925, Alevis and Bektashis](T-55a-the-caliphate-the-sufi-orders-the-bektashis.md) | T-09; T-09a | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 3 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames |
 | T-55b | [The Lydian hoard, the Pergamon Altar, finds abroad, and human remains](T-55b-finds-abroad-and-human-remains.md) | T-09; T-09a | every other order of group B | Opus; reader A Sonnet, reader B Opus | yes | 4 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the rows of the frames |
@@ -81,8 +81,8 @@ when the engine has its first version and this museum is pinned to it.
 - **T-09a needs T-01 alone and runs beside all the others of group A.** It searches and touches no record. The orders with framed pages (T-30a, T-30b, T-50a to T-55b) wait for its table.
 - **T-09 stands alone** but for T-09a. Nobody writes an account before it is merged.
 
-  **The framed pages today,** counted from the tables of the orders by `python3 -I docs/work-orders/proof.py sources`: **41 pages; 16 have every needed account in hand; 9 have one gap; 16 would wait.**
-  The page of 1923 stands already and is not among them. “In hand” is only what can be opened. The number is a warning and no decision: T-09a searches first, for 33 accounts on 25 pages, and then the order of the page.
+  **The framed pages today,** counted from the tables of the orders by `python3 -I docs/work-orders/proof.py sources`: **42 pages; 16 have every needed account in hand; 10 have one gap; 16 would wait.**
+  The page of 1923 stands already and is not among them. “In hand” is only what can be opened. The number is a warning and no decision: T-09a searches first, for 34 accounts on 26 pages, and then the order of the page.
 - **After T-09 the orders of levels, regions, communities, scripts, stories and frames may run beside each other.** Each touches only its own texts.
   Some files are shared: “Files that several orders write” names them and says who waits. Merge `main` before the pull request.
 - **T-30b runs after T-30a:** both write `ingest/selected/communities.json`.
@@ -96,18 +96,18 @@ when the engine has its first version and this museum is pinned to it.
 
 ## Open for the founder
 
-Four questions. The founder's decisions of 26 and 27 December 2026 are not asked again; the five sentences of section 4 of the frames are among them. Until an answer is there, the stricter reading holds, as each row says.
+Two questions. The founder's decisions of 26 and 27 December 2026 are not asked again; the five sentences of section 4 of the frames are among them. Until an answer is there, the stricter reading holds, as each row says.
 
 | No. | Question | Answers to choose from | Waits | Until the answer |
 |---|---|---|---|---|
 | 1 | Which language comes first after English? The concept names none. | (a) Turkish. (b) Another language of this land: Kurdish (Kurmanji), Armenian, Greek or Arabic. (c) None before the museum has been open for some months. | T-81 | English alone; every name in its own tongues. |
 | 2 | May somebody write to institutions in the founder's name: for permission to show what is cited only (the American Numismatic Society, whose records were withdrawn from the harvest), and for a published statement where a framed page lacks the voice of a community or an office? | (a) The founder writes to those that they choose. (b) A letter is drafted for each, and the founder sends it. (c) Nobody writes. | nothing | Links only; the pages wait. Nobody writes to anybody. |
-| 3 | From which source is the boundary of the Sanjak of Alexandretta before 1939 drawn? The harvest has no measured boundary of it. | (a) From a scanned map of the Mandate that is free, traced by the ground work with its source and its date. (b) No line, for good: the words alone. | the line only; T-52 and T-60 do not wait | No line is drawn. The words “the Sanjak of Alexandretta, today's Hatay” say what is meant. |
-| 4 | The headscarf, and Hagia Sophia after 1453, have no row in the frames. T-54a prints a proposed row for each. Do they stand? | (a) As T-54a prints them. (b) With other words. (c) Neither subject gets a page. | T-54a | No page. T-54a only looks for the sources. What another page says of either is one dated fact. |
 
 **Decided in these orders on 27 December 2026,** from the documents of the museum and the rules of the engine, and not asked: 81 provinces are the unit of `unit-lines` (T-65); the moving map groups its places by region and draws no
 border (T-60); the stories are chosen by count (T-40); Old Turkic gets no record, because no inscription in it from this land is in the harvest (T-31); the coffee trade and the spice trade are two short records (T-31); a level
 without records keeps its band, and the Copper Age is a level of its own (T-63); a page whose second needed account is missing waits and does not hold the opening (T-71).
+
+**Decided by the lead on 27 December 2026** (decision D13 of `docs/engineering/decisions.md`; the founder has not looked at it): no line is drawn for the Sanjak of Alexandretta before 1939, for good, because the museum draws no disputed line (E30 of the engine); the headscarf, Hagia Sophia after 1453, and the Greeks of the Ottoman Empire from 1914 to 1918 have their rows in the frames.
 
 ## Passages that several orders share
 
@@ -134,8 +134,11 @@ This passage stands above every other line of these orders that speaks of openin
 npm run engine
 ```
 
-It fetches the version of the engine that `museum.json` names, into `.engine`, which git ignores. If it stops, stop and tell. On 27 December 2026 it stopped in this museum: `engine.ref` was a commit, and `tools/engine.mjs` takes a version alone. The lead moves the pin to the first version before phase B begins. The pin in `museum.json` (`engine.ref`, `engine.sha`) is
-moved by the lead for all museums together: no order changes it. `museum <command>` in an order means `node .engine/bin/museum.ts <command>`; `node .engine/bin/museum.ts --help`
+It fetches the version of the engine that `museum.json` names, into `.engine`, which git ignores. If it stops, stop and tell. These orders are written for v0.1.0 (`engine.ref` `v0.1.0`, `engine.sha` `b5d31b5be20a10fcc61bded9dd2e50e1054316f3`), and their commands were tried with it.
+The lead moves the museum to it in a pull request of its own, with the looks at the pictures and a new pack, before T-01 begins.
+
+**A tool that v0.1.0 does not have yet** comes with an order of the engine (E). After each engine order that these orders need is merged, the lead moves the pin; no order of this folder changes `engine.ref` or `engine.sha`.
+The first step of each order that needs such a tool tests for its file: T-02 to T-08 and T-60. If the file is not there, the order stops, writes one row into `QUESTIONS.md`, and another order is taken. `museum <command>` in an order means `node .engine/bin/museum.ts <command>`; `node .engine/bin/museum.ts --help`
 lists the commands.
 
 ### Work folders
@@ -236,13 +239,13 @@ its sentences rest on what is there; “A framed page”, step 4, says what beco
 | About 94,300 pictures of Wikimedia Commons that the ground work still fetches | T-06, T-80 |
 | The laws 2510 of 1934 (settlement) and 2884 of 1935 (Tunceli), in the official text | T-51, T-53 |
 | A word of the Turkish state on Thrace in 1934, on September 1955, on Çorum in 1980 and on the coups; the conclusions of the commission on Sivas | T-51a, T-54 |
+| A word of the Turkish state on the Greeks of the Ottoman Empire from 1914 to 1918; the texts of the scholars and parliaments that call it a genocide | T-50b |
 | The official position of Syria on Hatay; the League of Nations on the Sanjak, Official Journal, July and August 1939, page 356 and what follows | T-52 |
 | The official positions of the Republic of Cyprus and of Greece on 1974, and an own account of the Greek Cypriots | T-52 |
 | Open studies on the Yazidis, the Circassians, the Laz, the Arab Alawites and the Roma of Turkey, and on the Syriacs | T-30a, T-30b |
 | An open text of Sunni tradition on the end of the caliphate, on the Sufi orders, and on the Seven Sleepers; an open study on 1925 | T-55, T-55a |
 | An open study on the Lydian hoard; a word of the Turkish state on the Pergamon Altar, on finds abroad and on human remains from digs | T-55b |
 | **Every other account of the tables “Each account has its document”** that is not in hand. T-09a searches for an open text first | T-30a, T-30b, T-50a to T-55b |
-| A measured boundary of the Sanjak of Alexandretta before 1939 | question 3 |
 
 ### A paper of the United Nations
 
@@ -598,13 +601,15 @@ The orders T-30a, T-30b and T-50 to T-55b make pages with accounts (`docs/engine
    - **Look first, before anything is written,** for each needed account that is not in hand, the academic one too, as “Where an open source is looked for” says. T-09a has looked once; you look where it did not. Write into the hand-back where
      you looked, also when nothing was found. Only then is something a gap.
    - **The academic account never rests on a book in copyright alone.** The first document that it cites is one that anyone can open. A book in copyright stands beside it when you could read it.
-   - **One needed account may stand open.** Its label stays in `frames` and has its `:: view`, and under it stands this one sentence: “The museum has found no published text of <whose account>;
-     it looked in <the study, the catalogue or the list>.”, with the `{cite:…}` of that work, because the check asks every account for one. The readers answer `gap-stated`.
+   - **One needed account may stand open: a stated gap.** Its label stays in `frames` and has its `:: view`, and under it stands this one sentence and nothing else, no citation and no second sentence: “The museum has found no published text of <the holder, as the label names it>.”
+     Under `The Alevi community's own account` it is “The museum has found no published text of the Alevi community.”; under `Official position of Turkey`, “… of Turkey.” The check `frames` takes no other wording. Where the museum looked, and what a paper is silent on,
+     stands in the agreed core or after `:: end`, with a source. The readers answer `gap-stated`.
+   - **Two labels can have no stated gap,** because the check finds no holder's name in them that it can read: `Academic consensus` or `Academic debate`, and `The Greek Orthodox (Rum) community's own account`. A page that needs one of them and has no source for it waits.
    - **A wished account without a source is no gap** and never makes a page wait. Its label is taken out of the row of this page and named after `:: end`: “This museum has read no source of its own for the … account yet.”
    - **At least two accounts have a source,** always.
    - A `Finding of …` of a court, a commission or a body of the United Nations is needed only when it is the only source of the core. Each order says what its page tells without the paper, so no core of this folder rests
      on a finding alone; then a paper that has not come is no gap: “A paper of the United Nations”, step 4. A core that you could write from the finding alone waits for it.
-   - **With two needed accounts without a source, with fewer than two accounts that have one, or when the own account is missing on the page of a community itself (kind D), the page waits, and nothing of it is half done.** Not committed are: its row in `frames`, its text and
+   - **With two needed accounts without a source, with fewer than two accounts that have one, when the own account is missing on the page of a community itself (kind D), or when the missing one can have no stated gap, the page waits, and nothing of it is half done.** Not committed are: its row in `frames`, its text and
      citations, `x.frame`, its row in `ingest/frames.json`, a card. The record keeps `"flags":["below-floor"]`, and `contested` where it has it; it gets no tie or edge from the order. So it has no page and no
      link, and `check frames` stays green. One row in `docs/work-orders/QUESTIONS.md` has its id with the class, `event/<slug>`, and the source that is wanted: `proof.py` reads the id there and passes over the
      missing text. The other pages of the order are merged without it.
@@ -643,6 +648,13 @@ The orders T-30a, T-30b and T-50 to T-55b make pages with accounts (`docs/engine
 16. **Whose voice an own account is.** A text is a community's own account when its author or its publisher belongs to the community; the first sentence of the account names both the text and its year. It is one
     also when a scholar prints it, and then the scholar is named too. An officer, a traveller, a consul or a novelist from outside is never a community's voice. The orders say **yes** or **no** behind each
     source; a source that you find yourself gets its yes or no, with the page that proves it, in the pull request.
+17. **The writer's four answers, before the readers come.** The first texts of four other museums all stopped before the hardest part of their subject. So before a page goes to its readers, its writer answers in
+    `docs/work-orders/proof/<id>-five.md`, one row for each question and page: page, question, the sentence of the page that answers it, the answer.
+    - **What was done to people, and by whom?** With the deed, the numbers with who counted, and the office or the person who gave the order, when a source names them.
+    - **What does each side still claim today?**
+    - **Does the gravest fact on the subject in every cited source stand on the page?** Go through the sources one by one, and name for each the fact and its page or paragraph.
+    - **Where does the account end?** With the outcome for the people, and not with a treaty, a law or the day on which the shooting stopped.
+    An answer without a sentence of the page is a hole: the page is repaired first, or a sentence says that the sources read do not tell it. Then the readers add their five rows of step 13 to the same file.
 
 ### A frame on a record
 

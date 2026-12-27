@@ -29,7 +29,7 @@ Every record carries the flags that protect it, before anybody writes about it. 
 
 1. Run the whole import once more with every step, and `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`.
 2. List every flag with its number, and every flagged record by class. The second reader reads each of these records against its sources.
-3. For each of the thirteen rows of the frames, section 2, find the records that it covers, and look that each has `contested` or its frame: persons, events, places, monuments, groups. What is missing goes into `contested` of `ingest/places.json` (a place) or of `ingest/wikidata.json` (all others), or as `"flags":["contested"]` into the list of a record by hand; then the import runs again. `schema/caution.json` is not touched. The records of the kinds D, E, F and G carry their frame and no flag `contested`: that is right.
+3. For each of the sixteen rows of the frames, section 2, find the records that it covers, and look that each has `contested` or its frame: persons, events, places, monuments, groups. What is missing goes into `contested` of `ingest/places.json` (a place) or of `ingest/wikidata.json` (all others), or as `"flags":["contested"]` into the list of a record by hand; then the import runs again. `schema/caution.json` is not touched. The records of the kinds D, E, F and G carry their frame and no flag `contested`: that is right.
 4. **The years since 1978.** Read every record of a person, an event, a monument or a group with a date of 1978 or later, whatever its flags: no name of a blocked organisation in a label, a description, a relation or an alias; no word of section 2 that is left to those who use it; no private person who died in the conflict since 1984, in an attack or in the coup attempt of 2016 and is known only by that. A record that fails is repaired in the settings. When a person must go, nothing about it is written into the repository, not into `leave_out` and not into a report: the id goes to the lead in your closing message, and the pull request gives a number.
 5. Read 200 records that have no flag, chosen as every n-th over all classes, and look for a prophet, a Companion, remains, the modern dead, and a living private person.
 6. Every picture that waits gets its look, and the import and the packing run again.
@@ -47,8 +47,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
-- a record carries a flag that no rule explains;
-- a level or a region has fewer than 20 record pages (`floors.chapter_pages` asks for them at the opening): name the class that is missing and the source that could fill it. For “Before farming” and “Copper Age” this is likely.
+- a record carries a flag that no rule explains.
+
+**A level or a region with fewer than 20 record pages does not stop this order.** For “Before farming” and “Copper Age” it is likely. Write the count, the class that is missing and the source that could fill it into `docs/work-orders/missing.md`, and one row for all of them into `docs/work-orders/QUESTIONS.md`; then finish the order. T-71 keeps the floor (`floors.chapter_pages` of `museum.json`), and nobody lowers it.
 
 ## Done when
 

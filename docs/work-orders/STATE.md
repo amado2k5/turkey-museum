@@ -48,7 +48,7 @@ The last column holds the numbers of “Hand back” in one line.
 | T-52 | open | | |
 | T-53 | open | | |
 | T-54 | open | | |
-| T-54a | blocked (question 4 of the README; its search for sources may begin) | | |
+| T-54a | open | | |
 | T-55 | open | | |
 | T-55a | open | | |
 | T-55b | open | | |

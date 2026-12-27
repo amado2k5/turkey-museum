@@ -30,7 +30,7 @@ The museum knows who ruled each part of this land, who lived here, what happened
 
 ## Steps
 
-1. `node .engine/bin/museum.ts private:check --on <today>`. An import without the lists stops.
+1. **The tool first:** `for t in .engine/tools/ingest/wikidata.ts; do if ! test -f $t; then echo $t; fi; done` prints nothing. If it names a file, the pin does not yet hold the version with E-03: stop, write one row into `docs/work-orders/QUESTIONS.md`, and take another order. `node .engine/bin/museum.ts private:check --on <today>`. An import without the lists stops.
 2. **The shared subjects first** (the table in this folder's README). Write `ingest/selected/shared.json` with these 44 records, letter by letter, and its step `{ "name": "shared", "run": "selected", "stage": "im", "list": "shared" }` behind `im` in `ingest/order.json`, so that the step `wikidata` joins them and makes none of them again. `state/seljuks-of-rum` and `event/exchange-of-populations-1923` are shared too and stand already in the list of the slice:
 
    ```json
@@ -114,6 +114,31 @@ The museum knows who ruled each part of this land, who lived here, what happened
 
    After the plan the importer names every state that stands in no list. Put each into one by the same rule: a state that ruled a town of this land goes to `others` with that town as its tie; a tribe, a family, a war, a region or a state of another land goes to `out`. A state is never put into `out` because its history is disputed.
 4. **Types.** Add to `schema/wikidata-types.json`: `["Q838159","türbe","monument","tomb"]` (1,646 items), `["Q522124","konak","monument","house"]` (1,008), `["Q2142647","yalı","monument","house"]` (330), and the Ottoman units as `former-division`: sanjak Q330425, kaza Q935921, eyalet Q44565, vilayet Q1462047 (about 61 records). The 1,738 elections go into `skip`. 102,335 items have no type that makes a record: they are not repaired one by one.
+
+   **The best-known buildings.** With the rows above, 37 of the 800 rows of `index/must-not-miss/buildings-and-sites-top-800.json` still have no type that makes a record (counted on 27 December 2026 in `compact.jsonl.gz` with the engine's table). Nine types more bring 32 of them, and up to 808 items in all; the importer takes the first type by the order of the table, so rows at its end change the class of no other item:
+
+   ```json
+   ["Q23413","castle","monument","fortress"],
+   ["Q11303","skyscraper","monument","building"],
+   ["Q12518","tower","monument","tower"],
+   ["Q1497364","building complex","monument","building"],
+   ["Q131263","barracks","monument","building"],
+   ["Q160645","orphanage","monument","building"],
+   ["Q12719343","water tunnel","monument","water-work"],
+   ["Q22746","urban park","monument","park"],
+   ["Q2087181","historic house museum","monument","house"]
+   ```
+
+   Single items stand in `named` of the same file, which goes before every type, `skip` included, with the reason as the fifth element:
+
+   ```json
+   ["Q4765980","Ankara Palas","monument","building","A house of the state from the first years of Ankara as the capital; its type hotel is skipped"],
+   ["Q2052134","Parekhi","monument","monastery","A Georgian monastery; its type castle would make it a fortress"],
+   ["Q42171362","Gallipoli Peninsula Historic Site","place","protected-area","Its only types say that it is protected, and no table maps them"],
+   ["Q903320","Book of Dede Korkut","work","literary-work","The epic itself; one of its types stands for editions and is skipped"]
+   ```
+
+   Two rows stay out: Sheraton Ankara Q3481901 and Hilton Izmir Q4822225 are hotels of today, and the engine skips them as commercial listings. After the plan, count again which rows of that list have no record; the hand-back gives the number.
 5. **The flag `contested` comes from two lists,** `contested` of `ingest/places.json` for places and `contested` of `ingest/wikidata.json` for all others, with rows `["Q…","label as it stands in the data","reason"]`. The label is copied by the program and is not the museum's word. A flagged record has no page until its frame is written and read. The rule: every event, state and group that the rows of the kinds A, B and C in section 2 of the frames name; **every event that began in 1984 or later and belongs to the conflict of these years**, every event of the class attack or assassination from 1960 on, and the coup attempt of 2016; these are found by class and date, and no order lists them by number. The subjects of the framed pages, in the museum's words with the order that tells them:
    - T-50a: the deportations and killings of 1915, with the Sayfo Q852236 and the law of deportation Q3849522, the siege of Van Q1018969.
    - T-50b: the war of 1919 to 1922 Q87138 and Q234738, the landing at Smyrna Q5601971, the fire of Smyrna Q1205622; and the Greeks of the Ottoman Empire Q911233 and of Pontus Q3567911.
@@ -132,7 +157,7 @@ The museum knows who ruled each part of this land, who lived here, what happened
 
    | The kind of label | Plain words |
    |---|---|
-   | Q911233, Q3567911 | “The Greeks of the Ottoman Empire, 1914 to 1923”; “The Greeks of Pontus, 1914 to 1923” |
+   | Q911233, Q3567911 | “The Greeks of the Ottoman Empire, 1914 to 1918”, the title of T-50b, whose step 4 repairs the years; “The Greeks of Pontus, 1914 to 1923” |
    | Q1327772, Q2096206, Q1142820, Q897808, and every other event under a frame | the title that its framed order prints |
    | Q619712, Q626264, Q8068635, Q4408946, Q7460102, Q15094110 | “The rising of Sheikh Said, 1925”; “The rising at Ararat, 1927 to 1930”; “The rising at Zeytun, 1895 to 1896”; “The rising at Sasun, 1904”; “The fighting at Şebinkarahisar, June 1915”; “The rising of Abaza Mehmed Pasha, 1622 to 1628” |
    | Q3153817, Q3153818, Q4301653, Q113151289, Q3621258 | who marched where and when: “An Abbasid army in Asia Minor, 782”; “An Abbasid army in Asia Minor, 806”; “The Mongol armies in Anatolia, 1241 to 1243”; “Arab armies in Armenia, from 640” |

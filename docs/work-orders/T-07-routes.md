@@ -27,7 +27,7 @@ A visitor can follow a road stop by stop: the royal road from Sardis, the carava
 
 ## Steps
 
-1. Write `ingest/routes.json`: `{ "v": 1, "near_km": 2, "gap_km": 2, "min_stops": 2, "to": {} }`. Import the 204 main roads. Their names are ancient pairs (“Iconium – Ankyra”); the importer leaves `desc` empty.
+1. **The tool first:** `for t in .engine/tools/ingest/routes.ts; do if ! test -f $t; then echo $t; fi; done` prints nothing. If it names a file, the pin does not yet hold the version with E-12: stop, write one row into `docs/work-orders/QUESTIONS.md`, and take another order. Write `ingest/routes.json`: `{ "v": 1, "near_km": 2, "gap_km": 2, "min_stops": 2, "to": {} }`. Import the 204 main roads. Their names are ancient pairs (“Iconium – Ankyra”); the importer leaves `desc` empty.
 2. **Write the 204 sentences,** one for each road, that say it in the towns of today, for example “The road ran from Iconium, today's Konya, north to Ankyra, today's Ankara.” Each is read from the two ends of the record and their places, and stands in `ingest/routes.json` where the contract says. An end that has no town of today is named by its province. The sentence says “the atlas gives no date” when the road has none; it says “conjectured” when the segments do.
 3. **The two shared roads** (the table in this folder's README) go into `ingest/selected/routes.json` with these rows, letter by letter; `src`, `names` and the stops are added:
 

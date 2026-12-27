@@ -27,7 +27,7 @@ The things of this land that stand in open collections abroad have their page: t
 
 ## Steps
 
-1. Read the state and count the lines by source.
+1. **The tool first:** `for t in .engine/tools/ingest/objects.ts; do if ! test -f $t; then echo $t; fi; done` prints nothing. If it names a file, the pin does not yet hold the version with E-13: stop, write one row into `docs/work-orders/QUESTIONS.md`, and take another order. Read the state and count the lines by source.
 2. Write `ingest/objects.json`: `v` 1; `holders` ["met","cleveland","princeton","rijksmuseum","berlin-muenzkabinett","walters","aic","mia","nga","smithsonian","wellcome"]; `units` ["nmah","chndm","saam","fsg"]; `penn-museum` and the unit `nmnhanthro` stay off. The cap of 12 coins for each mint and period stays.
 3. `home`: "turkey", "türkiye", "turkije", "ottoman empire", "anatolia*", "asia minor", "constantinople", "constantinopel", "istanbul", "iznik", "bursa", "konya", "antakya", "antioch", "sardis", "ephesus", "izmir", "smyrna", "kültepe", "acemhöyük", "lydia*", "phrygia*", "urartu*", "hittite". `elsewhere`: "egypt*", "iran*", "persia*", "iraq*", "syria", "greece", "italy", "france", "germany", "england", "netherlands", "india", "china". `not_the_country`: "turkey rhubarb", "turkey red", "turkey oak".
 4. **“Ottoman” and “Byzantine” name an empire, not a place.** An object of which the holder says only that gets no edge to a place: the holder's words stand in the fact “place of origin”. When the holder names a place outside today's Turkey (Cairo, Damascus, the Balkans), the object is `elsewhere`, whatever its culture. Walters names for 88 of 90 records only a culture: they are `neither`, and that is right.

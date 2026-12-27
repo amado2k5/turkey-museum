@@ -7,7 +7,7 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   views [core=300-600] [account=100-200] [page=400-700] <text> …
                                 words of the agreed core and of each `:: view`; a short account and a longest one above 1.5 times the shortest give a
                                 WARNING and no fault: an account may be short when its sources say no more, and the page says so.
-                                One account may be the sentence "The museum has found no published text of ..." with its citation, and has no limit
+                                One account may be the bare sentence "The museum has found no published text of <whose account>.": nothing else, no citation
   lands <text of a level> …      the seven headings in their order, each with a citation or with the sentence that little is known; an opening before them
   since <year>                  the events that began in that year or later: which have neither the flag `contested` nor a frame
   parts <story> …                words and citations of each part, the stops without a record; the first two parts name a picture, a place or a record
@@ -46,6 +46,7 @@ import subprocess
 import sys
 
 GAP = re.compile(r'(?m)^The museum has found no published text of ')
+BARE = re.compile(r'The museum has found no published text of [^.{}();]{1,80}\.$')
 CITE = re.compile(r'\{cite:([^\s}]+)[^}]*\}')
 
 
@@ -217,9 +218,13 @@ def c_views(args):
         for label, lines in views:
             body = '\n'.join(lines)
             gap = bool(GAP.search(body))
+            bare = bool(BARE.match(' '.join(body.split())))
             n = words(body)
             short = bool(size['account']) and n < size['account'][0] and not gap
-            wrong = ('' if gap or short else out(n, 'account')) or ('' if CITE.search(body) else 'NO CITATION')
+            if gap:
+                wrong = '' if bare and not label.startswith('Academic') and '(' not in label else 'NO STATED GAP: THE BARE SENTENCE ALONE, AND NEVER UNDER AN ACADEMIC LABEL OR ONE WITH BRACKETS'
+            else:
+                wrong = ('' if short else out(n, 'account')) or ('' if CITE.search(body) else 'NO CITATION')
             gaps.append(gap)
             say.append((n, label + (f' - WARNING: below {size["account"][0]}; does the page say that its sources say no more?' if short else ''), wrong))
         whole = words(text(f))
@@ -654,7 +659,9 @@ def state(page, p, hand):
     """The needed accounts that are not in hand, and: full, one gap, or waits ("A framed page", step 4)."""
     gaps = sorted(x for x in p['need'] - hand if not x.startswith('Finding of'))
     own = p['order'].startswith('T-30') and any(x.endswith('own account') for x in gaps)
-    return gaps, 'waits' if len(gaps) > 1 or len(hand) < 2 or own else 'one gap' if gaps else 'full'
+    # The engine takes no stated gap under a label that names nobody, or that holds brackets (site/lib/frames.ts, isGap).
+    cannot = any(x.startswith('Academic') or '(' in x for x in gaps)
+    return gaps, 'waits' if len(gaps) > 1 or len(hand) < 2 or own or cannot else 'one gap' if gaps else 'full'
 
 
 def found_tables():

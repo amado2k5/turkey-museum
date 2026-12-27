@@ -29,7 +29,7 @@ Pages have pictures with their maker, licence and a description for people who c
 
 ## Steps
 
-1. Read the state and count the lines.
+1. **The tool first:** `for t in .engine/tools/ingest/commons.ts .engine/tools/ingest/pictures.ts; do if ! test -f $t; then echo $t; fi; done` prints nothing. If it names a file, the pin does not yet hold the version with E-14: stop, write one row into `docs/work-orders/QUESTIONS.md`, and take another order. Read the state and count the lines.
 2. Write `ingest/commons.json`: `v` 1; `sources` ["wikimedia-commons","nasa","esa","gertrude-bell"]; `group_a_sets` ["armenian-genocide"]: every picture of this set is held as a whole, whatever its words say, and none of it is used; `leave_out_sets` with every set of films, sounds, stamps, coats of arms and flags of armed groups that the ground work names; `not_the_country` []; `depicts` empty; `labels` as step 5 says. `dvids` is not named: 20 of its 40 lines show people who can be known, and the founder has not opened it.
 3. Add the steps `media` after the objects, plan, import. A file of Commons that says “Public domain” without an accepted reason stays held until the ground work's field `templates` gives the reason; nobody writes a reason by hand.
 4. Look at every picture that waits, as “The look at a picture” says. **Two lists, one for each road by which a picture comes:**

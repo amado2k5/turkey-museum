@@ -48,7 +48,7 @@ The map shows the land as a surveyor's sheet: cool grey ground, clear relief, wa
    - `notes`: one sentence: “This map draws no border. Where a border or the name of a region was disputed, the page of that subject tells it.”;
    - `no_points`: `["kind:arsenal","kind:prison","kind:cemetery","kind:necropolis","kind:tumulus","kind:cave-site","kind:settlement-site","flag:human-remains"]`. An unguarded dig is shown by the town or the ancient city that it belongs to; its own page and the lists keep it. The kind `tomb` is not in the list, because here it holds the türbes, which people visit;
    - `overlays`: `[]`.
-4. **Borders. The land has none, and there is no overlay to turn on.** The provinces of geoBoundaries come from OpenStreetMap, which draws who controls the ground, so they only say in which province a point lies. A line of the Sanjak of Alexandretta before 1939 needs a source of its own; none is in the harvest, and question 3 of the README asks for one. Cyprus lies in the picture as land abroad, without a line and without a point.
+4. **Borders. The land has none, and there is no overlay to turn on.** The provinces of geoBoundaries come from OpenStreetMap, which draws who controls the ground, so they only say in which province a point lies. No line of the Sanjak of Alexandretta before 1939 is drawn, for good: this museum draws no disputed line (decision E30 of the engine), and the words say what is meant. Cyprus lies in the picture as land abroad, without a line and without a point.
 5. **One known pair for each region.** Before a tile is built, prove that no source has its columns exchanged:
 
    | Region | The pair |

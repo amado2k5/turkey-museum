@@ -6,7 +6,7 @@
 | Needs | T-01 |
 | May run beside | every other order of group A: it reads the harvest and the web, and changes no record. It shares `ingest/own-manifest.jsonl` (“Files that several orders write”) |
 | Model | Opus |
-| Size | 25 pages with 33 needed accounts that are not in hand; at most 20 minutes a page, so 8 hours and 20 minutes at the most. Then the rows in hand: 41 pages, 5 minutes a page. Counted from the tables of the orders by `proof.py sources` |
+| Size | 26 pages with 34 needed accounts that are not in hand; at most 20 minutes a page, so 8 hours and 40 minutes at the most. Then the rows in hand: 42 pages, 5 minutes a page. Counted from the tables of the orders by `proof.py sources` |
 | Second reader | yes: a fresh Sonnet opens every fifth row |
 
 ## Goal
@@ -22,7 +22,7 @@ Every page under a frame gets its accounts from texts that anyone can open. Whoe
 ## Inputs
 
 - The harvest, by its manifests, and `MUSEUM_OWN_RAW` with `ingest/own-manifest.jsonl`.
-- **The count today:** 41 pages; 16 have every needed account in hand, 9 have one gap, 16 would wait. `python3 -I docs/work-orders/proof.py sources` prints it page by page. The page of 1923 is finished and is not among them.
+- **The count today:** 42 pages; 16 have every needed account in hand, 10 have one gap, 16 would wait. `python3 -I docs/work-orders/proof.py sources` prints it page by page. The page of 1923 is finished and is not among them.
 - **The browser.** One session at a time works in it: ask the lead for the slot by the mailbox before the first page, and give it back when you stop (“How a website is opened”).
 - **Files that this order writes:** `docs/work-orders/accounts-found.md` (new), `docs/work-orders/proof/T-09a-reader.md` (new), files in `MUSEUM_OWN_RAW`, lines in `ingest/own-manifest.jsonl`, rows in `schema/closed-sites.json` for a host that asks for a proof that you are human or answers 403, one row in `docs/work-orders/QUESTIONS.md`.
 - **Not to be touched:** `data/`, `content/`, `schema/perspectives.json`, the harvest, and the orders themselves. No page is written here.
@@ -75,6 +75,7 @@ Every page under a frame gets its accounts from texts that anyone can open. Whoe
    | `group/arab-alawites` | T-30b | `Academic debate` | open theses and journals (`https://dergipark.org.tr/`), the open books of `https://books.openedition.org/` and `https://library.oapen.org/`, open articles at Cambridge and MDPI; studies on Hatay, Adana and Mersin |
    | `group/roma` | T-30b | `Academic debate` | open theses and journals (`https://dergipark.org.tr/`), the open books of `https://books.openedition.org/` and `https://library.oapen.org/`, open articles at Cambridge and MDPI; for the own account, which is thin, a federation of Roma associations |
    | `event/the-syriacs-and-assyrians-in-1915` | T-50a | `Official position of Turkey` | the ministry's other pages, answers to questions in the Assembly, the reply to the Swedish parliament of 2010; also two more scholars (Gaunt, Atto and Barthoma, as above) and the resolutions of the association of genocide scholars of 1997 and 2007 |
+   | `event/the-greeks-of-the-ottoman-empire-1914-to-1918` | T-50b | `Official position of Turkey` | the ministry's statements of 19 May and 14 September of any year on the Greeks and on Pontus; answers to parliaments that voted on it, the Swedish one of 2010 and the Greek one of 1994 and 1998; the Ottoman notes of April and July 1914; the book of the Ottoman government of 1917, `aspirationsetagi00istauoft`. Note also, for the core, the resolution of the association of genocide scholars of 2007 and the Greek laws themselves |
    | `event/the-fire-of-izmir-1922` | T-50b | `Official position of Turkey`, `The Armenian community's own account` | telegrams of the Ankara government of September 1922 in the minutes of the Assembly, `official/tbmm/`, and in the American papers, documents 336 to 343; Armenian survivors of Smyrna whose texts are open; the site Houshamadyan |
    | `event/thrace-1934` | T-51a | `Official position of Turkey` | the minutes of the Assembly of 5 July 1934, the speech of the prime minister |
    | `event/6-and-7-september-1955` | T-51a | `Official position of Turkey` | the sitting of the Assembly of 12 September 1955; the judgment of Yassıada of 1961 |
@@ -104,7 +105,7 @@ Every page under a frame gets its accounts from texts that anyone can open. Whoe
    - Neither its title nor its address names an organisation of the hard block, and for the conflict since 1984 its author did not speak for a force that took part in the fighting, the state's own offices aside, whose words stand as an official position.
 
    Two texts for one account are two rows; more than three are not written down. For the academic account look for three scholars, because fewer make the label `Academic debate`. A wished account gets a row when you meet its text on the way; nobody searches for one.
-6. **When the 20 minutes are over and an account is not found,** write its row into the second table: the places by name, in the order in which you went, the words that you searched for and in which languages, and what came nearest. This row is what a page later tells its visitors: “The museum has found no published text of …; it looked in …”. An account that was found has no row there.
+6. **When the 20 minutes are over and an account is not found,** write its row into the second table: the places by name, in the order in which you went, the words that you searched for and in which languages, and what came nearest. This row is what a page later tells its visitors: the sentence “The museum has found no published text of …” under the label, and where it looked in the agreed core or the closing part (“A framed page”, step 4). An account that was found has no row there.
 7. **Keep what may be kept,** as “Where an open source is looked for” says: a file in `MUSEUM_OWN_RAW` and its line in `ingest/own-manifest.jsonl`, in the shape of its 28 lines of the slice. The name of the file is the slug of the page, a hyphen, and a short word for the text.
 8. **The second reader,** a fresh Sonnet that has not seen the search, gets `accounts-found.md` alone and opens the rows 1, 6, 11 and so on of the first table: `python3 -I docs/work-orders/proof.py sources fifth` prints them. For each it writes one row into `docs/work-orders/proof/T-09a-reader.md`: number, page, label, address, what the text says at that place in the reader's own words, and last “right” or what is wrong. It asks four things: does the address open; are author, title, year and licence as printed there; is the text the voice of its holder; does it say what the row says. **One wrong row:** repair it, and the reader opens the four rows after it too. **Three wrong rows or more:** the writer goes through the whole table again, and another fresh reader reads every fifth row, from row 2 on.
 9. Run `python3 -I docs/work-orders/proof.py sources` again: its last three lines are now “after”. Write both, before and after, under the title of `accounts-found.md`. Ask `ground-work` once for what is missing (“Ask the ground work”): one row in `docs/work-orders/QUESTIONS.md` that points to the second table and names no page, because `proof.py` takes a page that is named there as one that waits, and only the order of the page may say that.
@@ -118,7 +119,6 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - Where the engine gives an office without a name (its decision E25), the page writes the office and the date. A living private person who is no author and no speaker of a body is not named.
 - No book is asked for or bought, nobody writes to an author, no account is made at any site, and no login, paywall or proof that you are human is passed.
 - The same text may serve several pages: each page has its own row, with the place that speaks on its own subject.
-- `the-headscarf` and `hagia-sophia-after-1453` have no row in the frames yet: their sources are looked for all the same, and nothing else is done for them.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
@@ -130,7 +130,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `python3 -I docs/work-orders/proof.py sources` | “no fault”: every needed account that is not in hand by the tables of the orders (33 on 25 pages today) has a row in one of the two tables, every row has all its cells, a known page, a label of its order, and a day. It prints pages, in hand and waiting, before and after |
+| `python3 -I docs/work-orders/proof.py sources` | “no fault”: every needed account that is not in hand by the tables of the orders (34 on 26 pages today) has a row in one of the two tables, every row has all its cells, a known page, a label of its order, and a day. It prints pages, in hand and waiting, before and after |
 | `python3 -I docs/work-orders/proof.py sources fifth` | “no fault”: the reader's table has a row for each fifth row, and each ends with its answer |
 | `grep -n -e journals.openedition.org -e casebook.icrc.org -e medyascope.tv -e escholarship.org docs/work-orders/accounts-found.md` | only rows of the second table: nothing was taken from a closed host |
 | `node .engine/bin/museum.ts private:check --on <today>`, and then `npm run check` | both pass; `ingest/reports/private-lists.json` is committed |

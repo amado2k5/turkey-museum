@@ -53,7 +53,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `for p in about about/method about/sources about/licences about/cite about/accessibility about/privacy about/colophon about/data; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/T-64-reader.md 1` | every sentence that claims something, 0 open |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/T-64-reader.md 27` | 0 open; one row for every sentence that claims something. 27 is the least that can be right, three for each of the nine pages; the writer counts the sentences first, writes “<number> sentences” under the table, and the number of rows that the command prints is the same |
 | `npm run check:built` | every `data-claim` equals its count |
 | `grep -c 'This museum names an armed group of the modern period only if it became a government, an army or a legal party, or signed a published agreement with a state, and no official list of terrorist organisations holds it. For every other group it tells what was done, where, when and to whom.' dist/about/method/index.html` | 1 or more |
 | “The proof of a content order” of this folder's README | all rows |
