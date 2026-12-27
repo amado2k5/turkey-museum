@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "about": "What Turkey in Layers promises its visitors, as the smoke test of a deploy asks for it (engine: docs/engineering/04-hosting-and-deploy.md). The map of the slice is a set of still drawings, so it promises no atlas.",
+ "families": {
+  "level": "/level/",
+  "region": "/area/",
+  "place": "/place/",
+  "state": "/state/",
+  "person": "/person/",
+  "object": "/object/",
+  "monument": "/monument/",
+  "story": "/story/",
+  "list": "/list/",
+  "about": "/about/"
+ },
+ "search": [
+  "/search/index.json"
+ ],
+ "atlas": false,
+ "media": [
+  "picture"
+ ],
+ "texts": {
+  "index": "/search/text/index.json",
+  "word": "sultan"
+ },
+ "graph": {
+  "record": "state/seljuks-of-rum"
+ }
+}

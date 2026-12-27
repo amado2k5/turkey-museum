@@ -1,0 +1,9 @@
+{
+ "about": "Spellings that are one in the names of Turkey in Layers (docs/engineering/03-information-architecture.md, section 2.21). The engine folds what every language shares: capital and small letters, accents, the dotless i, the vowel marks of Arabic. Here stand the letters that it keeps apart, and the Latin spellings of one Turkish or Persian letter. The list grows from the names in the data.",
+ "words": ["en", "ar"],
+ "article": { "word": "ال", "after": "وبكف" },
+ "folds": [
+  ["ك", "ک"], ["ه", "ە"], ["σ", "ς"], ["כ", "ך"], ["מ", "ם"], ["נ", "ן"], ["פ", "ף"], ["צ", "ץ"],
+  ["ş", "sh"], ["ç", "ch"], ["k", "q"], ["v", "w"], ["ğ", "gh"]
+ ]
+}
