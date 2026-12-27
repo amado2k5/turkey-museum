@@ -2,11 +2,11 @@
 
 The set is not finished: no order may be started while this file is here. The last order writes `README.md`, takes this file away, and runs the checks (`check-orders`, `screen-docs`, `strip-held --check`, `proof.py sources`).
 
-**Done (25):** T-10, T-11, T-12, T-13, T-14, T-15, T-16, T-17, T-18, T-19, T-19a, T-19b, T-19c, T-20, T-21, T-22, T-23, T-24, T-25, T-26, T-50, T-50a, T-50b, T-51, T-51a.
+**Done (29):** T-10, T-11, T-12, T-13, T-14, T-15, T-16, T-17, T-18, T-19, T-19a, T-19b, T-19c, T-20, T-21, T-22, T-23, T-24, T-25, T-26, T-50, T-50a, T-50b, T-51, T-51a, T-52, T-53, T-54, T-54a.
 
 **Missing files:** README.md, STATE.md, QUESTIONS.md, proof.py, waiting.mjs.
 
-**Missing orders (33).** The form of each is the order with the same number in the museum of Syria (S- for T-; `docs/work-orders/` there, branch `work-orders`); the content is Turkey's own, from the design in `docs/engineering/` and from the material below.
+**Missing orders (29).** The form of each is the order with the same number in the museum of Syria (S- for T-; `docs/work-orders/` there, branch `work-orders`); the content is Turkey's own, from the design in `docs/engineering/` and from the material below.
 
 | Order | What it must hold |
 |---|---|
@@ -25,10 +25,6 @@ The set is not finished: no order may be started while this file is here. The la
 | T-31 | scripts: Anatolian hieroglyphs, Carian, Lycian, Lydian, Syriac and the shared ones |
 | T-40 | the plan of the stories and the first ones |
 | T-40a | stories, second part |
-| T-52 | Hatay (example of kind B) and Cyprus |
-| T-53 | the Kurdish question and the conflict since 1984 (example of kind C, the founder's sentences word for word) |
-| T-54 | the coups; Maraş 1978, Çorum 1980, Sivas 1993 |
-| T-54a | the headscarf and Hagia Sophia: proposed frame rows, waits for the frames |
 | T-55 | kind E: the Seven Sleepers (example), Abraham at Urfa, Ararat, the house of Mary, Troy |
 | T-55a | kind F: the end of the caliphate 1924 (example), the Sufi orders 1925, Alevis and Bektashis |
 | T-55b | kind G: the Lydian hoard (example), the Pergamon Altar with its card, objects abroad, human remains |
