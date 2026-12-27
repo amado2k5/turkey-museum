@@ -20,7 +20,7 @@ Whoever types a name finds it: “Istanbul”, “İstanbul”, “Constantinopl
 
 ## Inputs
 
-- `schema/search.json` of the slice: `words`, `article`, `folds`. The museum has no `schema/search-guides.json` yet: the slice's typed queries stand where `museum.json` counts them; `grep -rn typed_queries .engine/tools/check` shows where the check reads them.
+- `schema/search.json` of the slice: `words`, `article`, `folds`. The museum has no `schema/search-guides.json` yet; the engine's checks `search` and `launch` read `guides`, `first`, `start` and `typed` from it.
 - The records of T-02 to T-09 and their names; `x.level_names`, from which the files `/find/levels/` are made.
 - **Example** of a row of the 200: `| Διδυμότειχο | Greek | a town of another land | none | none | rightly-none |` and `| Kaisareia | Latin letters | an old name | place/kayseri | place/kayseri | came-first |`. **Example** of `schema/search-guides.json`: `{"about":"…","guides":[{"words":["seljuks","selçuklular"],"other":["سلجوقيان"],"title":"The Seljuks of Rum","to":["state/seljuks-of-rum","place/konya","story/a-sun-and-a-lion-on-a-coin"]}],"first":[{"words":["antioch"],"to":["place/antakya"]}],"start":{"people":{"person/<slug>":1237}},"typed":[["Konya","/place/konya/"]]}`.
 - **Files that this order writes:** `schema/search.json`; `schema/search-guides.json`, new; `docs/work-orders/search-200.md`; `docs/work-orders/proof/T-61-search.mjs`; `ingest/reports/private-lists.json`. Not to be touched: the engine's index and its scripts.
@@ -32,7 +32,7 @@ Whoever types a name finds it: “Istanbul”, “İstanbul”, “Constantinopl
 3. Spellings that are one go into `schema/search.json`, as section 2.21 lists them. One fold at a time: run the 200 questions after each, and drop a fold that breaks an answer. The dotless i and the marks that the engine folds already need no row.
 4. Write 50 guides into `schema/search-guides.json`: the words that people type, a plain title, and two to four pages. Every level, every region and every word of the header has one: 13, 7 and 6; the other 24 are the states, cities and peoples of importance 1, by the number of their sources, the most first.
 5. `first`: for each name that several records share (Antioch, Ankara, Caesarea, Selim, Osman), the page that comes first, with a reason in the pull request.
-6. `start.people`: 40 known people from at least nine levels and all seven regions, at least ten women among them, none under a frame, none who may be living. `typed`: 20 questions of the list or more, with their answers; those of the slice stay.
+6. `start.people`: 40 known people from at least nine levels and all seven regions, at least ten women among them, none under a frame, none who may be living. `typed`: 20 questions of the list or more, with their answers, in at least five scripts.
 7. Write `docs/work-orders/proof/T-61-search.mjs`: it asks the names index of `dist/` with the functions that the engine's own check uses (`answer` and `lookup` of the engine's `site/scripts/search-keys.js`; pattern: `tools/check/search.ts`) and writes the last two columns. Run it on the built site, repair, and run it again.
 8. For ten old names of the list look at `/find/`: the answer says “<old name>: its name at the level <level>” and opens the place at that band.
 
