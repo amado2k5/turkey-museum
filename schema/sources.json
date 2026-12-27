@@ -551,16 +551,6 @@
    "terms": "All rights reserved. Read and cited, not copied."
   },
   {
-   "id": "source/alevi-encyclopedia-sivas",
-   "kind": "encyclopedia",
-   "label": "Alevi Encyclopedia, entry on Sivas, 2 July 1993",
-   "desc": "The day, those who died, and what followed, told by an encyclopedia on the Alevis",
-   "lic": "read-only",
-   "url": "https://www.aleviansiklopedisi.com/en/madde-x/sivas-massacre-2-july-1993-6108/",
-   "publisher": "Alevi Ansiklopedisi",
-   "terms": "All rights reserved. Read and cited, not copied."
-  },
-  {
    "id": "source/alevi-encyclopedia-dersim",
    "kind": "encyclopedia",
    "label": "Alevi Encyclopedia, entry on Dersim, 1914 to 1918 and 1937 to 1938",
@@ -598,6 +588,176 @@
    "lic": "read-only",
    "url": "https://bianet.org/yazi/1939-ilhaki-hafiza-ve-kimlik-282271",
    "publisher": "Bianet",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/echr-dogan-2004",
+   "kind": "document",
+   "label": "European Court of Human Rights, Doğan and Others v. Turkey (29 June 2004)",
+   "desc": "The judgment on the people of a village in the province of Tunceli who could not go home",
+   "lic": "read-only",
+   "url": "https://hudoc.echr.coe.int/eng?i=001-61854",
+   "publisher": "European Court of Human Rights",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/jongerden-village-evacuation",
+   "kind": "article",
+   "label": "Joost Jongerden, “Village Evacuation and Reconstruction in Kurdistan (1993–2002)” (2010)",
+   "desc": "A study of the emptied villages and of the plans to rebuild them, in a journal (number 186)",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/etudesrurales/9241",
+   "publisher": "Études rurales",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/leone-kurdish-question",
+   "kind": "article",
+   "label": "Gabriele Leone, “The ‘Kurdish question’ in Turkey: between governance, human rights and denied culture” (2025)",
+   "desc": "A review of studies, in a journal of the University of Liège (number 6)",
+   "lic": "read-only",
+   "url": "https://popups.uliege.be/2593-9483/index.php?id=401",
+   "publisher": "The Journal of Cross-Regional Dialogues",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/tbmm-right-to-life-report",
+   "kind": "document",
+   "label": "Grand National Assembly of Turkey, commission on human rights, report on the right to life (2013)",
+   "desc": "The report of a subcommission on deaths through terror and violence, in Turkish; pages 60 to 65 were read",
+   "lic": "read-only",
+   "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Files/Komisyonlar/insanHaklari/belge/TER%C3%96R%20VE%20%C5%9E%C4%B0DDET%20OLAYLARI%20KAPSAMINDA%20YA%C5%9EAM%20HAKKI%20%C4%B0HLALLER%C4%B0N%C4%B0%20%C4%B0NCELEME%20RAPORU.pdf",
+   "publisher": "Grand National Assembly of Turkey",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/sabah-commission-report",
+   "kind": "article",
+   "label": "Sabah, article on the report of the commission of the Assembly (29 January 2013)",
+   "desc": "A newspaper article with the totals of the report, in Turkish",
+   "lic": "read-only",
+   "url": "https://www.sabah.com.tr/gundem/2013/01/29/meclis-komisyonundan-teror-raporu",
+   "publisher": "Sabah",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/mfa-displaced-persons",
+   "kind": "web-page",
+   "label": "Ministry of Foreign Affairs of Turkey, page on internally displaced persons and the return to the villages",
+   "desc": "The position of the ministry on why people left the south-east, and on their return",
+   "lic": "read-only",
+   "url": "https://www.mfa.gov.tr/internally-displaced-persons-_idps_-and-the-_return-to-village-and-rehabilitation-program_-in-turkey.en.mfa",
+   "publisher": "Ministry of Foreign Affairs of Turkey",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/mfa-fight-terrorism",
+   "kind": "web-page",
+   "label": "Ministry of Foreign Affairs of Turkey, page on its part in the international fight against terrorism",
+   "desc": "The page names the groups that Turkey holds to be terrorist organisations",
+   "lic": "read-only",
+   "url": "https://www.mfa.gov.tr/turkiye_s-contributions-to-international-community_s-efforts-to-fight-terrorism.en.mfa",
+   "publisher": "Ministry of Foreign Affairs of Turkey",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/us-state-list",
+   "kind": "web-page",
+   "label": "United States Department of State, list of foreign terrorist organisations",
+   "desc": "The official list, with the day on which each name was put on it",
+   "lic": "pd",
+   "url": "https://www.state.gov/foreign-terrorist-organizations/",
+   "publisher": "United States Department of State",
+   "terms": "Public domain (a publication of the United States government)"
+  },
+  {
+   "id": "source/eu-key-findings-2022",
+   "kind": "web-page",
+   "label": "European Union, key findings of the report of 2022 on Türkiye",
+   "desc": "The page of the delegation of the Union in Ankara",
+   "lic": "read-only",
+   "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/key-findings-2022-report-t%C3%BCrkiye_en",
+   "publisher": "European External Action Service",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/cfr-turkey-conflict",
+   "kind": "web-page",
+   "label": "Council on Foreign Relations, page on the conflict in its Global Conflict Tracker",
+   "desc": "A short history of the conflict that is kept up to date; read on 27 December 2026",
+   "lic": "read-only",
+   "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-between-turkey-and-armed-kurdish-groups",
+   "publisher": "Council on Foreign Relations",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/kurdish-institute-appeal",
+   "kind": "web-page",
+   "label": "Kurdish Institute of Paris, appeal for a peaceful settlement of the Kurdish question in Turkey",
+   "desc": "An appeal that the institute publishes with its other appeals",
+   "lic": "read-only",
+   "url": "https://www.institutkurde.org/activites_culturelles/appels/peaceful_settlement_of_the_kurdish_question_in_turkey/",
+   "publisher": "Kurdish Institute of Paris",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/kurdish-refugees-rennes",
+   "kind": "article",
+   "label": "Réfugiés kurdes de Turquie, chapter in a volume of the Presses universitaires de Rennes",
+   "desc": "A study of Kurds who left Turkey, in French; its second paragraph tells the years after 1980",
+   "lic": "read-only",
+   "url": "https://books.openedition.org/pur/192491",
+   "publisher": "Presses universitaires de Rennes",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/echr-benzer-note",
+   "kind": "document",
+   "label": "European Court of Human Rights, summary of Benzer and Others v. Turkey (November 2013)",
+   "desc": "The summary by the registry of the Court of the judgment on two villages that were bombed in 1994",
+   "lic": "read-only",
+   "url": "https://hudoc.echr.coe.int/eng?i=002-9117",
+   "publisher": "European Court of Human Rights",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/echr-aksoy-note",
+   "kind": "document",
+   "label": "European Court of Human Rights, summary of Aksoy v. Turkey (December 1996)",
+   "desc": "The summary by the registry of the Court of the judgment on torture in detention",
+   "lic": "read-only",
+   "url": "https://hudoc.echr.coe.int/eng?i=002-9054",
+   "publisher": "European Court of Human Rights",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/hrw-displacement-1994",
+   "kind": "document",
+   "label": "Human Rights Watch/Helsinki, “Forced Displacement of Ethnic Kurds from Southeastern Turkey” (October 1994)",
+   "desc": "A report with the words of villagers, on what security forces did and on what the armed group did",
+   "lic": "read-only",
+   "url": "https://www.hrw.org/reports/pdfs/t/turkey/turkey94o.pdf",
+   "publisher": "Human Rights Watch",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/hafiza-merkezi-disappeared",
+   "kind": "web-page",
+   "label": "Hafıza Merkezi (Truth Justice Memory Center), page on its report on enforced disappearances",
+   "desc": "The count of people who disappeared since September 1980, by an association in Istanbul",
+   "lic": "read-only",
+   "url": "https://hakikatadalethafiza.org/en/news/report-1353-disappeared-state-linked-forces-1980-coup",
+   "publisher": "Hafıza Merkezi",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/alevi-encyclopedia-sivas",
+   "kind": "encyclopedia",
+   "label": "Alevi Encyclopedia, entry on Sivas, 2 July 1993",
+   "desc": "The day, those who died, and what followed, told by an encyclopedia on the Alevis",
+   "lic": "read-only",
+   "url": "https://www.aleviansiklopedisi.com/en/madde-x/sivas-massacre-2-july-1993-6108/",
+   "publisher": "Alevi Ansiklopedisi",
    "terms": "All rights reserved. Read and cited, not copied."
   }
  ]

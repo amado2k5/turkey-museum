@@ -13,7 +13,9 @@
   "The Alevi community's own account",
   "Official position of Syria",
   "The Armenian community's own account",
-  "The Arab Alawite community's own account"
+  "The Arab Alawite community's own account",
+  "Finding of the European Court of Human Rights",
+  "The Kurdish community's own account"
  ],
  "frames": {
   "event/exchange-of-populations-1923": {
@@ -109,6 +111,23 @@
     "return"
    ],
    "way_out": "area/mediterranean-region"
+  },
+  "event/the-armed-conflict-since-1984": {
+   "frame": "kurdish-question",
+   "kind": "C",
+   "order": "modern",
+   "labels": [
+    "Finding of the European Court of Human Rights",
+    "Academic debate",
+    "Official position of Turkey",
+    "The Kurdish community's own account"
+   ],
+   "left_to_others": [
+    "separatist",
+    "guerrilla",
+    "a name for the region that a party uses"
+   ],
+   "way_out": "place/sivas"
   }
  }
 }

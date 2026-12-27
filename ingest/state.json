@@ -4,6 +4,7 @@
  "shards": {
   "schema": "base",
   "selected-communities": "communities",
+  "selected-conflict-since-1984": "conflict-since-1984",
   "selected-end-of-the-caliphate": "end-of-the-caliphate",
   "selected-finds-abroad": "finds-abroad",
   "selected-first": "first-records",

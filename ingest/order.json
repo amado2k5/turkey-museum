@@ -41,6 +41,12 @@
    "run": "selected",
    "stage": "library",
    "list": "hatay"
+  },
+  {
+   "name": "conflict-since-1984",
+   "run": "selected",
+   "stage": "library",
+   "list": "conflict-since-1984"
   }
  ]
 }
