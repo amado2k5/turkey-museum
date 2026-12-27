@@ -2,7 +2,7 @@
 by: Claude Opus 5.6
 written: 2026-12-27
 ---
-It is told that some young men, who would not give up their faith in one God, hid in a cave from a ruler, and that they slept there for generations. Christians and Muslims both tell it {cite:hasluck-christianity-islam page 309}. The oldest text known to F. W. Hasluck is in Syriac, from before 522 {cite:hasluck-christianity-islam page 310}. In Turkey several caves are shown as the place, and pilgrims visit them {cite:hasluck-christianity-islam pages 314–318}.
+It is told that some young men, who would not give up their faith in one God, hid in a cave from a ruler, and that they slept there for generations. Christians and Muslims both tell it {cite:hasluck-christianity-islam pages 309–310}. The oldest text known to F. W. Hasluck is in Syriac, from before 522 {cite:hasluck-christianity-islam page 310}. In Turkey several caves are shown as the place, and pilgrims visit them {cite:hasluck-christianity-islam pages 314–318}.
 
 ## Near Ephesus
 
@@ -14,7 +14,7 @@ A cave is shown in a hill about 12 kilometres north of Tarsus. Fifteen steps lea
 
 ## Near Elbistan and near Lice
 
-Another cave is at Yarpuz, west of Elbistan; the town is now called Afşin. Hasluck names Muslims as its visitors, and thinks that Christians came as well {cite:hasluck-christianity-islam page 318}. North of Diyarbakır, Hasluck reports one more {cite:hasluck-christianity-islam pages 318–319}. A study of 2024 counts three caves of the Muslim story in Turkey: at Tarsus, Afşin and Lice {cite:tozzi-di-marco-three-caves the abstract}.
+Another cave is near Yarpuz, west of Elbistan, in Hasluck's time a village of Turks and Armenians. The holy place is called “Palace of the Pilgrimage” in Turkish and “Seven Children” in Armenian. Hasluck names Muslims as its visitors, and thinks that Christians came as well {cite:hasluck-christianity-islam page 318}. North of Diyarbakır, Hasluck reports one more {cite:hasluck-christianity-islam pages 318–319}. A study of 2024 counts three caves of the Muslim story in Turkey: at Tarsus, Afşin and Lice {cite:tozzi-di-marco-three-caves the abstract}.
 
 Muslim writers knew other places too. In 1116 the geographer Idrisi visited a cave at Amorium, in the middle of Anatolia {cite:le-strange-eastern-caliphate page 143}. Caves are also shown in Spain, in Algeria and near Amman {cite:hasluck-christianity-islam page 314}.
 
@@ -22,7 +22,7 @@ The names of the Sleepers were written on houses against fire, and on swords and
 
 :: view Academic debate
 
-Scholars differ on how the story came to Ephesus. F. W. Hasluck (1929) notes that the Greeks had long told a like story of Epimenides, who slept in a cave {cite:hasluck-christianity-islam page 310}. The link with Ephesus, Hasluck thinks, probably came from a similar story told there of Saint John {cite:hasluck-christianity-islam page 311}. The caves at Yarpuz may owe their name to a likeness of sounds: the people called the town Efsus {cite:hasluck-christianity-islam page 318}.
+Scholars differ on how the story came to Ephesus. F. W. Hasluck (1929) notes that the Greeks had long told a like story of Epimenides {cite:hasluck-christianity-islam page 310}. The link with Ephesus, Hasluck thinks, probably came from a similar story told there of Saint John {cite:hasluck-christianity-islam page 311}. The cave near Yarpuz, Hasluck holds, was taken for theirs because of a likeness of sounds: a local name of the village was, it seems, Efsus {cite:hasluck-christianity-islam page 318}.
 
 Anna Tozzi Di Marco (2024) holds that the story rests on an event at Ephesus under the emperor Decius, in the middle of the 3rd century. It arose in Asia Minor two hundred years later, and passed into Islam with some important changes {cite:tozzi-di-marco-three-caves the abstract}.
 
@@ -44,4 +44,4 @@ At Tarsus it is told today that seven youths and their dog Kıtmir slept for 309
 
 :: end
 
-Of two newer studies the museum has read only the parts that are open {cite:turkey-museum the sources of this page}. It has found no text by the people who keep the cave at Afşin or the one near Lice {cite:turkey-museum the sources of this page}.
+Of two newer studies the museum has read only the parts that are open {cite:turkey-museum the sources of this page}. It has found no text by the people who keep the cave at Afşin or the one near Lice, and none that says how the cave at Afşin and Hasluck's cave near Yarpuz belong together {cite:turkey-museum the sources of this page}.

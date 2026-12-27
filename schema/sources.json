@@ -553,12 +553,12 @@
   {
    "id": "source/alevi-encyclopedia-dersim",
    "kind": "encyclopedia",
-   "label": "Alevi Encyclopedia, entry on Dersim, 1914 to 1918 and 1937 to 1938",
+   "label": "Tessa Hofmann, “Dersim: Genocides (1914-18 & 1937-38)”, Alevi Encyclopedia (2025)",
    "desc": "The operations in Dersim, with the counts and those who made them",
    "lic": "read-only",
    "url": "https://www.aleviansiklopedisi.com/en/madde-x/dersim-genocides-1914-18-1937-38-5755/",
    "publisher": "Alevi Ansiklopedisi",
-   "terms": "All rights reserved. Read and cited, not copied."
+   "terms": "CC BY 4.0. Read and cited, not copied."
   },
   {
    "id": "source/mousaler-anjar-1939",
@@ -753,12 +753,12 @@
   {
    "id": "source/alevi-encyclopedia-sivas",
    "kind": "encyclopedia",
-   "label": "Alevi Encyclopedia, entry on Sivas, 2 July 1993",
+   "label": "Besim Can Zırh, entry on Sivas, 2 July 1993, Alevi Encyclopedia",
    "desc": "The day, those who died, and what followed, told by an encyclopedia on the Alevis",
    "lic": "read-only",
    "url": "https://www.aleviansiklopedisi.com/en/madde-x/sivas-massacre-2-july-1993-6108/",
    "publisher": "Alevi Ansiklopedisi",
-   "terms": "All rights reserved. Read and cited, not copied."
+   "terms": "CC BY 4.0. Read and cited, not copied."
   }
  ]
 }
