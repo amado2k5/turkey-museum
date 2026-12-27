@@ -7,8 +7,14 @@
   "iso": "TR"
  },
  "engine": {
-  "ref": "v0.1.2",
-  "sha": "16258cf900b889082298d993ce90e4d50573b1bc"
+  "ref": "v0.1.4",
+  "sha": "03c4d5e758b49150684ebe17cedb3b9a68a3011f"
+ },
+ "opening": {
+  "state": "filling",
+  "since": "2026-12-27",
+  "decided_by": "the founder",
+  "robots": "open"
  },
  "lang": "en",
  "title": "Turkey in Layers",
