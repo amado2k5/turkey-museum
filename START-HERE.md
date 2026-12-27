@@ -37,7 +37,7 @@ to it, and always set `MUSEUM_RAW=/Volumes/LaCie/turkey-museum-raw` when you run
   images), Princeton (1,275), the Rijksmuseum (1,585), the Wellcome Collection, the National Gallery of
   Art, Berlin's coins, and the Wikimedia Commons sets (still running).
 - Wikidata: 307,989 items in `index/wikidata/compact.jsonl.gz`; must-not-miss lists in `index/must-not-miss/` (228
-  states and dynasties, 10,351 ruler rows, and the top people, places, sites, events and works of the land).
+  states and dynasties, 10,728 ruler rows, and the top people, places, sites, events and works of the land).
 - Gazetteer: 52,796 places in `index/gazetteer/`, 45,761 with coordinates.
 - Catalogue: 304 web sources in `catalogue/web-sources.jsonl`, each resolved in
   `sources-raw/turkey-sources-resolution.jsonl`.

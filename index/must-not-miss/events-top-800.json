@@ -1,41 +1,5 @@
 [
  {
-  "id": "Q12560",
-  "en": "Ottoman Empire",
-  "ar": "الدولة العثمانية",
-  "fr": "Empire ottoman",
-  "desc": "empire with the monarchs from the Ottoman dynasty (1299–1922)",
-  "sitelinks": 213,
-  "wiki_en": "Ottoman Empire",
-  "kind": [
-   "Q48349",
-   "Q3024240",
-   "Q12759805"
-  ],
-  "coord": {
-   "lat": 41,
-   "lon": 29
-  }
- },
- {
-  "id": "Q12544",
-  "en": "Byzantine Empire",
-  "ar": "الإمبراطورية البيزنطية",
-  "fr": "Empire byzantin",
-  "desc": "Roman Empire during Late Antiquity and the Middle Ages",
-  "sitelinks": 192,
-  "wiki_en": "Byzantine Empire",
-  "kind": [
-   "Q48349",
-   "Q3024240",
-   "Q11514315"
-  ],
-  "coord": {
-   "lat": 41.0125,
-   "lon": 28.98
-  }
- },
- {
   "id": "Q8663",
   "en": "Korean War",
   "ar": "الحرب الكورية",
@@ -46,23 +10,6 @@
   "kind": [
    "Q198"
   ]
- },
- {
-  "id": "Q41137",
-  "en": "Assyrian Empire",
-  "ar": "آشور",
-  "fr": "Assyrie",
-  "desc": "major Mesopotamian East Semitic kingdom",
-  "sitelinks": 118,
-  "wiki_en": "Assyria",
-  "kind": [
-   "Q3024240",
-   "Q48349"
-  ],
-  "coord": {
-   "lat": 36,
-   "lon": 43.3
-  }
  },
  {
   "id": "Q49077",
@@ -102,24 +49,6 @@
   ]
  },
  {
-  "id": "Q620765",
-  "en": "Lydia",
-  "ar": "لوذية",
-  "fr": "Lydie",
-  "desc": "Iron Age kingdom and then province in Asia Minor (1200–546 BC)",
-  "sitelinks": 86,
-  "wiki_en": "Lydia",
-  "kind": [
-   "Q3024240",
-   "Q1250464",
-   "Q1620908"
-  ],
-  "coord": {
-   "lat": 40,
-   "lon": 30
-  }
- },
- {
   "id": "Q33745",
   "en": "Peloponnesian War",
   "ar": "الحرب البيلوبونيسية",
@@ -147,40 +76,6 @@
   "coord": {
    "lat": 41.03,
    "lon": 28.935
-  }
- },
- {
-  "id": "Q185068",
-  "en": "Urartu",
-  "ar": "أورارتو",
-  "fr": "royaume d'Ourartou",
-  "desc": "Iron Age kingdom located in a large region around Lake Van",
-  "sitelinks": 80,
-  "wiki_en": "Urartu",
-  "kind": [
-   "Q3024240",
-   "Q28171280"
-  ],
-  "coord": {
-   "lat": 38.5,
-   "lon": 43.3425
-  }
- },
- {
-  "id": "Q178665",
-  "en": "Mitanni",
-  "ar": "ميتاني",
-  "fr": "Mitanni",
-  "desc": "state in northern Syria and south-east Anatolia from ca. 1500 BC–1300 BC",
-  "sitelinks": 79,
-  "wiki_en": "Mitanni",
-  "kind": [
-   "Q3024240",
-   "Q417175"
-  ],
-  "coord": {
-   "lat": 37.649569,
-   "lon": 39.89186
   }
  },
  {
@@ -261,24 +156,6 @@
   ]
  },
  {
-  "id": "Q373189",
-  "en": "Bithynia",
-  "ar": "بتونية",
-  "fr": "Bithynie",
-  "desc": "ancient region of Asia Minor",
-  "sitelinks": 70,
-  "wiki_en": "Bithynia",
-  "kind": [
-   "Q34876",
-   "Q3024240",
-   "Q1414991"
-  ],
-  "coord": {
-   "lat": 40.5,
-   "lon": 31
-  }
- },
- {
   "id": "Q184183",
   "en": "Second Balkan War",
   "ar": "حرب البلقان الثانية",
@@ -289,41 +166,6 @@
   "kind": [
    "Q198"
   ]
- },
- {
-  "id": "Q181254",
-  "en": "Empire of Nicaea",
-  "ar": "إمبراطورية نيقية",
-  "fr": "Empire de Nicée",
-  "desc": "successor state of the Byzantine Empire when the crusaders conquered Constantinople at Fourth Crusade of 1204",
-  "sitelinks": 69,
-  "wiki_en": "Empire of Nicaea",
-  "kind": [
-   "Q3024240",
-   "Q48349",
-   "Q1088391"
-  ],
-  "coord": {
-   "lat": 40.42888888888889,
-   "lon": 29.719444444444445
-  }
- },
- {
-  "id": "Q178913",
-  "en": "Empire of Trebizond",
-  "ar": "إمبراطورية طربزون",
-  "fr": "empire de Trébizonde",
-  "desc": "Byzantine Greek state on Black Sea coast",
-  "sitelinks": 68,
-  "wiki_en": "Empire of Trebizond",
-  "kind": [
-   "Q3024240",
-   "Q48349"
-  ],
-  "coord": {
-   "lat": 41.006389,
-   "lon": 39.730556
-  }
  },
  {
   "id": "Q178510",
@@ -385,24 +227,6 @@
   "kind": [
    "Q198"
   ]
- },
- {
-  "id": "Q19083",
-  "en": "Kingdom of Iberia",
-  "ar": "مملكة إيبيريا",
-  "fr": "royaume d'Ibérie",
-  "desc": "ancient Georgian kingdom of Kartli",
-  "sitelinks": 64,
-  "wiki_en": "Kingdom of Iberia",
-  "kind": [
-   "Q1250464",
-   "Q6256",
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 41.44,
-   "lon": 43.24
-  }
  },
  {
   "id": "Q203824",
@@ -586,23 +410,6 @@
   }
  },
  {
-  "id": "Q335088",
-  "en": "Armenian Kingdom of Cilicia",
-  "ar": "مملكة أرمينيا الصغرى",
-  "fr": "Royaume arménien de Cilicie",
-  "desc": "Armenian Middle Ages state (1080–1375)",
-  "sitelinks": 52,
-  "wiki_en": "Armenian Kingdom of Cilicia",
-  "kind": [
-   "Q3624078",
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 37,
-   "lon": 35.5
-  }
- },
- {
   "id": "Q244356",
   "en": "Battle of Ain Jalut",
   "ar": "معركة عين جالوت",
@@ -616,22 +423,6 @@
   "coord": {
    "lat": 32.55,
    "lon": 35.357
-  }
- },
- {
-  "id": "Q235030",
-  "en": "Principality of Antioch",
-  "ar": "إمارة أنطاكية",
-  "fr": "Principauté d'Antioche",
-  "desc": "Crusader state formed by Bohemond of Taranto",
-  "sitelinks": 51,
-  "wiki_en": "Principality of Antioch",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 36.2,
-   "lon": 36.15
   }
  },
  {
@@ -774,22 +565,6 @@
   }
  },
  {
-  "id": "Q237234",
-  "en": "Osroene",
-  "ar": "مملكة الرها",
-  "fr": "Osroène",
-  "desc": "historical Arab kingdom in Upper Mesopotamia; semi-autonomous or independent from 132 BCE to 244 CE; Roman province from 244–608 CE",
-  "sitelinks": 47,
-  "wiki_en": "Osroene",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 37.15833333,
-   "lon": 38.79166667
-  }
- },
- {
   "id": "Q26749",
   "en": "War of the Second Coalition",
   "ar": "حرب التحالف الثاني",
@@ -864,23 +639,6 @@
   "kind": [
    "Q198"
   ]
- },
- {
-  "id": "Q283680",
-  "en": "Carchemish",
-  "ar": "كركميش",
-  "fr": "Karkemish",
-  "desc": "ancient city in Turkey / Syria",
-  "sitelinks": 44,
-  "wiki_en": "Carchemish",
-  "kind": [
-   "Q3024240",
-   "Q839954"
-  ],
-  "coord": {
-   "lat": 36.829722222222,
-   "lon": 38.015
-  }
  },
  {
   "id": "Q244980",
@@ -1092,24 +850,6 @@
   ]
  },
  {
-  "id": "Q1469100",
-  "en": "Karamanids",
-  "ar": "إمارة قرمان",
-  "fr": "Karamanides",
-  "desc": "1255–1487 Turkish state in south-central Anatolia",
-  "sitelinks": 38,
-  "wiki_en": "Karamanids",
-  "kind": [
-   "Q3024240",
-   "Q12759805",
-   "Q853309"
-  ],
-  "coord": {
-   "lat": 36.633333333333,
-   "lon": 32.883333333333
-  }
- },
- {
   "id": "Q1616064",
   "en": "Mithridatic Wars",
   "ar": "حروب ميثراداس",
@@ -1251,22 +991,6 @@
   }
  },
  {
-  "id": "Q150061",
-  "en": "Republic of Ararat",
-  "ar": "جمهورية أرارات",
-  "fr": "république de l'Ararat",
-  "desc": "former country",
-  "sitelinks": 36,
-  "wiki_en": "Republic of Ararat",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 39.35,
-   "lon": 43.38
-  }
- },
- {
   "id": "Q486831",
   "en": "Roman–Seleucid War",
   "ar": "الحرب الرومانية السلوقية",
@@ -1389,22 +1113,6 @@
   }
  },
  {
-  "id": "Q146761",
-  "en": "Hatay State",
-  "ar": "دولة حطاي",
-  "fr": "République du Hatay",
-  "desc": "former country in western Asia",
-  "sitelinks": 35,
-  "wiki_en": "Hatay State",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 36.43028,
-   "lon": 36.17417
-  }
- },
- {
   "id": "Q468293",
   "en": "First Barbary War",
   "ar": "حرب طرابلس",
@@ -1418,23 +1126,6 @@
   "coord": {
    "lat": 32.958,
    "lon": 13.164
-  }
- },
- {
-  "id": "Q603771",
-  "en": "Emirate of Crete",
-  "ar": "إمارة إقريطش",
-  "fr": "émirat de Crète",
-  "desc": "Muslim state that existed on the Mediterranean island of Crete from the late 820s to the reconquest of the island by the Byzantine Empire in 961",
-  "sitelinks": 35,
-  "wiki_en": "Emirate of Crete",
-  "kind": [
-   "Q189898",
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 35.309722,
-   "lon": 24.893333
   }
  },
  {
@@ -1452,18 +1143,6 @@
    "lat": 40.5833,
    "lon": 30.1333
   }
- },
- {
-  "id": "Q649262",
-  "en": "Arzawa",
-  "ar": "أرزاوا",
-  "fr": "Arzawa",
-  "desc": "ancient kingdom or federation in western Anatolia",
-  "sitelinks": 35,
-  "wiki_en": "Arzawa",
-  "kind": [
-   "Q3024240"
-  ]
  },
  {
   "id": "Q1165502",
@@ -1962,23 +1641,6 @@
   }
  },
  {
-  "id": "Q136884",
-  "en": "Lazica",
-  "ar": "لازيكا",
-  "fr": "royaume de Lazique",
-  "desc": "ancient kingdom in western Georgia",
-  "sitelinks": 28,
-  "wiki_en": "Lazica",
-  "kind": [
-   "Q3024240",
-   "Q1620908"
-  ],
-  "coord": {
-   "lat": 42.3572,
-   "lon": 42.1939
-  }
- },
- {
   "id": "Q767848",
   "en": "Battle of Adrianople (324)",
   "fr": "bataille d'Andrinople",
@@ -2196,24 +1858,6 @@
   "kind": [
    "Q178561"
   ]
- },
- {
-  "id": "Q2981019",
-  "en": "Ostikanate of Arminiya",
-  "ar": "إمارة أرمينية",
-  "fr": "émirat d'Arménie",
-  "desc": "emirate",
-  "sitelinks": 27,
-  "wiki_en": "Arminiya",
-  "kind": [
-   "Q189898",
-   "Q3024240",
-   "Q34876"
-  ],
-  "coord": {
-   "lat": 40.004686,
-   "lon": 44.57917
-  }
  },
  {
   "id": "Q26799687",
@@ -2440,18 +2084,6 @@
   }
  },
  {
-  "id": "Q2096441",
-  "en": "Subartu",
-  "ar": "سوبارتو",
-  "fr": "Subartu",
-  "desc": "Bronze age city-state mentioned in the Armana Letters",
-  "sitelinks": 25,
-  "wiki_en": "Subartu",
-  "kind": [
-   "Q3024240"
-  ]
- },
- {
   "id": "Q697654",
   "en": "Battle of Buda",
   "ar": "حصار بودا الثاني(1686)",
@@ -2564,23 +2196,6 @@
   "coord": {
    "lat": 40.1833,
    "lon": 29.0667
-  }
- },
- {
-  "id": "Q1264808",
-  "en": "Beylik of Dulkadir",
-  "ar": "ذو القدر",
-  "fr": "Dulkadir",
-  "desc": "Turkoman beylik in southern Anatolia (1337–1522)",
-  "sitelinks": 24,
-  "wiki_en": "Beylik of Dulkadir",
-  "kind": [
-   "Q3024240",
-   "Q96354653"
-  ],
-  "coord": {
-   "lat": 38.201388888889,
-   "lon": 37.188333333333
   }
  },
  {
@@ -2954,21 +2569,6 @@
   ]
  },
  {
-  "id": "Q5228183",
-  "en": "Kingdom of Vaspurakan",
-  "fr": "royaume de Vaspurakan",
-  "desc": "medieval Armenian kingdom, 908-1021",
-  "sitelinks": 23,
-  "wiki_en": "Kingdom of Vaspurakan",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 38.8,
-   "lon": 44
-  }
- },
- {
   "id": "Q690291",
   "en": "Battle of Breadfield",
   "ar": "معركة حقل الخبز",
@@ -3061,24 +2661,6 @@
   }
  },
  {
-  "id": "Q372292",
-  "en": "Kussara",
-  "ar": "كوشارا",
-  "fr": "Kussara",
-  "desc": "Bronze Age kingdom in Anatolia",
-  "sitelinks": 22,
-  "wiki_en": "Kussara",
-  "kind": [
-   "Q15661340",
-   "Q133442",
-   "Q417175"
-  ],
-  "coord": {
-   "lat": 39.385,
-   "lon": 37.502
-  }
- },
- {
   "id": "Q702176",
   "en": "Battle of the Mediterranean",
   "ar": "معركة البحر المتوسط",
@@ -3089,21 +2671,6 @@
   "kind": [
    "Q831663"
   ]
- },
- {
-  "id": "Q1518576",
-  "en": "Provisional National Government of the Southwestern Caucasus",
-  "ar": "الحكومة الوطنية المؤقتة لجنوب غرب القوقاز",
-  "desc": "former country",
-  "sitelinks": 22,
-  "wiki_en": "Provisional National Government of the Southwestern Caucasus",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 40.606944444444444,
-   "lon": 43.05694444444445
-  }
  },
  {
   "id": "Q2316150",
@@ -3272,22 +2839,6 @@
   "coord": {
    "lat": 36.248333333333335,
    "lon": 36.35305555555556
-  }
- },
- {
-  "id": "Q717112",
-  "en": "Beylik of Aydın",
-  "ar": "بنو آيدين",
-  "fr": "émirat d'Aydın",
-  "desc": "14th-15th Century Anatolian Beylik",
-  "sitelinks": 21,
-  "wiki_en": "Aydinids",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 38.08916667,
-   "lon": 27.73777778
   }
  },
  {
@@ -3502,18 +3053,6 @@
   ]
  },
  {
-  "id": "Q337767",
-  "en": "Wilusa",
-  "fr": "Wilusa",
-  "desc": "ancient city-state, potential historical counterpart of Troy",
-  "sitelinks": 20,
-  "wiki_en": "Wilusa",
-  "kind": [
-   "Q3024240",
-   "Q133442"
-  ]
- },
- {
   "id": "Q657913",
   "en": "Battle of Iconium",
   "ar": "معركة قونية",
@@ -3607,23 +3146,6 @@
   "kind": [
    "Q131569"
   ]
- },
- {
-  "id": "Q4496560",
-  "en": "Hatti",
-  "ar": "الإمبراطورية الحيثية",
-  "fr": "royaume hittite",
-  "desc": "Empire of the Hittites",
-  "sitelinks": 20,
-  "wiki_en": "Hittite Empire",
-  "kind": [
-   "Q48349",
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 40.01972222222222,
-   "lon": 34.61527777777778
-  }
  },
  {
   "id": "Q9366875",
@@ -3762,22 +3284,6 @@
   "coord": {
    "lat": 41.666667,
    "lon": 26.566667
-  }
- },
- {
-  "id": "Q1068171",
-  "en": "Tarḫuntašša",
-  "fr": "Tarhuntassa",
-  "desc": "former Hittite country",
-  "sitelinks": 19,
-  "wiki_en": "Tarḫuntašša",
-  "kind": [
-   "Q3024240",
-   "Q15661340"
-  ],
-  "coord": {
-   "lat": 36.86666667,
-   "lon": 33.16666667
   }
  },
  {
@@ -4081,22 +3587,6 @@
   }
  },
  {
-  "id": "Q1968654",
-  "en": "Beylik of Saruhan",
-  "ar": "بنو صاروخان",
-  "fr": "Saruhanides",
-  "desc": "Anatolian beylik",
-  "sitelinks": 18,
-  "wiki_en": "Sarukhanids",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 38.63055555555555,
-   "lon": 27.42222222222222
-  }
- },
- {
   "id": "Q2073490",
   "en": "31 March Incident",
   "ar": "واقعة 31 مارت",
@@ -4122,22 +3612,6 @@
   "coord": {
    "lat": 38.35,
    "lon": 38.3
-  }
- },
- {
-  "id": "Q2410637",
-  "en": "Beylik of Hamid",
-  "ar": "بنو حميد",
-  "fr": "Hamidides",
-  "desc": "14th century Anatolian beylik",
-  "sitelinks": 18,
-  "wiki_en": "Hamidids",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 38.078888888889,
-   "lon": 30.448333333333
   }
  },
  {
@@ -4460,23 +3934,6 @@
   }
  },
  {
-  "id": "Q2261321",
-  "en": "Beylik of Adana",
-  "ar": "بنو رمضان",
-  "fr": "Ramazanides",
-  "desc": "de facto independent emirate that existed from 1352 to 1608 in Cilicia",
-  "sitelinks": 17,
-  "wiki_en": "Ramadanid Emirate",
-  "kind": [
-   "Q3024240",
-   "Q164950"
-  ],
-  "coord": {
-   "lat": 37,
-   "lon": 35.321333333333
-  }
- },
- {
   "id": "Q2334699",
   "en": "Antony's Parthian War",
   "ar": "حملة أنطونيوس في أتروباتين",
@@ -4570,20 +4027,6 @@
   "wiki_en": "Battle of Konya",
   "kind": [
    "Q178561"
-  ]
- },
- {
-  "id": "Q3175929",
-  "en": "Mirdasid dynasty",
-  "ar": "مرداسيون",
-  "fr": "Mirdassides",
-  "desc": "Arab dynasty",
-  "sitelinks": 17,
-  "wiki_en": "Mirdasid dynasty",
-  "kind": [
-   "Q164950",
-   "Q189898",
-   "Q3024240"
   ]
  },
  {
@@ -5194,39 +4637,6 @@
   }
  },
  {
-  "id": "Q143737",
-  "en": "Gurgum",
-  "ar": "جورجوم",
-  "fr": "Gurgum",
-  "desc": "former country",
-  "sitelinks": 15,
-  "wiki_en": "Gurgum",
-  "kind": [
-   "Q3024240",
-   "Q1250464"
-  ],
-  "coord": {
-   "lat": 37.587,
-   "lon": 36.925
-  }
- },
- {
-  "id": "Q373988",
-  "en": "Beylik of Teke",
-  "ar": "بنو تكة",
-  "fr": "Tekeoğulları",
-  "desc": "former country",
-  "sitelinks": 15,
-  "wiki_en": "Beylik of Teke",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 36.9,
-   "lon": 30.683333333333
-  }
- },
- {
   "id": "Q604175",
   "en": "Battle of Elli",
   "ar": "معركة الدردنيل البحرية",
@@ -5707,22 +5117,6 @@
   ]
  },
  {
-  "id": "Q1792017",
-  "en": "Kummuh",
-  "ar": "كوموه",
-  "fr": "Kummuh",
-  "desc": "Neo-Hittite kingdom",
-  "sitelinks": 14,
-  "wiki_en": "Kummuh",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 37.55,
-   "lon": 38.5
-  }
- },
- {
   "id": "Q2155032",
   "en": "Siege of Constantinople",
   "ar": "حصار القسطنطينية (1260)",
@@ -6180,17 +5574,6 @@
   }
  },
  {
-  "id": "Q823862",
-  "en": "Quwê",
-  "ar": "قوء",
-  "desc": "Luwian-speaking Syro-Hittite state",
-  "sitelinks": 13,
-  "wiki_en": "Hiyawa",
-  "kind": [
-   "Q3024240"
-  ]
- },
- {
   "id": "Q1355177",
   "en": "Battle of Pankalia",
   "ar": "معركة بانكاليا",
@@ -6215,22 +5598,6 @@
   "coord": {
    "lat": 41.005278,
    "lon": 39.721111
-  }
- },
- {
-  "id": "Q2501055",
-  "en": "Beylik of Dilmaç",
-  "ar": "بنو ديلمتش",
-  "fr": "Dilmaçoğlu",
-  "desc": "Anatolian beylik in the 12th century",
-  "sitelinks": 13,
-  "wiki_en": "Beylik of Dilmaç",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 38.4,
-   "lon": 42.108333333333
   }
  },
  {
@@ -6368,21 +5735,6 @@
   "coord": {
    "lat": 38.423889,
    "lon": 27.142778
-  }
- },
- {
-  "id": "Q6680233",
-  "en": "Lordship of Chios",
-  "fr": "seigneurie de Chios",
-  "desc": "autonomous lordship the Aegean Sea",
-  "sitelinks": 13,
-  "wiki_en": "Lordship of Chios",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 38.4,
-   "lon": 26.016666666666666
   }
  },
  {
@@ -8051,37 +7403,6 @@
   }
  },
  {
-  "id": "Q717451",
-  "en": "Beylik of Lâdik",
-  "ar": "أمراء لادق",
-  "fr": "Beylicat de Ladik",
-  "desc": "historical country",
-  "sitelinks": 10,
-  "wiki_en": "Beylik of Lâdik",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 37.766666666667,
-   "lon": 29.083333333333
-  }
- },
- {
-  "id": "Q752265",
-  "en": "Seha River Land",
-  "desc": "kingdom in West-Anatolia",
-  "sitelinks": 10,
-  "wiki_en": "Seha River Land",
-  "kind": [
-   "Q3024240",
-   "Q1250464"
-  ],
-  "coord": {
-   "lat": 39.166313,
-   "lon": 27.418271
-  }
- },
- {
   "id": "Q771423",
   "en": "Battle of Philippopolis",
   "ar": "معركة بلوفديف",
@@ -8228,22 +7549,6 @@
   }
  },
  {
-  "id": "Q2830724",
-  "en": "Beylik of Alaiye",
-  "ar": "علائية",
-  "fr": "Alaya",
-  "desc": "city-state in modern-day Turkey (1293-1471)",
-  "sitelinks": 10,
-  "wiki_en": "Alaiye",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 36.54566,
-   "lon": 31.99813
-  }
- },
- {
   "id": "Q2887981",
   "en": "Battle of Iconium",
   "ar": "حصار إِيقونية (1069)",
@@ -8298,22 +7603,6 @@
   "coord": {
    "lat": 36.2,
    "lon": 36.15
-  }
- },
- {
-  "id": "Q4449685",
-  "en": "Beylik of Tacettin",
-  "ar": "إمارة تاج الدين",
-  "fr": "Taceddinoğulları",
-  "desc": "Turkoman beylik in Anatolia (14-15th centuries)",
-  "sitelinks": 10,
-  "wiki_en": "Emirate of Limnia",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 40.583333333333,
-   "lon": 36.966666666667
   }
  },
  {
@@ -9276,18 +8565,6 @@
   }
  },
  {
-  "id": "Q28195245",
-  "en": "Milyas",
-  "fr": "Milyade",
-  "desc": "mountainous country in the north of ancient Lycia, the south of Pisidia, and a portion of eastern Phrygia",
-  "sitelinks": 9,
-  "wiki_en": "Milyas",
-  "kind": [
-   "Q82794",
-   "Q3024240"
-  ]
- },
- {
   "id": "Q56702748",
   "en": "Teknofest",
   "ar": "تكنوفيست",
@@ -9647,21 +8924,6 @@
   "coord": {
    "lat": 37.37498055555555,
    "lon": 30.32171111111111
-  }
- },
- {
-  "id": "Q1254667",
-  "en": "Beylik of Erzincan",
-  "ar": "إمارة إرزنجان",
-  "desc": "Turkoman beylik in Anatolia (14-15th centuries)",
-  "sitelinks": 8,
-  "wiki_en": "Emirate of Erzincan",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 39.746388888889,
-   "lon": 39.491388888889
   }
  },
  {
@@ -11436,5 +10698,593 @@
   "kind": [
    "Q198"
   ]
+ },
+ {
+  "id": "Q129578",
+  "en": "Battle of Aga-Cayiri",
+  "fr": "bataille d'Aga-Cayiri",
+  "desc": "1488 battle Egyptians and Ottomans",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Aga-Cayiri",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q390693",
+  "en": "Battle of Scimitar Hill",
+  "ar": "معركة سيميتار هيل",
+  "desc": "1915 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Scimitar Hill",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 40.30305555555555,
+   "lon": 26.229999999999997
+  }
+ },
+ {
+  "id": "Q1326280",
+  "en": "Elephant Battle",
+  "desc": "victory of the Seleucid king Antiochus I over the Galatians in 275 BCE",
+  "sitelinks": 6,
+  "wiki_en": "Battle of the Elephants",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q1776203",
+  "en": "Third Battle of Krithia",
+  "ar": "معركة كريثيا الثالثة",
+  "desc": "1915 battle",
+  "sitelinks": 6,
+  "wiki_en": "Third Battle of Krithia",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 40.078888888889,
+   "lon": 26.203888888889
+  }
+ },
+ {
+  "id": "Q2855373",
+  "en": "Battle of Petroe",
+  "fr": "bataille de Petroe",
+  "desc": "battle between two rival Byzantine armies in 1057",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Petroe",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 40.486944,
+   "lon": 29.690556
+  }
+ },
+ {
+  "id": "Q3625503",
+  "en": "Siege of Nisibis",
+  "fr": "siège de Nisibis",
+  "desc": "235 siege between Roman and Sasanian forces",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Nisibis (237)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 37.083333333333,
+   "lon": 41.216666666667
+  }
+ },
+ {
+  "id": "Q3636490",
+  "en": "Battle of Krithia Vineyard",
+  "ar": "معركة كروم كريثيا",
+  "fr": "bataille de Krithia Vineyard",
+  "desc": "1915 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Krithia Vineyard",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 40.1125,
+   "lon": 26.2731
+  }
+ },
+ {
+  "id": "Q3656935",
+  "en": "Battle of Rodosto",
+  "desc": "battle in 1206 in modern-day Turkey",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Rodosto",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q3667840",
+  "en": "October 2007 clashes in Hakkâri",
+  "ar": "اشتباكات حكاري أكتوبر 2007",
+  "sitelinks": 6,
+  "wiki_en": "October 2007 clashes in Hakkâri",
+  "kind": [
+   "Q350604"
+  ]
+ },
+ {
+  "id": "Q3778709",
+  "en": "Pompey's campaign against pirates",
+  "ar": "حملة بومبي ضد القراصنة",
+  "fr": "guerre des pirates de Pompée",
+  "desc": "conflict between the Roman Republic and Cilician pirates",
+  "sitelinks": 6,
+  "wiki_en": "Pompey's campaign against the pirates",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q4844238",
+  "en": "Battle of Sırp Sındığı",
+  "ar": "معركة صرب صنديغي",
+  "fr": "bataille de Maritsa",
+  "desc": "1364 battle from the Serbian–Ottoman Wars",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Sırpsındığı",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 40.73055556,
+   "lon": 26.035
+  }
+ },
+ {
+  "id": "Q4870306",
+  "en": "Battle of Anjar",
+  "ar": "معركة عنجر",
+  "fr": "bataille d'Anjar",
+  "desc": "1623 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Anjar",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 33.725833333333334,
+   "lon": 35.92972222222222
+  }
+ },
+ {
+  "id": "Q4870796",
+  "en": "Battle of Cotyaeum",
+  "desc": "492 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Cotyaeum",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 39.41666667,
+   "lon": 29.98333333
+  }
+ },
+ {
+  "id": "Q4870984",
+  "en": "Battle of Erzurum",
+  "ar": "معركة أرضروم 1823",
+  "desc": "1821 Persians defeat Turks during the Ottoman–Persian War",
+  "sitelinks": 6,
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 39.9086,
+   "lon": 41.2769
+  }
+ },
+ {
+  "id": "Q4872919",
+  "en": "Battle of the Gediz",
+  "desc": "part of the Greco-Turkish War (1919-22)",
+  "sitelinks": 6,
+  "wiki_en": "Battle of the Gediz",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q4872997",
+  "en": "Battle of the Rhyndacus",
+  "desc": "1211 battle of the Nicaean-Latin Wars",
+  "sitelinks": 6,
+  "wiki_en": "Battle of the Rhyndacus (1211)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q5682791",
+  "en": "Hauran Druze Rebellion",
+  "ar": "تمرد دروز حوران",
+  "fr": "Révolte du Hauran de 1910",
+  "desc": "unsuccessful violent Druze uprising against the Ottomans in Syria in 1909",
+  "sitelinks": 6,
+  "wiki_en": "Hauran Druze Rebellion",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q6052195",
+  "en": "Mir Muhammed Rebellion",
+  "ar": "تمرد مير محمد",
+  "fr": "Révolte de Rawanduz",
+  "desc": "Kurdish uprising led by Muhammad Pasha of Rawanduz against the Ottoman Empire in 1830–1838, aiming to expand his autonomy and assert control over neighboring territories",
+  "sitelinks": 6,
+  "wiki_en": "Mir Muhammad Rebellion",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q6807078",
+  "en": "Mediterranean U-boat Campaign",
+  "ar": "حملة غواصات البحر الأبيض المتوسط في الحرب العالمية الثانية",
+  "fr": "campagne des U-boote en Méditerranée",
+  "desc": "lasted approximately from 21 September 1941 to 19 September 1944 during World War II",
+  "sitelinks": 6,
+  "wiki_en": "Mediterranean U-boat campaign of World War II",
+  "kind": [
+   "Q831663"
+  ],
+  "coord": {
+   "lat": 35.38,
+   "lon": -3.27
+  }
+ },
+ {
+  "id": "Q7097618",
+  "en": "Operation Tarnegol",
+  "ar": "عملية طرنغول",
+  "desc": "Israeli secret operation to assassinate Egyptian defence minister in the eve of Suez Crisis",
+  "sitelinks": 6,
+  "wiki_en": "Operation Tarnegol",
+  "kind": [
+   "Q645883"
+  ]
+ },
+ {
+  "id": "Q7510460",
+  "en": "Siege of Trebizond",
+  "ar": "حصار طرابزون (1222–23)",
+  "fr": "siège de Trébizonde",
+  "desc": "Turkish siege of Trebizond in 1223",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Trebizond (1222–1223)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 41,
+   "lon": 39.733333333333
+  }
+ },
+ {
+  "id": "Q8068632",
+  "en": "Zeitun Resistance",
+  "ar": "مقاومة زيتون",
+  "fr": "Résistance de Zeïtoun",
+  "desc": "battles involving Armenian National movement",
+  "sitelinks": 6,
+  "wiki_en": "Zeitun Resistance (1914 and 1915)",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q8077838",
+  "en": "Çınar Incident",
+  "desc": "17th-century rebellion in the Ottoman Empire",
+  "sitelinks": 6,
+  "wiki_en": "Çınar incident",
+  "kind": [
+   "Q124734",
+   "Q11371169"
+  ]
+ },
+ {
+  "id": "Q8243989",
+  "en": "Battle of Apros",
+  "fr": "bataille d'Apros",
+  "desc": "1305 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Apros",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 41.028976944444445,
+   "lon": 27.634748055555555
+  }
+ },
+ {
+  "id": "Q14824597",
+  "en": "Siege of Kars",
+  "fr": "siège de Kars",
+  "desc": "1828 battle of the Russo-Turkish War (1828–1829)",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Kars (1828)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 40.606944444444,
+   "lon": 43.093055555556
+  }
+ },
+ {
+  "id": "Q16208506",
+  "en": "Battle of Carrhae",
+  "fr": "bataille de Carrhae",
+  "desc": "c. 296 battle between Narseh and Galerius",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Carrhae (296)",
+  "kind": [
+   "Q178561",
+   "Q680838"
+  ]
+ },
+ {
+  "id": "Q16852130",
+  "en": "Kharijite Rebellion of 866-896",
+  "ar": "تمرد الخوارج (866-896)",
+  "fr": "rébellion kharidjite  de 866-896",
+  "desc": "war in Mesopotamia",
+  "sitelinks": 6,
+  "wiki_en": "Kharijite Rebellions (866–896)",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q16931381",
+  "en": "Siege of Adrianople",
+  "fr": "siège d'Adrianople",
+  "desc": "siege in the year 378, in modern Turkey",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Adrianople (378)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 41.666667,
+   "lon": 26.566667
+  }
+ },
+ {
+  "id": "Q17640143",
+  "en": "Treaty of Constantinople (1800)",
+  "fr": "traité de Constantinople",
+  "desc": "The creation of Septinsular Republic : the first autonomous Greek State",
+  "sitelinks": 6,
+  "wiki_en": "Treaty of Constantinople (1800)",
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q20477092",
+  "en": "Treaty of Constantinople (1562)",
+  "desc": "truce made in 1547 between Holy Roman and Ottoman Empires",
+  "sitelinks": 6,
+  "wiki_en": "Treaty of Constantinople (1562)",
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q28169752",
+  "en": "Safavid campaign",
+  "desc": "1554–1555 military campaign",
+  "sitelinks": 6,
+  "wiki_en": "Safavid campaign (1554–1555)",
+  "kind": [
+   "Q831663"
+  ]
+ },
+ {
+  "id": "Q42376387",
+  "en": "Treaty of Selymbria",
+  "ar": "معاهدة سيليمبريا",
+  "desc": "1411 Venetian-Ottoman treaty",
+  "sitelinks": 6,
+  "wiki_en": "Treaty of Selymbria",
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q48803101",
+  "en": "Siege of Nisibis",
+  "fr": "siège de Nisibis",
+  "desc": "573 siege during the Byzantine–Sasanian War of 572–591",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Nisibis (573)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 37.083333333333,
+   "lon": 41.216666666667
+  }
+ },
+ {
+  "id": "Q65007372",
+  "en": "Siege of Edessa",
+  "fr": "siège d'Édesse",
+  "desc": "544 siege of Byzantine Edessa by the Sasanian Empire",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Edessa (544)",
+  "kind": [
+   "Q188055"
+  ],
+  "coord": {
+   "lat": 37.15,
+   "lon": 38.8
+  }
+ },
+ {
+  "id": "Q85775124",
+  "en": "Kurdish rebellions during World War I",
+  "desc": "rebellions against the Ottoman Empire",
+  "sitelinks": 6,
+  "wiki_en": "Kurdish rebellions during World War I",
+  "kind": [
+   "Q124734"
+  ]
+ },
+ {
+  "id": "Q116006964",
+  "en": "Siege of Navarino",
+  "ar": "حصار نافارين",
+  "desc": "1572 military engagement between Holy league and Ottomans",
+  "sitelinks": 6,
+  "wiki_en": "Siege of Navarino (1572)",
+  "kind": [
+   "Q188055"
+  ]
+ },
+ {
+  "id": "Q123265528",
+  "en": "100th Anniversary of the Republic of Turkey",
+  "desc": "celebration events of 100th anniversary of Turkey",
+  "sitelinks": 6,
+  "wiki_en": "100th Anniversary of the Republic of Turkey",
+  "kind": [
+   "Q2143762",
+   "Q1656682",
+   "Q48995876"
+  ]
+ },
+ {
+  "id": "Q136540429",
+  "en": "Règlement organique",
+  "ar": "اتفاقيات التنظيم القانوني",
+  "fr": "Règlement organique",
+  "desc": "series of international conventions (1860-1864) between the Ottoman Empire and the European Powers",
+  "sitelinks": 6,
+  "wiki_en": "Règlement organique (Mount Lebanon)",
+  "kind": [
+   "Q131569"
+  ]
+ },
+ {
+  "id": "Q138972442",
+  "en": "2026 attack on Israeli consulate in Istanbul",
+  "ar": "هجوم القنصلية الإسرائيلية في إسطنبول 2026",
+  "desc": "terrorist attack in Istanbul, Turkey",
+  "sitelinks": 6,
+  "wiki_en": "2026 attack on Israeli consulate in Istanbul",
+  "kind": [
+   "Q2223653"
+  ]
+ },
+ {
+  "id": "Q269479",
+  "en": "Battle of Köbölkút",
+  "ar": "معركة كوبلكت",
+  "fr": "bataille de Köbölkút",
+  "desc": "1663 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Köbölkút",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 47.85956930407352,
+   "lon": 18.519787040989662
+  }
+ },
+ {
+  "id": "Q654441",
+  "en": "Battle of Vezekény",
+  "fr": "bataille de Vezekény",
+  "desc": "1652 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Vezekény",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q834881",
+  "en": "Battle of Jarte",
+  "fr": "bataille de Jarte",
+  "desc": "1542 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Jarte",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q968551",
+  "en": "Battle of Mount Scorobas",
+  "desc": "battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Mount Scorobas",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 41.116667,
+   "lon": 30.633333
+  }
+ },
+ {
+  "id": "Q2070062",
+  "en": "Battle of Sevan",
+  "desc": "921 battle",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Sevan",
+  "kind": [
+   "Q178561"
+  ]
+ },
+ {
+  "id": "Q2093780",
+  "en": "Battle of Skuleni",
+  "ar": "معركة سكوليني",
+  "desc": "1821 battle of the Greek War of Independence",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Sculeni",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 47.31666666666667,
+   "lon": 27.633333333333333
+  }
+ },
+ {
+  "id": "Q3301210",
+  "en": "Battle of Oranik",
+  "fr": "bataille d'Oranik",
+  "desc": "part of the Albanian-Venetian War of 1447-1448",
+  "sitelinks": 6,
+  "wiki_en": "Battle of Oranik (1448)",
+  "kind": [
+   "Q178561"
+  ],
+  "coord": {
+   "lat": 41.5167,
+   "lon": 20.5333
+  }
  }
 ]

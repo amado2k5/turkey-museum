@@ -93,3 +93,8 @@ ClaudeBot in its `robots.txt` is not harvested under another name. Turkey had tw
 Numismatic Society (5,842 manifest lines, withdrawn; `scripts/ans.py` now refuses to run) and the Smithsonian's image
 host `ids.si.edu`, which disallows every agent but named search engines (350 images withdrawn; the CC0 records from the
 AWS bucket stay). Both robots files were read again that day. Decisions 24 and 25; files in `_withdrawn/`.
+
+**27 December 2026: fuller ruler lists, and no states among the events.** Wikidata often ties a ruler to a state only in words
+("third sultan of ..."), not by a formal link. `scripts/must_not_miss.py` now reads those words and follows crowned fathers and sons. Such
+rows carry `linked_by`: they are leads, to be checked against a source before a page calls the person a ruler. A name that a state shares
+with a region stands under `region:<id>`. Former states no longer stand in the list of events. Work orders written before this day quote the older counts.
