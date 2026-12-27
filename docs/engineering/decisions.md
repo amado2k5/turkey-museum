@@ -132,3 +132,23 @@ AA.
 
 **To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
 engine against the other seven.
+
+## D12 · The thin slice
+
+**Decided.** The lead accepted these choices of the slice on 27 December 2026:
+
+- The slice shows four levels; the full list of levels comes by work order.
+- The Seljuk level runs from 1077 to 1466, with its own materials and hatching.
+- The scale of the levels is compressed, so that a long level does not push the others off the page.
+- The maps are still pictures; Dig has one of its own.
+- The regions are shown without their provinces.
+- Sivas and Antalya are in the slice beside Konya.
+- The account of the Muslims who came in the exchange is labelled "The exchanged Muslims' own account".
+- Find shows its lists beside the answers.
+- On the exchange of 1923 the label of the commission is "Finding of the Mixed Commission", because eight of its
+  eleven members were Greek or Turkish, and the scholars stand under "Academic debate", because they differ.
+
+**Why.** Each is the smallest reading that fits the concept, the journeys and the frames.
+
+**To reverse.** Change the document that the choice belongs to, then the page; a label also changes in
+`schema/perspectives.json`, in the text and on the card.
