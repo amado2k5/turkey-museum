@@ -7,4 +7,4 @@ permissions:
   contents: read
 jobs:
   validate:
-    uses: amado2k5/museum-engine/.github/workflows/validate.yml@596ea9b7822be67f6e3030dad8b74c20e8233a73
+    uses: amado2k5/museum-engine/.github/workflows/validate.yml@v0.1.0
