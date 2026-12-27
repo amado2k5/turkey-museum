@@ -737,6 +737,18 @@ Pages under the frames of kinds D, E, F and G are not quiet pages. They keep the
   4. The regions, each with a still map and its places at that level, as links. This block is always there.
 - **Data:** the engine's map tiles; points from the museum's own files `/map/points/<level>/<region>.json`; the
   locator drawing of each region; `store.inCrossing`.
+- **The moving map** is the engine's part of order E-15: `site/kit/atlas.ts` prints its element, and
+  `site/scripts/atlas.js` fills it, with the colours of `site/map-styles.json` (`04-design-system.md`, section 12).
+  The still map and the lists stand first, and the page is complete with them. The script lays the moving map over the
+  still one only when the tiles, the index and the points are there. Nothing is asked of another host.
+- **Its files.** The index is `/map/index.json`: `{ "frame", "tiles": { "light", "dark" }, "first", "files": [{
+  "file", "box", "group" }], "groups", "notes", "credits" }`. A point is `[lat, lon, id, name, group, step 1 to 3,
+  rank 0 to 99, name in its own script or null, its language or null]`. There is one file for each level and region,
+  `/map/points/<level>/<region>.json`. No file is above 100 KB. The files hold only records with a sure position, and
+  none that `no_points` of `ingest/maps.json` names.
+- **Its address** is `#<zoom>/<lat>/<lon>`. A function of the museum reads its own form, `#<level>`.
+- **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
+  date. The museum's sentence on borders and the full credit stand under the map and are always visible.
 - **Fields:** `place` and `monument`: `geo`, `geop`, `label`, `chapter`, `area`, `flags`.
 - **Without scripts:** blocks 1 and 4, for all levels together. The words: "The moving map needs a script. The regions
   and their places are listed here."

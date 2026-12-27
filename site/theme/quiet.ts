@@ -1,6 +1,7 @@
-// A quiet page: a subject of painful history under an editorial frame of kind A, B or C (section 2.15). The edge loses its hatching and
-// its material, there is no picture and no red, and the accounts stand in the order of the frame, none of them folded. The build
-// makes the page only when a second reader has read it as it is.
+// What a page under an editorial frame says, and the quiet page (section 2.15). A frame of kind A, B or C is painful history and has the
+// quiet page: the edge loses its hatching and its material, and there is no picture and no red. A page under a frame of the kinds D to G
+// keeps the look of its class and takes the same blocks in the place of its account. On both, the accounts stand in the order of the frame,
+// none of them folded, and the build makes the page only when a second reader has read it as it is.
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { cites } from '#engine/site/kit/parts.ts';
 import { tensionView } from '#engine/site/kit/frames.ts';
@@ -10,14 +11,20 @@ import { frameOf, readPageReviews, tensions } from '#engine/site/lib/frames.ts';
 import { h, join, raw, type Raw } from '#engine/site/lib/html.ts';
 import { Notes, plain } from '#engine/site/lib/prose.ts';
 import { t } from '#engine/site/lib/strings.ts';
+import type { R, Store } from '#engine/site/lib/store.ts';
 import { depth, levelLine, levelsOf, levelUrl, moves } from './levels.ts';
 import { block, citeBlock, glance, namesBlock, rows, sourcesBlock } from './parts.ts';
 import { page } from './shell.ts';
 
 const notesIn = (html: string): number[] => [...new Set([...html.matchAll(/href="#src-(\d+)"/g)].map((m) => Number(m[1])))].sort((a, b) => a - b);
 
-export function quietPage(ctx: Ctx, v: RecordView): void {
-  const { store } = ctx;
+/** The kinds of frame whose pages are quiet: a painful event, a contested land or status, a war whose parties the hard block covers. */
+const QUIET_KINDS: ReadonlySet<string> = new Set(['A', 'B', 'C']);
+export const isQuiet = (r: Pick<R, 'id'>): boolean => QUIET_KINDS.has(frameOf(r.id)?.kind ?? '');
+
+/** The blocks of a framed record: the agreed core, the labelled accounts, the cards, what is remembered, the words left to others; and the sources, numbered through all of them. */
+export type Framed = { text: Raw; words: Raw | ''; sources: Raw | '' };
+export function framedParts(store: Store, v: RecordView): Framed {
   const { r } = v;
   const frame = v.frame!;
   const quiet = v.quiet!;
@@ -51,6 +58,23 @@ export function quietPage(ctx: Ctx, v: RecordView): void {
   const review = readPageReviews().entries.find((e) => e.id === r.id);
   const read = review ? h`<p class="small">${t('tl.quiet.read', review.second.reader, date({ y: Number(review.second.date.slice(0, 4)), m: Number(review.second.date.slice(5, 7)), d: Number(review.second.date.slice(8, 10)), p: 'day' }))}</p>` : '';
   const words = frameOf(r.id)?.left_to_others ?? [];
+  return {
+    text: h`<section class="block" aria-labelledby="h-core"><h2 id="h-core">${frame.core.title}</h2>${frame.core.text}${own(notesIn(frame.core.text.s), t('rec.sources'))}</section>
+<section class="block" aria-labelledby="h-accounts"><h2 id="h-accounts">${frame.accounts.title}</h2><p>${quiet.order} ${quiet.verdict}</p>
+<ol class="labels">${frame.accounts.list.map((a, i) => h`<li><a href="#account-${i + 1}">${a.label}</a></li>`)}</ol>${accounts}</section>
+${cardBlocks.length ? block('tensions', t('tension.title'), h`${cardBlocks}`) : ''}
+${frame.after ? h`<section class="block" aria-labelledby="h-after"><h2 id="h-after">${t('tl.quiet.after')}</h2>${frame.after}${own(notesIn(frame.after.s), t('rec.sources'))}</section>` : ''}`,
+    words: words.length ? block('words', t('tl.quiet.words'), h`<p>${t('tl.quiet.words.text')}</p><ul class="plain">${words.map((w) => h`<li>“${w}”</li>`)}</ul>`) : '',
+    sources: sourcesBlock(numbered, t('rec.sources.intro'), h`${read}${frame.written}`),
+  };
+}
+
+export function quietPage(ctx: Ctx, v: RecordView): void {
+  const { store } = ctx;
+  const { r } = v;
+  const frame = v.frame!;
+  const quiet = v.quiet!;
+  const parts = framedParts(store, v);
   const beside = [...new Set(v.groups.flatMap((g) => g.list))];
   const c = store.chapters.find((x) => x.id === r.chapter);
   const { image: _image, ...ld } = v.jsonLd;
@@ -58,15 +82,11 @@ export function quietPage(ctx: Ctx, v: RecordView): void {
   const body = h`<article class="band mat-none quiet" data-tone="${quiet.tone}">${depth(store)}<div class="in">
 <header class="record-head">${levelLine(store, levelsOf(r))}<p class="place-line"><span class="word">${t('tl.place')}</span> <a href="${quiet.wayOut.href}">${quiet.wayOut.label}</a></p><h1>${v.title}</h1>${v.when ? h`<p class="kind-line">${v.when}</p>` : ''}${v.desc ? h`<p class="lede">${v.desc}</p>` : ''}</header>
 <p class="quiet-notice">${t('tl.quiet.notice')}</p>
-<section class="block" aria-labelledby="h-core"><h2 id="h-core">${frame.core.title}</h2>${frame.core.text}${own(notesIn(frame.core.text.s), t('rec.sources'))}</section>
-<section class="block" aria-labelledby="h-accounts"><h2 id="h-accounts">${frame.accounts.title}</h2><p>${quiet.order} ${quiet.verdict}</p>
-<ol class="labels">${frame.accounts.list.map((a, i) => h`<li><a href="#account-${i + 1}">${a.label}</a></li>`)}</ol>${accounts}</section>
-${cardBlocks.length ? block('tensions', t('tension.title'), h`${cardBlocks}`) : ''}
-${frame.after ? h`<section class="block" aria-labelledby="h-after"><h2 id="h-after">${t('tl.quiet.after')}</h2>${frame.after}${own(notesIn(frame.after.s), t('rec.sources'))}</section>` : ''}
-${words.length ? block('words', t('tl.quiet.words'), h`<p>${t('tl.quiet.words.text')}</p><ul class="plain">${words.map((w) => h`<li>“${w}”</li>`)}</ul>`) : ''}
+${parts.text}
+${parts.words}
 ${glance(v)}${namesBlock(v)}
 ${block('beside', t('tl.quiet.beside'), beside.length ? rows(store, beside.map((x) => rowOf(store, x, { from: r.id })), { picture: false }) : '')}
-${sourcesBlock(numbered, t('rec.sources.intro'), h`${read}${frame.written}`)}${citeBlock(v.citeName, r.url)}
+${parts.sources}${citeBlock(v.citeName, r.url)}
 <p class="way-out">${quiet.wayOut.text} <a href="${quiet.wayOut.href}">${t('tl.quiet.wayOut', quiet.wayOut.label)}</a></p>${c ? h`<p class="move-row">${moves({ across: { href: levelUrl(c), label: c.label } })}</p>` : ''}</div></article>`;
   ctx.page(r.url, page(store, { url: r.url, title: v.fullTitle, desc: v.desc || first || v.description, jsonLd: ld, under: 'levels' }, body), { family: 'quiet' });
 }

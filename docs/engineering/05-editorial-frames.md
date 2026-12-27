@@ -50,8 +50,9 @@ Where a row has two kinds, the first letter is the kind that the record carries,
   group" or "militants".
 - **The armed part of the Kurdish question.** The organisation that has fought the Turkish state since 1984 is not on
   islam.museum's list, because that list holds Islam-linked organisations. Turkey, the United States and the European
-  Union list it. The founder decided on 26 December 2026: it is not named, and neither is the person who founded
-  it. The museum writes "an armed Kurdish group".
+  Union list it. The founder decided on 26 December 2026: it is not named. The museum writes "an armed Kurdish group".
+- A person who cannot be told without naming an organisation that section 4 leaves unnamed has no record. The engine
+  leaves out whom it must; no document says who.
 - No source whose title or address names a listed organisation is cited.
 
 ## 4. The sentences that phase B writes, as the founder decided them
@@ -79,10 +80,10 @@ Each card has two or more readings with sources, and none is marked right.
 |---|---|
 | What to call 1915 | Academic consensus; Official position of Turkey; Armenian account |
 | How many died in 1915 | each count with who counted and how |
-| Was 1923 a rescue or an uprooting | Greek Orthodox account; account of the Muslims who came; Academic consensus |
+| Was 1923 a rescue or an uprooting | Academic debate; Greek Orthodox account; account of the Muslims who came |
 | The names of a city: Constantinople and Istanbul | the name in each period, from dated documents |
-| Who are the Alevis | Alevi accounts (there are several); Sunni sources; Academic debate |
-| Whose is the Pergamon Altar | the holder's statement; Official position of Turkey; Academic debate |
+| Who are the Alevis | Sunni sources; Academic debate; Alevi accounts (there are several) |
+| Whose is the Pergamon Altar | the holder's statement, in the agreed core; Academic debate; Official position of Turkey |
 | Where the Seven Sleepers slept | each place that claims the cave, as its tradition tells it |
 
 ## 6. What the check says, and what the writer does

@@ -291,3 +291,38 @@ frame, or with a caution flag, uses `/share.jpg`.
 - Each face of section 2 with real names, in both themes, at 320 px and at 3840 px.
 - Each movement of section 4, with and without reduced motion.
 - The contrast table against the rendered page, not only against the tokens.
+
+## 12. The land map
+
+A surveyor's sheet: the ground is a cool grey, the relief is clear, the cover of the land is nearly silent, and the
+water is in the turquoise of a tile.
+
+The file `site/map-styles.json` holds these colours for both themes. The engine draws the land with them
+(order E-09, `tools/maps/build-basemap.py`), and the moving map takes the colour of its places from it
+(`03-information-architecture.md`, section 2.22). The file is final, by decision E30 of the engine; no order changes it.
+
+| What it is | Name in the file | Light | Dark |
+|---|---|---|---|
+| The ground of the page | `background` | `#E6ECEF` | `#11171C` |
+| Bare land, in shadow | `land.shadow` | `#B4BFC4` | `#0B1013` |
+| Bare land, flat | `land.flat` | `#DCE4E7` | `#1D252A` |
+| Bare land, in the light | `land.light` | `#F4F8F9` | `#3A454B` |
+| Farmland, in shadow | `cultivated.shadow` | `#BCC8BF` | `#17241F` |
+| Farmland, flat | `cultivated.flat` | `#D3DDD3` | `#22332C` |
+| Farmland, in the light | `cultivated.light` | `#E4EBE3` | `#32473D` |
+| Scrub | `scrub` | `#D2DBD6` | `#232D2C` |
+| Built land | `built` | `#C9BFB8` | `#3B3634` |
+| Wetland | `wetland` | `#B9D3D2` | `#1C3C40` |
+| Shallow water | `water_shallow` | `#8FBEC4` | `#1F5259` |
+| Deep water | `water_deep` | `#B7D3D8` | `#12303A` |
+| Rivers | `river_line` | `#6FA9B1` | `#2A6A72` |
+| Canals | `canal_line` | `#8FBEC4` | `#1F5259` |
+| The coast | `coast_line` | `#4A4F54` | `#7A807D` |
+| A place on the map | `point` | `#A93420` | `#F07A5E` |
+| Strength of scrub, a share of 1 | `scrub_strength` | 0.35 | 0.35 |
+| Strength of built land, a share of 1 | `built_strength` | 0.8 | 0.8 |
+| Strength of the coast, a share of 1 | `coast_strength` | 0.7 | 0.6 |
+| Strength of the relief on farmland, a share of 1 | `relief_on_cultivated` | 0.8 | 0.8 |
+
+- A place has at least 3 to 1 against every layer of the land, the shadows included.
+- The picture of the land holds no border and no name.
