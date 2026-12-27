@@ -289,6 +289,56 @@
    "url": "https://islam.museum/",
    "publisher": "islam.museum",
    "terms": "Cited by its numbers, not copied."
+  },
+  {
+   "id": "source/law-431",
+   "kind": "document",
+   "label": "Law no. 431 of 1924, on the end of the caliphate and on the Ottoman family",
+   "desc": "The law of 3 March 1924 as it stands today, with the notes on what was changed later",
+   "lic": "official",
+   "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.431.pdf",
+   "publisher": "Republic of Turkey, legislation information system",
+   "terms": "Official document: a law of the Republic, which article 31 of Law no. 5846 of 1951 leaves free to copy"
+  },
+  {
+   "id": "source/nutuk",
+   "kind": "book",
+   "label": "Mustafa Kemal Atatürk, Nutuk (speech of 1927)",
+   "desc": "The speech in which the first president of Turkey told the years from 1919 to 1927; chapter 17 tells the end of the caliphate, in Turkish",
+   "lic": "read-only",
+   "url": "https://tr.wikisource.org/wiki/Nutuk",
+   "publisher": "Wikisource in Turkish",
+   "terms": "Read and cited, not copied."
+  },
+  {
+   "id": "source/seyyid-bey-speech",
+   "kind": "document",
+   "label": "Speech of Seyyid Bey, minister of justice, on the caliphate (3 March 1924)",
+   "desc": "The speech of a scholar of Islamic law to the Grand National Assembly, in Turkish; read in the copy of a website, not in the minutes",
+   "lic": "read-only",
+   "url": "https://turkinkilabi.com/seyyid-beyin-halifeligin-kaldirilmasiyla-ilgili-konusmasi-hilafetin-mahiyet-i-seriyyesi/",
+   "publisher": "Türk İnkılabı",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/menguc-egyptian-response",
+   "kind": "article",
+   "label": "Hilal Livaoğlu Mengüç, “The Egyptian Response to the Abolition of the Caliphate: A Press Survey” (2019)",
+   "desc": "A study of what Egyptian newspapers printed in 1924, in a journal of Hacettepe University (volume 15, number 30); pages 111 to 116 were read",
+   "lic": "read-only",
+   "url": "https://ctad.hacettepe.edu.tr/15_30/4.pdf",
+   "publisher": "Cumhuriyet Tarihi Araştırmaları Dergisi, Hacettepe University",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/nalbant-secularism",
+   "kind": "article",
+   "label": "Nalbant, chapter on the secular state in Turkey, Presses universitaires de Strasbourg",
+   "desc": "A study of the laws by which Turkey parted religion and state, in French",
+   "lic": "read-only",
+   "url": "https://books.openedition.org/pus/8955",
+   "publisher": "Presses universitaires de Strasbourg",
+   "terms": "All rights reserved. Read and cited, not copied."
   }
  ]
 }

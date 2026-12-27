@@ -17,6 +17,12 @@
    "run": "selected",
    "stage": "library",
    "list": "places-of-belief"
+  },
+  {
+   "name": "end-of-the-caliphate",
+   "run": "selected",
+   "stage": "library",
+   "list": "end-of-the-caliphate"
   }
  ]
 }

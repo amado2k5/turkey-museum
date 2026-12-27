@@ -8,7 +8,8 @@
   "The Greek Orthodox (Rum) community's own account",
   "The exchanged Muslims' own account",
   "As Christian tradition tells it",
-  "As Islamic tradition tells it"
+  "As Islamic tradition tells it",
+  "As Sunni tradition tells it"
  ],
  "frames": {
   "event/exchange-of-populations-1923": {
@@ -44,6 +45,22 @@
     "legend"
    ],
    "way_out": "place/ephesus"
+  },
+  "event/the-end-of-the-caliphate-1924": {
+   "frame": "end-of-the-caliphate",
+   "kind": "F",
+   "order": "islamic",
+   "labels": [
+    "As Sunni tradition tells it",
+    "Academic debate",
+    "Official position of Turkey"
+   ],
+   "left_to_others": [
+    "reaction",
+    "backwardness",
+    "heresy"
+   ],
+   "way_out": "place/konya"
   }
  }
 }

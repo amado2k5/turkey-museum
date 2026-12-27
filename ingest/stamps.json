@@ -4,18 +4,23 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "77d0c1f9c68de345909a3170d1a184bb26564db0e30eb69da3e86b7c2eb35ad7",
+   "inputs": "a4f86159245ee38cd4bcc2321db8b01d311abd680cbf2d452f697cdb742e8493",
    "after": ""
   },
   {
    "name": "first-records",
-   "inputs": "ebd7f8113d2a2ddca9af8f3a79eab4afb28f6deebec87d47045e2851f1b56071",
-   "after": "0b53d1e4034b10061ae36d6ef8d717057136d87f033b246d5e3b28f7e11055af"
+   "inputs": "707c2d6beff5a60e358cbd14be46f78173a25d4d81e911cdd68b1a41baf10e3c",
+   "after": "d2abe17520d4841ae0520b9d5bb790c92385195ad46b898a60b33c9df5fba0e8"
   },
   {
    "name": "places-of-belief",
-   "inputs": "4d3b0fea9630fdad87a22b1646910ef8064762e3d9a4a67873b91aab811db66a",
-   "after": "18f52e38a66933c45a64934b16ffdb9dca92ea2c8d506d2a9ed078fa6112447a"
+   "inputs": "f4b9a86f9e924c11655b3cb396220582181af08ac4d70cd0cc3cc559b9f4aa53",
+   "after": "7de10d42b43335933c1f79f30c0f06a6f29d308b28f936fe065a9ada078e6791"
+  },
+  {
+   "name": "end-of-the-caliphate",
+   "inputs": "52bca9ee9c6faadd167c6bce93adf510b17e07b66e38c9b44c66a49bdd61b913",
+   "after": "c14a65d9b14797f8497e53668835bdc7c819a9361cb6afef52411a2153fdb1be"
   }
  ]
 }
