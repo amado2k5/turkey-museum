@@ -16,8 +16,8 @@ an address, `<level>`, `<region>` and `<slug>` stand for the words of a real pag
 
 The first screen gives:
 
-1. The header: the name Turkey in Layers, the words Dig, Levels, Finds, People, Scripts, Stories, and the field "Find
-   a place".
+1. The header: the name Turkey in Layers, the words Dig, Levels, Finds, People, Scripts, Stories, and the field "Dig
+   for a place or a name".
 2. One sentence that says how to read the museum: "The newest level is on top. Go down to go back in time."
 3. The top of the country's section: the band of the Republic, then the bands below it. Each band has its name, its
    years, one picture and one sentence.
