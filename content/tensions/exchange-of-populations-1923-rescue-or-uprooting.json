@@ -1,0 +1,32 @@
+{
+ "by": "Claude Opus 5.6",
+ "written": "2026-12-26",
+ "question": "Was 1923 a rescue or an uprooting?",
+ "agreed": "The convention of 30 January 1923 made the exchange compulsory and barred a return {cite:lausanne-convention Article 1}. Most of the Greek Orthodox people of Anatolia had fled before it was signed {cite:michailidis-exchange paragraph 6}.",
+ "open": "Whether any other way was left in the winter of 1922 to 1923. Ladas, who asked the question in 1932, wrote: “The answer is not easy to give” {cite:ladas-exchange page 725}.",
+ "readings": [
+  {
+   "label": "Academic consensus",
+   "says": "The scholars whom the museum has read agree that it was forced, and disagree on whether it was needed. Michailidis writes that Venizelos took it as painful but necessary {cite:michailidis-exchange paragraph 6}; Vardağlı writes that today it is widely held to be inadmissible {cite:vardagli-exchange paragraph 7}.",
+   "sources": [
+    "source/michailidis-exchange",
+    "source/vardagli-exchange",
+    "source/ladas-exchange"
+   ]
+  },
+  {
+   "label": "The Greek Orthodox (Rum) community's own account",
+   "says": "An uprooting. In the archive of the Centre for Asia Minor Studies the refugees tell of the lost home, and one asks: “Why must we forget and lose all our memories that others ignore?” {cite:kapoli-archive paragraph 20}.",
+   "sources": [
+    "source/kapoli-archive"
+   ]
+  },
+  {
+   "label": "The exchanged Muslims' own account",
+   "says": "A departure from the land of their birth, and a new life that had to be fought for {cite:lozan-mubadilleri kisaca-mubadele}. The foundation of the exchanged families asks that such pain may not be lived again, and remembers the exchanged of both sides {cite:lozan-mubadilleri blog/selanikte-ahde-vefa}.",
+   "sources": [
+    "source/lozan-mubadilleri"
+   ]
+  }
+ ]
+}
