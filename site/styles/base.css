@@ -1,0 +1,32 @@
+/* Turkey in Layers: the ground of every page. Colours, sizes and times come from tokens.css alone. */
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { background: var(--ground); color: var(--ink); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; color-scheme: light dark; scroll-padding-top: 7rem; }
+  html[data-theme="light"] { color-scheme: light; }
+  html[data-theme="dark"] { color-scheme: dark; }
+  body { margin: 0; font-family: var(--face-reading); font-size: var(--step-0); line-height: var(--leading); overflow-wrap: break-word; }
+  h1, h2, h3, h4 { font-weight: var(--heading); line-height: 1.2; margin: 0; text-wrap: balance; }
+  h1 { font-size: var(--step-3); }
+  h2 { font-size: var(--step-2); }
+  h3 { font-size: var(--step-1); }
+  h4 { font-size: var(--step-0); }
+  p, ul, ol, dl, figure { margin: 0; }
+  p + p { margin-top: var(--space-16); }
+  ul, ol { padding: 0; list-style: none; }
+  dd { margin: 0; }
+  img, svg { display: block; max-width: 100%; height: auto; }
+  a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+  a:visited { color: var(--visited); }
+  a:hover { text-decoration-thickness: 3px; }
+  i, em, cite { font-style: italic; }
+  button, input { font: inherit; color: inherit; border-radius: var(--radius-control); }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  /* The ring lies on top of its neighbours. */
+  :is(a, button, input, summary):focus-visible { position: relative; z-index: 2; }
+  main:focus { outline: none; }
+  :lang(ar), :lang(fa), :lang(ota), :lang(ckb), :lang(ur) { font-family: var(--face-arabic); font-style: normal; }
+  :lang(el), :lang(grc) { font-family: var(--face-greek); }
+  [lang$="-Latn"] { font-family: var(--face-reading); }
+  [hidden] { display: none !important; }
+}
+@media (min-width: 48rem) { @layer base { h1 { font-size: var(--step-4); } } }

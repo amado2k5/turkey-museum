@@ -1,0 +1,14 @@
+{
+ "about": "The museums and libraries that keep things from this land, as far as the records of Turkey in Layers name them.",
+ "holders": [
+  {
+   "id": "holder/metropolitan-museum-of-art",
+   "label": "The Metropolitan Museum of Art",
+   "short": "The Met",
+   "city": "New York",
+   "country": "United States",
+   "url": "https://www.metmuseum.org/",
+   "source": "source/met"
+  }
+ ]
+}

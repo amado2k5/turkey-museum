@@ -1,0 +1,67 @@
+{
+ "about": "How the sources of this land write names (engine: tools/ingest/lib/resolve.ts): words that stand before a name, and spellings that are one word.",
+ "particles": [
+  "al",
+  "el",
+  "ul",
+  "ibn",
+  "bin"
+ ],
+ "same": [
+  [
+   "konya",
+   "konia",
+   "konieh",
+   "koniah"
+  ],
+  [
+   "iconium",
+   "ikonion",
+   "ikonium"
+  ],
+  [
+   "antalya",
+   "adalia",
+   "attaleia"
+  ],
+  [
+   "sivas",
+   "siwas",
+   "sebasteia"
+  ],
+  [
+   "kaykhusraw",
+   "keyhusrev",
+   "kaikhusrau",
+   "khusrau"
+  ],
+  [
+   "kayqubad",
+   "keykubad",
+   "kaikobad",
+   "kekobad"
+  ],
+  [
+   "kaykaus",
+   "keykavus",
+   "kekaus"
+  ],
+  [
+   "kilij",
+   "kilic",
+   "qilij"
+  ],
+  [
+   "mosque",
+   "camii",
+   "cami",
+   "mescit"
+  ],
+  [
+   "madrasa",
+   "madrasah",
+   "medrese",
+   "medresesi"
+  ]
+ ]
+}

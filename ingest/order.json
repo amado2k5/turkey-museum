@@ -1,0 +1,16 @@
+{
+ "about": "The steps of the import of Turkey in Layers, in their order (engine: docs/engineering/03-data-and-ingest.md, section 6).",
+ "steps": [
+  {
+   "name": "base",
+   "run": "base",
+   "stage": "base"
+  },
+  {
+   "name": "first-records",
+   "run": "selected",
+   "stage": "objects",
+   "list": "first"
+  }
+ ]
+}

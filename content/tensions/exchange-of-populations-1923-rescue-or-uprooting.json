@@ -1,0 +1,33 @@
+{
+ "by": "Claude Opus 5.6",
+ "written": "2026-12-27",
+ "question": "Was 1923 a rescue or an uprooting?",
+ "agreed": "The convention of 30 January 1923 made the exchange compulsory and barred a return {cite:lausanne-convention Article 1}. Most of the Greek Orthodox people of Anatolia had fled before it was signed {cite:michailidis-exchange paragraph 6}.",
+ "open": "Whether any other way was left in the winter of 1922 to 1923. Ladas, who asked the question in 1932, wrote: “The answer is not easy to give” {cite:ladas-exchange page 724}.",
+ "readings": [
+  {
+   "label": "Academic debate",
+   "says": "The lesser harm: Nansen, as Pitsos and Dalègre report, held the sacrifices smaller than those that would come without any solution {cite:pitsos-dalegre paragraph 9}. Vardağlı writes that an agreed transfer was meant to secure the lives of refugees {cite:vardagli-exchange paragraph 6}, and Michailidis that Venizelos called the signing a “true redemption” {cite:michailidis-exchange paragraph 6}. An uprooting: Ladas writes of “the uprooting of over two million people”, in which he counts the exchange with Bulgaria too {cite:ladas-exchange page 3}, and holds that nobody at Lausanne tried to find another way {cite:ladas-exchange page 725}. The Greek delegation, Pitsos and Dalègre write, kept protesting against compulsion and gave way before the unbending stance of the Turkish one {cite:pitsos-dalegre paragraph 11}.",
+   "sources": [
+    "source/pitsos-dalegre",
+    "source/vardagli-exchange",
+    "source/michailidis-exchange",
+    "source/ladas-exchange"
+   ]
+  },
+  {
+   "label": "The Greek Orthodox (Rum) community's own account",
+   "says": "The loss of a homeland {cite:kapoli-archive paragraph 21}. In the archive of the Centre for Asia Minor Studies one refugee asks: “Why must we forget and lose all our memories that others ignore?” {cite:kapoli-archive paragraph 20}.",
+   "sources": [
+    "source/kapoli-archive"
+   ]
+  },
+  {
+   "label": "The exchanged Muslims' own account",
+   "says": "A compulsory exchange that took people from the land of their birth {cite:lozan-mubadilleri kisaca-mubadele}. They were driven out, the foreword to their foundation's book of stories says, “not because they were Turks, but because they were Muslims” {cite:lozan-mubadilleri yayinlarimiz/mubadele-oykuleri}.",
+   "sources": [
+    "source/lozan-mubadilleri"
+   ]
+  }
+ ]
+}

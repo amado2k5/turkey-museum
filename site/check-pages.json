@@ -1,0 +1,170 @@
+{
+ "about": "One address of every page family of Turkey in Layers for the browser check of the engine, and the parts of a page that a script fills, each with the way to its three states. The service of Ties does not run beside the check, so its answers stand here in the form in which the graph Worker gives them (engine: workers/graph/src/handlers.js).",
+ "families": {
+  "home": "/",
+  "dig": "/place/",
+  "levels": "/level/",
+  "finds": "/object/",
+  "people": "/person/",
+  "scripts": "/script/",
+  "stories": "/story/",
+  "place": "/place/konya/",
+  "place-level": "/place/konya/seljuks-and-beyliks/",
+  "level": "/level/seljuks-and-beyliks/",
+  "across": "/across/seljuks-and-beyliks/central-anatolia-region/",
+  "area": "/area/central-anatolia-region/",
+  "object": "/object/dirham-of-kaykhusraw-ii-met-99-35-2379/",
+  "record": "/state/seljuks-of-rum/",
+  "story": "/story/a-sun-and-a-lion-on-a-coin/",
+  "holder": "/holder/metropolitan-museum-of-art/",
+  "source": "/source/wikidata/",
+  "connections": "/source/wikidata/cited-in/",
+  "find": "/find/",
+  "map": "/map/",
+  "ties": "/ties/",
+  "index": "/list/place/",
+  "list": "/list/place/k/",
+  "about": "/about/",
+  "method": "/about/method/",
+  "quiet": "/event/exchange-of-populations-1923/"
+ },
+ "scripted": [
+  {
+   "fills": "names",
+   "page": "/find/#q=konya",
+   "service": "search",
+   "ready": "html[data-answered]",
+   "region": "#names",
+   "empty": "/find/#q=zzqqxx"
+  },
+  {
+   "fills": "texts",
+   "page": "/find/#q=sultan",
+   "service": "texts",
+   "ready": "html[data-answered]",
+   "region": "#texts",
+   "empty": "/find/#q=zzqqxx"
+  },
+  {
+   "fills": "tie-ends",
+   "page": "/ties/#a=ko",
+   "service": "graph",
+   "ready": "html[data-answered]",
+   "region": "#ends-from",
+   "reply": {
+    "answer": {
+     "results": [
+      {
+       "id": "place/konya",
+       "cls": "place",
+       "kind": "city",
+       "label": "Konya"
+      },
+      {
+       "id": "state/seljuks-of-rum",
+       "cls": "state",
+       "kind": "sultanate",
+       "label": "Seljuks of Rum"
+      }
+     ],
+     "counts": {
+      "results": 2
+     }
+    },
+    "empty": {
+     "results": [],
+     "counts": {
+      "results": 0
+     }
+    }
+   }
+  },
+  {
+   "fills": "ties",
+   "page": "/ties/#from=place/konya&to=state/seljuks-of-rum",
+   "service": "graph",
+   "ready": "html[data-answered]",
+   "region": "#ties",
+   "reply": {
+    "answer": {
+     "from": {
+      "id": "place/konya",
+      "cls": "place",
+      "kind": "city",
+      "label": "Konya"
+     },
+     "to": {
+      "id": "state/seljuks-of-rum",
+      "cls": "state",
+      "kind": "sultanate",
+      "label": "Seljuks of Rum"
+     },
+     "limits": {
+      "steps": 6,
+      "paths": 3
+     },
+     "found": true,
+     "length": 1,
+     "paths": [
+      {
+       "length": 1,
+       "nodes": [
+        {
+         "id": "place/konya",
+         "cls": "place",
+         "kind": "city",
+         "label": "Konya"
+        },
+        {
+         "id": "state/seljuks-of-rum",
+         "cls": "state",
+         "kind": "sultanate",
+         "label": "Seljuks of Rum"
+        }
+       ],
+       "steps": [
+        {
+         "predicate": "capital_of",
+         "a": "place/konya",
+         "b": "state/seljuks-of-rum",
+         "forward": true
+        }
+       ]
+      }
+     ]
+    },
+    "empty": {
+     "from": {
+      "id": "place/konya",
+      "cls": "place",
+      "kind": "city",
+      "label": "Konya"
+     },
+     "to": {
+      "id": "state/seljuks-of-rum",
+      "cls": "state",
+      "kind": "sultanate",
+      "label": "Seljuks of Rum"
+     },
+     "limits": {
+      "steps": 6,
+      "paths": 3
+     },
+     "found": false,
+     "length": 0,
+     "paths": []
+    }
+   }
+  }
+ ],
+ "also": [
+  "/place/antalya/",
+  "/monument/alaeddin-mosque/",
+  "/person/kayqubad-i/",
+  "/event/battle-of-kose-dag/",
+  "/level/east-roman/",
+  "/list/",
+  "/about/privacy/",
+  "/about/sources/"
+ ]
+}

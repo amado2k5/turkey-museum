@@ -149,6 +149,7 @@ characters that the records use. No page fetches a font from another host.
 | Old Turkic | Noto Sans Old Turkic |
 | Ottoman Turkish | Vazirmatn |
 | Kurdish in Latin letters | the reading face |
+| The sign after the Prophet's name | one extra file with the sign U+FDFA alone, cut from Scheherazade New 400 (SIL Open Font License); Vazirmatn lacks the sign. It stands behind Vazirmatn with `unicode-range: U+FDFA`, has no other use and is not loaded early. Its family name is "Turkey Layers Sign", because the licence reserves the name of the source |
 
 These faces are chosen from measured coverage of their character maps; joining and shaping are tested in the thin
 slice's browser check. That check uses a real name from the records for each script, and the check `fonts` then

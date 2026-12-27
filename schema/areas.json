@@ -1,0 +1,54 @@
+{
+ "about": "The seven geographical regions of Turkey in Layers (docs/engineering/01-concept.md, section 5). `units` holds the keys of the administrative units of a region; the thin slice has no list of provinces yet, so each record names its region itself.",
+ "areas": [
+  {
+   "id": "area/marmara-region",
+   "order": 1,
+   "label": "Marmara Region",
+   "units": [],
+   "note": "The north-west: both shores of the Sea of Marmara, Istanbul and Thrace."
+  },
+  {
+   "id": "area/aegean-region",
+   "order": 2,
+   "label": "Aegean Region",
+   "units": [],
+   "note": "The west: the Aegean coast and the valleys behind it."
+  },
+  {
+   "id": "area/mediterranean-region",
+   "order": 3,
+   "label": "Mediterranean Region",
+   "units": [],
+   "note": "The south: the Mediterranean coast and the Taurus mountains above it."
+  },
+  {
+   "id": "area/central-anatolia-region",
+   "order": 4,
+   "label": "Central Anatolia Region",
+   "units": [],
+   "note": "The high plain in the middle of the country, Konya, Kayseri and Sivas among its towns."
+  },
+  {
+   "id": "area/black-sea-region",
+   "order": 5,
+   "label": "Black Sea Region",
+   "units": [],
+   "note": "The north: the Black Sea coast and the mountains behind it."
+  },
+  {
+   "id": "area/eastern-anatolia-region",
+   "order": 6,
+   "label": "Eastern Anatolia Region",
+   "units": [],
+   "note": "The high east, around Lake Van and the upper Euphrates."
+  },
+  {
+   "id": "area/southeastern-anatolia-region",
+   "order": 7,
+   "label": "Southeastern Anatolia Region",
+   "units": [],
+   "note": "The south-east, between the Taurus and the plains of Mesopotamia."
+  }
+ ]
+}
