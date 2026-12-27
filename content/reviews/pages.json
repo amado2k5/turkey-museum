@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "reviewed": [
+  {
+   "id": "event/exchange-of-populations-1923",
+   "reader": "Claude Sonnet 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "b195d634405a7b9cfa7acf68b99def04db9eab5cc31e25bd4e3799c65f8820d8",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Ladas, both inquiries, Carnegie, Baltsiotis, FRUS 1922, Law 340, the convention, the three 2024 articles, Kapoli, JSTOR, Sabah, the foundation, the ministry.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "tension/exchange-of-populations-1923-rescue-or-uprooting",
+   "reader": "Claude Sonnet 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "7026a16dc8227e3559ac52b402fd0b2fe1b60443e599cb105ca1ea88cdc0f05d",
+   "answers": {
+    "left_out": "nothing-serious",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Ladas, Pitsos-Dalègre, Michailidis, Vardağlı, Kapoli, the foundation's page and foreword, the convention.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  }
+ ]
+}
