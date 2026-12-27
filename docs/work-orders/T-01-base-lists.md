@@ -30,7 +30,7 @@ The museum has its thirteen levels with their years, its seven regions with thei
 
 ## Steps
 
-1. Branch `wo/T-01-base-lists` from `main`. `npm run engine`: right result “.engine is v0.1.0 (b5d31b5).”, or a later version that the lead has set. If it stops, or `engine.ref` of `museum.json` is no version, the lead's pull request with the pin is not merged yet: stop and tell. Then `npm run check` on the untouched `main`: it passes, because that pull request also brings the looks at five pictures and a new pack. If it fails, stop and tell; this order repairs neither the pin nor the pictures.
+1. Branch `wo/T-01-base-lists` from `main`. `npm run engine`: right result “.engine is <version> (<commit>).”, with the version that `museum.json` names, v0.1.1 or later. If it stops, stop and tell. Then `npm run check` on the untouched `main`: it passes. If it fails, stop and tell; this order repairs neither the pin nor the pictures.
 2. **Write the first nine rows of `chapters`** in `schema/periods.json`, letter by letter as they stand here. Every year, line and note is final; nothing is added from memory. The step `base` prints the note behind the names of the two limits.
 
    ```json

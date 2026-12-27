@@ -8,8 +8,8 @@ its words are used to the letter. An order that begins writes its line in `STATE
 
 ## All orders, in the order of work
 
-“Needs” names orders of this folder (T), orders of the engine (E), and answers. The full wording stands in the head of each order. Phase B starts
-when the lead has moved this museum to the engine's version v0.1.0 (“The engine”).
+“Needs” names orders of this folder (T), orders of the engine (E), and answers. The full wording stands in the head of each order. The museum
+stands on version v0.1.1 of the engine or a later one (“The engine”).
 
 | ID | Title | Needs | May run beside | Model | Second reader | Size |
 |---|---|---|---|---|---|---|
@@ -134,10 +134,10 @@ This passage stands above every other line of these orders that speaks of openin
 npm run engine
 ```
 
-It fetches the version of the engine that `museum.json` names, into `.engine`, which git ignores. If it stops, stop and tell. These orders are written for v0.1.0 (`engine.ref` `v0.1.0`, `engine.sha` `b5d31b5be20a10fcc61bded9dd2e50e1054316f3`), and their commands were tried with it.
-The lead moves the museum to it in a pull request of its own, with the looks at the pictures and a new pack, before T-01 begins.
+It fetches the version of the engine that `museum.json` names, into `.engine`, which git ignores. If it stops, stop and tell. These orders were written and tried with v0.1.0; the later versions v0.1.1 and v0.1.2 change no command.
+The lead moved the museum on 27 December 2026 (pull request 12), with the looks at five pictures.
 
-**A tool that v0.1.0 does not have yet** comes with an order of the engine (E). After each engine order that these orders need is merged, the lead moves the pin; no order of this folder changes `engine.ref` or `engine.sha`.
+**A tool that the engine does not have yet** comes with an order of the engine (E). After each engine order that these orders need is merged, the lead moves the pin; no order of this folder changes `engine.ref` or `engine.sha`.
 The first step of each order that needs such a tool tests for its file: T-02 to T-08 and T-60. If the file is not there, the order stops, writes one row into `QUESTIONS.md`, and another order is taken. `museum <command>` in an order means `node .engine/bin/museum.ts <command>`; `node .engine/bin/museum.ts --help`
 lists the commands.
 
