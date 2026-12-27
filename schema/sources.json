@@ -379,6 +379,46 @@
    "url": "https://traffickingculture.org/uploads/2012/07/stealinghistory.pdf",
    "publisher": "McDonald Institute for Archaeological Research, Cambridge",
    "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/alevi-yol-ve-erkan-2017",
+   "kind": "document",
+   "label": "“Alevi yol ve erkan”, declaration of Alevi dedes and writers, Hacıbektaş (4 July 2017)",
+   "desc": "A declaration of some thirty leaders of worship and writers, in Turkish, as a news agency printed it",
+   "lic": "read-only",
+   "url": "https://pirha.org/haber/alevi-pirleri-ve-aydinlarindan-hacibektas-ta-alevi-yol-ve-erkan-bildirisi-70859",
+   "publisher": "PİRHA",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/cem-vakfi-alevilik",
+   "kind": "web-page",
+   "label": "Cem Vakfı, “Alevilik ve İbadet”",
+   "desc": "The page of an Alevi foundation on belief and worship, in Turkish",
+   "lic": "read-only",
+   "url": "https://www.cemvakfi.org/pages/inancHizmetleriDetay/220/alevilik-ve-ibadet",
+   "publisher": "Cem Vakfı",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/markussen-dressler-alevi-pasts",
+   "kind": "article",
+   "label": "Hege Irene Markussen and Markus Dressler, “Alevi Pasts in the Present” (2026)",
+   "desc": "The introduction to an issue (number 42) on how the past of the Alevis is studied and told",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/ejts/10694",
+   "publisher": "European Journal of Turkish Studies",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/demir-cevik-mourning",
+   "kind": "article",
+   "label": "Demir and Çevik, “Unfinished Mourning” (2026)",
+   "desc": "A study in the journal Religions, volume 17, number 8, article 897, from talks with twenty Alevis",
+   "lic": "read-only",
+   "url": "https://www.mdpi.com/2077-1444/17/8/897",
+   "publisher": "MDPI, Religions",
+   "terms": "All rights reserved. Read and cited, not copied."
   }
  ]
 }

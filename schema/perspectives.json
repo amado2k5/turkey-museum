@@ -9,7 +9,8 @@
   "The exchanged Muslims' own account",
   "As Christian tradition tells it",
   "As Islamic tradition tells it",
-  "As Sunni tradition tells it"
+  "As Sunni tradition tells it",
+  "The Alevi community's own account"
  ],
  "frames": {
   "event/exchange-of-populations-1923": {
@@ -75,6 +76,19 @@
     "stolen"
    ],
    "way_out": "place/usak"
+  },
+  "group/alevis": {
+   "frame": "alevis",
+   "kind": "D",
+   "order": "strand",
+   "labels": [
+    "The Alevi community's own account",
+    "Academic debate"
+   ],
+   "left_to_others": [
+    "names given by others"
+   ],
+   "way_out": "place/sivas"
   }
  }
 }

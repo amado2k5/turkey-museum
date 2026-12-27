@@ -4,28 +4,33 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "a600f838a5826df91e0d5bd6c96eb8c91185ed3c90dc6dd74f35eacdd1dd6553",
+   "inputs": "bf0a4fa8fc715d3878a0020d4cb8b5a69c63182a898b6f42d02ce87c5f26308b",
    "after": ""
   },
   {
    "name": "first-records",
-   "inputs": "1073d3ad906b4d2ac0e5d63752a35240d6c8f14a518b2a7963e96f8e7f24bc38",
-   "after": "d59814030548837fa3298d7800f6fd88a7dfc8fbf2d2c0c855ef3bf791e1c7a3"
+   "inputs": "016a2566262f6d04ae34ead7bb89ad9d7bb9c6630ed07ceb482936cdd54b6346",
+   "after": "d22af7eadea642572d27728301ff3815bca39e8e933d9df39334e068ac36366a"
   },
   {
    "name": "places-of-belief",
-   "inputs": "b7fbcd58d020f8c5da2ce7d3a305c14ffef37ea93b7318a2c1050d818df13c5d",
-   "after": "658c5ba2e121e7e7b10c72a71c8efd80ab0a7ec664eabd335a98d045fba11fac"
+   "inputs": "ac720d6f28e1c6f54c5f7142bf760ea2cad193f2134e49e8089b0ce9e254a6f5",
+   "after": "f73b5de3a772019e033b5f7051a138e15a3da5d83216d8cde46c1d957058a4c5"
   },
   {
    "name": "end-of-the-caliphate",
-   "inputs": "d7186ceba95c65a4391ab52a82e8503ccc86c6581feec168e971ed91cd000feb",
-   "after": "e14ef3b27ffef79faf838bb9ff08faf6a2e177432b15e3145a7dff41deb78641"
+   "inputs": "3ea70da4d0608da2f2f77b1813ec68424ce706f31fef15f49595b5b1721e10f8",
+   "after": "2a11ae1e4cbaa39ed43fb0731964086a602de90226a3ce317c6a8e58edb9a71f"
   },
   {
    "name": "finds-abroad",
-   "inputs": "fe091e9088510ce06ee574e2d7719e2cdcb8d4552341e4bd871cbd62671a373a",
-   "after": "2c7218f58ee38b57e1a9a9553fb23f743b6905e5673b0f835cd3a67ccd286d7a"
+   "inputs": "319327a18b50d8e4e33474b84950a4080b310d79e72a292b276dd3490700aa32",
+   "after": "093a31ca9b860b19da80e1cce993a772420416ded6e5f88c04ff2da4a90883da"
+  },
+  {
+   "name": "communities",
+   "inputs": "78bedbecdb21064c52363448183066d383e287eaad6c455aba5328b058054090",
+   "after": "50abaf811e48c0a8017cda4dd32a8fb56f870094f910322318c5e80d03ec15ad"
   }
  ]
 }
