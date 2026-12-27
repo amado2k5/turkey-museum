@@ -157,8 +157,8 @@ The museum knows who ruled each part of this land, who lived here, what happened
 
    | The kind of label | Plain words |
    |---|---|
-   | Q911233, Q3567911 | “The Greeks of the Ottoman Empire, 1914 to 1918”, the title of T-50b, whose step 4 repairs the years; “The Greeks of Pontus, 1914 to 1923” |
-   | Q1327772, Q2096206, Q1142820, Q897808, and every other event under a frame | the title that its framed order prints |
+   | Q911233, Q3567911 | for Q911233 no row here: no import makes a record of it, and T-50b writes it by hand; for Q3567911 “The Greeks of Pontus, 1914 to 1923” |
+   | every event under a frame of which this import makes a record, such as Q87138, Q1050999 and Q6445763 | the title that its framed order prints. Q1327772, Q2096206, Q1142820 and Q897808 have a type that is skipped, so they get no row here: a row that finds nothing stops the run, and their order writes the record by hand |
    | Q619712, Q626264, Q8068635, Q4408946, Q7460102, Q15094110 | “The rising of Sheikh Said, 1925”; “The rising at Ararat, 1927 to 1930”; “The rising at Zeytun, 1895 to 1896”; “The rising at Sasun, 1904”; “The fighting at Şebinkarahisar, June 1915”; “The rising of Abaza Mehmed Pasha, 1622 to 1628” |
    | Q3153817, Q3153818, Q4301653, Q113151289, Q3621258 | who marched where and when: “An Abbasid army in Asia Minor, 782”; “An Abbasid army in Asia Minor, 806”; “The Mongol armies in Anatolia, 1241 to 1243”; “Arab armies in Armenia, from 640” |
    | Q1400402, Q516507, Q700893, Q2664371, Q5245689 | who took what and when: “The troops of Nicaea take Constantinople, 25 July 1261”; “The troops of Savoy take Gallipoli, 1366”; “Tunis is taken, 1534” |

@@ -24,7 +24,7 @@ Every page under a frame gets its accounts from texts that anyone can open. Whoe
 - The harvest, by its manifests, and `MUSEUM_OWN_RAW` with `ingest/own-manifest.jsonl`.
 - **The count today:** 42 pages; 16 have every needed account in hand, 10 have one gap, 16 would wait. `python3 -I docs/work-orders/proof.py sources` prints it page by page. The page of 1923 is finished and is not among them.
 - **The browser.** One session at a time works in it: ask the lead for the slot by the mailbox before the first page, and give it back when you stop (“How a website is opened”).
-- **Files that this order writes:** `docs/work-orders/accounts-found.md` (new), `docs/work-orders/proof/T-09a-reader.md` (new), files in `MUSEUM_OWN_RAW`, lines in `ingest/own-manifest.jsonl`, rows in `schema/closed-sites.json` for a host that asks for a proof that you are human or answers 403, one row in `docs/work-orders/QUESTIONS.md`.
+- **Files that this order writes:** `docs/work-orders/accounts-found.md` (new), `docs/work-orders/proof/T-09a-reader.md` (new), files in `MUSEUM_OWN_RAW`, lines in `ingest/own-manifest.jsonl`, rows in `schema/closed-sites.json` for a host that asks for a proof that you are human or answers 403 (never for `journals.openedition.org`), one row in `docs/work-orders/QUESTIONS.md`.
 - **Not to be touched:** `data/`, `content/`, `schema/perspectives.json`, the harvest, and the orders themselves. No page is written here.
 - **Example of a row of the first table,** which T-55 has already and which is not copied:
 

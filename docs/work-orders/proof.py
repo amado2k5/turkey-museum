@@ -22,7 +22,9 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   unwritten                     how often the pages of /list/group/ say "Its page is not written yet." against the records of the class group without a page
   lies <order>                  the pairs "Q… north of Q…" and "Q… east of Q…" of that order, against the records
   table <file> [n]              the rows of the first table of a file; a row whose last cell is empty is open; n is the least number
-                                with texts after n: n rows for each text that goes in (a page that waits is not counted)
+                                with texts after n, page by page: a page whose text is there is ready and needs n rows that name it in the first cell;
+                                a page without a text waits when a row of QUESTIONS.md begins "`event/<slug>` waits: <reason>": it is listed with the
+                                reason, and never as done; a page that is neither is a fault
   shared <order>                the table “The shared subjects” of README.md: each record that the order makes is there, with the right `own`
   base                          the lists of T-01: levels, provinces, holders, sources, states.json, caution.json, the own files
   contested                     the rows "contested" of ingest/places.json and ingest/wikidata.json against the flags in data/
@@ -531,12 +533,40 @@ def c_lies(args):
 
 
 def c_table(args):
-    got = rows(args[0])
-    openrows = [r for r in got if not r[-1]]
-    for r in openrows:
-        print('open:', *r[:3], sep='\t')
-    print(f'{len(got)} rows, {len(openrows)} open')
-    return bool(openrows) or len(got) < int(args[1] if len(args) > 1 else 0) * max(1, len(args[2:]))
+    least, texts = int(args[1]) if len(args) > 1 else 0, args[2:]
+    if not texts:
+        got = rows(args[0])
+        for r in got:
+            if not r[-1]:
+                print('open:', *r[:3], sep='\t')
+        openrows = sum(not r[-1] for r in got)
+        print(f'{len(got)} rows, {openrows} open')
+        return bool(openrows) or len(got) < least
+    ready, waits, false = sort_pages(texts)
+    got = rows(args[0]) if ready or os.path.exists(args[0]) else []
+    bad = len(false)
+    of = {i: [] for i in ready + list(waits) + false}
+    for r in got:
+        # The first cell names the page: `event/<slug>`, the slug alone, or the path of the text.
+        hit = [i for i in of if re.search(r'(?<![\w-])' + re.escape(i.split('/')[1]) + r'(?![\w-])', r[0])]
+        if len(hit) == 1:
+            of[hit[0]].append(r)
+        else:
+            bad += 1
+            print('a row that names no page of this order:', *r[:3], sep='\t')
+    for i in ready:
+        openrows = [r for r in of[i] if not r[-1]]
+        for r in openrows:
+            print('open:', *r[:3], sep='\t')
+        wrong = bool(openrows) or len(of[i]) < least
+        bad += wrong
+        print(f'ready: {i}', f'{len(of[i])} rows of {least}', f'{len(openrows)} open', 'NO WHOLE PROOF' if wrong else 'proved', sep='\t')
+    for i, why in waits.items():
+        print(f'waits, not done: {i}', why, f'{len(of[i])} rows, not counted', sep='\t')
+    for i in false:
+        print(f'FALSE: {i}', 'no text, and no row in QUESTIONS.md that says that it waits and why', sep='\t')
+    print(f'{len(ready)} ready, {len(waits)} waiting, {len(false)} neither; {bad} faults')
+    return bad
 
 
 def c_lines(_):
@@ -732,22 +762,42 @@ def c_sources(args):
     return bad
 
 
-def goes_in(args):
-    """The arguments without the texts of pages that wait: a text that is not there, and whose id has a row in QUESTIONS.md."""
-    left = []
-    for a in args:
+def waiting():
+    """The pages that wait, with the reason: the rows of QUESTIONS.md whose question begins "`event/<slug>` waits: <reason>". Another row that names a page excuses nothing."""
+    with open('docs/work-orders/QUESTIONS.md', encoding='utf-8') as f:
+        lines = [cells(x) for x in f if x.startswith('|')]
+    found = (re.match(r'`([a-z-]+/[a-z0-9-]+)` waits: (\S.{9,})', x[2]) for x in lines if len(x) > 2)
+    return {m[1]: m[2] for m in found if m}
+
+
+def sort_pages(texts):
+    """The ids of these texts: ready (the text is there, whatever QUESTIONS.md says), waiting with the reason, and neither."""
+    ready, waits, false, known = [], {}, [], waiting()
+    for a in texts:
         m = re.fullmatch(r'content/[a-z]{2}/([a-z-]+/[^/]+)\.md', a)
-        if m and not os.path.exists(a):
-            with open('docs/work-orders/QUESTIONS.md', encoding='utf-8') as f:
-                waits = re.search(r'(?<![\w/-])' + re.escape(m[1]) + r'(?![\w-])', f.read())
-            if waits:
-                print(f'waits, with a row in QUESTIONS.md: {m[1]}')
-                continue
-        left.append(a)
-    if any(a.endswith('.md') and a.startswith('content/') for a in args) and not any(a.startswith('content/') for a in left):
-        print('every page of this order waits')
+        if not m:
+            sys.exit(f'{a} is no text of a page')
+        if os.path.exists(a):
+            ready.append(m[1])
+        elif m[1] in known:
+            waits[m[1]] = known[m[1]]
+        else:
+            false.append(m[1])
+    return ready, waits, false
+
+
+def goes_in(args):
+    """The arguments without the texts of pages that wait. A text that is missing and does not wait stays, and the command stops at it."""
+    texts = [a for a in args if re.fullmatch(r'content/[a-z]{2}/[a-z-]+/[^/]+\.md', a)]
+    if not texts:
+        return args
+    ready, waits, false = sort_pages(texts)
+    for i, why in waits.items():
+        print(f'waits, not done: {i}', why, sep='\t')
+    if not ready and not false:
+        print('every page of this command waits; none is done')
         sys.exit(0)
-    return left
+    return [a for a in args if a not in texts or a.split('/', 2)[2][:-3] not in waits]
 
 
 COMMANDS = {k[2:]: v for k, v in globals().items() if k.startswith('c_')}
@@ -755,7 +805,7 @@ if __name__ == '__main__':
     if len(sys.argv) < 2 or sys.argv[1] not in COMMANDS:
         sys.exit(__doc__)
     try:
-        failed = COMMANDS[sys.argv[1]](goes_in(sys.argv[2:]))
+        failed = COMMANDS[sys.argv[1]](sys.argv[2:] if sys.argv[1] == 'table' else goes_in(sys.argv[2:]))
     except FileNotFoundError as e:
         sys.exit(f'the file {e.filename} is not there')
     except json.JSONDecodeError as e:
