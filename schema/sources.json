@@ -121,6 +121,26 @@
    "terms": "All rights reserved. Read and cited, not copied."
   },
   {
+   "id": "source/carnegie-balkan-wars",
+   "kind": "book",
+   "label": "Report of the International Commission to Inquire into the Causes and Conduct of the Balkan Wars (Washington 1914)",
+   "desc": "The report of the commission that the Carnegie Endowment for International Peace sent to the Balkans in 1913, on what was done to civilians in the two wars",
+   "lic": "pd",
+   "url": "https://archive.org/details/reportofinternat00inteuoft",
+   "publisher": "Carnegie Endowment for International Peace, Washington",
+   "terms": "Public domain (published before 1931; US)"
+  },
+  {
+   "id": "source/baltsiotis-chams",
+   "kind": "article",
+   "label": "Lambros Baltsiotis, “The Muslim Chams of Northwestern Greece”, European Journal of Turkish Studies (2011)",
+   "desc": "A study of the Muslims of Epirus under Greek rule, from the war of 1912 on",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/ejts/4444",
+   "publisher": "European Journal of Turkish Studies",
+   "terms": "CC BY-NC-ND 4.0. Read and cited, not copied."
+  },
+  {
    "id": "source/pitsos-dalegre",
    "kind": "article",
    "label": "Nicolas Pitsos and Joëlle Dalègre, “Introduction : un traité pas comme les autres…”, Cahiers balkaniques 50 (2024), pages 7–28",
