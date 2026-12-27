@@ -61,6 +61,20 @@
     "heresy"
    ],
    "way_out": "place/konya"
+  },
+  "topic/the-lydian-hoard": {
+   "frame": "finds-abroad",
+   "kind": "G",
+   "labels": [
+    "Academic debate",
+    "Official position of Turkey"
+   ],
+   "left_to_others": [
+    "gift",
+    "rescued",
+    "stolen"
+   ],
+   "way_out": "place/usak"
   }
  }
 }

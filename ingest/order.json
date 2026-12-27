@@ -23,6 +23,12 @@
    "run": "selected",
    "stage": "library",
    "list": "end-of-the-caliphate"
+  },
+  {
+   "name": "finds-abroad",
+   "run": "selected",
+   "stage": "library",
+   "list": "finds-abroad"
   }
  ]
 }

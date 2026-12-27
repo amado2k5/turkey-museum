@@ -4,6 +4,7 @@
  "shards": {
   "schema": "base",
   "selected-end-of-the-caliphate": "end-of-the-caliphate",
+  "selected-finds-abroad": "finds-abroad",
   "selected-first": "first-records",
   "selected-places-of-belief": "places-of-belief"
  },

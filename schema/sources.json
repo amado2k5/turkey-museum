@@ -339,6 +339,46 @@
    "url": "https://books.openedition.org/pus/8955",
    "publisher": "Presses universitaires de Strasbourg",
    "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/ktb-karun-treasures",
+   "kind": "web-page",
+   "label": "Ministry of Culture and Tourism of Turkey, “Lydia, Karun Treasures”",
+   "desc": "The page of the ministry on the mounds, the finds and their return",
+   "lic": "read-only",
+   "url": "https://www.ktb.gov.tr/EN-113730/lydia-karun-treasures.html",
+   "publisher": "Ministry of Culture and Tourism of Turkey",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/usak-karun-treasures",
+   "kind": "web-page",
+   "label": "Governorship of Uşak, “Karun Hazineleri”",
+   "desc": "The page of the province on the digs, the sale and the suit in New York, in Turkish",
+   "lic": "read-only",
+   "url": "https://www.usak.gov.tr/karun-hazineleri",
+   "publisher": "Governorship of Uşak",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/lafli-buora-lydian",
+   "kind": "article",
+   "label": "Ergün Laflı and Maurizio Buora, “Replicating the Lydian treasure from a Turkish perspective”",
+   "desc": "A study of the treasure and its copies, in a volume (pages 205 to 217); the abstract, the first paragraphs and the notes are open and were read",
+   "lic": "read-only",
+   "url": "https://books.openedition.org/pufc/80768",
+   "publisher": "Presses universitaires de Franche-Comté",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/stealing-history",
+   "kind": "book",
+   "label": "Neil Brodie, Jenny Doole and Peter Watson, Stealing History: The Illicit Trade in Cultural Material (2000)",
+   "desc": "A report on the trade in antiquities, written for British museums; pages 8 and 9 were read",
+   "lic": "read-only",
+   "url": "https://traffickingculture.org/uploads/2012/07/stealinghistory.pdf",
+   "publisher": "McDonald Institute for Archaeological Research, Cambridge",
+   "terms": "All rights reserved. Read and cited, not copied."
   }
  ]
 }
