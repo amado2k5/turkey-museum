@@ -70,6 +70,9 @@
 html {
   --face-reading: "Spectral", "Noto Serif", "Spectral Fallback", "Spectral Fallback 2", serif;
   --face-interface: "Commissioner", "Noto Serif", "Commissioner Fallback", sans-serif;
+  --face-armenian: "Noto Serif Armenian";
+  --face-hebrew: "Noto Serif Hebrew";
+  --face-cuneiform: "Noto Sans Cuneiform";
   --face-arabic: "Vazirmatn", "Mirza", "Turkey Layers Sign", "Spectral", "Vazirmatn Fallback", sans-serif;
   --face-greek: "Noto Serif", "Spectral", serif;
   --step-less: 0.8333rem;
