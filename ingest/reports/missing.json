@@ -11,18 +11,18 @@
    "no_second_source": 7
   },
   "event": {
-   "records": 4,
-   "no_date": 0,
-   "no_place": 2,
-   "no_picture": 4,
+   "records": 73,
+   "no_date": 1,
+   "no_place": 4,
+   "no_picture": 73,
    "no_licence": 0,
-   "no_second_source": 0
+   "no_second_source": 3
   },
   "group": {
-   "records": 1,
-   "no_date": 1,
+   "records": 5,
+   "no_date": 4,
    "no_place": 1,
-   "no_picture": 1,
+   "no_picture": 5,
    "no_licence": 0,
    "no_second_source": 0
   },
@@ -43,10 +43,10 @@
    "no_second_source": 5
   },
   "monument": {
-   "records": 2,
-   "no_date": 0,
-   "no_place": 0,
-   "no_picture": 2,
+   "records": 35,
+   "no_date": 30,
+   "no_place": 12,
+   "no_picture": 35,
    "no_licence": 0,
    "no_second_source": 0
   },
@@ -67,34 +67,34 @@
    "no_second_source": 0
   },
   "person": {
-   "records": 5,
-   "no_date": 1,
-   "no_place": 0,
-   "no_picture": 5,
+   "records": 383,
+   "no_date": 38,
+   "no_place": 52,
+   "no_picture": 383,
    "no_licence": 0,
    "no_second_source": 0
   },
   "place": {
-   "records": 6039,
-   "no_date": 5731,
+   "records": 6048,
+   "no_date": 5740,
    "no_place": 173,
-   "no_picture": 6039,
+   "no_picture": 6048,
    "no_licence": 0,
-   "no_second_source": 4599
+   "no_second_source": 4593
   },
   "source": {
-   "records": 105,
-   "no_date": 105,
-   "no_place": 105,
-   "no_picture": 105,
+   "records": 896,
+   "no_date": 896,
+   "no_place": 896,
+   "no_picture": 896,
    "no_licence": 0,
-   "no_second_source": 105
+   "no_second_source": 896
   },
   "state": {
-   "records": 2,
-   "no_date": 0,
+   "records": 3,
+   "no_date": 1,
    "no_place": 0,
-   "no_picture": 2,
+   "no_picture": 3,
    "no_licence": 0,
    "no_second_source": 0
   },
@@ -105,6 +105,14 @@
    "no_picture": 3,
    "no_licence": 0,
    "no_second_source": 0
+  },
+  "work": {
+   "records": 3,
+   "no_date": 3,
+   "no_place": 0,
+   "no_picture": 3,
+   "no_licence": 0,
+   "no_second_source": 3
   }
  }
 }

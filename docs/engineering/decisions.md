@@ -215,3 +215,7 @@ run `node tools/static.mjs --drawn`.
 **Why.** The order, and the rule that a manifest line that says otherwise is right.
 
 **To reverse.** Take the rows out of the schema files and run `museum ingest base --on <day>`.
+
+## The lettering of the imported names, 28 December 2026
+
+The trial brought in names with Arabic digits, Urdu letters and marks whose bases must be set in the same face. The first cut held the names but took 292,616 bytes on the heaviest list page. Twelve pages exceeded the budget. For the Greek and Latin fallback, the museum now cuts the two Noto Serif sources to the Greek ranges and the required Latin letters and marks. Both originals remain beside these cuts. A new name that needs another letter calls for a new cut from those originals.

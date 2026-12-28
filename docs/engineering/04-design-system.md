@@ -112,6 +112,8 @@ All faces are under the SIL Open Font License. The measured coverage is in the e
 `docs/engineering/notes/font-lab.md`. Font files are files of this repository, split by Unicode range and cut to the
 characters that the records use. No page fetches a font from another host.
 
+The imported names require Arabic digits and Urdu letters. The cut of Mirza carries them where Vazirmatn lacks them. The two Noto Serif files for Greek and the Latin fallback come from the regular and italic originals in the same folder. The cut keeps the Greek letters, the punctuation and the Latin letters that need a fallback, together with their marks. The pages still use Spectral for the body and Commissioner for the interface. The heaviest page in the trial can load 227,056 bytes of fonts against the limit of 280,000.
+
 | Step | Size at 18 px base | Use |
 |---|---|---|
 | -1 | 15 px | notes, captions, the colophon or foot |

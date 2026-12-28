@@ -1,0 +1,21 @@
+{
+ "v": 1,
+ "commit": "dd36d8908e15967c3c6641aad2968990a322bd81",
+ "review": [
+  "published"
+ ],
+ "lived_in": true,
+ "expect": {
+  "records": 472,
+  "within": 0.15
+ },
+ "max_records": 5000,
+ "keep": [],
+ "leave_out": [
+  [
+   "polity/ayyubid-dynasty",
+   "Ayyubid dynasty",
+   "shared subject state/ayyubids"
+  ]
+ ]
+}
