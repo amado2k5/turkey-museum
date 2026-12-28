@@ -18,10 +18,11 @@ export function tokensCss({ themes, type, radius, layout, motion, faces }) {
   const colours = (theme, pad) => Object.entries(themes[theme].tokens).map(([k, v]) => `${pad}--${kebab(k)}: ${v};`).join('\n');
   const line = (name, value) => `  --${name}: ${value};`;
   const html = [
-    line('face-reading', `"${faces.reading}", "${faces.reading} Fallback", "${faces.reading} Fallback 2", serif`),
-    line('face-interface', `"${faces.interface}", "${faces.interface} Fallback", sans-serif`),
-    line('face-arabic', `"${faces.arabic[0]}", "Turkey Layers Sign", "${faces.reading}", "${faces.arabic[0]} Fallback", sans-serif`),
-    line('face-greek', `"Noto Serif", "${faces.reading}", serif`),
+    line('face-reading', `"${faces.reading}", "${faces.scripts.greek}", "${faces.reading} Fallback", "${faces.reading} Fallback 2", serif`),
+    line('face-interface', `"${faces.interface}", "${faces.scripts.greek}", "${faces.interface} Fallback", sans-serif`),
+    ...Object.entries(faces.scripts).filter(([name]) => name !== 'greek').map(([name, face]) => line('face-' + name, `"${face}"`)),
+    line('face-arabic', `"${faces.arabic.join('", "')}", "${faces.sign.family}", "${faces.reading}", "${faces.arabic[0]} Fallback", sans-serif`),
+    line('face-greek', `"${faces.scripts.greek}", "${faces.reading}", serif`),
     // Each step is rounded to half a pixel at the base size, as the table of the design system has them.
     ...[-1, 0, 1, 2, 3, 4, 5].map((n) => line(`step-${n < 0 ? 'less' : n}`, rem(Math.round(type.base * type.scale ** n * 2) / 2))),
     line('interface', rem(type.interfaceSize)),
