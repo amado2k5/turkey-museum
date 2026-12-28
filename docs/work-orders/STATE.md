@@ -7,7 +7,7 @@ The last column holds the numbers of “Hand back” in one line.
 |---|---|---|---|
 | T-01 | in review | 23 | 13 levels, 7 regions, 81 provinces, 27 holders, 105 sources; 146 addresses; message to `ground-work` not sent |
 | T-02 | taken by ChatGPT, 28 December 2026 | | 81 provinces, 100 comparisons. The area test is open. |
-| T-03 | open | | |
+| T-03 | taken by ChatGPT, 28 December 2026 | | Trial of the published records, with ten comparisons. |
 | T-04 | open | | |
 | T-05 | open | | |
 | T-06 | open | | |

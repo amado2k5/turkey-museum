@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "turkey",
- "rev": "bc6dea6c1c8c850c",
+ "rev": "e59bc402ad670c6c",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,59 +11,74 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 6218,
- "nodes": 6088,
- "relationships": 3905,
+ "records": 7506,
+ "nodes": 6585,
+ "relationships": 4673,
  "used_percent": {
-  "nodes": 3.04,
-  "relationships": 0.98
+  "nodes": 3.29,
+  "relationships": 1.17
  },
  "labels": {
-  "Event": 4,
-  "Group": 1,
+  "Event": 73,
+  "Group": 5,
   "Holder": 27,
-  "Monument": 2,
+  "Monument": 35,
   "Object": 5,
-  "Person": 5,
-  "Place": 6039,
-  "State": 2,
-  "Topic": 3
+  "Person": 383,
+  "Place": 6048,
+  "State": 3,
+  "Topic": 3,
+  "Work": 3
  },
  "types": {
-  "BURIED_IN": 3,
+  "ABOUT": 8,
+  "BORN_IN": 183,
+  "BURIED_IN": 47,
   "CAPITAL_OF": 1,
-  "CHILD_OF": 4,
+  "CHILD_OF": 19,
+  "COMMISSIONED": 3,
   "COMMISSIONED_BY": 2,
+  "DIED_IN": 163,
+  "FOUNDER_OF": 1,
   "FOUND_AT": 2,
-  "HAD_PARTICIPANT": 1,
+  "HAD_PARTICIPANT": 30,
   "HELD_BY": 5,
-  "IN_REIGN_OF": 2,
-  "LOCATED_IN": 3671,
+  "INFLUENCED_BY": 1,
+  "IN_REIGN_OF": 13,
+  "LIVED_IN": 132,
+  "LOCATED_IN": 3701,
   "MADE_IN": 1,
   "MINTED_AT": 2,
+  "OCCURRED_AT": 76,
+  "PARTICIPATED_IN": 10,
   "PART_OF": 191,
+  "PATRON_OF": 4,
   "RELATED_TO": 4,
-  "RULER_OF": 6,
-  "SUCCESSOR_OF": 1,
+  "RULER_OF": 24,
+  "SIBLING_OF": 10,
+  "STUDENT_OF": 3,
+  "SUCCESSOR_OF": 15,
+  "TEACHER_OF": 1,
+  "TRAVELLED_TO": 12,
   "UNDER_STATE": 9
  },
  "steps": [
   {
    "name": "states, rulers and what happened",
-   "records": 12,
-   "loaded": 12,
+   "records": 464,
+   "loaded": 464,
    "left_out": 0
   },
   {
    "name": "towns and other places",
-   "records": 6039,
-   "loaded": 6039,
+   "records": 6048,
+   "loaded": 6048,
    "left_out": 0
   },
   {
    "name": "monuments, works and subjects",
-   "records": 5,
-   "loaded": 5,
+   "records": 41,
+   "loaded": 41,
    "left_out": 0
   },
   {
@@ -76,7 +91,7 @@
  "left_out": {
   "never": {
    "media": 5,
-   "source": 105
+   "source": 896
   },
   "no_step": 20,
   "cut": 0,
