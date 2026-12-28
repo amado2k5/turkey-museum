@@ -335,9 +335,9 @@
   "weight": "400 600",
   "style": "normal",
   "subset": "arab",
-  "file": "text/vazirmatn-var-arab-ce7166a23b.woff2",
-  "bytes": 17384,
-  "range": "U+060C, U+0621-063A, U+0641-064A, U+064C, U+064E-0652, U+0671, U+067E, U+0686, U+06A9, U+06C2, U+06CC, U+200C-200F, U+FE90, U+FEA3, U+FEE0",
+  "file": "text/vazirmatn-var-arab-74642751d4.woff2",
+  "bytes": 21324,
+  "range": "U+060C, U+0621-063A, U+0640-064C, U+064E-0652, U+0660-0669, U+0670-0671, U+067E, U+0686, U+06A9, U+06AF, U+06C1-06C2, U+06CC-06CD, U+06D2, U+200C-200F, U+FE90, U+FEA3, U+FEE0",
   "script": "arab",
   "scripts": [
    "arab"
