@@ -78,7 +78,7 @@ export function mapPage(ctx: Ctx): void {
     if (map) first = false;
     const regions = store.areas.flatMap((a) => {
       const own = shown.filter((r) => r.area === a.id);
-      return own.length ? [h`<div class="region"><h3><a href="${store.byId.get(a.id)?.url ?? '/place/'}">${a.label}</a></h3><ul class="map-names">${own.map((r) => h`<li><span class="map-n">${marks.numberOf.get(r)}</span> ${linked(store, r)}</li>`)}</ul></div>`] : [];
+      return own.length ? [h`<div class="region"><h3><a href="${store.byId.get(a.id)?.url ?? '/place/'}">${a.label}</a></h3><ul class="map-names">${own.map((r) => h`<li><span class="map-n">${marks.numberOf.get(r)}.</span> ${linked(store, r)}</li>`)}</ul></div>`] : [];
     });
     const ways = moves({ up: to(levels[i - 1]), down: to(levels[i + 1]) });
     return h`<section class="${bandClass(c)}" id="${id}" aria-labelledby="h-${id}">${tick(c)}<div class="in"><div class="band-head"><h2 id="h-${id}"><a href="${levelUrl(c)}">${c.label}</a></h2><p class="band-facts"><span class="years">${chapterYears(c)}</span></p><p class="band-moves">${ways}</p></div>

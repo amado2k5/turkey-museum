@@ -39,8 +39,15 @@
     "reading": "Spectral",
     "interface": "Commissioner",
     "arabic": [
-      "Vazirmatn"
+      "Vazirmatn",
+      "Mirza"
     ],
+    "scripts": {
+      "armenian": "Noto Serif Armenian",
+      "hebrew": "Noto Serif Hebrew",
+      "cuneiform": "Noto Sans Cuneiform",
+      "greek": "Noto Serif"
+    },
     "sign": {
       "what": "The sign after the Prophet's name",
       "family": "Turkey Layers Sign",

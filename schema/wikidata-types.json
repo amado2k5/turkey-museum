@@ -1,0 +1,198 @@
+{
+ "about": "The types of places in Turkey.",
+ "map": [
+  [
+   "Q17051044",
+   "mahalle",
+   "place",
+   "quarter"
+  ],
+  [
+   "Q1529096",
+   "village of Turkey",
+   "place",
+   "village"
+  ],
+  [
+   "Q815324",
+   "town municipality of Turkey",
+   "place",
+   "town"
+  ],
+  [
+   "Q136544643",
+   "former village of Turkey",
+   "place",
+   "former-settlement"
+  ],
+  [
+   "Q48336",
+   "province of Turkey",
+   "place",
+   "province"
+  ]
+ ],
+ "named": [
+  [
+   "Q22647",
+   "Troy",
+   "place",
+   "ancient-city",
+   "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war"
+  ],
+  [
+   "Q47611",
+   "Ephesus",
+   "place",
+   "ancient-city",
+   "ancient Greek city in Anatolia"
+  ],
+  [
+   "Q142819",
+   "Priene",
+   "place",
+   "ancient-city",
+   "ancient city of Ionia, in modern-day Turkey"
+  ],
+  [
+   "Q169460",
+   "Miletus",
+   "place",
+   "ancient-city",
+   "ancient city of Ionia, in modern-day Turkey"
+  ],
+  [
+   "Q283680",
+   "Carchemish",
+   "place",
+   "ancient-city",
+   "ancient city in Turkey / Syria"
+  ],
+  [
+   "Q302511",
+   "Heraclea Pontica",
+   "place",
+   "ancient-city",
+   "ancient city of Bithynia in modern-day Turkey"
+  ],
+  [
+   "Q428732",
+   "Phocaea",
+   "place",
+   "ancient-city",
+   "ancient city of Ionia, in modern-day Turkey"
+  ],
+  [
+   "Q542854",
+   "Gordion",
+   "place",
+   "ancient-city",
+   "capital city of ancient Phrygia"
+  ],
+  [
+   "Q595329",
+   "Phaselis",
+   "place",
+   "ancient-city",
+   "Greek and Roman city on the coast of ancient Lycia; ruins north of the modern town Tekirova in the Kemer district of Antalya Province in Turkey"
+  ],
+  [
+   "Q703480",
+   "Letoon",
+   "place",
+   "ancient-city",
+   "Ancient Lycian city and part of UNESCO World Heritage site in Turkey"
+  ],
+  [
+   "Q723091",
+   "Erythrae",
+   "place",
+   "ancient-city",
+   "ruined city of the Ionian League in present day Izmir, Turkey"
+  ],
+  [
+   "Q656954",
+   "Soli",
+   "place",
+   "ancient-city",
+   "ancient city of Cilicia in modern-day Turkey"
+  ],
+  [
+   "Q1142488",
+   "Colophon",
+   "place",
+   "ancient-city",
+   "ancient city of Ionia, in modern-day Turkey"
+  ],
+  [
+   "Q1328958",
+   "Derinkuyu underground city",
+   "place",
+   "ancient-city",
+   "ancient city in Turkey"
+  ],
+  [
+   "Q1379299",
+   "Smyrna",
+   "place",
+   "ancient-city",
+   "ancient Greek city, located in present day İzmir, Turkey"
+  ],
+  [
+   "Q1423615",
+   "Tyana",
+   "place",
+   "ancient-city",
+   "ancient city of Cappadocia in modern-day Turkey"
+  ],
+  [
+   "Q558861",
+   "Alacahöyük",
+   "place",
+   "site",
+   "ancient Hittite site in northern Turkey"
+  ],
+  [
+   "Q1151606",
+   "Nevalı Çori",
+   "place",
+   "site",
+   "Early Neolithic settlement and archaeological site"
+  ],
+  [
+   "Q1360503",
+   "Issus",
+   "place",
+   "site",
+   "archeological site in Turkey"
+  ],
+  [
+   "Q1729026",
+   "Karatepe",
+   "place",
+   "site",
+   "archeological site in Turkey"
+  ],
+  [
+   "Q5996986",
+   "Karahan Tepe",
+   "place",
+   "site",
+   "archeological site in Turkey"
+  ],
+  [
+   "Q404513",
+   "Aegospotami",
+   "place",
+   "river",
+   "river in Turkey"
+  ],
+  [
+   "Q1018537",
+   "Ulukışla",
+   "place",
+   "district",
+   "district of Niğde, Turkey"
+  ]
+ ]
+}

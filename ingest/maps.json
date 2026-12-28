@@ -1,0 +1,337 @@
+{
+ "frame": [
+  25.5,
+  35.5,
+  45,
+  42.5
+ ],
+ "units": [
+  "places/admin-divisions/geoBoundaries-TUR-ADM1-all.zip"
+ ],
+ "pairs": [
+  {
+   "shape": "Adana",
+   "place": "place/adana-province"
+  },
+  {
+   "shape": "Adıyaman",
+   "place": "place/adiyaman-province"
+  },
+  {
+   "shape": "Afyonkarahisar",
+   "place": "place/afyonkarahisar-province"
+  },
+  {
+   "shape": "Ağrı",
+   "place": "place/agri-province"
+  },
+  {
+   "shape": "Amasya",
+   "place": "place/amasya-province"
+  },
+  {
+   "shape": "Ankara",
+   "place": "place/ankara-province"
+  },
+  {
+   "shape": "Antalya",
+   "place": "place/antalya-province"
+  },
+  {
+   "shape": "Artvin",
+   "place": "place/artvin-province"
+  },
+  {
+   "shape": "Aydın",
+   "place": "place/aydin-province"
+  },
+  {
+   "shape": "Balıkesir",
+   "place": "place/balikesir-province"
+  },
+  {
+   "shape": "Bilecik",
+   "place": "place/bilecik-province"
+  },
+  {
+   "shape": "Bingöl",
+   "place": "place/bingol-province"
+  },
+  {
+   "shape": "Bitlis",
+   "place": "place/bitlis-province"
+  },
+  {
+   "shape": "Bolu",
+   "place": "place/bolu-province"
+  },
+  {
+   "shape": "Burdur",
+   "place": "place/burdur-province"
+  },
+  {
+   "shape": "Bursa",
+   "place": "place/bursa-province"
+  },
+  {
+   "shape": "Çanakkale",
+   "place": "place/canakkale-province"
+  },
+  {
+   "shape": "Çankırı",
+   "place": "place/cankiri-province"
+  },
+  {
+   "shape": "Çorum",
+   "place": "place/corum-province"
+  },
+  {
+   "shape": "Denizli",
+   "place": "place/denizli-province"
+  },
+  {
+   "shape": "Diyarbakır",
+   "place": "place/diyarbakir-province"
+  },
+  {
+   "shape": "Edirne",
+   "place": "place/edirne-province"
+  },
+  {
+   "shape": "Elazığ",
+   "place": "place/elazig-province"
+  },
+  {
+   "shape": "Erzincan",
+   "place": "place/erzincan-province"
+  },
+  {
+   "shape": "Erzurum",
+   "place": "place/erzurum-province"
+  },
+  {
+   "shape": "Eskişehir",
+   "place": "place/eskisehir-province"
+  },
+  {
+   "shape": "Gaziantep",
+   "place": "place/gaziantep-province"
+  },
+  {
+   "shape": "Giresun",
+   "place": "place/giresun-province"
+  },
+  {
+   "shape": "Gümüşhane",
+   "place": "place/gumushane-province"
+  },
+  {
+   "shape": "Hakkâri",
+   "place": "place/hakkari-province"
+  },
+  {
+   "shape": "Hatay",
+   "place": "place/hatay-province"
+  },
+  {
+   "shape": "Isparta",
+   "place": "place/isparta-province"
+  },
+  {
+   "shape": "Mersin",
+   "place": "place/mersin-province"
+  },
+  {
+   "shape": "İstanbul",
+   "place": "place/istanbul-province"
+  },
+  {
+   "shape": "İzmir",
+   "place": "place/izmir-province"
+  },
+  {
+   "shape": "Kars",
+   "place": "place/kars-province"
+  },
+  {
+   "shape": "Kastamonu",
+   "place": "place/kastamonu-province"
+  },
+  {
+   "shape": "Kayseri",
+   "place": "place/kayseri-province"
+  },
+  {
+   "shape": "Kırklareli",
+   "place": "place/kirklareli-province"
+  },
+  {
+   "shape": "Kırşehir",
+   "place": "place/kirsehir-province"
+  },
+  {
+   "shape": "Kocaeli",
+   "place": "place/kocaeli-province"
+  },
+  {
+   "shape": "Konya",
+   "place": "place/konya-province"
+  },
+  {
+   "shape": "Kütahya",
+   "place": "place/kutahya-province"
+  },
+  {
+   "shape": "Malatya",
+   "place": "place/malatya-province"
+  },
+  {
+   "shape": "Manisa",
+   "place": "place/manisa-province"
+  },
+  {
+   "shape": "Kahramanmaraş",
+   "place": "place/kahramanmaras-province"
+  },
+  {
+   "shape": "Mardin",
+   "place": "place/mardin-province"
+  },
+  {
+   "shape": "Muğla",
+   "place": "place/mugla-province"
+  },
+  {
+   "shape": "Muş",
+   "place": "place/mus-province"
+  },
+  {
+   "shape": "Nevşehir",
+   "place": "place/nevsehir-province"
+  },
+  {
+   "shape": "Niğde",
+   "place": "place/nigde-province"
+  },
+  {
+   "shape": "Ordu",
+   "place": "place/ordu-province"
+  },
+  {
+   "shape": "Rize",
+   "place": "place/rize-province"
+  },
+  {
+   "shape": "Sakarya",
+   "place": "place/sakarya-province"
+  },
+  {
+   "shape": "Samsun",
+   "place": "place/samsun-province"
+  },
+  {
+   "shape": "Siirt",
+   "place": "place/siirt-province"
+  },
+  {
+   "shape": "Sinop",
+   "place": "place/sinop-province"
+  },
+  {
+   "shape": "Sivas",
+   "place": "place/sivas-province"
+  },
+  {
+   "shape": "Tekirdağ",
+   "place": "place/tekirdag-province"
+  },
+  {
+   "shape": "Tokat",
+   "place": "place/tokat-province"
+  },
+  {
+   "shape": "Trabzon",
+   "place": "place/trabzon-province"
+  },
+  {
+   "shape": "Tunceli",
+   "place": "place/tunceli-province"
+  },
+  {
+   "shape": "Şanlıurfa",
+   "place": "place/sanliurfa-province"
+  },
+  {
+   "shape": "Uşak",
+   "place": "place/usak-province"
+  },
+  {
+   "shape": "Van",
+   "place": "place/van-province"
+  },
+  {
+   "shape": "Yozgat",
+   "place": "place/yozgat-province"
+  },
+  {
+   "shape": "Zonguldak",
+   "place": "place/zonguldak-province"
+  },
+  {
+   "shape": "Aksaray",
+   "place": "place/aksaray-province"
+  },
+  {
+   "shape": "Bayburt",
+   "place": "place/bayburt-province"
+  },
+  {
+   "shape": "Karaman",
+   "place": "place/karaman-province"
+  },
+  {
+   "shape": "Kırıkkale",
+   "place": "place/kirikkale-province"
+  },
+  {
+   "shape": "Batman",
+   "place": "place/batman-province"
+  },
+  {
+   "shape": "Şırnak",
+   "place": "place/sirnak-province"
+  },
+  {
+   "shape": "Bartın",
+   "place": "place/bartin-province"
+  },
+  {
+   "shape": "Ardahan",
+   "place": "place/ardahan-province"
+  },
+  {
+   "shape": "Iğdır",
+   "place": "place/igdir-province"
+  },
+  {
+   "shape": "Yalova",
+   "place": "place/yalova-province"
+  },
+  {
+   "shape": "Karabük",
+   "place": "place/karabuk-province"
+  },
+  {
+   "shape": "Kilis",
+   "place": "place/kilis-province"
+  },
+  {
+   "shape": "Osmaniye",
+   "place": "place/osmaniye-province"
+  },
+  {
+   "shape": "Düzce",
+   "place": "place/duzce-province"
+  }
+ ]
+}

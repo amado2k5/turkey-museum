@@ -51,13 +51,14 @@ export function landingPages(ctx: Ctx): void {
 
   // Dig: the places. Without a list of provinces the map stands once, for all regions together.
   const places = of(store, 'place').filter((r) => isOnMap(r.geo)).sort(byName);
-  const marks = points(places);
+  const preview = places.slice().sort(byImportance).slice(0, 100).sort(byName);
+  const marks = points(preview);
   const deep = of(store, 'place').map((r) => ({ r, n: placeLevels(store, r).bands.filter((b) => b.all.length || b.name).length })).filter((x) => x.n > 0).sort((a, b) => b.n - a.n || byImportance(a.r, b.r));
   landing('dig', '/place/', h`${findField('dig')}
-<section class="block" aria-labelledby="h-regions"><h2 id="h-regions">${t('tl.byRegion')}</h2>${drawing(marks.points, t('tl.map.words.all'), true)}<ul class="map-names">${places.map((r) => h`<li><span class="map-n">${marks.numberOf.get(r)}</span> ${linked(store, r)}</li>`)}</ul>
+<section class="block" aria-labelledby="h-regions"><h2 id="h-regions">${t('tl.byRegion')}</h2>${drawing(marks.points, t('tl.map.words.all'), true)}<ul class="map-names">${preview.map((r) => h`<li><span class="map-n">${marks.numberOf.get(r)}.</span> ${linked(store, r)}</li>`)}</ul>
 <ul class="rows">${store.areas.map((a) => {
     const own = of(store, 'place').filter((r) => r.area === a.id).sort(byName);
-    return plainRow(store.byId.get(a.id)?.url, a.label, own.length ? h`${claim(`records:place:area:${slugOf(a.id)}`, own.length)} ${store.schema.classes.place![own.length === 1 ? 'label' : 'plural']}` : '', own.length ? join(own.map((r) => linked(store, r)), ', ') : t('list.empty'));
+    return plainRow(store.byId.get(a.id)?.url, a.label, own.length ? h`${claim(`records:place:area:${slugOf(a.id)}`, own.length)} ${store.schema.classes.place![own.length === 1 ? 'label' : 'plural']}` : '', own.length ? join(own.slice(0, FEW).map((r) => linked(store, r)), ', ') : t('list.empty'));
   })}</ul></section>
 ${block('deep', t('tl.dig.deep'), deep.length ? rowsOf(store, deep.slice(0, FEW).map((x) => x.r)) : '')}`, { field: true, title: t('tl.dig.title'), ways: [to('/list/place/', t('tl.allPlaces')), to('/map/', t('tl.map'), 'go')] });
 

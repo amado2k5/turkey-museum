@@ -26,487 +26,568 @@
    "unit": "TR-01",
    "kind": "province",
    "name": "Adana Province",
-   "item": "Q40549"
+   "item": "Q40549",
+   "record": "place/adana-province"
   },
   {
    "unit": "TR-02",
    "kind": "province",
    "name": "Adıyaman Province",
-   "item": "Q43924"
+   "item": "Q43924",
+   "record": "place/adiyaman-province"
   },
   {
    "unit": "TR-03",
    "kind": "province",
    "name": "Afyonkarahisar Province",
-   "item": "Q45220"
+   "item": "Q45220",
+   "record": "place/afyonkarahisar-province"
   },
   {
    "unit": "TR-04",
    "kind": "province",
    "name": "Ağrı Province",
-   "item": "Q80051"
+   "item": "Q80051",
+   "record": "place/agri-province"
   },
   {
    "unit": "TR-05",
    "kind": "province",
    "name": "Amasya Province",
-   "item": "Q80036"
+   "item": "Q80036",
+   "record": "place/amasya-province"
   },
   {
    "unit": "TR-06",
    "kind": "province",
    "name": "Ankara Province",
-   "item": "Q2297724"
+   "item": "Q2297724",
+   "record": "place/ankara-province"
   },
   {
    "unit": "TR-07",
    "kind": "province",
    "name": "Antalya Province",
-   "item": "Q40249"
+   "item": "Q40249",
+   "record": "place/antalya-province"
   },
   {
    "unit": "TR-08",
    "kind": "province",
    "name": "Artvin Province",
-   "item": "Q43745"
+   "item": "Q43745",
+   "record": "place/artvin-province"
   },
   {
    "unit": "TR-09",
    "kind": "province",
    "name": "Aydın Province",
-   "item": "Q79846"
+   "item": "Q79846",
+   "record": "place/aydin-province"
   },
   {
    "unit": "TR-10",
    "kind": "province",
    "name": "Balıkesir Province",
-   "item": "Q47117"
+   "item": "Q47117",
+   "record": "place/balikesir-province"
   },
   {
    "unit": "TR-11",
    "kind": "province",
    "name": "Bilecik Province",
-   "item": "Q46763"
+   "item": "Q46763",
+   "record": "place/bilecik-province"
   },
   {
    "unit": "TR-12",
    "kind": "province",
    "name": "Bingöl Province",
-   "item": "Q79760"
+   "item": "Q79760",
+   "record": "place/bingol-province"
   },
   {
    "unit": "TR-13",
    "kind": "province",
    "name": "Bitlis Province",
-   "item": "Q83239"
+   "item": "Q83239",
+   "record": "place/bitlis-province"
   },
   {
    "unit": "TR-14",
    "kind": "province",
    "name": "Bolu Province",
-   "item": "Q82089"
+   "item": "Q82089",
+   "record": "place/bolu-province"
   },
   {
    "unit": "TR-15",
    "kind": "province",
    "name": "Burdur Province",
-   "item": "Q80088"
+   "item": "Q80088",
+   "record": "place/burdur-province"
   },
   {
    "unit": "TR-16",
    "kind": "province",
    "name": "Bursa Province",
-   "item": "Q43690"
+   "item": "Q43690",
+   "record": "place/bursa-province"
   },
   {
    "unit": "TR-17",
    "kind": "province",
    "name": "Çanakkale Province",
-   "item": "Q47813"
+   "item": "Q47813",
+   "record": "place/canakkale-province"
   },
   {
    "unit": "TR-18",
    "kind": "province",
    "name": "Çankırı Province",
-   "item": "Q272662"
+   "item": "Q272662",
+   "record": "place/cankiri-province"
   },
   {
    "unit": "TR-19",
    "kind": "province",
    "name": "Çorum Province",
-   "item": "Q272947"
+   "item": "Q272947",
+   "record": "place/corum-province"
   },
   {
    "unit": "TR-20",
    "kind": "province",
    "name": "Denizli Province",
-   "item": "Q82096"
+   "item": "Q82096",
+   "record": "place/denizli-province"
   },
   {
    "unit": "TR-21",
    "kind": "province",
    "name": "Diyarbakır Province",
-   "item": "Q83081"
+   "item": "Q83081",
+   "record": "place/diyarbakir-province"
   },
   {
    "unit": "TR-22",
    "kind": "province",
    "name": "Edirne Province",
-   "item": "Q83102"
+   "item": "Q83102",
+   "record": "place/edirne-province"
   },
   {
    "unit": "TR-23",
    "kind": "province",
    "name": "Elazığ Province",
-   "item": "Q483091"
+   "item": "Q483091",
+   "record": "place/elazig-province"
   },
   {
    "unit": "TR-24",
    "kind": "province",
    "name": "Erzincan Province",
-   "item": "Q483173"
+   "item": "Q483173",
+   "record": "place/erzincan-province"
   },
   {
    "unit": "TR-25",
    "kind": "province",
    "name": "Erzurum Province",
-   "item": "Q376797"
+   "item": "Q376797",
+   "record": "place/erzurum-province"
   },
   {
    "unit": "TR-26",
    "kind": "province",
    "name": "Eskişehir Province",
-   "item": "Q483053"
+   "item": "Q483053",
+   "record": "place/eskisehir-province"
   },
   {
    "unit": "TR-27",
    "kind": "province",
    "name": "Gaziantep Province",
-   "item": "Q483154"
+   "item": "Q483154",
+   "record": "place/gaziantep-province"
   },
   {
    "unit": "TR-28",
    "kind": "province",
    "name": "Giresun Province",
-   "item": "Q482779"
+   "item": "Q482779",
+   "record": "place/giresun-province"
   },
   {
    "unit": "TR-29",
    "kind": "province",
    "name": "Gümüşhane Province",
-   "item": "Q482788"
+   "item": "Q482788",
+   "record": "place/gumushane-province"
   },
   {
    "unit": "TR-30",
    "kind": "province",
    "name": "Hakkâri Province",
-   "item": "Q93209"
+   "item": "Q93209",
+   "record": "place/hakkari-province"
   },
   {
    "unit": "TR-31",
    "kind": "province",
    "name": "Hatay Province",
-   "item": "Q83274"
+   "item": "Q83274",
+   "record": "place/hatay-province"
   },
   {
    "unit": "TR-32",
    "kind": "province",
    "name": "Isparta Province",
-   "item": "Q268043"
+   "item": "Q268043",
+   "record": "place/isparta-province"
   },
   {
    "unit": "TR-33",
    "kind": "province",
    "name": "Mersin Province",
-   "item": "Q132637"
+   "item": "Q132637",
+   "record": "place/mersin-province"
   },
   {
    "unit": "TR-34",
    "kind": "province",
    "name": "Istanbul Province",
-   "item": "Q534799"
+   "item": "Q534799",
+   "record": "place/istanbul-province"
   },
   {
    "unit": "TR-35",
    "kind": "province",
    "name": "İzmir Province",
-   "item": "Q344490"
+   "item": "Q344490",
+   "record": "place/izmir-province"
   },
   {
    "unit": "TR-36",
    "kind": "province",
    "name": "Kars Province",
-   "item": "Q83077"
+   "item": "Q83077",
+   "record": "place/kars-province"
   },
   {
    "unit": "TR-37",
    "kind": "province",
    "name": "Kastamonu Province",
-   "item": "Q483191"
+   "item": "Q483191",
+   "record": "place/kastamonu-province"
   },
   {
    "unit": "TR-38",
    "kind": "province",
    "name": "Kayseri Province",
-   "item": "Q483472"
+   "item": "Q483472",
+   "record": "place/kayseri-province"
   },
   {
    "unit": "TR-39",
    "kind": "province",
    "name": "Kırklareli Province",
-   "item": "Q131597"
+   "item": "Q131597",
+   "record": "place/kirklareli-province"
   },
   {
    "unit": "TR-40",
    "kind": "province",
    "name": "Kırşehir Province",
-   "item": "Q134187"
+   "item": "Q134187",
+   "record": "place/kirsehir-province"
   },
   {
    "unit": "TR-41",
    "kind": "province",
    "name": "Kocaeli Province",
-   "item": "Q83965"
+   "item": "Q83965",
+   "record": "place/kocaeli-province"
   },
   {
    "unit": "TR-42",
    "kind": "province",
    "name": "Konya Province",
-   "item": "Q81551"
+   "item": "Q81551",
+   "record": "place/konya-province"
   },
   {
    "unit": "TR-43",
    "kind": "province",
    "name": "Kütahya Province",
-   "item": "Q126874"
+   "item": "Q126874",
+   "record": "place/kutahya-province"
   },
   {
    "unit": "TR-44",
    "kind": "province",
    "name": "Malatya Province",
-   "item": "Q131384"
+   "item": "Q131384",
+   "record": "place/malatya-province"
   },
   {
    "unit": "TR-45",
    "kind": "province",
    "name": "Manisa Province",
-   "item": "Q130553"
+   "item": "Q130553",
+   "record": "place/manisa-province"
   },
   {
    "unit": "TR-46",
    "kind": "province",
    "name": "Kahramanmaraş Province",
-   "item": "Q482834"
+   "item": "Q482834",
+   "record": "place/kahramanmaras-province"
   },
   {
    "unit": "TR-47",
    "kind": "province",
    "name": "Mardin Province",
-   "item": "Q131293"
+   "item": "Q131293",
+   "record": "place/mardin-province"
   },
   {
    "unit": "TR-48",
    "kind": "province",
    "name": "Muğla Province",
-   "item": "Q123934"
+   "item": "Q123934",
+   "record": "place/mugla-province"
   },
   {
    "unit": "TR-49",
    "kind": "province",
    "name": "Muş Province",
-   "item": "Q131387"
+   "item": "Q131387",
+   "record": "place/mus-province"
   },
   {
    "unit": "TR-50",
    "kind": "province",
    "name": "Nevşehir Province",
-   "item": "Q430693"
+   "item": "Q430693",
+   "record": "place/nevsehir-province"
   },
   {
    "unit": "TR-51",
    "kind": "province",
    "name": "Niğde Province",
-   "item": "Q155219"
+   "item": "Q155219",
+   "record": "place/nigde-province"
   },
   {
    "unit": "TR-52",
    "kind": "province",
    "name": "Ordu Province",
-   "item": "Q483180"
+   "item": "Q483180",
+   "record": "place/ordu-province"
   },
   {
    "unit": "TR-53",
    "kind": "province",
    "name": "Rize Province",
-   "item": "Q483481"
+   "item": "Q483481",
+   "record": "place/rize-province"
   },
   {
    "unit": "TR-54",
    "kind": "province",
    "name": "Sakarya Province",
-   "item": "Q83069"
+   "item": "Q83069",
+   "record": "place/sakarya-province"
   },
   {
    "unit": "TR-55",
    "kind": "province",
    "name": "Samsun Province",
-   "item": "Q483040"
+   "item": "Q483040",
+   "record": "place/samsun-province"
   },
   {
    "unit": "TR-56",
    "kind": "province",
    "name": "Siirt Province",
-   "item": "Q482825"
+   "item": "Q482825",
+   "record": "place/siirt-province"
   },
   {
    "unit": "TR-57",
    "kind": "province",
    "name": "Sinop Province",
-   "item": "Q134413"
+   "item": "Q134413",
+   "record": "place/sinop-province"
   },
   {
    "unit": "TR-58",
    "kind": "province",
    "name": "Sivas Province",
-   "item": "Q483100"
+   "item": "Q483100",
+   "record": "place/sivas-province"
   },
   {
    "unit": "TR-59",
    "kind": "province",
    "name": "Tekirdağ Province",
-   "item": "Q129387"
+   "item": "Q129387",
+   "record": "place/tekirdag-province"
   },
   {
    "unit": "TR-60",
    "kind": "province",
    "name": "Tokat Province",
-   "item": "Q483195"
+   "item": "Q483195",
+   "record": "place/tokat-province"
   },
   {
    "unit": "TR-61",
    "kind": "province",
    "name": "Trabzon Province",
-   "item": "Q388995"
+   "item": "Q388995",
+   "record": "place/trabzon-province"
   },
   {
    "unit": "TR-62",
    "kind": "province",
    "name": "Tunceli Province",
-   "item": "Q620742"
+   "item": "Q620742",
+   "record": "place/tunceli-province"
   },
   {
    "unit": "TR-63",
    "kind": "province",
    "name": "Şanlıurfa Province",
-   "item": "Q388469"
+   "item": "Q388469",
+   "record": "place/sanliurfa-province"
   },
   {
    "unit": "TR-64",
    "kind": "province",
    "name": "Uşak Province",
-   "item": "Q483078"
+   "item": "Q483078",
+   "record": "place/usak-province"
   },
   {
    "unit": "TR-65",
    "kind": "province",
    "name": "Van Province",
-   "item": "Q80550"
+   "item": "Q80550",
+   "record": "place/van-province"
   },
   {
    "unit": "TR-66",
    "kind": "province",
    "name": "Yozgat Province",
-   "item": "Q75445"
+   "item": "Q75445",
+   "record": "place/yozgat-province"
   },
   {
    "unit": "TR-67",
    "kind": "province",
    "name": "Zonguldak Province",
-   "item": "Q219956"
+   "item": "Q219956",
+   "record": "place/zonguldak-province"
   },
   {
    "unit": "TR-68",
    "kind": "province",
    "name": "Aksaray Province",
-   "item": "Q83073"
+   "item": "Q83073",
+   "record": "place/aksaray-province"
   },
   {
    "unit": "TR-69",
    "kind": "province",
    "name": "Bayburt Province",
-   "item": "Q483063"
+   "item": "Q483063",
+   "record": "place/bayburt-province"
   },
   {
    "unit": "TR-70",
    "kind": "province",
    "name": "Karaman Province",
-   "item": "Q482975"
+   "item": "Q482975",
+   "record": "place/karaman-province"
   },
   {
    "unit": "TR-71",
    "kind": "province",
    "name": "Kırıkkale Province",
-   "item": "Q484392"
+   "item": "Q484392",
+   "record": "place/kirikkale-province"
   },
   {
    "unit": "TR-72",
    "kind": "province",
    "name": "Batman Province",
-   "item": "Q80370"
+   "item": "Q80370",
+   "record": "place/batman-province"
   },
   {
    "unit": "TR-73",
    "kind": "province",
    "name": "Şırnak Province",
-   "item": "Q647378"
+   "item": "Q647378",
+   "record": "place/sirnak-province"
   },
   {
    "unit": "TR-74",
    "kind": "province",
    "name": "Bartın Province",
-   "item": "Q83342"
+   "item": "Q83342",
+   "record": "place/bartin-province"
   },
   {
    "unit": "TR-75",
    "kind": "province",
    "name": "Ardahan Province",
-   "item": "Q79840"
+   "item": "Q79840",
+   "record": "place/ardahan-province"
   },
   {
    "unit": "TR-76",
    "kind": "province",
    "name": "Iğdır Province",
-   "item": "Q125506"
+   "item": "Q125506",
+   "record": "place/igdir-province"
   },
   {
    "unit": "TR-77",
    "kind": "province",
    "name": "Yalova Province",
-   "item": "Q483083"
+   "item": "Q483083",
+   "record": "place/yalova-province"
   },
   {
    "unit": "TR-78",
    "kind": "province",
    "name": "Karabük Province",
-   "item": "Q483168"
+   "item": "Q483168",
+   "record": "place/karabuk-province"
   },
   {
    "unit": "TR-79",
    "kind": "province",
    "name": "Kilis Province",
-   "item": "Q128978"
+   "item": "Q128978",
+   "record": "place/kilis-province"
   },
   {
    "unit": "TR-80",
    "kind": "province",
    "name": "Osmaniye Province",
-   "item": "Q281206"
+   "item": "Q281206",
+   "record": "place/osmaniye-province"
   },
   {
    "unit": "TR-81",
    "kind": "province",
    "name": "Düzce Province",
-   "item": "Q432391"
+   "item": "Q432391",
+   "record": "place/duzce-province"
   }
  ]
 }

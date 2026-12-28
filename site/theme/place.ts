@@ -63,7 +63,7 @@ ${framed ? framed.sources : sourcesBlock(cards ? sourceRows(store, notes) : v.so
   const ways = waysOn([...moves({ across: last && { href: `${levelUrl(last.level)}${r.area ? `#${slugOf(r.area)}` : ''}`, label: last.level.label } }),
     ...(near ? [h`<a class="move" href="${near.url}"><span class="move-word">${t('tl.move.near')}:</span> <span class="move-to">${near.label}</span></a>`] : []),
     ...(v.area ? [h`<a class="move" href="${store.byId.get(v.area.id)?.url ?? '/place/'}"><span class="move-word">${t('tl.move.region')}:</span> <span class="move-to">${v.area.label}</span></a>`] : [])]);
-  ctx.page(r.url, page(store, { url: r.url, title: v.fullTitle, desc: v.description, jsonLd: v.jsonLd, ...(v.card ? { card: v.card } : {}), under: 'dig', skip: { to: slugOf(top!.level.id), words: t('tl.skip.levels') }, scripts: ['/assets/section.js'] },
+  ctx.page(r.url, page(store, { url: r.url, title: r.id === 'place/colophon' ? `${v.fullTitle} (ancient city)` : v.fullTitle, desc: v.description, jsonLd: v.jsonLd, ...(v.card ? { card: v.card } : {}), under: 'dig', skip: { to: slugOf(top!.level.id), words: t('tl.skip.levels') }, scripts: ['/assets/section.js'] },
     h`<article><div class="${bandClass(undefined)}">${depth(store)}<div class="in">${main}</div></div>
 <div class="section" role="group" aria-label="${t('tl.section.of', v.title)}">${bands.map((_b, i) => band(store, v, bands, i))}</div>
 <div class="${bandClass(undefined)}"><div class="scale" aria-hidden="true"></div><div class="edge" aria-hidden="true"></div><div class="in two"><div class="col-main">${after}</div><div class="col-side">${side}</div></div></div></article>${ways}`), { family: 'place' });

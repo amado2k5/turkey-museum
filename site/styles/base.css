@@ -26,6 +26,9 @@
   main:focus { outline: none; }
   :lang(ar), :lang(fa), :lang(ota), :lang(ckb), :lang(ur) { font-family: var(--face-arabic); font-style: normal; }
   :lang(el), :lang(grc) { font-family: var(--face-greek); }
+  :lang(hy), :lang(hyw) { font-family: var(--face-armenian); font-style: normal; }
+  :lang(he), :lang(hbo) { font-family: var(--face-hebrew); font-style: normal; }
+  :lang(akk), :lang(hit) { font-family: var(--face-cuneiform); font-style: normal; }
   [lang$="-Latn"] { font-family: var(--face-reading); }
   [hidden] { display: none !important; }
 }
