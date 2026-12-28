@@ -4,9 +4,9 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/spectral-italic-latin-a6005c3e5b.woff2",
-  "bytes": 16864,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C1-00C2, U+00C4, U+00C6-00CB, U+00CD-00CF, U+00D3-00D4, U+00D6, U+00D8-00DD, U+00DF, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F3-00F4, U+00F6, U+00F8-00FD, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/spectral-italic-latin-33c2fdb20f.woff2",
+  "bytes": 17200,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C1-00C2, U+00C4, U+00C6-00CB, U+00CD-00CF, U+00D1, U+00D3-00D4, U+00D6, U+00D8-00DD, U+00DF, U+00E1-00E2, U+00E4, U+00E6-00EB, U+00ED-00EF, U+00F1, U+00F3-00F4, U+00F6, U+00F8-00FD, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
@@ -34,9 +34,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/spectral-regular-latin-c821494b9b.woff2",
-  "bytes": 16044,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C1-00C2, U+00C4, U+00C6-00CB, U+00CD-00CF, U+00D3-00D4, U+00D6, U+00D8-00DD, U+00DF, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F3-00F4, U+00F6, U+00F8-00FD, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/spectral-regular-latin-b15664ac38.woff2",
+  "bytes": 16456,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C1-00C2, U+00C4, U+00C6-00CB, U+00CD-00CF, U+00D1, U+00D3-00D4, U+00D6, U+00D8-00DD, U+00DF, U+00E1-00E2, U+00E4, U+00E6-00EB, U+00ED-00EF, U+00F1, U+00F3-00F4, U+00F6, U+00F8-00FD, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
@@ -64,9 +64,9 @@
   "weight": "600",
   "style": "normal",
   "subset": "latin",
-  "file": "text/spectral-600-latin-e6d3b923c4.woff2",
-  "bytes": 17068,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C1-00C2, U+00C4, U+00C6-00CB, U+00CD-00CF, U+00D3-00D4, U+00D6, U+00D8-00DD, U+00DF, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F3-00F4, U+00F6, U+00F8-00FD, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/spectral-600-latin-95641ffbf1.woff2",
+  "bytes": 17344,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C1-00C2, U+00C4, U+00C6-00CB, U+00CD-00CF, U+00D1, U+00D3-00D4, U+00D6, U+00D8-00DD, U+00DF, U+00E1-00E2, U+00E4, U+00E6-00EB, U+00ED-00EF, U+00F1, U+00F3-00F4, U+00F6, U+00F8-00FD, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
@@ -109,9 +109,9 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin-more",
-  "file": "text/spectral-italic-latin-more-f09189e46d.woff2",
-  "bytes": 3120,
-  "range": "U+0218-021B",
+  "file": "text/spectral-italic-latin-more-1cdc0fa5a0.woff2",
+  "bytes": 3384,
+  "range": "U+018F, U+0218-021B, U+0259",
   "scripts": [
    "latn"
   ],
@@ -139,9 +139,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-more",
-  "file": "text/spectral-regular-latin-more-9cd6867877.woff2",
-  "bytes": 3092,
-  "range": "U+0218-021B",
+  "file": "text/spectral-regular-latin-more-89e8a6f499.woff2",
+  "bytes": 3320,
+  "range": "U+018F, U+0218-021B, U+0259",
   "scripts": [
    "latn"
   ],
@@ -169,9 +169,9 @@
   "weight": "600",
   "style": "normal",
   "subset": "latin-more",
-  "file": "text/spectral-600-latin-more-9d23f47228.woff2",
-  "bytes": 3084,
-  "range": "U+0218-021B",
+  "file": "text/spectral-600-latin-more-a090f08dc5.woff2",
+  "bytes": 3320,
+  "range": "U+018F, U+0218-021B, U+0259",
   "scripts": [
    "latn"
   ],
@@ -184,9 +184,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/commissioner-regular-latin-3934a96458.woff2",
-  "bytes": 13632,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C1-00C2, U+00C4, U+00C6-00CB, U+00CD-00CF, U+00D3-00D4, U+00D6, U+00D8-00DD, U+00DF, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F3-00F4, U+00F6, U+00F8-00FD, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/commissioner-regular-latin-aa3dba472e.woff2",
+  "bytes": 13992,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C1-00C2, U+00C4, U+00C6-00CB, U+00CD-00CF, U+00D1, U+00D3-00D4, U+00D6, U+00D8-00DD, U+00DF, U+00E1-00E2, U+00E4, U+00E6-00EB, U+00ED-00EF, U+00F1, U+00F3-00F4, U+00F6, U+00F8-00FD, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
@@ -214,9 +214,9 @@
   "weight": "600",
   "style": "normal",
   "subset": "latin",
-  "file": "text/commissioner-600-latin-7369a75821.woff2",
-  "bytes": 13408,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C1-00C2, U+00C4, U+00C6-00CB, U+00CD-00CF, U+00D3-00D4, U+00D6, U+00D8-00DD, U+00DF, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F3-00F4, U+00F6, U+00F8-00FD, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/commissioner-600-latin-a41c21f193.woff2",
+  "bytes": 13768,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C1-00C2, U+00C4, U+00C6-00CB, U+00CD-00CF, U+00D1, U+00D3-00D4, U+00D6, U+00D8-00DD, U+00DF, U+00E1-00E2, U+00E4, U+00E6-00EB, U+00ED-00EF, U+00F1, U+00F3-00F4, U+00F6, U+00F8-00FD, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
@@ -259,9 +259,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-more",
-  "file": "text/commissioner-regular-latin-more-e9ecdd8b55.woff2",
-  "bytes": 1216,
-  "range": "U+0218-021B",
+  "file": "text/commissioner-regular-latin-more-09342e9702.woff2",
+  "bytes": 1456,
+  "range": "U+018F, U+0218-021B, U+0259",
   "scripts": [
    "latn"
   ],
@@ -289,9 +289,9 @@
   "weight": "600",
   "style": "normal",
   "subset": "latin-more",
-  "file": "text/commissioner-600-latin-more-0390465511.woff2",
-  "bytes": 1208,
-  "range": "U+0218-021B",
+  "file": "text/commissioner-600-latin-more-96e3276039.woff2",
+  "bytes": 1468,
+  "range": "U+018F, U+0218-021B, U+0259",
   "scripts": [
    "latn"
   ],
@@ -320,9 +320,9 @@
   "weight": "400 600",
   "style": "normal",
   "subset": "latin",
-  "file": "text/vazirmatn-var-latin-b37a8c1dfc.woff2",
-  "bytes": 1016,
-  "range": "U+0020, U+0027, U+002C-002D, U+005F",
+  "file": "text/vazirmatn-var-latin-538faf0eb5.woff2",
+  "bytes": 5604,
+  "range": "U+0020, U+0027-0029, U+002C-003A, U+005F, U+00AB, U+00BB, U+2013-2014",
   "scripts": [
    "arab"
   ],
@@ -335,9 +335,9 @@
   "weight": "400 600",
   "style": "normal",
   "subset": "arab",
-  "file": "text/vazirmatn-var-arab-ce7166a23b.woff2",
-  "bytes": 17384,
-  "range": "U+060C, U+0621-063A, U+0641-064A, U+064C, U+064E-0652, U+0671, U+067E, U+0686, U+06A9, U+06C2, U+06CC, U+200C-200F, U+FE90, U+FEA3, U+FEE0",
+  "file": "text/vazirmatn-var-arab-828cf4aa65.woff2",
+  "bytes": 21432,
+  "range": "U+060C, U+061B, U+0621-063A, U+0640-064C, U+064E-0652, U+0660-0669, U+0670-0671, U+067E, U+0686, U+06A9, U+06AF, U+06C1-06C2, U+06CC-06CD, U+06D2, U+200C-200F, U+FE90, U+FEA3, U+FEE0",
   "script": "arab",
   "scripts": [
    "arab"
@@ -351,14 +351,14 @@
   "weight": "400 600",
   "style": "normal",
   "subset": "latin",
-  "file": "text/noto-serif-var-latin-fdcd1edef3.woff2",
-  "bytes": 24080,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C1-00C2, U+00C4, U+00C6-00CB, U+00CD-00CF, U+00D3-00D4, U+00D6, U+00D8-00DD, U+00DF, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F3-00F4, U+00F6, U+00F8-00FD, U+0131, U+0332, U+2013, U+2018-2019, U+201C-201D, U+2026, U+FE20-FE21",
+  "file": "text/noto-serif-var-latin-8bb03b9e4e.woff2",
+  "bytes": 3584,
+  "range": "U+0020, U+002C-002D, U+002F, U+0041, U+0048-0049, U+0053, U+0061, U+0068-0069, U+0073, U+0332, U+FE20-FE21",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "7dcf0c94c52eab10",
+  "source": "f12147ee673b6898",
   "licence": "text/OFL-noto-serif.txt",
   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  },
@@ -367,14 +367,14 @@
   "weight": "400 600",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/noto-serif-var-latin-ext-549b693f33.woff2",
-  "bytes": 7844,
-  "range": "U+0100-0101, U+0106-0107, U+010C-010D, U+0112-0113, U+011E-0121, U+012A-012D, U+0130, U+014C-014D, U+015E-0163, U+016A-016B, U+017D-017E, U+02BB-02BF, U+1E24-1E25, U+1E2A-1E2B, U+1E62-1E63, U+1E6C-1E6D, U+1E8C-1E8D",
+  "file": "text/noto-serif-var-latin-ext-32019ac2dd.woff2",
+  "bytes": 1564,
+  "range": "U+02BD, U+1E8C-1E8D",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "7dcf0c94c52eab10",
+  "source": "f12147ee673b6898",
   "licence": "text/OFL-noto-serif.txt",
   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  },
@@ -383,14 +383,14 @@
   "weight": "400 600",
   "style": "normal",
   "subset": "latin-more",
-  "file": "text/noto-serif-var-latin-more-e4d1b326c4.woff2",
-  "bytes": 2460,
-  "range": "U+0218-021B, U+0295",
+  "file": "text/noto-serif-var-latin-more-3c5fc7a549.woff2",
+  "bytes": 1252,
+  "range": "U+0295",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "7dcf0c94c52eab10",
+  "source": "f12147ee673b6898",
   "licence": "text/OFL-noto-serif.txt",
   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  },
@@ -399,14 +399,14 @@
   "weight": "400 600",
   "style": "normal",
   "subset": "signs",
-  "file": "text/noto-serif-var-signs-16751aacaf.woff2",
-  "bytes": 1000,
+  "file": "text/noto-serif-var-signs-ebaa456a3c.woff2",
+  "bytes": 996,
   "range": "U+201B",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "7dcf0c94c52eab10",
+  "source": "f12147ee673b6898",
   "licence": "text/OFL-noto-serif.txt",
   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  },
@@ -415,15 +415,15 @@
   "weight": "400 600",
   "style": "normal",
   "subset": "grek",
-  "file": "text/noto-serif-var-grek-bc3d5799aa.woff2",
-  "bytes": 18020,
-  "range": "U+0301, U+0308-0309, U+0313, U+0342, U+0386, U+0388-038A, U+038C, U+038E-03A1, U+03A3-03AA, U+03AC-03CA, U+03CC-03CE, U+1F04, U+1F08-1F09, U+1F0C-1F0D, U+1F10, U+1F18-1F19, U+1F1C-1F1D, U+1F21, U+1F29, U+1F30-1F31, U+1F34, U+1F38-1F39, U+1F3C, U+1F44, U+1F48-1F49, U+1F4C, U+1F50-1F51, U+1F54, U+1F59, U+1F5D, U+1F68, U+1F6C, U+1F6E, U+1F70, U+1F74, U+1F76, U+1F78, U+1F7A, U+1F7C, U+1FB1, U+1FB3-1FB4, U+1FB6, U+1FB9-1FBA, U+1FBF, U+1FC6-1FC8, U+1FCA, U+1FCE, U+1FD6, U+1FDA, U+1FE6, U+1FEA, U+1FEC, U+1FF3-1FF4, U+1FF6-1FF8, U+1FFA, U+200C-200F",
+  "file": "text/noto-serif-var-grek-73264be24e.woff2",
+  "bytes": 17996,
+  "range": "U+0301, U+0308-0309, U+0313, U+0342, U+0386, U+0388-038A, U+038C, U+038E-03A1, U+03A3-03AA, U+03AC-03CA, U+03CC-03CE, U+1F04, U+1F08-1F09, U+1F0C-1F0D, U+1F10, U+1F18-1F19, U+1F1C-1F1D, U+1F21, U+1F29, U+1F30-1F31, U+1F34, U+1F38-1F39, U+1F3C, U+1F44, U+1F48-1F49, U+1F4C, U+1F50-1F51, U+1F54, U+1F59, U+1F5D, U+1F68, U+1F6C, U+1F6E, U+1F70, U+1F74, U+1F76, U+1F78, U+1F7A, U+1F7C, U+1FB1, U+1FB3-1FB4, U+1FB6, U+1FB9-1FBA, U+1FBF, U+1FC6-1FC8, U+1FCA, U+1FCE, U+1FD6, U+1FDA, U+1FE6, U+1FEA, U+1FEC, U+1FF3-1FF4, U+1FF6-1FF8, U+1FFA, U+200C-200D",
   "script": "grek",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "7dcf0c94c52eab10",
+  "source": "f12147ee673b6898",
   "licence": "text/OFL-noto-serif.txt",
   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  },
@@ -510,9 +510,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/mirza-regular-latin-51b0c824a5.woff2",
-  "bytes": 924,
-  "range": "U+0020, U+0027, U+002C-002D, U+005F",
+  "file": "text/mirza-regular-latin-46bda8745e.woff2",
+  "bytes": 3008,
+  "range": "U+0020, U+0027-0029, U+002C-003A, U+005F, U+00AB, U+00BB, U+2013-2014",
   "scripts": [
    "arab"
   ],
@@ -525,9 +525,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/mirza-regular-arab-9f34a8fe7c.woff2",
-  "bytes": 19424,
-  "range": "U+060C, U+0621-063A, U+0641-064A, U+064C, U+064E-0652, U+0671, U+067E, U+0686, U+06A9, U+06C2, U+06CC, U+0758, U+200C-200F, U+FE90, U+FEA3, U+FEE0",
+  "file": "text/mirza-regular-arab-655922ca9a.woff2",
+  "bytes": 20860,
+  "range": "U+060C, U+061B, U+0621-063A, U+0640-064C, U+064E-0652, U+0660-0669, U+0670-0671, U+067E, U+0686, U+06A9, U+06AF, U+06C1-06C2, U+06CC-06CD, U+06D2, U+0758, U+200C-200F, U+FE90, U+FEA3, U+FEE0",
   "script": "arab",
   "scripts": [
    "arab"
@@ -541,14 +541,14 @@
   "weight": "400 600",
   "style": "italic",
   "subset": "latin",
-  "file": "text/noto-serif-var-italic-latin-b88456b8da.woff2",
-  "bytes": 26504,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C1-00C2, U+00C4, U+00C6-00CB, U+00CD-00CF, U+00D3-00D4, U+00D6, U+00D8-00DD, U+00DF, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F3-00F4, U+00F6, U+00F8-00FD, U+0131, U+0332, U+2013, U+2018-2019, U+201C-201D, U+2026, U+FE20-FE21",
+  "file": "text/noto-serif-var-italic-latin-309adc54db.woff2",
+  "bytes": 3848,
+  "range": "U+0020, U+002C-002D, U+002F, U+0041, U+0048-0049, U+0053, U+0061, U+0068-0069, U+0073, U+0332, U+FE20-FE21",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "9f74914beabd82a8",
+  "source": "7b91924dc6b15eb3",
   "licence": "text/OFL-noto-serif.txt",
   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  },
@@ -557,14 +557,14 @@
   "weight": "400 600",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/noto-serif-var-italic-latin-ext-11814bad6c.woff2",
-  "bytes": 8116,
-  "range": "U+0100-0101, U+0106-0107, U+010C-010D, U+0112-0113, U+011E-0121, U+012A-012D, U+0130, U+014C-014D, U+015E-0163, U+016A-016B, U+017D-017E, U+02BB-02BF, U+1E24-1E25, U+1E2A-1E2B, U+1E62-1E63, U+1E6C-1E6D, U+1E8C-1E8D",
+  "file": "text/noto-serif-var-italic-latin-ext-1802ebc251.woff2",
+  "bytes": 1620,
+  "range": "U+02BD, U+1E8C-1E8D",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "9f74914beabd82a8",
+  "source": "7b91924dc6b15eb3",
   "licence": "text/OFL-noto-serif.txt",
   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  },
@@ -573,14 +573,14 @@
   "weight": "400 600",
   "style": "italic",
   "subset": "latin-more",
-  "file": "text/noto-serif-var-italic-latin-more-8e38303e86.woff2",
-  "bytes": 2476,
-  "range": "U+0218-021B, U+0295",
+  "file": "text/noto-serif-var-italic-latin-more-5716d29cd9.woff2",
+  "bytes": 1228,
+  "range": "U+0295",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "9f74914beabd82a8",
+  "source": "7b91924dc6b15eb3",
   "licence": "text/OFL-noto-serif.txt",
   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  },
@@ -589,14 +589,14 @@
   "weight": "400 600",
   "style": "italic",
   "subset": "signs",
-  "file": "text/noto-serif-var-italic-signs-72ff517c49.woff2",
+  "file": "text/noto-serif-var-italic-signs-2326fd91c0.woff2",
   "bytes": 1048,
   "range": "U+201B",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "9f74914beabd82a8",
+  "source": "7b91924dc6b15eb3",
   "licence": "text/OFL-noto-serif.txt",
   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  },
@@ -605,15 +605,15 @@
   "weight": "400 600",
   "style": "italic",
   "subset": "grek",
-  "file": "text/noto-serif-var-italic-grek-319e473894.woff2",
-  "bytes": 18660,
-  "range": "U+0301, U+0308-0309, U+0313, U+0342, U+0386, U+0388-038A, U+038C, U+038E-03A1, U+03A3-03AA, U+03AC-03CA, U+03CC-03CE, U+1F04, U+1F08-1F09, U+1F0C-1F0D, U+1F10, U+1F18-1F19, U+1F1C-1F1D, U+1F21, U+1F29, U+1F30-1F31, U+1F34, U+1F38-1F39, U+1F3C, U+1F44, U+1F48-1F49, U+1F4C, U+1F50-1F51, U+1F54, U+1F59, U+1F5D, U+1F68, U+1F6C, U+1F6E, U+1F70, U+1F74, U+1F76, U+1F78, U+1F7A, U+1F7C, U+1FB1, U+1FB3-1FB4, U+1FB6, U+1FB9-1FBA, U+1FBF, U+1FC6-1FC8, U+1FCA, U+1FCE, U+1FD6, U+1FDA, U+1FE6, U+1FEA, U+1FEC, U+1FF3-1FF4, U+1FF6-1FF8, U+1FFA, U+200C-200F",
+  "file": "text/noto-serif-var-italic-grek-2a6963a5e4.woff2",
+  "bytes": 18700,
+  "range": "U+0301, U+0308-0309, U+0313, U+0342, U+0386, U+0388-038A, U+038C, U+038E-03A1, U+03A3-03AA, U+03AC-03CA, U+03CC-03CE, U+1F04, U+1F08-1F09, U+1F0C-1F0D, U+1F10, U+1F18-1F19, U+1F1C-1F1D, U+1F21, U+1F29, U+1F30-1F31, U+1F34, U+1F38-1F39, U+1F3C, U+1F44, U+1F48-1F49, U+1F4C, U+1F50-1F51, U+1F54, U+1F59, U+1F5D, U+1F68, U+1F6C, U+1F6E, U+1F70, U+1F74, U+1F76, U+1F78, U+1F7A, U+1F7C, U+1FB1, U+1FB3-1FB4, U+1FB6, U+1FB9-1FBA, U+1FBF, U+1FC6-1FC8, U+1FCA, U+1FCE, U+1FD6, U+1FDA, U+1FE6, U+1FEA, U+1FEC, U+1FF3-1FF4, U+1FF6-1FF8, U+1FFA, U+200C-200D",
   "script": "grek",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "9f74914beabd82a8",
+  "source": "7b91924dc6b15eb3",
   "licence": "text/OFL-noto-serif.txt",
   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)"
  }

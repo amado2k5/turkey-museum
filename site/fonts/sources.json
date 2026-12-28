@@ -99,7 +99,7 @@
   },
   {
    "family": "Noto Serif",
-   "file": "notoserif/NotoSerif[wdth,wght].ttf",
+   "file": "notoserif/NotoSerif-Greek-And-Fallback.ttf",
    "weight": "400 600",
    "style": "normal",
    "licence": "OFL-noto-serif.txt",
@@ -168,7 +168,7 @@
   },
   {
    "family": "Noto Serif",
-   "file": "notoserif/NotoSerif-Italic[wdth,wght].ttf",
+   "file": "notoserif/NotoSerif-Italic-Greek-And-Fallback.ttf",
    "weight": "400 600",
    "style": "italic",
    "licence": "OFL-noto-serif.txt",
