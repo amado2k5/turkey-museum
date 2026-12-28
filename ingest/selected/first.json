@@ -174,7 +174,8 @@
      "url": "https://archive.org/details/in.ernet.dli.2015.212120"
     }
    ],
-   "imp": 1
+   "imp": 1,
+   "geop": "exact"
   },
   {
    "id": "place/sivas",
@@ -278,7 +279,8 @@
      "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
     }
    ],
-   "imp": 2
+   "imp": 2,
+   "geop": "exact"
   },
   {
    "id": "place/antalya",
@@ -383,7 +385,11 @@
      "loc": "schema/areas.json and schema/periods.json: the region and the level in which the record lies"
     }
    ],
-   "imp": 2
+   "imp": 2,
+   "geop": "approx",
+   "flags": [
+    "rough-position"
+   ]
   },
   {
    "id": "state/seljuks-of-rum",

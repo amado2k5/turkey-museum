@@ -164,4 +164,4 @@ ${waysOn([h`<a class="move" href="${r.url}"><span class="move-word">${t('tl.move
   }
 }
 export const pager = (p: { n: number; pages: number; prev?: string; next?: string; numbers: ({ n: number; url: string } | null)[] }): Raw | '' => (p.pages > 1
-  ? h`<nav class="pager" aria-label="${t('list.pages')}">${p.prev ? h`<a rel="prev" href="${p.prev}">${t('list.prev')}</a> ` : ''}${p.numbers.map((x) => (x ? x.n === p.n ? h`<span aria-current="page">${x.n}</span> ` : h`<a href="${x.url}">${x.n}</a> ` : '… '))}${p.next ? h`<a rel="next" href="${p.next}">${t('list.next')}</a>` : ''}</nav>` : '');
+  ? h`<nav class="pager" aria-label="${t('list.pages')}">${p.prev ? h`<a rel="prev" href="${p.prev}">${t('list.prev')}</a> ` : ''}${p.numbers.map((x) => (x ? x.n === p.n ? h`<span aria-current="page">${x.n}</span> ` : h`<a href="${x.url}">${x.n}</a> ` : '… '))}${p.next ? h`· <a rel="next" href="${p.next}">${t('list.next')}</a>` : ''}</nav>` : '');

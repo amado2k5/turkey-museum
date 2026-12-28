@@ -1,0 +1,3426 @@
+# Places: what came in, and what a person must look at
+
+Written by the importer of places (contracts/places.md, section 9). A name in it is as the source writes it.
+
+## Records
+
+- in the country: 4561
+- abroad, named by a record: 681
+- from Pleiades alone: 795
+
+## Records in the country by rule of the floor (one place can pass several)
+
+- a: 82
+- b: 2858
+- c: 1316
+- d: 974
+- e: 2298
+- f: 330
+
+## Records by kind
+
+- ancient-city: 1340
+- town: 1192
+- ancient-place: 795
+- quarter: 785
+- city: 506
+- village: 324
+- former-settlement: 262
+- settlement: 177
+- island: 106
+- region: 106
+- mountain: 103
+- river: 102
+- province: 81
+- lake: 60
+- cave: 15
+- peninsula: 15
+- bay: 13
+- hill: 12
+- plain: 10
+- sea: 8
+- pass: 6
+- site: 5
+- strait: 5
+- valley: 5
+- oasis: 2
+- district: 1
+- spring: 1
+
+## Items in the country that are left out, by kind and reason
+
+- quarter: below the floor: 27380
+- village: below the floor: 19547
+- mountain: below the floor: 4059
+- hill: below the floor: 3587
+- river: below the floor: 2695
+- protected-area: below the floor: 1632
+- settlement: below the floor: 1340
+- spring: below the floor: 832
+- cave: below the floor: 346
+- plain: below the floor: 310
+- island: below the floor: 280
+- lake: below the floor: 213
+- bay: below the floor: 144
+- pass: below the floor: 86
+- valley: below the floor: 61
+- region: below the floor: 43
+- peninsula: below the floor: 24
+- strait: below the floor: 21
+- city: no name in Latin letters: 9
+- reef: below the floor: 7
+- village: no name in Latin letters: 4
+- ancient-city: no name in Latin letters: 3
+- desert: below the floor: 2
+- former-settlement: no name in Latin letters: 2
+- sea: below the floor: 2
+- town: no name in Latin letters: 1
+
+## The gazetteer of the ground work
+
+- items: 52796
+- with a record: 4021
+- left out: 48287
+
+## Types that are in no table, of items in the country
+
+- Q35112127 "historic building": 2440
+- Q6104010 "legislative election in Turkey": 1737
+- Q838159 "türbe": 1646
+- Q755017 "tell": 1357
+- Q92069 "pillbox": 1144
+- Q28077 "hammam": 1066
+- Q34023 "tumulus": 1039
+- Q152450 "municipal election": 1029
+- Q522124 "konak": 1008
+- Q55488 "railway station": 908
+- Q55075651 "upland": 870
+- Q838858 "cistern": 851
+- Q15966540 "local election": 843
+- Q1147395 "district of Turkey": 810
+- Q47521 "stream": 784
+- Q22808404 "station located on surface": 782
+- Q75520 "plateau": 769
+- Q1244442 "school building": 688
+- Q188507 "apartment": 616
+- Q3914 "school": 570
+- Q15217609 "titular see": 554
+- Q23413 "castle": 554
+- Q2175765 "tram stop": 538
+- Q34442 "road": 414
+- Q53532033 "volleyball team season": 402
+- Q928830 "metro station": 397
+- Q1400565 "spur": 395
+- Q43229 "organization": 394
+- Q6034438 "hazire": 369
+- Q97495053 "shopping arcade": 369
+- Q24529780 "point": 367
+- Q1154710 "association football venue": 357
+- Q213441 "shop": 352
+- Q2142647 "yalı": 330
+- Q352450 "agency": 327
+- Q40231 "public election": 327
+- Q8050526 "yayla": 325
+- Q57346 "defensive wall": 320
+- Q22808403 "underground station": 319
+- Q2231510 "col": 286
+- Q163740 "nonprofit organization": 283
+- Q464780 "mint": 275
+- Q833913 "Sufi lodge": 274
+- Q1147171 "interchange station": 243
+- Q1616075 "television station": 240
+- Q104829843 "decorative wall": 217
+- Q26894053 "basketball team season": 214
+- Q1238457 "masjid": 201
+- Q740445 "mountain ridge": 200
+- Q474 "aqueduct": 197
+
+## Types without a label
+
+- Q1434232: 1
+- Q2990531: 3
+- Q3924736: 1
+- Q11438590: 1
+- Q20474006: 1
+- Q21526404: 1
+- Q21698029: 9
+- Q21702814: 1
+- Q23759293: 1
+- Q60965348: 2
+- Q85968902: 16
+- Q105966326: 4
+- Q107416811: 1
+- Q118947611: 1
+- Q119167081: 3
+- Q135408651: 10
+- Q135416215: 1
+- Q140984879: 18
+- Q141101631: 1
+
+## Places without an area
+
+- place/abarara: Pleiades alone, without a Wikidata unit chain
+- place/abarne: Pleiades alone, without a Wikidata unit chain
+- place/abkhazia: abroad, named by another record
+- place/abonouteichos-ionopolis: Pleiades alone, without a Wikidata unit chain
+- place/abouadeineita: the chain reaches no unit of an area
+- place/abritus: abroad, named by another record
+- place/abusir: abroad, named by another record
+- place/acachia: Pleiades alone, without a Wikidata unit chain
+- place/acemhoyuk: Pleiades alone, without a Wikidata unit chain
+- place/achaiion: Pleiades alone, without a Wikidata unit chain
+- place/achilleion-ancient-city: the chain reaches no unit of an area
+- place/aci-baba: the chain reaches no unit of an area
+- place/acigol-nevsehir: the chain reaches no unit of an area
+- place/acrassus: the chain reaches no unit of an area
+- place/acre: abroad, named by another record
+- place/acropolis-of-selinus: Pleiades alone, without a Wikidata unit chain
+- place/ad-aras: Pleiades alone, without a Wikidata unit chain
+- place/ad-fines: Pleiades alone, without a Wikidata unit chain
+- place/ad-orontem: Pleiades alone, without a Wikidata unit chain
+- place/ad-statuas-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/ad-statuas: the chain reaches no unit of an area
+- place/ad-vincesimum-magnana: Pleiades alone, without a Wikidata unit chain
+- place/ada-adalar: Pleiades alone, without a Wikidata unit chain
+- place/ada-foah: abroad, named by another record
+- place/adapazari-ovasi: Pleiades alone, without a Wikidata unit chain
+- place/adatha: Pleiades alone, without a Wikidata unit chain
+- place/aday: Pleiades alone, without a Wikidata unit chain
+- place/adconfluentes: Pleiades alone, without a Wikidata unit chain
+- place/adipte: Pleiades alone, without a Wikidata unit chain
+- place/adoreus: the chain reaches no unit of an area
+- place/adrasus: the chain reaches no unit of an area
+- place/adrotta: the chain reaches no unit of an area
+- place/aeculanum: abroad, named by another record
+- place/aegean-islands: the chain reaches no unit of an area
+- place/aegean-sea: the chain reaches no unit of an area
+- place/aegialus: the chain reaches no unit of an area
+- place/aegina: abroad, named by another record
+- place/aelia-capitolina: abroad, named by another record
+- place/aeolis: the chain reaches no unit of an area
+- place/afrin-river: the chain reaches no unit of an area
+- place/agatheira: the chain reaches no unit of an area
+- place/aghtamar: Pleiades alone, without a Wikidata unit chain
+- place/agios-ioannis: abroad, named by another record
+- place/agrae: the chain reaches no unit of an area
+- place/agranai: Pleiades alone, without a Wikidata unit chain
+- place/agva: Pleiades alone, without a Wikidata unit chain
+- place/aianteion-ancient-city: the chain reaches no unit of an area
+- place/aianteion: the chain reaches no unit of an area
+- place/aigai: abroad, named by another record
+- place/aiginetes: the chain reaches no unit of an area
+- place/ain-al-arab: abroad, named by another record
+- place/akarassos: the chain reaches no unit of an area
+- place/akbas: Pleiades alone, without a Wikidata unit chain
+- place/akcakaya-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/akcasu: Pleiades alone, without a Wikidata unit chain
+- place/akhaltsikhe: abroad, named by another record
+- place/akhmim: abroad, named by another record
+- place/akhurian-river: the chain reaches no unit of an area
+- place/akkale: Pleiades alone, without a Wikidata unit chain
+- place/akkisse: Pleiades alone, without a Wikidata unit chain
+- place/akoren-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/akropolis-of-klazomenai: Pleiades alone, without a Wikidata unit chain
+- place/aktas-dagi: the chain reaches no unit of an area
+- place/aktil-hoyugu: Pleiades alone, without a Wikidata unit chain
+- place/al-habur-as-sarqi: Pleiades alone, without a Wikidata unit chain
+- place/al-mazraa-ash-sharqiya: abroad, named by another record
+- place/al-mina: Pleiades alone, without a Wikidata unit chain
+- place/al-shajara: abroad, named by another record
+- place/alacahan: Pleiades alone, without a Wikidata unit chain
+- place/alakir-cayi: the chain reaches no unit of an area
+- place/alanya-castle: Pleiades alone, without a Wikidata unit chain
+- place/alassos: Pleiades alone, without a Wikidata unit chain
+- place/alaybeyi-hoyuk: Pleiades alone, without a Wikidata unit chain
+- place/albanopolis: abroad, named by another record
+- place/aleia: Pleiades alone, without a Wikidata unit chain
+- place/aleion-plain: the chain reaches no unit of an area
+- place/aleppo: abroad, named by another record
+- place/alexandria-near-issus: the chain reaches no unit of an area
+- place/alexandria: abroad, named by another record
+- place/alexandroupolis: abroad, named by another record
+- place/aliana: Pleiades alone, without a Wikidata unit chain
+- place/aliaria: Pleiades alone, without a Wikidata unit chain
+- place/aliassum: Pleiades alone, without a Wikidata unit chain
+- place/aliler-fortress: Pleiades alone, without a Wikidata unit chain
+- place/alopekonnesos: Pleiades alone, without a Wikidata unit chain
+- place/alouaka: Pleiades alone, without a Wikidata unit chain
+- place/altintepe-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/altinum: abroad, named by another record
+- place/alyattes-tumulus: Pleiades alone, without a Wikidata unit chain
+- place/amanian-gate: the chain reaches no unit of an area
+- place/amasia: abroad, named by another record
+- place/amelas: the chain reaches no unit of an area
+- place/ameletos: the chain reaches no unit of an area
+- place/ameria-pontos: Pleiades alone, without a Wikidata unit chain
+- place/amida: the chain reaches no unit of an area
+- place/amman: abroad, named by another record
+- place/ammoi: the chain reaches no unit of an area
+- place/amorgos: abroad, named by another record
+- place/amsterdam: abroad, named by another record
+- place/amu-darya: abroad, named by another record
+- place/amycus: the chain reaches no unit of an area
+- place/amykos: Pleiades alone, without a Wikidata unit chain
+- place/anabura-ancient-city: the chain reaches no unit of an area
+- place/anabura: the chain reaches no unit of an area
+- place/anadynata-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/anadynata: the chain reaches no unit of an area
+- place/anafi: abroad, named by another record
+- place/analib-l-a: Pleiades alone, without a Wikidata unit chain
+- place/anapa: abroad, named by another record
+- place/anaplous: the chain reaches no unit of an area
+- place/anatolia: the chain reaches no unit of an area
+- place/ancient-corinth: abroad, named by another record
+- place/ancient-roma: abroad, named by another record
+- place/ancient-side: the chain reaches no unit of an area
+- place/ancient-syria: abroad, named by another record
+- place/ancon: the chain reaches no unit of an area
+- place/ancona: abroad, named by another record
+- place/ancyra-ancient-city: the chain reaches no unit of an area
+- place/andabalis: the chain reaches no unit of an area
+- place/andaga: Pleiades alone, without a Wikidata unit chain
+- place/andeda: Pleiades alone, without a Wikidata unit chain
+- place/andeira: Pleiades alone, without a Wikidata unit chain
+- place/andes: abroad, named by another record
+- place/andraka-andrapa: Pleiades alone, without a Wikidata unit chain
+- place/andria: abroad, named by another record
+- place/androna: Pleiades alone, without a Wikidata unit chain
+- place/andros: abroad, named by another record
+- place/anisa: the chain reaches no unit of an area
+- place/ankara-river: the chain reaches no unit of an area
+- place/ankuwa: the chain reaches no unit of an area
+- place/anniaca: the chain reaches no unit of an area
+- place/ano-kotradis: the chain reaches no unit of an area
+- place/anokome: Pleiades alone, without a Wikidata unit chain
+- place/anquiale: the chain reaches no unit of an area
+- place/anticinolis: the chain reaches no unit of an area
+- place/antigonia: the chain reaches no unit of an area
+- place/antiochia-ad-sarum: the chain reaches no unit of an area
+- place/antiochia-castellum: the chain reaches no unit of an area
+- place/antissa: abroad, named by another record
+- place/antium: abroad, named by another record
+- place/antoniopolis-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/antoniopolis: the chain reaches no unit of an area
+- place/antron-kybeles-mithra: Pleiades alone, without a Wikidata unit chain
+- place/anziliya: the chain reaches no unit of an area
+- place/anzita: Pleiades alone, without a Wikidata unit chain
+- place/anzitene: Pleiades alone, without a Wikidata unit chain
+- place/anzoulada: the chain reaches no unit of an area
+- place/apamea-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/apamea: abroad, named by another record
+- place/apasa: the chain reaches no unit of an area
+- place/aphoumon-kish: Pleiades alone, without a Wikidata unit chain
+- place/aphrodisias-ancient-city: the chain reaches no unit of an area
+- place/apollo-karios-t: Pleiades alone, without a Wikidata unit chain
+- place/apollo-t: Pleiades alone, without a Wikidata unit chain
+- place/apollonia: the chain reaches no unit of an area
+- place/apollonos-hieron: the chain reaches no unit of an area
+- place/aporidos-come: Pleiades alone, without a Wikidata unit chain
+- place/appolena: the chain reaches no unit of an area
+- place/aproi: the chain reaches no unit of an area
+- place/apsoda: the chain reaches no unit of an area
+- place/aptera: the chain reaches no unit of an area
+- place/aquae-calidae: Pleiades alone, without a Wikidata unit chain
+- place/aquae-saravenae: the chain reaches no unit of an area
+- place/aquae: Pleiades alone, without a Wikidata unit chain
+- place/aquileia: abroad, named by another record
+- place/aquitaine: abroad, named by another record
+- place/arabissus: the chain reaches no unit of an area
+- place/aragokome: the chain reaches no unit of an area
+- place/aralla: the chain reaches no unit of an area
+- place/arane: Pleiades alone, without a Wikidata unit chain
+- place/arapli: the chain reaches no unit of an area
+- place/arapozu: Pleiades alone, without a Wikidata unit chain
+- place/aras-river: the chain reaches no unit of an area
+- place/arasaxa: the chain reaches no unit of an area
+- place/araukome: the chain reaches no unit of an area
+- place/araunia: the chain reaches no unit of an area
+- place/arauraka-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/arauraka: Pleiades alone, without a Wikidata unit chain
+- place/arbeila: the chain reaches no unit of an area
+- place/arca: Pleiades alone, without a Wikidata unit chain
+- place/archalla-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/archalla: the chain reaches no unit of an area
+- place/archeion: Pleiades alone, without a Wikidata unit chain
+- place/ardabau: the chain reaches no unit of an area
+- place/ardistama: the chain reaches no unit of an area
+- place/ardynion: the chain reaches no unit of an area
+- place/area: Pleiades alone, without a Wikidata unit chain
+- place/arege: Pleiades alone, without a Wikidata unit chain
+- place/arest-dagnevana: Pleiades alone, without a Wikidata unit chain
+- place/argistihinili-artarapsakai: Pleiades alone, without a Wikidata unit chain
+- place/argiza: the chain reaches no unit of an area
+- place/argustana: Pleiades alone, without a Wikidata unit chain
+- place/argyria: the chain reaches no unit of an area
+- place/argyronion: the chain reaches no unit of an area
+- place/argyropolis-bytharion: Pleiades alone, without a Wikidata unit chain
+- place/ariandos: Pleiades alone, without a Wikidata unit chain
+- place/arianodum: Pleiades alone, without a Wikidata unit chain
+- place/arianzos: Pleiades alone, without a Wikidata unit chain
+- place/ariaramneia: the chain reaches no unit of an area
+- place/ariassos: Pleiades alone, without a Wikidata unit chain
+- place/aribacha: Pleiades alone, without a Wikidata unit chain
+- place/arima: the chain reaches no unit of an area
+- place/arinckus: Pleiades alone, without a Wikidata unit chain
+- place/ariseria-ad-serta: Pleiades alone, without a Wikidata unit chain
+- place/ariste: Pleiades alone, without a Wikidata unit chain
+- place/arkathiokerta-artagigarta-baras-basileon-phrourion-ingila: Pleiades alone, without a Wikidata unit chain
+- place/arlissos: the chain reaches no unit of an area
+- place/armanas: Pleiades alone, without a Wikidata unit chain
+- place/armaxa: the chain reaches no unit of an area
+- place/armene: Pleiades alone, without a Wikidata unit chain
+- place/armenian-highlands: the chain reaches no unit of an area
+- place/armutlu-peninsula: the chain reaches no unit of an area
+- place/arnabanda: the chain reaches no unit of an area
+- place/arnavutkoy-settlement: the chain reaches no unit of an area
+- place/arne: abroad, named by another record
+- place/arnhem: abroad, named by another record
+- place/arra: Pleiades alone, without a Wikidata unit chain
+- place/arsamosata: the chain reaches no unit of an area
+- place/arsin: the chain reaches no unit of an area
+- place/arsinia: Pleiades alone, without a Wikidata unit chain
+- place/arsinoe: the chain reaches no unit of an area
+- place/arsinoia: the chain reaches no unit of an area
+- place/arta: abroad, named by another record
+- place/artagera: the chain reaches no unit of an area
+- place/artah: abroad, named by another record
+- place/artaiouteichos: the chain reaches no unit of an area
+- place/artales-arda: Pleiades alone, without a Wikidata unit chain
+- place/artanada: the chain reaches no unit of an area
+- place/artanes: the chain reaches no unit of an area
+- place/artemis: Pleiades alone, without a Wikidata unit chain
+- place/artiknos: Pleiades alone, without a Wikidata unit chain
+- place/artymnissos-perdikiai: Pleiades alone, without a Wikidata unit chain
+- place/arvernis: abroad, named by another record
+- place/arzamon-arxama: Pleiades alone, without a Wikidata unit chain
+- place/arzashkun: the chain reaches no unit of an area
+- place/asadabad: abroad, named by another record
+- place/asagi-anzaf-fortress: Pleiades alone, without a Wikidata unit chain
+- place/asagi-kizil-cevrek: Pleiades alone, without a Wikidata unit chain
+- place/asagi-pinar: Pleiades alone, without a Wikidata unit chain
+- place/asarbasi: Pleiades alone, without a Wikidata unit chain
+- place/asbamaion: Pleiades alone, without a Wikidata unit chain
+- place/ascania: the chain reaches no unit of an area
+- place/ascra: abroad, named by another record
+- place/ashkelon: abroad, named by another record
+- place/ashtishat: Pleiades alone, without a Wikidata unit chain
+- place/asia-minor: the chain reaches no unit of an area
+- place/asiana-osiena: Pleiades alone, without a Wikidata unit chain
+- place/asir-province: abroad, named by another record
+- place/askeia: abroad, named by another record
+- place/aspat: Pleiades alone, without a Wikidata unit chain
+- place/aspenzinsos: the chain reaches no unit of an area
+- place/assur: abroad, named by another record
+- place/astakos: Pleiades alone, without a Wikidata unit chain
+- place/astarpa-river: the chain reaches no unit of an area
+- place/astra: Pleiades alone, without a Wikidata unit chain
+- place/astyra-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/astyra: the chain reaches no unit of an area
+- place/asutka: Pleiades alone, without a Wikidata unit chain
+- place/asyut: abroad, named by another record
+- place/atanants: the chain reaches no unit of an area
+- place/atarneus-ancient-city: the chain reaches no unit of an area
+- place/atenia: the chain reaches no unit of an area
+- place/athens: abroad, named by another record
+- place/athyra: the chain reaches no unit of an area
+- place/attachas: Pleiades alone, without a Wikidata unit chain
+- place/attaea: the chain reaches no unit of an area
+- place/attaia: the chain reaches no unit of an area
+- place/attaleia-ancient-city: the chain reaches no unit of an area
+- place/attaleia: the chain reaches no unit of an area
+- place/atyochorion: Pleiades alone, without a Wikidata unit chain
+- place/augai: the chain reaches no unit of an area
+- place/augusta-bilbilis: abroad, named by another record
+- place/augusta-suessionum: abroad, named by another record
+- place/augusta-treverorum: abroad, named by another record
+- place/augusta: the chain reaches no unit of an area
+- place/aulae-ancient-city: the chain reaches no unit of an area
+- place/auliatai: the chain reaches no unit of an area
+- place/aulutrena: Pleiades alone, without a Wikidata unit chain
+- place/aulutrene: Pleiades alone, without a Wikidata unit chain
+- place/aunesis: the chain reaches no unit of an area
+- place/aureliane-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/aureliane: the chain reaches no unit of an area
+- place/aurokra: the chain reaches no unit of an area
+- place/ausserer-westtaurus: Pleiades alone, without a Wikidata unit chain
+- place/axum: abroad, named by another record
+- place/aydogmus: Pleiades alone, without a Wikidata unit chain
+- place/aydolin-kale: Pleiades alone, without a Wikidata unit chain
+- place/aydos-hill: the chain reaches no unit of an area
+- place/ayman-yaylasi: Pleiades alone, without a Wikidata unit chain
+- place/ayranci-quarter: the chain reaches no unit of an area
+- place/azapbasli: Pleiades alone, without a Wikidata unit chain
+- place/azareis-ezareis: Pleiades alone, without a Wikidata unit chain
+- place/azaritia-spring: the chain reaches no unit of an area
+- place/azeia: the chain reaches no unit of an area
+- place/azov: abroad, named by another record
+- place/babadag-q797552: the chain reaches no unit of an area
+- place/babdalai: the chain reaches no unit of an area
+- place/babylon: abroad, named by another record
+- place/bactria: abroad, named by another record
+- place/bad-urach: abroad, named by another record
+- place/bagauna-sagouana: Pleiades alone, without a Wikidata unit chain
+- place/baghdad: abroad, named by another record
+- place/bagin: Pleiades alone, without a Wikidata unit chain
+- place/baglica: Pleiades alone, without a Wikidata unit chain
+- place/bagras-castle: Pleiades alone, without a Wikidata unit chain
+- place/bagrum: Pleiades alone, without a Wikidata unit chain
+- place/bahadin: the chain reaches no unit of an area
+- place/bahcebasi: Pleiades alone, without a Wikidata unit chain
+- place/bahcecik-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/bahcecik-pleiades-606753805: Pleiades alone, without a Wikidata unit chain
+- place/bahceli: the chain reaches no unit of an area
+- place/bahcelievler-quarter: the chain reaches no unit of an area
+- place/bahsili: the chain reaches no unit of an area
+- place/baia: abroad, named by another record
+- place/baka: Pleiades alone, without a Wikidata unit chain
+- place/bakhchysarai: abroad, named by another record
+- place/bakircay: the chain reaches no unit of an area
+- place/bakla-tepe: Pleiades alone, without a Wikidata unit chain
+- place/baku: abroad, named by another record
+- place/balat-quarter: the chain reaches no unit of an area
+- place/balgatia: the chain reaches no unit of an area
+- place/balikli: Pleiades alone, without a Wikidata unit chain
+- place/balisbiga-baioulous: Pleiades alone, without a Wikidata unit chain
+- place/balkans: abroad, named by another record
+- place/balkh: abroad, named by another record
+- place/banabela: Pleiades alone, without a Wikidata unit chain
+- place/banboulena: Pleiades alone, without a Wikidata unit chain
+- place/bangkok: abroad, named by another record
+- place/banias: abroad, named by another record
+- place/banja-luka: abroad, named by another record
+- place/baoding: abroad, named by another record
+- place/baradendromia: the chain reaches no unit of an area
+- place/barantea: Pleiades alone, without a Wikidata unit chain
+- place/barate: the chain reaches no unit of an area
+- place/barbare: Pleiades alone, without a Wikidata unit chain
+- place/barbaros: the chain reaches no unit of an area
+- place/barchon: Pleiades alone, without a Wikidata unit chain
+- place/baris-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/barletta: abroad, named by another record
+- place/bartae: Pleiades alone, without a Wikidata unit chain
+- place/bartin-river: the chain reaches no unit of an area
+- place/bas-dag: Pleiades alone, without a Wikidata unit chain
+- place/basel: abroad, named by another record
+- place/basgoedariza: Pleiades alone, without a Wikidata unit chain
+- place/basileia: Pleiades alone, without a Wikidata unit chain
+- place/basilica-therma: the chain reaches no unit of an area
+- place/basilika-therma: Pleiades alone, without a Wikidata unit chain
+- place/basilinoupolis: Pleiades alone, without a Wikidata unit chain
+- place/baskama: abroad, named by another record
+- place/basra: abroad, named by another record
+- place/bathys-rhyax: the chain reaches no unit of an area
+- place/batumi: abroad, named by another record
+- place/bederiana: abroad, named by another record
+- place/beioubaitha: Pleiades alone, without a Wikidata unit chain
+- place/beirut: abroad, named by another record
+- place/beit-dajan-nablus: abroad, named by another record
+- place/beit-lahia: abroad, named by another record
+- place/beit-shikma: abroad, named by another record
+- place/bekirpasa: the chain reaches no unit of an area
+- place/belgrade: abroad, named by another record
+- place/belkahve: Pleiades alone, without a Wikidata unit chain
+- place/beloren-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/bender: abroad, named by another record
+- place/benghazi: abroad, named by another record
+- place/beni-suef: abroad, named by another record
+- place/berat: abroad, named by another record
+- place/bergule: the chain reaches no unit of an area
+- place/bern: abroad, named by another record
+- place/besadalar: the chain reaches no unit of an area
+- place/besanduk: abroad, named by another record
+- place/beth-zabdai: the chain reaches no unit of an area
+- place/bethlehem: abroad, named by another record
+- place/bethsaida: abroad, named by another record
+- place/beudos: the chain reaches no unit of an area
+- place/bey-daglari: Pleiades alone, without a Wikidata unit chain
+- place/beyoba-tumulus: Pleiades alone, without a Wikidata unit chain
+- place/beytepe: the chain reaches no unit of an area
+- place/bichvinta: abroad, named by another record
+- place/bijelo-polje: abroad, named by another record
+- place/bin-tepe: Pleiades alone, without a Wikidata unit chain
+- place/binboga-mountains: the chain leads to more than one area
+- place/bingol-daglari: the chain reaches no unit of an area
+- place/birgena: the chain reaches no unit of an area
+- place/birtha: the chain reaches no unit of an area
+- place/birthon-virta: Pleiades alone, without a Wikidata unit chain
+- place/bitenas: the chain reaches no unit of an area
+- place/bithias: Pleiades alone, without a Wikidata unit chain
+- place/bithynium: the chain reaches no unit of an area
+- place/bitola: abroad, named by another record
+- place/bizana-leontopolis: Pleiades alone, without a Wikidata unit chain
+- place/bkheshtin: abroad, named by another record
+- place/blachernae: the chain reaches no unit of an area
+- place/black-sea: the chain reaches no unit of an area
+- place/bloukion: Pleiades alone, without a Wikidata unit chain
+- place/boinasa: Pleiades alone, without a Wikidata unit chain
+- place/boione: the chain reaches no unit of an area
+- place/bolbe: the chain reaches no unit of an area
+- place/bolecasgus: Pleiades alone, without a Wikidata unit chain
+- place/boljanici: abroad, named by another record
+- place/bolkar-daglari: Pleiades alone, without a Wikidata unit chain
+- place/bolkar-mountains: the chain reaches no unit of an area
+- place/bolon: Pleiades alone, without a Wikidata unit chain
+- place/bolos: the chain reaches no unit of an area
+- place/bonita: the chain reaches no unit of an area
+- place/bonitai: the chain reaches no unit of an area
+- place/bonn: abroad, named by another record
+- place/boon: the chain reaches no unit of an area
+- place/bor: the chain reaches no unit of an area
+- place/boradion: the chain reaches no unit of an area
+- place/bordeaux: abroad, named by another record
+- place/borissos: the chain reaches no unit of an area
+- place/borovinici: abroad, named by another record
+- place/borujerd: abroad, named by another record
+- place/boston: abroad, named by another record
+- place/bottrop: abroad, named by another record
+- place/boukolion: the chain reaches no unit of an area
+- place/bozdag: the chain reaches no unit of an area
+- place/bozkurt-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/brindisi: abroad, named by another record
+- place/bronshoj: abroad, named by another record
+- place/broomfield: abroad, named by another record
+- place/brunca: the chain reaches no unit of an area
+- place/brussels: abroad, named by another record
+- place/bruzus: the chain reaches no unit of an area
+- place/bsharri: abroad, named by another record
+- place/bucharest: abroad, named by another record
+- place/buda: abroad, named by another record
+- place/buffalo: abroad, named by another record
+- place/bulduk: Pleiades alone, without a Wikidata unit chain
+- place/burgajet: abroad, named by another record
+- place/burkhan-khaldun: abroad, named by another record
+- place/burtudizon: Pleiades alone, without a Wikidata unit chain
+- place/burunlu: Pleiades alone, without a Wikidata unit chain
+- place/buyuk-bedesten-wall-fort: Pleiades alone, without a Wikidata unit chain
+- place/buyuk-camlica-hill: the chain reaches no unit of an area
+- place/bybassos: Pleiades alone, without a Wikidata unit chain
+- place/bybassus: the chain reaches no unit of an area
+- place/byblos: abroad, named by another record
+- place/bylae: Pleiades alone, without a Wikidata unit chain
+- place/bytyllion: Pleiades alone, without a Wikidata unit chain
+- place/byzantium: abroad, named by another record
+- place/byzapena: the chain reaches no unit of an area
+- place/c-h-oloe: Pleiades alone, without a Wikidata unit chain
+- place/caballucome: Pleiades alone, without a Wikidata unit chain
+- place/cabassus: the chain reaches no unit of an area
+- place/cabira: the chain reaches no unit of an area
+- place/cadena: the chain reaches no unit of an area
+- place/cadir-hoyuk: Pleiades alone, without a Wikidata unit chain
+- place/cadrema: the chain reaches no unit of an area
+- place/caena-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/caena: Pleiades alone, without a Wikidata unit chain
+- place/caenice: the chain reaches no unit of an area
+- place/caesarea-maritima: abroad, named by another record
+- place/caesarea: abroad, named by another record
+- place/cairo: abroad, named by another record
+- place/calagurris: abroad, named by another record
+- place/calcidava: Pleiades alone, without a Wikidata unit chain
+- place/caleorsissa: the chain reaches no unit of an area
+- place/cales-river: the chain reaches no unit of an area
+- place/cales: the chain reaches no unit of an area
+- place/callimache: the chain reaches no unit of an area
+- place/callipolis: the chain reaches no unit of an area
+- place/callistratia: the chain reaches no unit of an area
+- place/callum: the chain reaches no unit of an area
+- place/camisa: the chain reaches no unit of an area
+- place/camlidere-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/campae: the chain reaches no unit of an area
+- place/can-n-aba: Pleiades alone, without a Wikidata unit chain
+- place/cana: abroad, named by another record
+- place/canae: the chain reaches no unit of an area
+- place/canakci-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/canas: the chain reaches no unit of an area
+- place/canbazli: Pleiades alone, without a Wikidata unit chain
+- place/candara: the chain reaches no unit of an area
+- place/canik-mountains: the chain reaches no unit of an area
+- place/cankaya-quarter: the chain reaches no unit of an area
+- place/cankaya: the chain reaches no unit of an area
+- place/canopus-ancient-city: the chain reaches no unit of an area
+- place/canopus: abroad, named by another record
+- place/capersana: Pleiades alone, without a Wikidata unit chain
+- place/caphrena: Pleiades alone, without a Wikidata unit chain
+- place/cappadocia: the chain reaches no unit of an area
+- place/capri: abroad, named by another record
+- place/capriandas: Pleiades alone, without a Wikidata unit chain
+- place/carallia: the chain reaches no unit of an area
+- place/carbanum: Pleiades alone, without a Wikidata unit chain
+- place/carene: the chain reaches no unit of an area
+- place/caresus: the chain reaches no unit of an area
+- place/caria: the chain reaches no unit of an area
+- place/carissa: the chain reaches no unit of an area
+- place/carmylessus: the chain reaches no unit of an area
+- place/carseae: the chain reaches no unit of an area
+- place/carthage: abroad, named by another record
+- place/carus-vicus: the chain reaches no unit of an area
+- place/castolus: the chain reaches no unit of an area
+- place/castra-maurorum: Pleiades alone, without a Wikidata unit chain
+- place/catabana: Pleiades alone, without a Wikidata unit chain
+- place/catalaunian-plains: abroad, named by another record
+- place/catalhoyuk-west-mound: Pleiades alone, without a Wikidata unit chain
+- place/catania: abroad, named by another record
+- place/catanzaro: abroad, named by another record
+- place/category-maximianupolis: the chain reaches no unit of an area
+- place/caucasus: abroad, named by another record
+- place/cavuslar: Pleiades alone, without a Wikidata unit chain
+- place/cayiralan: the chain reaches no unit of an area
+- place/caykenari: Pleiades alone, without a Wikidata unit chain
+- place/celtik: the chain leads to more than one area
+- place/cenaxis-palus: Pleiades alone, without a Wikidata unit chain
+- place/cenchreae: the chain reaches no unit of an area
+- place/cengerli: Pleiades alone, without a Wikidata unit chain
+- place/cenon-gallicanon: the chain reaches no unit of an area
+- place/cephalonia: abroad, named by another record
+- place/ceratae: Pleiades alone, without a Wikidata unit chain
+- place/ceretapa: the chain reaches no unit of an area
+- place/cestrus: the chain reaches no unit of an area
+- place/cetikoren: Pleiades alone, without a Wikidata unit chain
+- place/chadas: Pleiades alone, without a Wikidata unit chain
+- place/chadisia: the chain reaches no unit of an area
+- place/chalcaea: the chain reaches no unit of an area
+- place/chamanene: the chain reaches no unit of an area
+- place/chania: abroad, named by another record
+- place/chaonia-channunia: Pleiades alone, without a Wikidata unit chain
+- place/charadrus: the chain reaches no unit of an area
+- place/charandama: Pleiades alone, without a Wikidata unit chain
+- place/charax-alexandri: the chain reaches no unit of an area
+- place/charax-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/charax: the chain reaches no unit of an area
+- place/charmidea: the chain reaches no unit of an area
+- place/charmodara: Pleiades alone, without a Wikidata unit chain
+- place/charton: Pleiades alone, without a Wikidata unit chain
+- place/chatal-hoyuk-amuq: Pleiades alone, without a Wikidata unit chain
+- place/chelae-ancient-city: the chain reaches no unit of an area
+- place/chelae-q65051540: the chain reaches no unit of an area
+- place/chelae: the chain reaches no unit of an area
+- place/chelaita: Pleiades alone, without a Wikidata unit chain
+- place/cherronesos: the chain reaches no unit of an area
+- place/chersonesos: the chain reaches no unit of an area
+- place/chersonesus: abroad, named by another record
+- place/chios-city: abroad, named by another record
+- place/chios-strait: the chain reaches no unit of an area
+- place/chios: abroad, named by another record
+- place/chlomaron: Pleiades alone, without a Wikidata unit chain
+- place/chogeae: Pleiades alone, without a Wikidata unit chain
+- place/choiragria: the chain reaches no unit of an area
+- place/chonae: the chain reaches no unit of an area
+- place/chondria: Pleiades alone, without a Wikidata unit chain
+- place/choria: the chain reaches no unit of an area
+- place/chorsabia-carsa-g-is: Pleiades alone, without a Wikidata unit chain
+- place/chozana: Pleiades alone, without a Wikidata unit chain
+- place/chryse: the chain reaches no unit of an area
+- place/chusa: Pleiades alone, without a Wikidata unit chain
+- place/chytrium: the chain reaches no unit of an area
+- place/cienfuegos: abroad, named by another record
+- place/cigdemli: the chain reaches no unit of an area
+- place/cihanbeyli-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/cilca-novum: Pleiades alone, without a Wikidata unit chain
+- place/cilicia: the chain reaches no unit of an area
+- place/cilician-gates: the chain reaches no unit of an area
+- place/cilla: the chain reaches no unit of an area
+- place/cimiata: the chain reaches no unit of an area
+- place/cinolis: the chain reaches no unit of an area
+- place/circeii: abroad, named by another record
+- place/circesium: abroad, named by another record
+- place/cirta: abroad, named by another record
+- place/ciscissus: the chain reaches no unit of an area
+- place/citharizum: the chain reaches no unit of an area
+- place/cizari: the chain reaches no unit of an area
+- place/cizikdam: Pleiades alone, without a Wikidata unit chain
+- place/clannuda: the chain reaches no unit of an area
+- place/claudias: the chain reaches no unit of an area
+- place/claudiopolis-q5129435: the chain reaches no unit of an area
+- place/claudiopolis: the chain reaches no unit of an area
+- place/cleandria: the chain reaches no unit of an area
+- place/clermont-ferrand: abroad, named by another record
+- place/cleveland: abroad, named by another record
+- place/climax: the chain reaches no unit of an area
+- place/cnidus-tekir: Pleiades alone, without a Wikidata unit chain
+- place/cobantepe: Pleiades alone, without a Wikidata unit chain
+- place/codrula: the chain reaches no unit of an area
+- place/coduzalaba-sabalassos: Pleiades alone, without a Wikidata unit chain
+- place/coela: the chain reaches no unit of an area
+- place/coele-syria: abroad, named by another record
+- place/coissa: Pleiades alone, without a Wikidata unit chain
+- place/colbasa: the chain reaches no unit of an area
+- place/colchana: Pleiades alone, without a Wikidata unit chain
+- place/colchion: Pleiades alone, without a Wikidata unit chain
+- place/colchis: Pleiades alone, without a Wikidata unit chain
+- place/colla: Pleiades alone, without a Wikidata unit chain
+- place/cologne: abroad, named by another record
+- place/colonae: the chain reaches no unit of an area
+- place/coma: abroad, named by another record
+- place/comama: the chain reaches no unit of an area
+- place/comba: the chain reaches no unit of an area
+- place/comitanassus: the chain reaches no unit of an area
+- place/comlekci: Pleiades alone, without a Wikidata unit chain
+- place/commagene: abroad, named by another record
+- place/como: abroad, named by another record
+- place/conana-iustinianopolis: Pleiades alone, without a Wikidata unit chain
+- place/confluentes: abroad, named by another record
+- place/congustus: the chain reaches no unit of an area
+- place/conium: the chain reaches no unit of an area
+- place/conopium: the chain reaches no unit of an area
+- place/constanta: abroad, named by another record
+- place/constantinople: the chain reaches no unit of an area
+- place/coralla: the chain reaches no unit of an area
+- place/coranza: the chain reaches no unit of an area
+- place/corduba: abroad, named by another record
+- place/cordyle: the chain reaches no unit of an area
+- place/corfu: abroad, named by another record
+- place/corinth: abroad, named by another record
+- place/corna: the chain reaches no unit of an area
+- place/corniaspa: the chain reaches no unit of an area
+- place/coropissus: the chain reaches no unit of an area
+- place/corsica: abroad, named by another record
+- place/coruh: the chain reaches no unit of an area
+- place/cosara: the chain reaches no unit of an area
+- place/cratia: the chain reaches no unit of an area
+- place/cremaste: the chain reaches no unit of an area
+- place/cremona: abroad, named by another record
+- place/crenides: the chain reaches no unit of an area
+- place/cressa: the chain reaches no unit of an area
+- place/crete: abroad, named by another record
+- place/cretopolis: the chain reaches no unit of an area
+- place/crimea: abroad, named by another record
+- place/crobialus: the chain reaches no unit of an area
+- place/crobyle: the chain reaches no unit of an area
+- place/cromen: the chain reaches no unit of an area
+- place/cukurkuyu: the chain reaches no unit of an area
+- place/cumae: abroad, named by another record
+- place/cumhuriyet: the chain reaches no unit of an area
+- place/cyinda: the chain reaches no unit of an area
+- place/cyprus: abroad, named by another record
+- place/cyptasia: the chain reaches no unit of an area
+- place/cyrenaica: abroad, named by another record
+- place/cyrrhestica: the chain reaches no unit of an area
+- place/cyrrhus: abroad, named by another record
+- place/cyzistra: the chain reaches no unit of an area
+- place/dabanas: Pleiades alone, without a Wikidata unit chain
+- place/dabiq: abroad, named by another record
+- place/dabla: Pleiades alone, without a Wikidata unit chain
+- place/dableis: Pleiades alone, without a Wikidata unit chain
+- place/dacibyza: the chain reaches no unit of an area
+- place/dadasa: Pleiades alone, without a Wikidata unit chain
+- place/dadima: Pleiades alone, without a Wikidata unit chain
+- place/dadokome: the chain reaches no unit of an area
+- place/dadybra: Pleiades alone, without a Wikidata unit chain
+- place/daedala: the chain reaches no unit of an area
+- place/dagoren: Pleiades alone, without a Wikidata unit chain
+- place/dagouta: the chain reaches no unit of an area
+- place/dagpazari: Pleiades alone, without a Wikidata unit chain
+- place/daiara-thiara: Pleiades alone, without a Wikidata unit chain
+- place/dalanda: Pleiades alone, without a Wikidata unit chain
+- place/dalisandus: the chain reaches no unit of an area
+- place/dalmatia: abroad, named by another record
+- place/damalis-ancient-city: the chain reaches no unit of an area
+- place/damalis: the chain reaches no unit of an area
+- place/damascus: abroad, named by another record
+- place/damasei: the chain reaches no unit of an area
+- place/daminon-teichos: the chain reaches no unit of an area
+- place/danae: Pleiades alone, without a Wikidata unit chain
+- place/daphne-mainomene: the chain reaches no unit of an area
+- place/daphnus: the chain reaches no unit of an area
+- place/daredda: Pleiades alone, without a Wikidata unit chain
+- place/dareioukome: the chain reaches no unit of an area
+- place/darucinte-tareina-horonon: Pleiades alone, without a Wikidata unit chain
+- place/dascusa: the chain reaches no unit of an area
+- place/dascylium-ancient-city: the chain reaches no unit of an area
+- place/dascylium-q65042629: the chain reaches no unit of an area
+- place/dascylium-q65042632: the chain reaches no unit of an area
+- place/dascylium-q65042645: the chain reaches no unit of an area
+- place/dasmenda-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/dasmenda: the chain reaches no unit of an area
+- place/dasteira: Pleiades alone, without a Wikidata unit chain
+- place/dauduana-dyzanas: Pleiades alone, without a Wikidata unit chain
+- place/dayr-al-qassi: abroad, named by another record
+- place/debar: abroad, named by another record
+- place/dede-harabeleri: Pleiades alone, without a Wikidata unit chain
+- place/degirmenalti-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/degirmenkoy: Pleiades alone, without a Wikidata unit chain
+- place/deir-ballut: abroad, named by another record
+- place/deir-ez-zor: abroad, named by another record
+- place/dekaton-ancient-city: the chain reaches no unit of an area
+- place/dekaton: the chain reaches no unit of an area
+- place/delemna-dilimnia: Pleiades alone, without a Wikidata unit chain
+- place/delkos-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/delkos: the chain reaches no unit of an area
+- place/delphin: the chain reaches no unit of an area
+- place/demeter-temple-aegae-yuntdagi: Pleiades alone, without a Wikidata unit chain
+- place/demirciler-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/demre-cayi: the chain reaches no unit of an area
+- place/derbent-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/derbent: abroad, named by another record
+- place/dereagzi: Pleiades alone, without a Wikidata unit chain
+- place/derekoy: Pleiades alone, without a Wikidata unit chain
+- place/dereustu: Pleiades alone, without a Wikidata unit chain
+- place/desa: the chain reaches no unit of an area
+- place/devlet: the chain reaches no unit of an area
+- place/deyr-el-qamar: abroad, named by another record
+- place/deyrulzafaran: Pleiades alone, without a Wikidata unit chain
+- place/dia: the chain reaches no unit of an area
+- place/diacopa: the chain reaches no unit of an area
+- place/dias: the chain reaches no unit of an area
+- place/dideiphyta: the chain reaches no unit of an area
+- place/didima: Pleiades alone, without a Wikidata unit chain
+- place/didymoteicho: abroad, named by another record
+- place/diginda: Pleiades alone, without a Wikidata unit chain
+- place/dikmen-tepesi: Pleiades alone, without a Wikidata unit chain
+- place/dilkaya-hoyugu: Pleiades alone, without a Wikidata unit chain
+- place/dindymon: the chain reaches no unit of an area
+- place/diocaesarea-ancient-city: the chain reaches no unit of an area
+- place/diocaesarea: the chain reaches no unit of an area
+- place/dioclea: the chain reaches no unit of an area
+- place/diolkides: the chain reaches no unit of an area
+- place/dionysoupolis: Pleiades alone, without a Wikidata unit chain
+- place/dios-hieron-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/dios-hieron: the chain reaches no unit of an area
+- place/dioskome: the chain reaches no unit of an area
+- place/diyala: Pleiades alone, without a Wikidata unit chain
+- place/diyar-bakr: abroad, named by another record
+- place/djambala: abroad, named by another record
+- place/djerba: abroad, named by another record
+- place/doara-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/doara: the chain reaches no unit of an area
+- place/dobruja: abroad, named by another record
+- place/doclea: abroad, named by another record
+- place/dogankent-town: the chain reaches no unit of an area
+- place/dokuzceltik: the chain reaches no unit of an area
+- place/domana: Pleiades alone, without a Wikidata unit chain
+- place/domislica: abroad, named by another record
+- place/domitiopolis: the chain reaches no unit of an area
+- place/dongola: abroad, named by another record
+- place/dorieium: the chain reaches no unit of an area
+- place/doris: the chain reaches no unit of an area
+- place/doroukome: the chain reaches no unit of an area
+- place/dr-o-usipara: Pleiades alone, without a Wikidata unit chain
+- place/drama: abroad, named by another record
+- place/drenove: abroad, named by another record
+- place/duisburg: abroad, named by another record
+- place/dulluk-tepe: Pleiades alone, without a Wikidata unit chain
+- place/dur-sharrukin: abroad, named by another record
+- place/dura-europos: abroad, named by another record
+- place/durres: abroad, named by another record
+- place/duru: Pleiades alone, without a Wikidata unit chain
+- place/dusseldorf: abroad, named by another record
+- place/duzceli: Pleiades alone, without a Wikidata unit chain
+- place/e-legerda-illyrisos: Pleiades alone, without a Wikidata unit chain
+- place/east-thrace: the chain reaches no unit of an area
+- place/eastern-mediterranean: the chain reaches no unit of an area
+- place/ecbatana: abroad, named by another record
+- place/ecdaumava: the chain reaches no unit of an area
+- place/ecobrogis: the chain reaches no unit of an area
+- place/efkere: abroad, named by another record
+- place/egma-sinkhole: the chain reaches no unit of an area
+- place/eibos: the chain reaches no unit of an area
+- place/eikote: Pleiades alone, without a Wikidata unit chain
+- place/ein-karem: abroad, named by another record
+- place/eiokome: the chain reaches no unit of an area
+- place/eirakla: the chain reaches no unit of an area
+- place/eirenaion: Pleiades alone, without a Wikidata unit chain
+- place/eirenopolis: the chain reaches no unit of an area
+- place/ekallatum: abroad, named by another record
+- place/ekdaumaua-egdava: Pleiades alone, without a Wikidata unit chain
+- place/ekrek: Pleiades alone, without a Wikidata unit chain
+- place/el-mahalla-el-kubra: abroad, named by another record
+- place/elaea: the chain reaches no unit of an area
+- place/elaeus-bithynia: the chain reaches no unit of an area
+- place/elaeus-caria: the chain reaches no unit of an area
+- place/elateia: abroad, named by another record
+- place/elbasan: abroad, named by another record
+- place/elbessos: the chain reaches no unit of an area
+- place/eleftheroupoli: abroad, named by another record
+- place/elegeia-ancient-city: the chain reaches no unit of an area
+- place/elegeia: the chain reaches no unit of an area
+- place/elegoana: Pleiades alone, without a Wikidata unit chain
+- place/eleinokapria: Pleiades alone, without a Wikidata unit chain
+- place/elekosmioi: Pleiades alone, without a Wikidata unit chain
+- place/eleutherae: the chain reaches no unit of an area
+- place/eleutheropolis: abroad, named by another record
+- place/elgos: the chain reaches no unit of an area
+- place/elimiotis: abroad, named by another record
+- place/embatum: the chain reaches no unit of an area
+- place/embolos: the chain reaches no unit of an area
+- place/emecik: Pleiades alone, without a Wikidata unit chain
+- place/emeriye: Pleiades alone, without a Wikidata unit chain
+- place/emirzeli: Pleiades alone, without a Wikidata unit chain
+- place/emoddi: the chain reaches no unit of an area
+- place/endeira: the chain reaches no unit of an area
+- place/enehil: Pleiades alone, without a Wikidata unit chain
+- place/epiphaneia-ad-euphratem: Pleiades alone, without a Wikidata unit chain
+- place/epiphania: the chain reaches no unit of an area
+- place/erbil: abroad, named by another record
+- place/ereuates: the chain reaches no unit of an area
+- place/ergene: the chain reaches no unit of an area
+- place/ergobrotis: the chain reaches no unit of an area
+- place/eribolon: the chain reaches no unit of an area
+- place/eribolum: the chain reaches no unit of an area
+- place/erines: the chain reaches no unit of an area
+- place/eriza: the chain reaches no unit of an area
+- place/erten: Pleiades alone, without a Wikidata unit chain
+- place/eruandakert: Pleiades alone, without a Wikidata unit chain
+- place/eruandashat: Pleiades alone, without a Wikidata unit chain
+- place/erythini: the chain reaches no unit of an area
+- place/eski-arabkir: Pleiades alone, without a Wikidata unit chain
+- place/eski-hisar: Pleiades alone, without a Wikidata unit chain
+- place/eski-hizan: Pleiades alone, without a Wikidata unit chain
+- place/eski-saray: Pleiades alone, without a Wikidata unit chain
+- place/eskisehir-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/esna: abroad, named by another record
+- place/esslingen-am-neckar: abroad, named by another record
+- place/etsyena: the chain reaches no unit of an area
+- place/euagina: the chain reaches no unit of an area
+- place/euaissa: the chain reaches no unit of an area
+- place/euboea: abroad, named by another record
+- place/eudocia: the chain reaches no unit of an area
+- place/eudoixata: Pleiades alone, without a Wikidata unit chain
+- place/eudokias: Pleiades alone, without a Wikidata unit chain
+- place/eukereia: Pleiades alone, without a Wikidata unit chain
+- place/eulepa: the chain reaches no unit of an area
+- place/eupatoria-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/eupatoria: the chain reaches no unit of an area
+- place/euphorbium: the chain reaches no unit of an area
+- place/euphrates: the chain reaches no unit of an area
+- place/europos: abroad, named by another record
+- place/eusene: the chain reaches no unit of an area
+- place/euspena: Pleiades alone, without a Wikidata unit chain
+- place/eutropiou: Pleiades alone, without a Wikidata unit chain
+- place/euxine: the chain reaches no unit of an area
+- place/fadana: Pleiades alone, without a Wikidata unit chain
+- place/falacrine: abroad, named by another record
+- place/faventia: abroad, named by another record
+- place/feodosiia: abroad, named by another record
+- place/ferek: Pleiades alone, without a Wikidata unit chain
+- place/ferentium: abroad, named by another record
+- place/feride-gul-tarla-fgt-excavation-sector: Pleiades alone, without a Wikidata unit chain
+- place/fertile-crescent: the chain reaches no unit of an area
+- place/fife: abroad, named by another record
+- place/filippoi: abroad, named by another record
+- place/fines: Pleiades alone, without a Wikidata unit chain
+- place/firakdin: Pleiades alone, without a Wikidata unit chain
+- place/florence: abroad, named by another record
+- place/florina: abroad, named by another record
+- place/foggia: abroad, named by another record
+- place/frankfurt: abroad, named by another record
+- place/fresno: abroad, named by another record
+- place/frigdarium: Pleiades alone, without a Wikidata unit chain
+- place/gabala: abroad, named by another record
+- place/gabii: abroad, named by another record
+- place/gadilon: the chain reaches no unit of an area
+- place/gagonda: Pleiades alone, without a Wikidata unit chain
+- place/galatia: the chain reaches no unit of an area
+- place/galea: Pleiades alone, without a Wikidata unit chain
+- place/galilee: abroad, named by another record
+- place/gallipoli: the chain reaches no unit of an area
+- place/gamzigrad: abroad, named by another record
+- place/ganaba: Pleiades alone, without a Wikidata unit chain
+- place/gangra: the chain reaches no unit of an area
+- place/ganja: abroad, named by another record
+- place/garios: Pleiades alone, without a Wikidata unit chain
+- place/garsaura: the chain reaches no unit of an area
+- place/garzoubanthon: the chain reaches no unit of an area
+- place/gaul: abroad, named by another record
+- place/gauraina: Pleiades alone, without a Wikidata unit chain
+- place/gaza-city: abroad, named by another record
+- place/gaziura: the chain reaches no unit of an area
+- place/gebeler: Pleiades alone, without a Wikidata unit chain
+- place/gelinkaya: Pleiades alone, without a Wikidata unit chain
+- place/gelsenkirchen: abroad, named by another record
+- place/genetes: the chain reaches no unit of an area
+- place/geneva: abroad, named by another record
+- place/genoa: abroad, named by another record
+- place/georgia: Pleiades alone, without a Wikidata unit chain
+- place/gephyra: Pleiades alone, without a Wikidata unit chain
+- place/geragathe: the chain reaches no unit of an area
+- place/gerbedisso: Pleiades alone, without a Wikidata unit chain
+- place/gerbekse: Pleiades alone, without a Wikidata unit chain
+- place/germa-ancient-city: the chain reaches no unit of an area
+- place/germania: abroad, named by another record
+- place/germanicopolis-ancient-city: the chain reaches no unit of an area
+- place/gerriadai: the chain reaches no unit of an area
+- place/gevele: Pleiades alone, without a Wikidata unit chain
+- place/ghouta: abroad, named by another record
+- place/giannitsa: abroad, named by another record
+- place/gimry: abroad, named by another record
+- place/girmec: Pleiades alone, without a Wikidata unit chain
+- place/gizenenica-chaszanenica: Pleiades alone, without a Wikidata unit chain
+- place/gjakova: abroad, named by another record
+- place/goeleon: Pleiades alone, without a Wikidata unit chain
+- place/gokceagac: Pleiades alone, without a Wikidata unit chain
+- place/gokcesu-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/gokkaya: Pleiades alone, without a Wikidata unit chain
+- place/golcuk-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/golcuk-kale: Pleiades alone, without a Wikidata unit chain
+- place/goloren: Pleiades alone, without a Wikidata unit chain
+- place/gomon: Pleiades alone, without a Wikidata unit chain
+- place/gonnus: abroad, named by another record
+- place/gorbeus: the chain reaches no unit of an area
+- place/gordus: the chain reaches no unit of an area
+- place/gorle: Pleiades alone, without a Wikidata unit chain
+- place/gornja-dobrinja: abroad, named by another record
+- place/gortyn: abroad, named by another record
+- place/gourter: abroad, named by another record
+- place/gozalena: the chain reaches no unit of an area
+- place/great-zab: the chain reaches no unit of an area
+- place/greater-iran: the chain reaches no unit of an area
+- place/grevena: abroad, named by another record
+- place/grimenothyrae: the chain reaches no unit of an area
+- place/griva: abroad, named by another record
+- place/gucuk: Pleiades alone, without a Wikidata unit chain
+- place/gudauta: abroad, named by another record
+- place/guganis: Pleiades alone, without a Wikidata unit chain
+- place/gugark: abroad, named by another record
+- place/gugercinlik: Pleiades alone, without a Wikidata unit chain
+- place/gulf-of-antalya: the chain reaches no unit of an area
+- place/gulf-of-kusadasi: the chain reaches no unit of an area
+- place/gulf-of-mersin: the chain reaches no unit of an area
+- place/gulsehri: the chain reaches no unit of an area
+- place/guluc-cayi: the chain reaches no unit of an area
+- place/gundusa: Pleiades alone, without a Wikidata unit chain
+- place/guzelce-kale: Pleiades alone, without a Wikidata unit chain
+- place/guzelhisar: Pleiades alone, without a Wikidata unit chain
+- place/gyges-tumulus: Pleiades alone, without a Wikidata unit chain
+- place/gymnias-daranissa-datamisa: Pleiades alone, without a Wikidata unit chain
+- place/gyumri: abroad, named by another record
+- place/h-ormoita: Pleiades alone, without a Wikidata unit chain
+- place/haarlem: abroad, named by another record
+- place/habibusagi-izoli: Pleiades alone, without a Wikidata unit chain
+- place/hacibayramlar: Pleiades alone, without a Wikidata unit chain
+- place/hadath: the chain reaches no unit of an area
+- place/hadrianoi: the chain reaches no unit of an area
+- place/hadrianopolis: abroad, named by another record
+- place/hadrianotherae: the chain reaches no unit of an area
+- place/hadrianoutherai: the chain reaches no unit of an area
+- place/hadrumetum: abroad, named by another record
+- place/hah: Pleiades alone, without a Wikidata unit chain
+- place/halokome: Pleiades alone, without a Wikidata unit chain
+- place/halone-settlement: Pleiades alone, without a Wikidata unit chain
+- place/hama: abroad, named by another record
+- place/hamamkarahisar-hoyugu: Pleiades alone, without a Wikidata unit chain
+- place/hamamozu-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/hamaxitus-ancient-city: the chain reaches no unit of an area
+- place/hamburg: abroad, named by another record
+- place/hamm: abroad, named by another record
+- place/hariza-chasira: Pleiades alone, without a Wikidata unit chain
+- place/harpasa: the chain reaches no unit of an area
+- place/harran-ancient-city: the chain reaches no unit of an area
+- place/harran: the chain reaches no unit of an area
+- place/hasanlar: Pleiades alone, without a Wikidata unit chain
+- place/hastek-kale: Pleiades alone, without a Wikidata unit chain
+- place/hastira: the chain reaches no unit of an area
+- place/hatti: the chain reaches no unit of an area
+- place/hayiroglu: the chain reaches no unit of an area
+- place/hayitli: Pleiades alone, without a Wikidata unit chain
+- place/haykasen: the chain reaches no unit of an area
+- place/haza-hassis: Pleiades alone, without a Wikidata unit chain
+- place/hazine-piri-kapisi: Pleiades alone, without a Wikidata unit chain
+- place/hazzi: the chain reaches no unit of an area
+- place/hebdomon: Pleiades alone, without a Wikidata unit chain
+- place/heilbronn: abroad, named by another record
+- place/hejaz: abroad, named by another record
+- place/hellenopolis: the chain reaches no unit of an area
+- place/helos: the chain reaches no unit of an area
+- place/hemalissoi: Pleiades alone, without a Wikidata unit chain
+- place/henaton: the chain reaches no unit of an area
+- place/henley-on-thames: abroad, named by another record
+- place/heptaporus: the chain reaches no unit of an area
+- place/heraclea-lydia: the chain reaches no unit of an area
+- place/heracleium-ancient-city: the chain reaches no unit of an area
+- place/heracleium-q65070137: the chain reaches no unit of an area
+- place/heracleium: the chain reaches no unit of an area
+- place/heracome: Pleiades alone, without a Wikidata unit chain
+- place/heraion-hiereia: Pleiades alone, without a Wikidata unit chain
+- place/herakleia: Pleiades alone, without a Wikidata unit chain
+- place/herakleopolis-magna: abroad, named by another record
+- place/heraklion: abroad, named by another record
+- place/herat: abroad, named by another record
+- place/herceg-novi: abroad, named by another record
+- place/hermoton: the chain reaches no unit of an area
+- place/herne: abroad, named by another record
+- place/herpha: the chain reaches no unit of an area
+- place/hezil-suyu: the chain reaches no unit of an area
+- place/hiaspis: Pleiades alone, without a Wikidata unit chain
+- place/hierakome-hierokaisareia: Pleiades alone, without a Wikidata unit chain
+- place/hierakome: Pleiades alone, without a Wikidata unit chain
+- place/hieria: the chain reaches no unit of an area
+- place/hierion: the chain reaches no unit of an area
+- place/hierocaesarea: the chain reaches no unit of an area
+- place/hieron-caria: the chain reaches no unit of an area
+- place/hieron-oros: the chain reaches no unit of an area
+- place/hieronpotamon: Pleiades alone, without a Wikidata unit chain
+- place/hieropolis-de-cilicie: the chain reaches no unit of an area
+- place/hieropolis: the chain reaches no unit of an area
+- place/hieropotamon: the chain reaches no unit of an area
+- place/high-wycombe: abroad, named by another record
+- place/himeros: Pleiades alone, without a Wikidata unit chain
+- place/hippucome: the chain reaches no unit of an area
+- place/hira: abroad, named by another record
+- place/hisar-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/hisar: the chain reaches no unit of an area
+- place/hisarlikaya: Pleiades alone, without a Wikidata unit chain
+- place/hodioupolis: the chain reaches no unit of an area
+- place/holmi-ancient-city: the chain reaches no unit of an area
+- place/holmi: the chain reaches no unit of an area
+- place/homadena: the chain reaches no unit of an area
+- place/homana: the chain reaches no unit of an area
+- place/homs: abroad, named by another record
+- place/honi: the chain reaches no unit of an area
+- place/horma: Pleiades alone, without a Wikidata unit chain
+- place/horoztepe-bronze-age-settlement-and-necropolis: Pleiades alone, without a Wikidata unit chain
+- place/horoztepe: Pleiades alone, without a Wikidata unit chain
+- place/horren-lorne: Pleiades alone, without a Wikidata unit chain
+- place/houston: abroad, named by another record
+- place/huseinig: abroad, named by another record
+- place/husukani: Pleiades alone, without a Wikidata unit chain
+- place/hvalstad: abroad, named by another record
+- place/hyde: the chain reaches no unit of an area
+- place/hydrela: the chain reaches no unit of an area
+- place/hyllus: the chain reaches no unit of an area
+- place/hymessos: the chain reaches no unit of an area
+- place/hypius: the chain reaches no unit of an area
+- place/hyrcanis: the chain reaches no unit of an area
+- place/hyssa: Pleiades alone, without a Wikidata unit chain
+- place/hyssus: the chain reaches no unit of an area
+- place/iasi: abroad, named by another record
+- place/iasonion: the chain reaches no unit of an area
+- place/iberian-gates: the chain reaches no unit of an area
+- place/ibora: abroad, named by another record
+- place/idriphthon: Pleiades alone, without a Wikidata unit chain
+- place/ijzim: abroad, named by another record
+- place/ikotarion: Pleiades alone, without a Wikidata unit chain
+- place/ilbarut: Pleiades alone, without a Wikidata unit chain
+- place/ilgaz-mountains: the chain reaches no unit of an area
+- place/ilica-ayas-cemetery: Pleiades alone, without a Wikidata unit chain
+- place/ilieon-kome: the chain reaches no unit of an area
+- place/ilipinar-tumulus: Pleiades alone, without a Wikidata unit chain
+- place/ilium: the chain reaches no unit of an area
+- place/illyria: abroad, named by another record
+- place/ilyas: Pleiades alone, without a Wikidata unit chain
+- place/imbrioga: Pleiades alone, without a Wikidata unit chain
+- place/imma: Pleiades alone, without a Wikidata unit chain
+- place/imola: abroad, named by another record
+- place/in-medio-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/in-medio: Pleiades alone, without a Wikidata unit chain
+- place/inab: abroad, named by another record
+- place/indian-subcontinent: abroad, named by another record
+- place/indua: Pleiades alone, without a Wikidata unit chain
+- place/insula-104-at-hierapolis: Pleiades alone, without a Wikidata unit chain
+- place/ioannina-island: abroad, named by another record
+- place/ioannina: abroad, named by another record
+- place/iolla: the chain reaches no unit of an area
+- place/ionia: the chain reaches no unit of an area
+- place/ios: abroad, named by another record
+- place/ioudda: the chain reaches no unit of an area
+- place/iouliopolis: Pleiades alone, without a Wikidata unit chain
+- place/ioustiniane: Pleiades alone, without a Wikidata unit chain
+- place/irbid: abroad, named by another record
+- place/irenopolis: abroad, named by another record
+- place/isaura-nova-leontopolis: Pleiades alone, without a Wikidata unit chain
+- place/isaura-palaea: the chain reaches no unit of an area
+- place/isaura-vetus-isauropolis: Pleiades alone, without a Wikidata unit chain
+- place/ischopolis: the chain reaches no unit of an area
+- place/isfahan: abroad, named by another record
+- place/ishbiliya: abroad, named by another record
+- place/isinda-ancient-city: the chain reaches no unit of an area
+- place/isindus: the chain reaches no unit of an area
+- place/ision: Pleiades alone, without a Wikidata unit chain
+- place/iskome: the chain reaches no unit of an area
+- place/israel: abroad, named by another record
+- place/issus: the chain reaches no unit of an area
+- place/istria: abroad, named by another record
+- place/istunda: Pleiades alone, without a Wikidata unit chain
+- place/isumbo-patansana-zombis: Pleiades alone, without a Wikidata unit chain
+- place/italica: abroad, named by another record
+- place/jaffa: abroad, named by another record
+- place/jand: abroad, named by another record
+- place/janjevo: abroad, named by another record
+- place/jeddah: abroad, named by another record
+- place/jerash: abroad, named by another record
+- place/jerusalem: abroad, named by another record
+- place/juliosebaste: the chain reaches no unit of an area
+- place/kaballa: Pleiades alone, without a Wikidata unit chain
+- place/kackar-mountains: the chain leads to more than one area
+- place/kadembas-katepants: Pleiades alone, without a Wikidata unit chain
+- place/kadhimiya: abroad, named by another record
+- place/kadoi: the chain reaches no unit of an area
+- place/kadyie: the chain reaches no unit of an area
+- place/kagithane-creek: the chain reaches no unit of an area
+- place/kagyetteia: Pleiades alone, without a Wikidata unit chain
+- place/kahlenberg: abroad, named by another record
+- place/kaine-parembole: Pleiades alone, without a Wikidata unit chain
+- place/kainon-chorion: the chain reaches no unit of an area
+- place/kaisaran-rock-relief: Pleiades alone, without a Wikidata unit chain
+- place/kaklouma: Pleiades alone, without a Wikidata unit chain
+- place/kalaki: abroad, named by another record
+- place/kalamos: the chain reaches no unit of an area
+- place/kalasyrta: the chain reaches no unit of an area
+- place/kalatepe: Pleiades alone, without a Wikidata unit chain
+- place/kale-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/kalekapi: Pleiades alone, without a Wikidata unit chain
+- place/kallatebos: the chain reaches no unit of an area
+- place/kallikolone: the chain reaches no unit of an area
+- place/kallipolis-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/kallipolis: Pleiades alone, without a Wikidata unit chain
+- place/kalos-agros: the chain reaches no unit of an area
+- place/kalpe: Pleiades alone, without a Wikidata unit chain
+- place/kalymnos: abroad, named by another record
+- place/kalytos: the chain reaches no unit of an area
+- place/kamai: Pleiades alone, without a Wikidata unit chain
+- place/kamoulianai-iustinianoupolis-nova: Pleiades alone, without a Wikidata unit chain
+- place/kanc: Pleiades alone, without a Wikidata unit chain
+- place/kandamis: Pleiades alone, without a Wikidata unit chain
+- place/kandara: Pleiades alone, without a Wikidata unit chain
+- place/kanna: the chain reaches no unit of an area
+- place/kanopos: Pleiades alone, without a Wikidata unit chain
+- place/kantariz-kalesi: Pleiades alone, without a Wikidata unit chain
+- place/kanytelis: Pleiades alone, without a Wikidata unit chain
+- place/kapikaya: Pleiades alone, without a Wikidata unit chain
+- place/kapisre-river: the chain reaches no unit of an area
+- place/kar-tukulti-ninurta: abroad, named by another record
+- place/kara-kavak: Pleiades alone, without a Wikidata unit chain
+- place/karaburun: Pleiades alone, without a Wikidata unit chain
+- place/karadag-mountain: the chain reaches no unit of an area
+- place/karakoyunlu-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/karakurthamami: Pleiades alone, without a Wikidata unit chain
+- place/karakuyu: Pleiades alone, without a Wikidata unit chain
+- place/karatay: the chain reaches no unit of an area
+- place/karayilan: Pleiades alone, without a Wikidata unit chain
+- place/karbala-ancient-city: the chain reaches no unit of an area
+- place/karbala: abroad, named by another record
+- place/karbasyanda: the chain reaches no unit of an area
+- place/karena: Pleiades alone, without a Wikidata unit chain
+- place/karkabo: the chain reaches no unit of an area
+- place/karmena: Pleiades alone, without a Wikidata unit chain
+- place/karnalis: Pleiades alone, without a Wikidata unit chain
+- place/karpathos: abroad, named by another record
+- place/karyes: abroad, named by another record
+- place/karza: the chain reaches no unit of an area
+- place/kasai: the chain reaches no unit of an area
+- place/kasos: abroad, named by another record
+- place/kasossos: the chain reaches no unit of an area
+- place/kassel: abroad, named by another record
+- place/kastabara: the chain reaches no unit of an area
+- place/kastoria: abroad, named by another record
+- place/katapa: the chain reaches no unit of an area
+- place/kavacik-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/kavadarci: abroad, named by another record
+- place/kavakli-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/kavaklidere-quarter: the chain reaches no unit of an area
+- place/kavala: abroad, named by another record
+- place/kayapinar: the chain reaches no unit of an area
+- place/kayser-kale: Pleiades alone, without a Wikidata unit chain
+- place/kaystros: the chain reaches no unit of an area
+- place/kaystrou-pedion: the chain reaches no unit of an area
+- place/kazanci-gacko: abroad, named by another record
+- place/kebili-formerly-babil: Pleiades alone, without a Wikidata unit chain
+- place/keissia: the chain reaches no unit of an area
+- place/kelesa: the chain reaches no unit of an area
+- place/kemerhisar: the chain reaches no unit of an area
+- place/kendema: the chain reaches no unit of an area
+- place/kepez-kalesi: Pleiades alone, without a Wikidata unit chain
+- place/kepos: the chain reaches no unit of an area
+- place/kerar-kale: Pleiades alone, without a Wikidata unit chain
+- place/kerasous: Pleiades alone, without a Wikidata unit chain
+- place/kerefto: Pleiades alone, without a Wikidata unit chain
+- place/kerpic: Pleiades alone, without a Wikidata unit chain
+- place/kesmez: Pleiades alone, without a Wikidata unit chain
+- place/kezmarok: abroad, named by another record
+- place/khabur-river: abroad, named by another record
+- place/khabur: the chain reaches no unit of an area
+- place/khakh: Pleiades alone, without a Wikidata unit chain
+- place/kharga-oasis: abroad, named by another record
+- place/khartoum: abroad, named by another record
+- place/khashshum: the chain reaches no unit of an area
+- place/khliara: the chain reaches no unit of an area
+- place/khorasan: abroad, named by another record
+- place/khwarazm: abroad, named by another record
+- place/kiakis: Pleiades alone, without a Wikidata unit chain
+- place/kibyra-mikra: Pleiades alone, without a Wikidata unit chain
+- place/kicevo: abroad, named by another record
+- place/kidrama: Pleiades alone, without a Wikidata unit chain
+- place/kidyessos: Pleiades alone, without a Wikidata unit chain
+- place/kikonion: Pleiades alone, without a Wikidata unit chain
+- place/kilaraza: the chain reaches no unit of an area
+- place/kilkis: abroad, named by another record
+- place/kimista: the chain reaches no unit of an area
+- place/kimolos: abroad, named by another record
+- place/kindyria: the chain reaches no unit of an area
+- place/kinna: Pleiades alone, without a Wikidata unit chain
+- place/kiphisos: the chain reaches no unit of an area
+- place/kirkkuyu: Pleiades alone, without a Wikidata unit chain
+- place/kirkliston: abroad, named by another record
+- place/kirkota: the chain reaches no unit of an area
+- place/kirktepeler: Pleiades alone, without a Wikidata unit chain
+- place/kirkuk: abroad, named by another record
+- place/kirtepe: Pleiades alone, without a Wikidata unit chain
+- place/kiryat-bialik: abroad, named by another record
+- place/kiskilussa: the chain reaches no unit of an area
+- place/kisuatni: Pleiades alone, without a Wikidata unit chain
+- place/kitanaura: Pleiades alone, without a Wikidata unit chain
+- place/kitharizon: Pleiades alone, without a Wikidata unit chain
+- place/kiz-kalesi: Pleiades alone, without a Wikidata unit chain
+- place/kizari: Pleiades alone, without a Wikidata unit chain
+- place/kizil-sehir: Pleiades alone, without a Wikidata unit chain
+- place/kizilay-cankaya: the chain reaches no unit of an area
+- place/kizilbel: Pleiades alone, without a Wikidata unit chain
+- place/kizilirmak-river: the chain reaches no unit of an area
+- place/kizilkaya-mountain: the chain reaches no unit of an area
+- place/kizilkoy: Pleiades alone, without a Wikidata unit chain
+- place/kizoglan-kalesi: Pleiades alone, without a Wikidata unit chain
+- place/kizoura: the chain reaches no unit of an area
+- place/kleimaka: the chain reaches no unit of an area
+- place/kleros-politike: the chain reaches no unit of an area
+- place/klossama: Pleiades alone, without a Wikidata unit chain
+- place/kobara: the chain reaches no unit of an area
+- place/kobedyle: Pleiades alone, without a Wikidata unit chain
+- place/kobuleti: abroad, named by another record
+- place/kocaeli-peninsula: the chain reaches no unit of an area
+- place/koddinou-petra: the chain reaches no unit of an area
+- place/kodopa: the chain reaches no unit of an area
+- place/kodroula: the chain reaches no unit of an area
+- place/koeros-mountain: Pleiades alone, without a Wikidata unit chain
+- place/koila: the chain reaches no unit of an area
+- place/koliorga: the chain reaches no unit of an area
+- place/kollyba: the chain reaches no unit of an area
+- place/koloneia: abroad, named by another record
+- place/komotini: abroad, named by another record
+- place/kongoustos-congussus: Pleiades alone, without a Wikidata unit chain
+- place/konigsberg: abroad, named by another record
+- place/konkarztiakon: Pleiades alone, without a Wikidata unit chain
+- place/koraia: the chain reaches no unit of an area
+- place/korakoe-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/korakoe: the chain reaches no unit of an area
+- place/korama-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/korama: the chain reaches no unit of an area
+- place/korasion-kalon-korakesion: Pleiades alone, without a Wikidata unit chain
+- place/korde: Pleiades alone, without a Wikidata unit chain
+- place/koresa: Pleiades alone, without a Wikidata unit chain
+- place/korma: the chain reaches no unit of an area
+- place/kormasa: the chain reaches no unit of an area
+- place/korne: Pleiades alone, without a Wikidata unit chain
+- place/kornokipos: abroad, named by another record
+- place/koroglu-mountains: the chain reaches no unit of an area
+- place/korom: the chain reaches no unit of an area
+- place/korpinik-huyuk: Pleiades alone, without a Wikidata unit chain
+- place/korra-corvilu: Pleiades alone, without a Wikidata unit chain
+- place/korzut-arapzengi-kalesi: Pleiades alone, without a Wikidata unit chain
+- place/kos: abroad, named by another record
+- place/kosilaos: the chain reaches no unit of an area
+- place/kotenna: Pleiades alone, without a Wikidata unit chain
+- place/kotrada: the chain reaches no unit of an area
+- place/kotukale: Pleiades alone, without a Wikidata unit chain
+- place/kouara: the chain reaches no unit of an area
+- place/kovanlik-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/krentios: Pleiades alone, without a Wikidata unit chain
+- place/kressa-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/krollenoi: Pleiades alone, without a Wikidata unit chain
+- place/kryassos: the chain reaches no unit of an area
+- place/kufa: abroad, named by another record
+- place/kufi-river: the chain reaches no unit of an area
+- place/kulek-dag: Pleiades alone, without a Wikidata unit chain
+- place/kululu-kalesi: Pleiades alone, without a Wikidata unit chain
+- place/kumtepe-troad: Pleiades alone, without a Wikidata unit chain
+- place/kunduz: abroad, named by another record
+- place/kurdistan: the chain reaches no unit of an area
+- place/kurekdere: the chain reaches no unit of an area
+- place/kursun-kalesi: Pleiades alone, without a Wikidata unit chain
+- place/kurtoglu: Pleiades alone, without a Wikidata unit chain
+- place/kussara: the chain reaches no unit of an area
+- place/kutaisi: abroad, named by another record
+- place/kuwana: abroad, named by another record
+- place/kuyruklu-kale: Pleiades alone, without a Wikidata unit chain
+- place/kuzyanovo: abroad, named by another record
+- place/kyiv: abroad, named by another record
+- place/kyllene: the chain reaches no unit of an area
+- place/kymaria: Pleiades alone, without a Wikidata unit chain
+- place/kymnissa: the chain reaches no unit of an area
+- place/kynosarion: the chain reaches no unit of an area
+- place/kyparodes: the chain reaches no unit of an area
+- place/kyptasia: Pleiades alone, without a Wikidata unit chain
+- place/kyrenia: abroad, named by another record
+- place/kytonion-kertonos: Pleiades alone, without a Wikidata unit chain
+- place/laconia: abroad, named by another record
+- place/lacotena: Pleiades alone, without a Wikidata unit chain
+- place/ladik-ancient-city: the chain reaches no unit of an area
+- place/lagania: the chain reaches no unit of an area
+- place/lagbe: the chain reaches no unit of an area
+- place/lageina: the chain reaches no unit of an area
+- place/lagkadia: abroad, named by another record
+- place/lahore: abroad, named by another record
+- place/lake-aksehir: the chain leads to more than one area
+- place/lake-beysehir: the chain leads to more than one area
+- place/lake-eymir: the chain reaches no unit of an area
+- place/lake-karakiz: the chain reaches no unit of an area
+- place/lamatorma: the chain reaches no unit of an area
+- place/lamotis: the chain reaches no unit of an area
+- place/lamounia: Pleiades alone, without a Wikidata unit chain
+- place/lamyana-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/lankena: the chain reaches no unit of an area
+- place/lanuvium: abroad, named by another record
+- place/laodicea: abroad, named by another record
+- place/laranda: the chain reaches no unit of an area
+- place/larisa-ancient-city: the chain reaches no unit of an area
+- place/larisa-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/larisa-in-syria: abroad, named by another record
+- place/larisa: the chain reaches no unit of an area
+- place/larissa: abroad, named by another record
+- place/laroumada: the chain reaches no unit of an area
+- place/larymna: the chain reaches no unit of an area
+- place/lasnedda: the chain reaches no unit of an area
+- place/lato: abroad, named by another record
+- place/lausanne: abroad, named by another record
+- place/lauzadeai: Pleiades alone, without a Wikidata unit chain
+- place/lawazantiya: the chain reaches no unit of an area
+- place/lefka: abroad, named by another record
+- place/lefkada: abroad, named by another record
+- place/legeita: the chain reaches no unit of an area
+- place/legna: Pleiades alone, without a Wikidata unit chain
+- place/lemnos: abroad, named by another record
+- place/leptis-magna: abroad, named by another record
+- place/leptoia: the chain reaches no unit of an area
+- place/leros: abroad, named by another record
+- place/lesbos: abroad, named by another record
+- place/leskovik: abroad, named by another record
+- place/leuconia: the chain reaches no unit of an area
+- place/leucophrys: the chain reaches no unit of an area
+- place/leugaisa-lagalasso: Pleiades alone, without a Wikidata unit chain
+- place/levant: abroad, named by another record
+- place/levantine-sea: the chain reaches no unit of an area
+- place/lezhe: abroad, named by another record
+- place/libum: the chain reaches no unit of an area
+- place/libyssa: the chain reaches no unit of an area
+- place/lijevce: abroad, named by another record
+- place/limantepe: Pleiades alone, without a Wikidata unit chain
+- place/limassol: abroad, named by another record
+- place/limnae-ancient-city: the chain reaches no unit of an area
+- place/limnae-q85776685: the chain reaches no unit of an area
+- place/limnai: Pleiades alone, without a Wikidata unit chain
+- place/limne: the chain reaches no unit of an area
+- place/limni: abroad, named by another record
+- place/limoges: abroad, named by another record
+- place/linz: abroad, named by another record
+- place/lipari: abroad, named by another record
+- place/lobolda: the chain reaches no unit of an area
+- place/lod: abroad, named by another record
+- place/london: abroad, named by another record
+- place/longini-fossatum-bourgousnoes: Pleiades alone, without a Wikidata unit chain
+- place/los-angeles: abroad, named by another record
+- place/lower-egypt: abroad, named by another record
+- place/lower-mesopotamia: abroad, named by another record
+- place/luanda: abroad, named by another record
+- place/lubya: abroad, named by another record
+- place/lucania: abroad, named by another record
+- place/lusanda: Pleiades alone, without a Wikidata unit chain
+- place/lycaonia: the chain reaches no unit of an area
+- place/lycastus-pontus: the chain reaches no unit of an area
+- place/lycia: the chain reaches no unit of an area
+- place/lycian-sea: the chain reaches no unit of an area
+- place/lycopolis: abroad, named by another record
+- place/lyendos: Pleiades alone, without a Wikidata unit chain
+- place/lyrnai-ancient-city: the chain reaches no unit of an area
+- place/lyrnai: the chain reaches no unit of an area
+- place/lysias-phrygia: the chain reaches no unit of an area
+- place/maarrat-numan: abroad, named by another record
+- place/mac-h-arta-tiberioupolis-monokarton: Pleiades alone, without a Wikidata unit chain
+- place/macedonia: abroad, named by another record
+- place/madamprum: the chain reaches no unit of an area
+- place/madamyssos: the chain reaches no unit of an area
+- place/maden-village: abroad, named by another record
+- place/madnasa: the chain reaches no unit of an area
+- place/madra-mountains: the chain leads to more than one area
+- place/madur: the chain reaches no unit of an area
+- place/madytos: the chain reaches no unit of an area
+- place/magabula: the chain reaches no unit of an area
+- place/maghagha: abroad, named by another record
+- place/mahmoudiyah: abroad, named by another record
+- place/mahya-dagi: the chain reaches no unit of an area
+- place/maiboza: the chain reaches no unit of an area
+- place/mainz: abroad, named by another record
+- place/maionia-in-lydia: the chain reaches no unit of an area
+- place/makhachkala: abroad, named by another record
+- place/makronisos: abroad, named by another record
+- place/malakopea: Pleiades alone, without a Wikidata unit chain
+- place/malandara: Pleiades alone, without a Wikidata unit chain
+- place/malandasa: the chain reaches no unit of an area
+- place/malgasa: Pleiades alone, without a Wikidata unit chain
+- place/mallawi: abroad, named by another record
+- place/mallorca: abroad, named by another record
+- place/malmo: abroad, named by another record
+- place/malta: abroad, named by another record
+- place/malyan: Pleiades alone, without a Wikidata unit chain
+- place/mambouta-mambrathon: Pleiades alone, without a Wikidata unit chain
+- place/mambre: Pleiades alone, without a Wikidata unit chain
+- place/mampsoukrenai: the chain reaches no unit of an area
+- place/mandane: the chain reaches no unit of an area
+- place/mandris: Pleiades alone, without a Wikidata unit chain
+- place/manegordo: Pleiades alone, without a Wikidata unit chain
+- place/mannheim: abroad, named by another record
+- place/mantalos: Pleiades alone, without a Wikidata unit chain
+- place/mantineion: the chain reaches no unit of an area
+- place/mar-abay: Pleiades alone, without a Wikidata unit chain
+- place/marathesion: Pleiades alone, without a Wikidata unit chain
+- place/marathon: abroad, named by another record
+- place/marcianopolis: abroad, named by another record
+- place/maritsa: the chain reaches no unit of an area
+- place/marj-rahit: abroad, named by another record
+- place/marlakkou-kome: Pleiades alone, without a Wikidata unit chain
+- place/maroga-sarromaena: Pleiades alone, without a Wikidata unit chain
+- place/maroneia: abroad, named by another record
+- place/marsica: abroad, named by another record
+- place/martinci: abroad, named by another record
+- place/martyropolis: the chain reaches no unit of an area
+- place/masion: Pleiades alone, without a Wikidata unit chain
+- place/mataza: Pleiades alone, without a Wikidata unit chain
+- place/matuasco: Pleiades alone, without a Wikidata unit chain
+- place/matzaron: Pleiades alone, without a Wikidata unit chain
+- place/maykop: abroad, named by another record
+- place/mazaka: Pleiades alone, without a Wikidata unit chain
+- place/mecca: abroad, named by another record
+- place/medina: abroad, named by another record
+- place/mediolanum: abroad, named by another record
+- place/mediterranean-sea: the chain reaches no unit of an area
+- place/medoci-n-a: Pleiades alone, without a Wikidata unit chain
+- place/megaloi-theoi-sanctuary-imbros: Pleiades alone, without a Wikidata unit chain
+- place/megalossos-dagalasso: Pleiades alone, without a Wikidata unit chain
+- place/meiacarire: the chain reaches no unit of an area
+- place/meiros-megale: the chain reaches no unit of an area
+- place/meiros: the chain reaches no unit of an area
+- place/mela-bithynia: the chain reaches no unit of an area
+- place/meleagrou-charax: the chain reaches no unit of an area
+- place/meleagrum: Pleiades alone, without a Wikidata unit chain
+- place/meli: the chain reaches no unit of an area
+- place/melia: the chain reaches no unit of an area
+- place/melisse: the chain reaches no unit of an area
+- place/meloe: Pleiades alone, without a Wikidata unit chain
+- place/meloukome-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/memnonos-kome: Pleiades alone, without a Wikidata unit chain
+- place/men-askaenos-t: Pleiades alone, without a Wikidata unit chain
+- place/men-karou-t: Pleiades alone, without a Wikidata unit chain
+- place/meroe: Pleiades alone, without a Wikidata unit chain
+- place/mert-river: the chain reaches no unit of an area
+- place/mertikerton: Pleiades alone, without a Wikidata unit chain
+- place/merv: abroad, named by another record
+- place/mesembria: abroad, named by another record
+- place/mesoa: abroad, named by another record
+- place/mesopotamia: abroad, named by another record
+- place/mesorome: Pleiades alone, without a Wikidata unit chain
+- place/mesrutiyet: the chain reaches no unit of an area
+- place/messina: abroad, named by another record
+- place/metaon: the chain reaches no unit of an area
+- place/meter-apo-speleou-t: Pleiades alone, without a Wikidata unit chain
+- place/meter-phileis-t: Pleiades alone, without a Wikidata unit chain
+- place/meter-theon-t: Pleiades alone, without a Wikidata unit chain
+- place/metita: Pleiades alone, without a Wikidata unit chain
+- place/metropolis-q133501598: the chain reaches no unit of an area
+- place/metsopay-vank: Pleiades alone, without a Wikidata unit chain
+- place/meydancik: Pleiades alone, without a Wikidata unit chain
+- place/miasena: Pleiades alone, without a Wikidata unit chain
+- place/midaeium: the chain reaches no unit of an area
+- place/middle-east: the chain reaches no unit of an area
+- place/miletouteichos: the chain reaches no unit of an area
+- place/miletus-ancient-city: the chain reaches no unit of an area
+- place/milia: Pleiades alone, without a Wikidata unit chain
+- place/milos: abroad, named by another record
+- place/milyas: the chain reaches no unit of an area
+- place/mindon: Pleiades alone, without a Wikidata unit chain
+- place/minya: abroad, named by another record
+- place/mirones: Pleiades alone, without a Wikidata unit chain
+- place/misnya: Pleiades alone, without a Wikidata unit chain
+- place/misthi-cappadocia: the chain reaches no unit of an area
+- place/mithymna: abroad, named by another record
+- place/mitteltaurus: Pleiades alone, without a Wikidata unit chain
+- place/mittleres-sakarya-tal-t: Pleiades alone, without a Wikidata unit chain
+- place/moatra: the chain reaches no unit of an area
+- place/modiin-maccabim-reut: abroad, named by another record
+- place/moesia: abroad, named by another record
+- place/mogontiacum: abroad, named by another record
+- place/mokolda: Pleiades alone, without a Wikidata unit chain
+- place/molchia: Pleiades alone, without a Wikidata unit chain
+- place/molista: abroad, named by another record
+- place/molyndeia: the chain reaches no unit of an area
+- place/momasson: Pleiades alone, without a Wikidata unit chain
+- place/monemvasia: abroad, named by another record
+- place/mopti: abroad, named by another record
+- place/morea: abroad, named by another record
+- place/morimene: the chain reaches no unit of an area
+- place/mormonda: the chain reaches no unit of an area
+- place/moron-hydor: the chain reaches no unit of an area
+- place/morthoula: Pleiades alone, without a Wikidata unit chain
+- place/morzapena: the chain reaches no unit of an area
+- place/moschakome: Pleiades alone, without a Wikidata unit chain
+- place/moscow: abroad, named by another record
+- place/mossyna: Pleiades alone, without a Wikidata unit chain
+- place/mostar: abroad, named by another record
+- place/mostene: the chain reaches no unit of an area
+- place/mosul: abroad, named by another record
+- place/motaleia: Pleiades alone, without a Wikidata unit chain
+- place/motella-metelloupolis: Pleiades alone, without a Wikidata unit chain
+- place/moukaporis: the chain reaches no unit of an area
+- place/mount-arafat: abroad, named by another record
+- place/mount-cragus: the chain reaches no unit of an area
+- place/mount-honaz: the chain reaches no unit of an area
+- place/mount-ida-mountain: the chain reaches no unit of an area
+- place/mount-omurga: the chain reaches no unit of an area
+- place/mount-sinai: abroad, named by another record
+- place/mourisa: the chain reaches no unit of an area
+- place/mournies: abroad, named by another record
+- place/moutalaske-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/moutalaske: the chain reaches no unit of an area
+- place/munich: abroad, named by another record
+- place/munzur-daglari: Pleiades alone, without a Wikidata unit chain
+- place/murat-hoyuk: Pleiades alone, without a Wikidata unit chain
+- place/murat-river: the chain reaches no unit of an area
+- place/murat-tepe: Pleiades alone, without a Wikidata unit chain
+- place/musha: abroad, named by another record
+- place/mustafakemalpasa-river: the chain reaches no unit of an area
+- place/myangla: Pleiades alone, without a Wikidata unit chain
+- place/mycale-strait: the chain reaches no unit of an area
+- place/mygdum: the chain reaches no unit of an area
+- place/myricus: the chain reaches no unit of an area
+- place/myrikion-therma: Pleiades alone, without a Wikidata unit chain
+- place/myrina: abroad, named by another record
+- place/mysia: the chain reaches no unit of an area
+- place/mysomakedones: the chain reaches no unit of an area
+- place/mytilene: abroad, named by another record
+- place/mytilini-strait: the chain reaches no unit of an area
+- place/myus-ancient-city: the chain reaches no unit of an area
+- place/n-akokome: Pleiades alone, without a Wikidata unit chain
+- place/nabaris-navarra: Pleiades alone, without a Wikidata unit chain
+- place/nablus: abroad, named by another record
+- place/nabulu: Pleiades alone, without a Wikidata unit chain
+- place/nafpaktos: abroad, named by another record
+- place/nafplio: abroad, named by another record
+- place/najaf: abroad, named by another record
+- place/najd: abroad, named by another record
+- place/nakhchivan: abroad, named by another record
+- place/nandianulus-nazianzos: Pleiades alone, without a Wikidata unit chain
+- place/naples: abroad, named by another record
+- place/narco: Pleiades alone, without a Wikidata unit chain
+- place/narni: abroad, named by another record
+- place/naucratis: abroad, named by another record
+- place/naxia-caria: the chain reaches no unit of an area
+- place/naxos-island: abroad, named by another record
+- place/nazareth: abroad, named by another record
+- place/nazianzus: the chain reaches no unit of an area
+- place/nazlet-zeid: abroad, named by another record
+- place/neapoli: abroad, named by another record
+- place/neapolis-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/near-east: abroad, named by another record
+- place/nenassa: the chain reaches no unit of an area
+- place/nevesinje: abroad, named by another record
+- place/new-york-city: abroad, named by another record
+- place/nice: abroad, named by another record
+- place/nicopolis-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/nicopolis: abroad, named by another record
+- place/nicosia: abroad, named by another record
+- place/nig: abroad, named by another record
+- place/nigde-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/nikaia: Pleiades alone, without a Wikidata unit chain
+- place/nike: Pleiades alone, without a Wikidata unit chain
+- place/nile: abroad, named by another record
+- place/nimes: abroad, named by another record
+- place/nimrud: abroad, named by another record
+- place/nineveh: abroad, named by another record
+- place/nis: abroad, named by another record
+- place/nishapur: abroad, named by another record
+- place/nisibis: the chain reaches no unit of an area
+- place/nisibyn-ad-zociandem: Pleiades alone, without a Wikidata unit chain
+- place/nisus-cesum: Pleiades alone, without a Wikidata unit chain
+- place/nokalakevi: abroad, named by another record
+- place/nora: the chain reaches no unit of an area
+- place/normandy: abroad, named by another record
+- place/north-aegean-islands: the chain reaches no unit of an area
+- place/north-africa: abroad, named by another record
+- place/north-caucasus: abroad, named by another record
+- place/noscopium: the chain reaches no unit of an area
+- place/nova-roma: the chain reaches no unit of an area
+- place/novi-pazar: abroad, named by another record
+- place/novkhany: abroad, named by another record
+- place/novo-brdo: abroad, named by another record
+- place/nuceria: abroad, named by another record
+- place/nymphaeum: Pleiades alone, without a Wikidata unit chain
+- place/obere-sakarya-senke: Pleiades alone, without a Wikidata unit chain
+- place/odeinios: the chain reaches no unit of an area
+- place/odur-kalesi: Pleiades alone, without a Wikidata unit chain
+- place/ohrid: abroad, named by another record
+- place/oinoe-caena: Pleiades alone, without a Wikidata unit chain
+- place/old-city-of-jerusalem: abroad, named by another record
+- place/olenus: the chain reaches no unit of an area
+- place/olotoedariza: Pleiades alone, without a Wikidata unit chain
+- place/oluz-hoyuk: Pleiades alone, without a Wikidata unit chain
+- place/olympos-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/omdurman: abroad, named by another record
+- place/ophis: the chain reaches no unit of an area
+- place/orbana: Pleiades alone, without a Wikidata unit chain
+- place/oren-tepe: Pleiades alone, without a Wikidata unit chain
+- place/orendibi: Pleiades alone, without a Wikidata unit chain
+- place/orensehir: Pleiades alone, without a Wikidata unit chain
+- place/orestiada: abroad, named by another record
+- place/orestis: abroad, named by another record
+- place/orloanda: Pleiades alone, without a Wikidata unit chain
+- place/oroanda: the chain reaches no unit of an area
+- place/orontes-river: the chain reaches no unit of an area
+- place/orpeena: Pleiades alone, without a Wikidata unit chain
+- place/oryol: abroad, named by another record
+- place/osdara: Pleiades alone, without a Wikidata unit chain
+- place/oslo: abroad, named by another record
+- place/osmandede: Pleiades alone, without a Wikidata unit chain
+- place/ostia-antica: abroad, named by another record
+- place/ostudizum: Pleiades alone, without a Wikidata unit chain
+- place/otroea: the chain reaches no unit of an area
+- place/otrous: Pleiades alone, without a Wikidata unit chain
+- place/ottoman-hungary: abroad, named by another record
+- place/ottoman-kurdistan: abroad, named by another record
+- place/ouarsapa: Pleiades alone, without a Wikidata unit chain
+- place/ouasada: Pleiades alone, without a Wikidata unit chain
+- place/oueiniata: Pleiades alone, without a Wikidata unit chain
+- place/ouenasa: Pleiades alone, without a Wikidata unit chain
+- place/ouetissos-ouetiston-vetissus: Pleiades alone, without a Wikidata unit chain
+- place/oumyrota: Pleiades alone, without a Wikidata unit chain
+- place/ourima-antiochia-ad-euphratem-arulis: Pleiades alone, without a Wikidata unit chain
+- place/ovacik-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/pactolus: the chain reaches no unit of an area
+- place/padua: abroad, named by another record
+- place/padyandus: the chain reaches no unit of an area
+- place/pagrum: Pleiades alone, without a Wikidata unit chain
+- place/palaeobeudus: the chain reaches no unit of an area
+- place/palaeopolis-in-pamphylia: the chain reaches no unit of an area
+- place/palaia-gargara: Pleiades alone, without a Wikidata unit chain
+- place/palaiapolis: Pleiades alone, without a Wikidata unit chain
+- place/palaigambrion: the chain reaches no unit of an area
+- place/palaiskepsis: Pleiades alone, without a Wikidata unit chain
+- place/palalce: Pleiades alone, without a Wikidata unit chain
+- place/palatial-complex-at-pteria: Pleiades alone, without a Wikidata unit chain
+- place/palatine-hill: abroad, named by another record
+- place/palermo: abroad, named by another record
+- place/palestine: abroad, named by another record
+- place/palios: Pleiades alone, without a Wikidata unit chain
+- place/paliura: abroad, named by another record
+- place/palmyra: abroad, named by another record
+- place/palodes: the chain reaches no unit of an area
+- place/palox: Pleiades alone, without a Wikidata unit chain
+- place/pamphylia: the chain reaches no unit of an area
+- place/panamara: the chain reaches no unit of an area
+- place/panda: Pleiades alone, without a Wikidata unit chain
+- place/panemoteichos: the chain reaches no unit of an area
+- place/panemoteichus: the chain reaches no unit of an area
+- place/panhormus: the chain reaches no unit of an area
+- place/panion: the chain reaches no unit of an area
+- place/panormus-ancient-city: the chain reaches no unit of an area
+- place/panormus-q60791439: the chain reaches no unit of an area
+- place/panticapaeum: abroad, named by another record
+- place/pantichium: the chain reaches no unit of an area
+- place/paphlagonia: the chain reaches no unit of an area
+- place/papira: Pleiades alone, without a Wikidata unit chain
+- place/parabolos: the chain reaches no unit of an area
+- place/parga: abroad, named by another record
+- place/pargais: the chain reaches no unit of an area
+- place/paris: abroad, named by another record
+- place/parlais-col-iulia-augusta-hadriana: Pleiades alone, without a Wikidata unit chain
+- place/parnassus: the chain reaches no unit of an area
+- place/paros: abroad, named by another record
+- place/parparia: Pleiades alone, without a Wikidata unit chain
+- place/parthenia-kome: the chain reaches no unit of an area
+- place/pasadena: abroad, named by another record
+- place/passaron: abroad, named by another record
+- place/patavium: abroad, named by another record
+- place/patras: abroad, named by another record
+- place/pau: abroad, named by another record
+- place/paulines: the chain reaches no unit of an area
+- place/payas-river: the chain reaches no unit of an area
+- place/pbow: abroad, named by another record
+- place/pedaeum: the chain reaches no unit of an area
+- place/pedasus: the chain reaches no unit of an area
+- place/pegae: the chain reaches no unit of an area
+- place/pege: the chain reaches no unit of an area
+- place/pegella: the chain reaches no unit of an area
+- place/peleiatai: the chain reaches no unit of an area
+- place/peljesac: abroad, named by another record
+- place/pella-town: abroad, named by another record
+- place/pella: abroad, named by another record
+- place/peloponnese: abroad, named by another record
+- place/peltae: the chain reaches no unit of an area
+- place/pentephyle: the chain reaches no unit of an area
+- place/peqin: abroad, named by another record
+- place/pericharaxis: the chain reaches no unit of an area
+- place/permet: abroad, named by another record
+- place/perminounda: the chain reaches no unit of an area
+- place/persian-iraq: abroad, named by another record
+- place/person-exedra: Pleiades alone, without a Wikidata unit chain
+- place/petobriga: the chain reaches no unit of an area
+- place/petobrogen: Pleiades alone, without a Wikidata unit chain
+- place/petra: abroad, named by another record
+- place/petrozetoi: the chain reaches no unit of an area
+- place/phanaroea: the chain reaches no unit of an area
+- place/pharangion: the chain reaches no unit of an area
+- place/pharmakia: the chain reaches no unit of an area
+- place/phasiane: the chain reaches no unit of an area
+- place/pheison: Pleiades alone, without a Wikidata unit chain
+- place/phidalia-petra: the chain reaches no unit of an area
+- place/phiela: the chain reaches no unit of an area
+- place/philadelpheia: Pleiades alone, without a Wikidata unit chain
+- place/philadelphia-cilicia: the chain reaches no unit of an area
+- place/philia: the chain reaches no unit of an area
+- place/phinopolis-pontus: the chain reaches no unit of an area
+- place/phlara: the chain reaches no unit of an area
+- place/phoinike: Pleiades alone, without a Wikidata unit chain
+- place/phoinix: Pleiades alone, without a Wikidata unit chain
+- place/phora-phlorianon: Pleiades alone, without a Wikidata unit chain
+- place/phosphorus: the chain reaches no unit of an area
+- place/phrygia-epictetus: the chain reaches no unit of an area
+- place/phrygia: the chain reaches no unit of an area
+- place/piacenza: abroad, named by another record
+- place/pian-di-san-martino: abroad, named by another record
+- place/pianosa: abroad, named by another record
+- place/pinaka-phaenica: Pleiades alone, without a Wikidata unit chain
+- place/pinarus-river: the chain reaches no unit of an area
+- place/pind-dadan-khan: abroad, named by another record
+- place/pindenissum: the chain reaches no unit of an area
+- place/pingea: Pleiades alone, without a Wikidata unit chain
+- place/pisarissos: the chain reaches no unit of an area
+- place/pisidia: the chain reaches no unit of an area
+- place/pisourgia: Pleiades alone, without a Wikidata unit chain
+- place/pisurgia: the chain reaches no unit of an area
+- place/pitnissus: the chain reaches no unit of an area
+- place/pityaia: Pleiades alone, without a Wikidata unit chain
+- place/placoma: the chain reaches no unit of an area
+- place/pladasa: the chain reaches no unit of an area
+- place/platanoi-pictanus: Pleiades alone, without a Wikidata unit chain
+- place/platanous: Pleiades alone, without a Wikidata unit chain
+- place/platanus: the chain reaches no unit of an area
+- place/pleuramis-ptemari: Pleiades alone, without a Wikidata unit chain
+- place/pleven: abroad, named by another record
+- place/plinnena: Pleiades alone, without a Wikidata unit chain
+- place/ploketta: the chain reaches no unit of an area
+- place/plomma: Pleiades alone, without a Wikidata unit chain
+- place/plouristreia: Pleiades alone, without a Wikidata unit chain
+- place/ploutonion-at-hierapolis: Pleiades alone, without a Wikidata unit chain
+- place/podgorica: abroad, named by another record
+- place/poemanenum: the chain reaches no unit of an area
+- place/pogla: the chain reaches no unit of an area
+- place/poitiers: abroad, named by another record
+- place/poleatikon: the chain reaches no unit of an area
+- place/polemonium: the chain reaches no unit of an area
+- place/polessk: abroad, named by another record
+- place/polichne: the chain reaches no unit of an area
+- place/polichnitos: abroad, named by another record
+- place/polybotos: Pleiades alone, without a Wikidata unit chain
+- place/polyetta: Pleiades alone, without a Wikidata unit chain
+- place/polyntena: Pleiades alone, without a Wikidata unit chain
+- place/pompeii: abroad, named by another record
+- place/pontic-mountains: the chain reaches no unit of an area
+- place/pontus: the chain reaches no unit of an area
+- place/posala: the chain reaches no unit of an area
+- place/poseidon-t: Pleiades alone, without a Wikidata unit chain
+- place/potamoi: the chain reaches no unit of an area
+- place/potamonion: the chain reaches no unit of an area
+- place/poti: abroad, named by another record
+- place/potomia-cepora: Pleiades alone, without a Wikidata unit chain
+- place/praca: abroad, named by another record
+- place/praenetus: the chain reaches no unit of an area
+- place/prasmon: Pleiades alone, without a Wikidata unit chain
+- place/pratomysia: the chain reaches no unit of an area
+- place/prepa: the chain reaches no unit of an area
+- place/preveza: abroad, named by another record
+- place/prijepolje: abroad, named by another record
+- place/prilep: abroad, named by another record
+- place/prinassos: the chain reaches no unit of an area
+- place/prindea: the chain reaches no unit of an area
+- place/pristina: abroad, named by another record
+- place/prizren: abroad, named by another record
+- place/proconnesus-settlement: Pleiades alone, without a Wikidata unit chain
+- place/pronnaea: Pleiades alone, without a Wikidata unit chain
+- place/proochthoi: the chain reaches no unit of an area
+- place/proposed-location-of-artulu-2-kayseri: Pleiades alone, without a Wikidata unit chain
+- place/protunica: Pleiades alone, without a Wikidata unit chain
+- place/prozor: abroad, named by another record
+- place/prusa: abroad, named by another record
+- place/psara: abroad, named by another record
+- place/psarela: the chain reaches no unit of an area
+- place/pseudokorasion: the chain reaches no unit of an area
+- place/psilion: the chain reaches no unit of an area
+- place/pteria-ancient-city: the chain reaches no unit of an area
+- place/pteria: the chain reaches no unit of an area
+- place/ptolemais-hermiou: abroad, named by another record
+- place/ptolemais: Pleiades alone, without a Wikidata unit chain
+- place/purushanda: the chain reaches no unit of an area
+- place/pusatli: Pleiades alone, without a Wikidata unit chain
+- place/pydna: abroad, named by another record
+- place/pygela: the chain reaches no unit of an area
+- place/pylai: Pleiades alone, without a Wikidata unit chain
+- place/pyrgi: abroad, named by another record
+- place/pyrgos: abroad, named by another record
+- place/pyrindus: the chain reaches no unit of an area
+- place/pyrrha: the chain reaches no unit of an area
+- place/pyrrhias-cyon: the chain reaches no unit of an area
+- place/pytheion: the chain reaches no unit of an area
+- place/qabodiyon: abroad, named by another record
+- place/qazvin: abroad, named by another record
+- place/qinnasrin: abroad, named by another record
+- place/qotur-river: the chain reaches no unit of an area
+- place/qurtubah: abroad, named by another record
+- place/radovanje-velika-plana: abroad, named by another record
+- place/ramat-gan: abroad, named by another record
+- place/ramovouni: abroad, named by another record
+- place/raqqa: abroad, named by another record
+- place/ravenna-ancient-city: abroad, named by another record
+- place/ravenna: abroad, named by another record
+- place/rawanduz: abroad, named by another record
+- place/ray: abroad, named by another record
+- place/regensburg: abroad, named by another record
+- place/reggio-calabria: abroad, named by another record
+- place/regia: Pleiades alone, without a Wikidata unit chain
+- place/rehovot: abroad, named by another record
+- place/remzi-oguz-arik: the chain reaches no unit of an area
+- place/resafa: abroad, named by another record
+- place/reshmaya: abroad, named by another record
+- place/rethymno: abroad, named by another record
+- place/rezovska: the chain reaches no unit of an area
+- place/rhabaine: Pleiades alone, without a Wikidata unit chain
+- place/rhabdion: Pleiades alone, without a Wikidata unit chain
+- place/rhebas: the chain reaches no unit of an area
+- place/rhegion-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/rhegion: abroad, named by another record
+- place/rhesion: the chain reaches no unit of an area
+- place/rhixoupous-rhouskopous: Pleiades alone, without a Wikidata unit chain
+- place/rhodes: abroad, named by another record
+- place/rhodius: the chain reaches no unit of an area
+- place/rhoe: the chain reaches no unit of an area
+- place/rhoscopus: the chain reaches no unit of an area
+- place/rio-de-janeiro: abroad, named by another record
+- place/river-satnioeis-troad: the chain reaches no unit of an area
+- place/riyadh: abroad, named by another record
+- place/rock-cut-sanctuary-of-letoids-and-nymphs: Pleiades alone, without a Wikidata unit chain
+- place/rogova: abroad, named by another record
+- place/roma-et-augustus-t: Pleiades alone, without a Wikidata unit chain
+- place/roman-carthage: abroad, named by another record
+- place/roman-italy: abroad, named by another record
+- place/rome: abroad, named by another record
+- place/rosolodiacus: the chain reaches no unit of an area
+- place/rouphinianai: the chain reaches no unit of an area
+- place/rreshen: abroad, named by another record
+- place/rshtunik: abroad, named by another record
+- place/rugby: abroad, named by another record
+- place/rumdigin: Pleiades alone, without a Wikidata unit chain
+- place/ruse: abroad, named by another record
+- place/ruthenia: abroad, named by another record
+- place/s-mamas: Pleiades alone, without a Wikidata unit chain
+- place/sabandus: the chain reaches no unit of an area
+- place/sabiresu: the chain reaches no unit of an area
+- place/sabus: Pleiades alone, without a Wikidata unit chain
+- place/saccasena: Pleiades alone, without a Wikidata unit chain
+- place/sacoena: Pleiades alone, without a Wikidata unit chain
+- place/saepinum: abroad, named by another record
+- place/safed: abroad, named by another record
+- place/sahal: Pleiades alone, without a Wikidata unit chain
+- place/saint-petersburg: abroad, named by another record
+- place/salamboreia: the chain reaches no unit of an area
+- place/salanda: Pleiades alone, without a Wikidata unit chain
+- place/salarama: the chain reaches no unit of an area
+- place/salerno: abroad, named by another record
+- place/salmacis-caria: the chain reaches no unit of an area
+- place/salmalasso: Pleiades alone, without a Wikidata unit chain
+- place/salona: abroad, named by another record
+- place/saloudeia: Pleiades alone, without a Wikidata unit chain
+- place/samaria: abroad, named by another record
+- place/samarkand: abroad, named by another record
+- place/samarra: abroad, named by another record
+- place/sambaktys: the chain reaches no unit of an area
+- place/samegrelo: abroad, named by another record
+- place/sammachi: Pleiades alone, without a Wikidata unit chain
+- place/samocharta: Pleiades alone, without a Wikidata unit chain
+- place/samos-ancient-city: abroad, named by another record
+- place/samos: abroad, named by another record
+- place/samothrace: abroad, named by another record
+- place/samuha: Pleiades alone, without a Wikidata unit chain
+- place/san-francisco: abroad, named by another record
+- place/san-lazzaro-degli-armeni: abroad, named by another record
+- place/sanaa: abroad, named by another record
+- place/sancakli-kalesi: Pleiades alone, without a Wikidata unit chain
+- place/sandaina-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/sandalion: Pleiades alone, without a Wikidata unit chain
+- place/sandaraca: the chain reaches no unit of an area
+- place/sangarus: the chain reaches no unit of an area
+- place/saniba: abroad, named by another record
+- place/saouenda: the chain reaches no unit of an area
+- place/sapha-thilsaphata: Pleiades alone, without a Wikidata unit chain
+- place/saphane-mountain: the chain reaches no unit of an area
+- place/saphchai: Pleiades alone, without a Wikidata unit chain
+- place/saraganda: the chain reaches no unit of an area
+- place/sarajevo: abroad, named by another record
+- place/saravene: the chain reaches no unit of an area
+- place/sardessus: the chain reaches no unit of an area
+- place/sardinia: abroad, named by another record
+- place/sareisa: Pleiades alone, without a Wikidata unit chain
+- place/sargarausene: the chain reaches no unit of an area
+- place/sargathon: Pleiades alone, without a Wikidata unit chain
+- place/sarica: Pleiades alone, without a Wikidata unit chain
+- place/saricam: Pleiades alone, without a Wikidata unit chain
+- place/saricayir: Pleiades alone, without a Wikidata unit chain
+- place/sariveliler-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/sarmada: abroad, named by another record
+- place/sarmalius: Pleiades alone, without a Wikidata unit chain
+- place/sarnic: Pleiades alone, without a Wikidata unit chain
+- place/sarpedon: the chain reaches no unit of an area
+- place/sartona: Pleiades alone, without a Wikidata unit chain
+- place/sasima: Pleiades alone, without a Wikidata unit chain
+- place/satala-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/satalka-thamanon: Pleiades alone, without a Wikidata unit chain
+- place/saurania: the chain reaches no unit of an area
+- place/sauras: Pleiades alone, without a Wikidata unit chain
+- place/scamander: the chain reaches no unit of an area
+- place/schamalinichon: Pleiades alone, without a Wikidata unit chain
+- place/schinae: Pleiades alone, without a Wikidata unit chain
+- place/scimitar-hill: the chain reaches no unit of an area
+- place/scylla: Pleiades alone, without a Wikidata unit chain
+- place/scyllae: the chain reaches no unit of an area
+- place/scylletium: abroad, named by another record
+- place/scyros: abroad, named by another record
+- place/sea-of-marmara: the chain reaches no unit of an area
+- place/sebastopolis-saleia: Pleiades alone, without a Wikidata unit chain
+- place/sedasa: the chain reaches no unit of an area
+- place/sedisca-solonenica: Pleiades alone, without a Wikidata unit chain
+- place/seilinda: Pleiades alone, without a Wikidata unit chain
+- place/sekalesi: Pleiades alone, without a Wikidata unit chain
+- place/selcikler: Pleiades alone, without a Wikidata unit chain
+- place/seleucia-at-the-zeugma: the chain reaches no unit of an area
+- place/seleucia: abroad, named by another record
+- place/selinda: Pleiades alone, without a Wikidata unit chain
+- place/selmena: Pleiades alone, without a Wikidata unit chain
+- place/semissos-sam-m-a-castorum: Pleiades alone, without a Wikidata unit chain
+- place/semystra: the chain reaches no unit of an area
+- place/senir-town: the chain reaches no unit of an area
+- place/sennea-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/sennea: the chain reaches no unit of an area
+- place/senta: abroad, named by another record
+- place/senzousa: the chain reaches no unit of an area
+- place/sepyra: the chain reaches no unit of an area
+- place/seramisa: Pleiades alone, without a Wikidata unit chain
+- place/serdica: abroad, named by another record
+- place/sereana: Pleiades alone, without a Wikidata unit chain
+- place/serifos: abroad, named by another record
+- place/serm-o-usa: Pleiades alone, without a Wikidata unit chain
+- place/seroiata: the chain reaches no unit of an area
+- place/serres: abroad, named by another record
+- place/servia: abroad, named by another record
+- place/seydiler-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/seydisehir-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/seyrecek: Pleiades alone, without a Wikidata unit chain
+- place/shaghat: abroad, named by another record
+- place/shahba: abroad, named by another record
+- place/shamakhi: abroad, named by another record
+- place/sharky-karaagach: the chain reaches no unit of an area
+- place/shefa-amr: abroad, named by another record
+- place/shilloh: Pleiades alone, without a Wikidata unit chain
+- place/shirak: abroad, named by another record
+- place/shkoder: abroad, named by another record
+- place/shubra-khit: abroad, named by another record
+- place/shukaraba: Pleiades alone, without a Wikidata unit chain
+- place/shusha: abroad, named by another record
+- place/si-b-de: Pleiades alone, without a Wikidata unit chain
+- place/si-t-ai-siteon-chiphas: Pleiades alone, without a Wikidata unit chain
+- place/sibidounda: the chain reaches no unit of an area
+- place/sibora: the chain reaches no unit of an area
+- place/sibyla: the chain reaches no unit of an area
+- place/sicily-island: abroad, named by another record
+- place/sicily: abroad, named by another record
+- place/sicos-basilisses: Pleiades alone, without a Wikidata unit chain
+- place/sidamaria: the chain reaches no unit of an area
+- place/sidene-region: the chain reaches no unit of an area
+- place/sidene: the chain reaches no unit of an area
+- place/siderus: the chain reaches no unit of an area
+- place/siduse: the chain reaches no unit of an area
+- place/siegen: abroad, named by another record
+- place/sifnos: abroad, named by another record
+- place/siklia: Pleiades alone, without a Wikidata unit chain
+- place/silandos: Pleiades alone, without a Wikidata unit chain
+- place/silat-al-harithiya: abroad, named by another record
+- place/silbium: the chain reaches no unit of an area
+- place/silindion: the chain reaches no unit of an area
+- place/sillyos: the chain reaches no unit of an area
+- place/siloi: the chain reaches no unit of an area
+- place/simena: Pleiades alone, without a Wikidata unit chain
+- place/simois: the chain reaches no unit of an area
+- place/sinahuttum: the chain reaches no unit of an area
+- place/sinapic: Pleiades alone, without a Wikidata unit chain
+- place/sindarara: Pleiades alone, without a Wikidata unit chain
+- place/sine: abroad, named by another record
+- place/singa-sugga: Pleiades alone, without a Wikidata unit chain
+- place/singidunum: abroad, named by another record
+- place/siniskolon: Pleiades alone, without a Wikidata unit chain
+- place/sinjar: abroad, named by another record
+- place/sipha: Pleiades alone, without a Wikidata unit chain
+- place/siphrios: Pleiades alone, without a Wikidata unit chain
+- place/siralik: Pleiades alone, without a Wikidata unit chain
+- place/siricae: the chain reaches no unit of an area
+- place/sirkanos-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/sirkanos: the chain reaches no unit of an area
+- place/sirmium: abroad, named by another record
+- place/sis: abroad, named by another record
+- place/sittena: Pleiades alone, without a Wikidata unit chain
+- place/skamandros: Pleiades alone, without a Wikidata unit chain
+- place/skandos: the chain reaches no unit of an area
+- place/skodrena: Pleiades alone, without a Wikidata unit chain
+- place/skopelos: abroad, named by another record
+- place/skopje: abroad, named by another record
+- place/skotios: Pleiades alone, without a Wikidata unit chain
+- place/smyrna: abroad, named by another record
+- place/soa: the chain reaches no unit of an area
+- place/soanda: the chain reaches no unit of an area
+- place/soandos: the chain reaches no unit of an area
+- place/soatra-savatra: Pleiades alone, without a Wikidata unit chain
+- place/sobagena: Pleiades alone, without a Wikidata unit chain
+- place/sochi: abroad, named by another record
+- place/soganli-valley: the chain reaches no unit of an area
+- place/sogutlu-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/sogutlu-dere: Pleiades alone, without a Wikidata unit chain
+- place/soka: the chain reaches no unit of an area
+- place/soklai: the chain reaches no unit of an area
+- place/sokolovici-rudo: abroad, named by another record
+- place/sokolovici-sokolac: abroad, named by another record
+- place/solachon: the chain reaches no unit of an area
+- place/solingen: abroad, named by another record
+- place/solyma: the chain reaches no unit of an area
+- place/sophanene: Pleiades alone, without a Wikidata unit chain
+- place/sophene: abroad, named by another record
+- place/sora: the chain reaches no unit of an area
+- place/sorgun: the chain reaches no unit of an area
+- place/sorouda: Pleiades alone, without a Wikidata unit chain
+- place/sos-hoyuk: Pleiades alone, without a Wikidata unit chain
+- place/south-caucasus: abroad, named by another record
+- place/sparta-city: abroad, named by another record
+- place/sparta: abroad, named by another record
+- place/speluncis: Pleiades alone, without a Wikidata unit chain
+- place/spetses: abroad, named by another record
+- place/split: abroad, named by another record
+- place/spore: the chain reaches no unit of an area
+- place/srednja-dobrinja: abroad, named by another record
+- place/stabiae: abroad, named by another record
+- place/stara-zagora: abroad, named by another record
+- place/stari-slankamen: abroad, named by another record
+- place/stectorium: the chain reaches no unit of an area
+- place/stephane: the chain reaches no unit of an area
+- place/stip: abroad, named by another record
+- place/stobi: abroad, named by another record
+- place/stolac: abroad, named by another record
+- place/strandzha: the chain reaches no unit of an area
+- place/strasbourg: abroad, named by another record
+- place/stricici: abroad, named by another record
+- place/strongylion-kyklobion: Pleiades alone, without a Wikidata unit chain
+- place/strumica: abroad, named by another record
+- place/stuttgart: abroad, named by another record
+- place/stypion: abroad, named by another record
+- place/sukhumi: abroad, named by another record
+- place/sulaymaniyah: abroad, named by another record
+- place/suller-kale: Pleiades alone, without a Wikidata unit chain
+- place/surgut: abroad, named by another record
+- place/susa: abroad, named by another record
+- place/syderos: the chain reaches no unit of an area
+- place/sykai: the chain reaches no unit of an area
+- place/syke-setos: Pleiades alone, without a Wikidata unit chain
+- place/sykeon: Pleiades alone, without a Wikidata unit chain
+- place/syllanta: the chain reaches no unit of an area
+- place/symbra: the chain reaches no unit of an area
+- place/symposion-in-medio: Pleiades alone, without a Wikidata unit chain
+- place/synaus: the chain reaches no unit of an area
+- place/syneta: the chain reaches no unit of an area
+- place/syracuse-ancient-city: abroad, named by another record
+- place/syracuse: abroad, named by another record
+- place/syrascellae: the chain reaches no unit of an area
+- place/syria: abroad, named by another record
+- place/syros: abroad, named by another record
+- place/syrrako: abroad, named by another record
+- place/syunik: abroad, named by another record
+- place/szekesfehervar: abroad, named by another record
+- place/szugzijasz: the chain reaches no unit of an area
+- place/tabai: the chain reaches no unit of an area
+- place/tabakhmela: abroad, named by another record
+- place/tabala: the chain reaches no unit of an area
+- place/taibe: abroad, named by another record
+- place/taif: abroad, named by another record
+- place/tajrish: abroad, named by another record
+- place/takina: the chain reaches no unit of an area
+- place/takourtha: the chain reaches no unit of an area
+- place/talas: abroad, named by another record
+- place/talaura: the chain reaches no unit of an area
+- place/tallinn: abroad, named by another record
+- place/tamasis: Pleiades alone, without a Wikidata unit chain
+- place/tanadaris: Pleiades alone, without a Wikidata unit chain
+- place/tanaitena: the chain reaches no unit of an area
+- place/tanakun: Pleiades alone, without a Wikidata unit chain
+- place/tanta: abroad, named by another record
+- place/tapureli: Pleiades alone, without a Wikidata unit chain
+- place/taranto: abroad, named by another record
+- place/tardequeia: the chain reaches no unit of an area
+- place/tarigya: Pleiades alone, without a Wikidata unit chain
+- place/tarne: the chain reaches no unit of an area
+- place/tarpodizo: the chain reaches no unit of an area
+- place/tarra: the chain reaches no unit of an area
+- place/tarsa: the chain reaches no unit of an area
+- place/tarsis: Pleiades alone, without a Wikidata unit chain
+- place/taspa: Pleiades alone, without a Wikidata unit chain
+- place/tatarli: Pleiades alone, without a Wikidata unit chain
+- place/tataula: Pleiades alone, without a Wikidata unit chain
+- place/tateikome: the chain reaches no unit of an area
+- place/tattaios: the chain reaches no unit of an area
+- place/tauresium: abroad, named by another record
+- place/taurus-mountains: the chain reaches no unit of an area
+- place/tavolara-island: abroad, named by another record
+- place/tavra: Pleiades alone, without a Wikidata unit chain
+- place/taza: the chain reaches no unit of an area
+- place/tbilisi: abroad, named by another record
+- place/teate: abroad, named by another record
+- place/tekke: Pleiades alone, without a Wikidata unit chain
+- place/tektek-mountains: the chain reaches no unit of an area
+- place/tell-arqa: abroad, named by another record
+- place/tell-leilan: abroad, named by another record
+- place/temenothyra: the chain reaches no unit of an area
+- place/temple-of-apollo-side: Pleiades alone, without a Wikidata unit chain
+- place/temple-of-augustus-and-rome-ankara: Pleiades alone, without a Wikidata unit chain
+- place/tenba: the chain reaches no unit of an area
+- place/tendeba: the chain reaches no unit of an area
+- place/tenedos: the chain reaches no unit of an area
+- place/tepecik-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/tepekoy-hoyuk: Pleiades alone, without a Wikidata unit chain
+- place/tepelena: abroad, named by another record
+- place/terbos: the chain reaches no unit of an area
+- place/tereia: the chain reaches no unit of an area
+- place/terme-river: the chain reaches no unit of an area
+- place/termera: the chain reaches no unit of an area
+- place/terni: abroad, named by another record
+- place/teroua: Pleiades alone, without a Wikidata unit chain
+- place/terponella: Pleiades alone, without a Wikidata unit chain
+- place/terqa: abroad, named by another record
+- place/terziler: Pleiades alone, without a Wikidata unit chain
+- place/tesderamoska: the chain reaches no unit of an area
+- place/tetovo: abroad, named by another record
+- place/tetracis: the chain reaches no unit of an area
+- place/tetrakomia: the chain reaches no unit of an area
+- place/tetrapyrgia-ancient-city: the chain reaches no unit of an area
+- place/tetrapyrgia: the chain reaches no unit of an area
+- place/teucila: Pleiades alone, without a Wikidata unit chain
+- place/thagaste: abroad, named by another record
+- place/tharsidarate: Pleiades alone, without a Wikidata unit chain
+- place/thateso: Pleiades alone, without a Wikidata unit chain
+- place/the-great-altar-at-pergamon: Pleiades alone, without a Wikidata unit chain
+- place/the-hague: abroad, named by another record
+- place/thea-larmene-t: Pleiades alone, without a Wikidata unit chain
+- place/theangela: the chain reaches no unit of an area
+- place/thebes: abroad, named by another record
+- place/thelbalane-thalbasaris: Pleiades alone, without a Wikidata unit chain
+- place/thera: the chain reaches no unit of an area
+- place/therma: Pleiades alone, without a Wikidata unit chain
+- place/thermodon: the chain reaches no unit of an area
+- place/thessaloniki: abroad, named by another record
+- place/thia: Pleiades alone, without a Wikidata unit chain
+- place/thibitha-thilbisine: Pleiades alone, without a Wikidata unit chain
+- place/thiounta: Pleiades alone, without a Wikidata unit chain
+- place/thouththourbia: the chain reaches no unit of an area
+- place/thrace: the chain reaches no unit of an area
+- place/thracian-chersonese: the chain reaches no unit of an area
+- place/thracian-sea: the chain reaches no unit of an area
+- place/thrakia-kome: Pleiades alone, without a Wikidata unit chain
+- place/thurii: abroad, named by another record
+- place/thyaira: the chain reaches no unit of an area
+- place/thymbrion: the chain reaches no unit of an area
+- place/thymbrios-river: the chain reaches no unit of an area
+- place/thymena: the chain reaches no unit of an area
+- place/thynias-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/thyssanus: the chain reaches no unit of an area
+- place/tiberioupolis: Pleiades alone, without a Wikidata unit chain
+- place/tigris: the chain reaches no unit of an area
+- place/tikrit: abroad, named by another record
+- place/til-thiloson-kome: Pleiades alone, without a Wikidata unit chain
+- place/tili: Pleiades alone, without a Wikidata unit chain
+- place/tille: Pleiades alone, without a Wikidata unit chain
+- place/timbrias: the chain reaches no unit of an area
+- place/timisoara: abroad, named by another record
+- place/timolaeum: the chain reaches no unit of an area
+- place/tinos: abroad, named by another record
+- place/tipaso: the chain reaches no unit of an area
+- place/tipiya: the chain reaches no unit of an area
+- place/tirana: abroad, named by another record
+- place/tityassus: the chain reaches no unit of an area
+- place/tlemcen: abroad, named by another record
+- place/tlos-ancient-city: the chain reaches no unit of an area
+- place/tmolos: the chain reaches no unit of an area
+- place/todurge: Pleiades alone, without a Wikidata unit chain
+- place/tokyo-city: abroad, named by another record
+- place/tokyo: abroad, named by another record
+- place/tolastochora: Pleiades alone, without a Wikidata unit chain
+- place/tomara: the chain reaches no unit of an area
+- place/tombs-of-the-kings-of-pontus: Pleiades alone, without a Wikidata unit chain
+- place/tomis: abroad, named by another record
+- place/tomisa: the chain reaches no unit of an area
+- place/tonosa: Pleiades alone, without a Wikidata unit chain
+- place/topakli: Pleiades alone, without a Wikidata unit chain
+- place/topcambaba-mountain: the chain reaches no unit of an area
+- place/toriaeum: the chain reaches no unit of an area
+- place/toulouse: abroad, named by another record
+- place/tragalassus: the chain reaches no unit of an area
+- place/traianopolis: the chain reaches no unit of an area
+- place/traianoupoli: abroad, named by another record
+- place/trallion: the chain reaches no unit of an area
+- place/transmonte: Pleiades alone, without a Wikidata unit chain
+- place/trapezon: Pleiades alone, without a Wikidata unit chain
+- place/trarium-ancient-city: the chain reaches no unit of an area
+- place/trarium: the chain reaches no unit of an area
+- place/traron: the chain reaches no unit of an area
+- place/trebinje: abroad, named by another record
+- place/tremetousia: abroad, named by another record
+- place/tricomia: the chain reaches no unit of an area
+- place/trier: abroad, named by another record
+- place/trikomia: the chain reaches no unit of an area
+- place/trimilinda: the chain reaches no unit of an area
+- place/triopium-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/tripoli-city: abroad, named by another record
+- place/tripoli-q193409: abroad, named by another record
+- place/tripoli: abroad, named by another record
+- place/tripolis-settlement: the chain reaches no unit of an area
+- place/tripolitania: abroad, named by another record
+- place/troad: the chain reaches no unit of an area
+- place/troketta: the chain reaches no unit of an area
+- place/trokna: Pleiades alone, without a Wikidata unit chain
+- place/trsic: abroad, named by another record
+- place/tsageri: abroad, named by another record
+- place/tukhana: the chain reaches no unit of an area
+- place/tundzha: the chain reaches no unit of an area
+- place/tur-abdin-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/tur-abdin-pleiades-831377670: Pleiades alone, without a Wikidata unit chain
+- place/turkish-croatia: abroad, named by another record
+- place/turkish-kurdistan: the chain reaches no unit of an area
+- place/turlu-hoyuk: Pleiades alone, without a Wikidata unit chain
+- place/tus: abroad, named by another record
+- place/tutin: abroad, named by another record
+- place/tyana: the chain reaches no unit of an area
+- place/tyba-deba: Pleiades alone, without a Wikidata unit chain
+- place/tymandos: Pleiades alone, without a Wikidata unit chain
+- place/tymbrianassos: Pleiades alone, without a Wikidata unit chain
+- place/tymena: the chain reaches no unit of an area
+- place/tymphaea: abroad, named by another record
+- place/tynna: the chain reaches no unit of an area
+- place/tyraion: the chain reaches no unit of an area
+- place/tyre-ancient-city: abroad, named by another record
+- place/tyre: abroad, named by another record
+- place/tyscos: the chain reaches no unit of an area
+- place/tzantzakon-tzanicha: Pleiades alone, without a Wikidata unit chain
+- place/ubinnaca: Pleiades alone, without a Wikidata unit chain
+- place/ula: the chain reaches no unit of an area
+- place/ulcinj: abroad, named by another record
+- place/ulnia: Pleiades alone, without a Wikidata unit chain
+- place/ulucak-hoyuk: Pleiades alone, without a Wikidata unit chain
+- place/uludoruk: the chain reaches no unit of an area
+- place/ulyanovsk: abroad, named by another record
+- place/universiteler: the chain reaches no unit of an area
+- place/unnamed-fortification-on-the-anastasian-wall-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/unnamed-fortification-on-the-anastasian-wall-pleiades-164618012: Pleiades alone, without a Wikidata unit chain
+- place/unnamed-fortification-on-the-anastasian-wall-pleiades-164618015: Pleiades alone, without a Wikidata unit chain
+- place/unnamed-fortification-on-the-anastasian-wall: Pleiades alone, without a Wikidata unit chain
+- place/unnamed-road-station: Pleiades alone, without a Wikidata unit chain
+- place/upper-mesopotamia: the chain reaches no unit of an area
+- place/urisio: the chain reaches no unit of an area
+- place/urmia: abroad, named by another record
+- place/uruk: abroad, named by another record
+- place/uskoplje: abroad, named by another record
+- place/uskup: the chain reaches no unit of an area
+- place/uzunkale: Pleiades alone, without a Wikidata unit chain
+- place/vakhsh: abroad, named by another record
+- place/valarshakert: the chain reaches no unit of an area
+- place/varadin: abroad, named by another record
+- place/varel: abroad, named by another record
+- place/vasiliko: abroad, named by another record
+- place/vaspurakan: abroad, named by another record
+- place/vastauna: Pleiades alone, without a Wikidata unit chain
+- place/vatican-hill: abroad, named by another record
+- place/veleka: the chain reaches no unit of an area
+- place/veles: abroad, named by another record
+- place/velestino: abroad, named by another record
+- place/venice: abroad, named by another record
+- place/ventotene: abroad, named by another record
+- place/verbe: the chain reaches no unit of an area
+- place/vereuso: Pleiades alone, without a Wikidata unit chain
+- place/vergina: abroad, named by another record
+- place/verisa: Pleiades alone, without a Wikidata unit chain
+- place/verona: abroad, named by another record
+- place/verulamium: abroad, named by another record
+- place/vindobona: abroad, named by another record
+- place/virasia: the chain reaches no unit of an area
+- place/visevac: abroad, named by another record
+- place/visoko: abroad, named by another record
+- place/vlore: abroad, named by another record
+- place/volsinii: abroad, named by another record
+- place/volubilis: abroad, named by another record
+- place/vosgepag: Pleiades alone, without a Wikidata unit chain
+- place/vrachanska-mountains: abroad, named by another record
+- place/vushtrri: abroad, named by another record
+- place/wadi-el-natrun: abroad, named by another record
+- place/wahsusana: Pleiades alone, without a Wikidata unit chain
+- place/wallachia: abroad, named by another record
+- place/walma: the chain reaches no unit of an area
+- place/warsaw: abroad, named by another record
+- place/washington-d-c: abroad, named by another record
+- place/washukanni: the chain reaches no unit of an area
+- place/weser: abroad, named by another record
+- place/weymouth: abroad, named by another record
+- place/withdrawn-tilmen-hoyuk: Pleiades alone, without a Wikidata unit chain
+- place/xenagorou-islands: the chain reaches no unit of an area
+- place/xois: abroad, named by another record
+- place/xystis: the chain reaches no unit of an area
+- place/yagbaslar: Pleiades alone, without a Wikidata unit chain
+- place/yaglibayat: the chain reaches no unit of an area
+- place/yagmurlu-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/yakakayi-yaylasi: Pleiades alone, without a Wikidata unit chain
+- place/yalnizcam-mountains: the chain leads to more than one area
+- place/yanbu: abroad, named by another record
+- place/yarasli: Pleiades alone, without a Wikidata unit chain
+- place/yarhisar: Pleiades alone, without a Wikidata unit chain
+- place/yenimahalle: the chain reaches no unit of an area
+- place/yenisehir-quarter: the chain reaches no unit of an area
+- place/yenisehir-town: the chain reaches no unit of an area
+- place/yeniyer: the chain reaches no unit of an area
+- place/yeniyurt: Pleiades alone, without a Wikidata unit chain
+- place/yerevan: abroad, named by another record
+- place/yesilirmak-river: the chain leads to more than one area
+- place/yilanli: Pleiades alone, without a Wikidata unit chain
+- place/yortan-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/yuceoren-necropolis: Pleiades alone, without a Wikidata unit chain
+- place/yukari-anzaf-fortress: Pleiades alone, without a Wikidata unit chain
+- place/yukarikaraoren: Pleiades alone, without a Wikidata unit chain
+- place/yurtlar-dere: Pleiades alone, without a Wikidata unit chain
+- place/yusufdere: Pleiades alone, without a Wikidata unit chain
+- place/zabid: abroad, named by another record
+- place/zabulbar: Pleiades alone, without a Wikidata unit chain
+- place/zabulistan: abroad, named by another record
+- place/zaferiye: Pleiades alone, without a Wikidata unit chain
+- place/zagorus: the chain reaches no unit of an area
+- place/zagros-mountains: the chain reaches no unit of an area
+- place/zahedan: abroad, named by another record
+- place/zanserio: Pleiades alone, without a Wikidata unit chain
+- place/zeila: Pleiades alone, without a Wikidata unit chain
+- place/zeita-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/zeita: the chain reaches no unit of an area
+- place/zela: the chain reaches no unit of an area
+- place/zemmeana: the chain reaches no unit of an area
+- place/zemruta-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/zemruta: the chain reaches no unit of an area
+- place/zephyrion: Pleiades alone, without a Wikidata unit chain
+- place/zephyrium-ancient-city: the chain reaches no unit of an area
+- place/zephyrium: the chain reaches no unit of an area
+- place/zeus-alsenos-t: Pleiades alone, without a Wikidata unit chain
+- place/zeus-antigonios-t: Pleiades alone, without a Wikidata unit chain
+- place/zeus-bronton-megas-t: Pleiades alone, without a Wikidata unit chain
+- place/zeus-ek-didymon-dryon-t: Pleiades alone, without a Wikidata unit chain
+- place/zeus-keraunios-t: Pleiades alone, without a Wikidata unit chain
+- place/zeus-kersoullos-t: Pleiades alone, without a Wikidata unit chain
+- place/zeus-orkamaneites-t: Pleiades alone, without a Wikidata unit chain
+- place/ziata-inzieta: Pleiades alone, without a Wikidata unit chain
+- place/zigana-pass: the chain reaches no unit of an area
+- place/zigana: Pleiades alone, without a Wikidata unit chain
+- place/zimara: the chain reaches no unit of an area
+- place/zingotos-kome: the chain reaches no unit of an area
+- place/zipoetium: the chain reaches no unit of an area
+- place/ziporea: the chain reaches no unit of an area
+- place/zizima: the chain reaches no unit of an area
+- place/zizoatra: Pleiades alone, without a Wikidata unit chain
+- place/zoana: Pleiades alone, without a Wikidata unit chain
+- place/zolocerta-coloceia: Pleiades alone, without a Wikidata unit chain
+- place/zoropassos: Pleiades alone, without a Wikidata unit chain
+- place/zurich: abroad, named by another record
+
+## What is missing
+
+- without a position: 276
+- without a name beside the label: 1696
+- without a unit: 1570
+- in the country without an area: 891
+- relations to a place without a record: 1195
+- a population without a year, left out: 25
+
+## Heights
+
+- from Wikidata with a source: 408
+- from Wikidata without a source: 1084
+- none: 3750
+- with a unit that the table does not have: 0
+
+## Places whose units lead to two areas
+
+- Q369923 "Lake Beyşehir": area/central-anatolia-region, area/mediterranean-region
+- Q424815 "Lake Akşehir": area/aegean-region, area/central-anatolia-region
+- Q975280 "Kaçkar Mountains": area/black-sea-region, area/eastern-anatolia-region
+- Q1145293 "Yeşilırmak River": area/black-sea-region, area/central-anatolia-region
+- Q2115563 "Çeltik": area/central-anatolia-region, area/marmara-region
+- Q2725241 "Yalnızçam Mountains": area/black-sea-region, area/eastern-anatolia-region
+- Q4833452 "Madra Mountains": area/aegean-region, area/marmara-region
+- Q6012869 "Binboğa Mountains": area/central-anatolia-region, area/mediterranean-region
+
+## Tests with the outline of the country
+
+- points more than 5 km outside, left out: 22
+- Q166 "Black Sea": 43.41, 34.26
+- Q34575 "Aegean Sea": 38.5, 25.3
+- Q35367 "Sea of Marmara": 40.75, 28
+- Q81598 "Gulf of Antalya": 36.5, 31
+- Q156557 "Kura River": 39.38367, 49.29909
+- Q167021 "Zagros Mountains": 33.66667, 47
+- Q179751 "Aras River": 40.01777, 48.4532
+- Q204347 "Maritsa": 42.16481, 23.59589
+- Q311819 "Upper Mesopotamia": 36.46667, 42.1
+- Q379063 "Thracian Sea": 40.36667, 25.16667
+- Q756018 "Great Zab": 35.9911, 43.3436
+- Q1631376 "North Aegean islands": 40.33333, 25.33333
+- Q2474092 "Gulf of Saros": 40.5, 26.33333
+- Q3033332 "Sayur Brook": 36.65972, 38.07056
+- Q3309873 "Çağ Çağ Creek": 36.49743, 40.77115
+- Q4833468 "Gulf of Mersin": 36.62214, 34.70581
+- Q5617575 "Gulf of Kuşadası": 37.84139, 27.13361
+- Q12717045 "Mytilini Strait": 39.2, 26.6
+- Q17623793 "Odeinios": 41.175, 40.60389
+- Q20055349 "Lycian Sea": 36.25, 28.75
+- Q20583371 "Qotur River": 38.99417, 45.44889
+- Q65121160 "Metaon": 38.98459, 26.45273
+
+## Joins
+
+- Pleiades: 1388
+- al-Thurayya: 87
+- the list of units: 0
+
+## Joins that were refused
+
+- 204 in all; the first 200:
+- Pleiades 423025 and Q220 "Rome": 2 items name it
+- Pleiades 462492 and Q1460 "Sicily": 2 items name it
+- Pleiades 99060 and Q1650 "Weser": the points lie 127 km apart
+- Pleiades 109169 and Q1720 "Mainz": 2 items name it
+- Pleiades 727172 and Q3392 "Nile": the points lie 669 km apart
+- Pleiades 59969 and Q8493 "Amu Darya": the points lie 569 km apart
+- Pleiades 632227173 and Q8828 "Mallorca": the points lie 27 km apart
+- Pleiades 687995 and Q23792 "Palestine": the points lie 56 km apart
+- Pleiades 481866 and Q32047 "Illyria": the points lie 121 km apart
+- Pleiades 993 and Q38060 "Gaul": the points lie 95 km apart
+- Pleiades 570577 and Q78967 "Peloponnese": the points lie 46 km apart
+- Pleiades 678437 and Q82070 "Tyre": 2 items name it
+- Pleiades 678145 and Q83241 "Galilee": the points lie 28 km apart
+- Pleiades 971705 and Q132646 "Bactria": the points lie 76 km apart
+- Pleiades 432751 and Q173292 "Capri": the item is joined to 432752 already
+- Pleiades 530975 and Q190138 "Lefkada": the item is joined to 530974 already
+- Pleiades 491512 and Q213916 "Vergina": 2 items name it
+- Pleiades 776210 and Q428570 "Kharga Oasis": the points lie 59 km apart
+- Pleiades 197240 and Q528042 "Dalmatia": the points lie 37 km apart
+- Pleiades 109169 and Q571790 "Mogontiacum": 2 items name it
+- Pleiades 874565 and Q685344 "Khabur River": the points lie 320 km apart
+- Pleiades 442639 and Q1131978 "Lucania": the points lie 130 km apart
+- Pleiades 678437 and Q3991738 "Tyre": 2 items name it
+- Pleiades 462492 and Q4951156 "Sicily": 2 items name it
+- Pleiades 491594 and Q16659185 "Europos": the points lie 38 km apart
+- Pleiades 491512 and Q16963755 "Aigai": 2 items name it
+- Pleiades 423025 and Q18287233 "ancient Roma": 2 items name it
+- Pleiades 874602 and Q11767 "Mesopotamia": the points lie 514 km apart
+- Pleiades 638965 and Q18927 "Lycia": the points lie 31 km apart
+- Pleiades 550595 and Q22647 "Troy": 2 items name it
+- Pleiades 1001920 and Q26847 "Galatia": the points lie 362 km apart
+- Pleiades 912849 and Q34589 "Euphrates": the points lie 459 km apart
+- Pleiades 912964 and Q35591 "Tigris": the points lie 547 km apart
+- Pleiades 648548 and Q38545 "Adana": 2 items name it
+- Pleiades 599612 and Q47611 "Ephesus": 2 items name it
+- Pleiades 857015 and Q70970 "Çoruh": the points lie 41 km apart
+- Pleiades 648647 and Q79857 "Konya": 2 items name it
+- Pleiades 658381 and Q80561 "Antakya": 3 items name it
+- Pleiades 874771 and Q83061 "Van": 2 items name it
+- Pleiades 658381 and Q83274 "Hatay Province": 3 items name it
+- Pleiades 491656 and Q103251 "Macedonia": the points lie 40 km apart
+- Pleiades 658457 and Q133118 "Şanlıurfa": 2 items name it
+- Pleiades 648789 and Q134287 "Tarsus": 2 items name it
+- Pleiades 638993 and Q153675 "Manavgat River": the points lie 28 km apart
+- Pleiades 857024 and Q160450 "Samsun": 2 items name it
+- Pleiades 629040 and Q165995 "Malatya": 2 items name it
+- Pleiades 648792 and Q172556 "Taurus Mountains": the points lie 151 km apart
+- Pleiades 658371 and Q174341 "İskenderun": 2 items name it
+- Pleiades 15619003 and Q175323 "Adapazarı": the points lie 184 km apart
+- Pleiades 658560 and Q188871 "Orontes River": the points lie 88 km apart
+- Pleiades 658381 and Q200441 "Antioch": 3 items name it
+- Pleiades 844879 and Q200951 "Bolu": 2 items name it
+- Pleiades 619096571 and Q202195 "Tunceli": the points lie 30 km apart
+- Pleiades 541108 and Q208566 "Scyros": the item is joined to 541093 already
+- Pleiades 844926 and Q209925 "Çankırı": 2 items name it
+- Pleiades 599777 and Q211089 "Great Menderes River": the points lie 123 km apart
+- Pleiades 874350 and Q211263 "Armenian Highlands": the points lie 212 km apart
+- Pleiades 628949 and Q217265 "Cappadocia": the points lie 88 km apart
+- Pleiades 511406 and Q217466 "Sakarya River": the points lie 73 km apart
+- Pleiades 599795 and Q223392 "Güzelçamlı": 2 items name it
+- Pleiades 639042 and Q233121 "Patara": 2 items name it
+- Pleiades 511141 and Q252710 "Gönen River": the points lie 37 km apart
+- Pleiades 550406 and Q255325 "Aeolis": the points lie 48 km apart
+- Pleiades 857148 and Q257785 "Kızılırmak River": the points lie 276 km apart
+- Pleiades 874362 and Q285420 "Edremit": 2 items name it
+- Pleiades 844991 and Q290634 "Gerede": 2 items name it
+- Pleiades 520995 and Q326339 "Üsküdar": 2 items name it
+- Pleiades 550584 and Q382912 "Hyllus": the item is joined to 550583 already
+- Pleiades 638836 and Q385473 "Köprüçay River": the points lie 44 km apart
+- Pleiades 638915 and Q421630 "Aksu Brook": the points lie 54 km apart
+- Pleiades 780205007 and Q483331 "Iğdır": the dump has no such place
+- Pleiades 550650 and Q536598 "Klazomenai": the item is joined to 550651 already
+- Pleiades 639034 and Q585250 "Pamphylia": the item is joined to 1001913 already
+- Pleiades 874771 and Q609713 "Toprakkale": 2 items name it
+- Pleiades 857248 and Q619704 "Nicopolis": the points lie 31 km apart
+- Pleiades 658440 and Q620864 "Cilicia": the points lie 116 km apart
+- Pleiades 550597 and Q620874 "Ionia": the points lie 62 km apart
+- Pleiades 639060 and Q621805 "Pisidia": the points lie 92 km apart
+- Pleiades 845034 and Q622032 "Paphlagonia": the points lie 99 km apart
+- Pleiades 511328 and Q622319 "Mysia": the points lie 105 km apart
+- Pleiades 658587 and Q667098 "Samsat": 2 items name it
+- Pleiades 857352 and Q684421 "Thermodon": 2 items name it
+- Pleiades 599576 and Q690575 "Knidos": the points lie 29 km apart
+- Pleiades 629040 and Q705132 "Arslantepe": 2 items name it
+- Pleiades 638770 and Q718048 "Arycanda": the item is joined to 638769 already
+- Pleiades 874774 and Q720583 "Tigranocerta": the points lie 38 km apart
+- Pleiades 501644 and Q731777 "Tundzha": the points lie 89 km apart
+- Pleiades 648593 and Q732201 "River Göksu": the points lie 106 km apart
+- Pleiades 874545 and Q894622 "Botan River": the points lie 108 km apart
+- Pleiades 1052 and Q913582 "Roman Italy": the points lie 220 km apart
+- Pleiades 648653 and Q914218 "Isauria": the points lie 49 km apart
+- Pleiades 550492 and Q922382 "Küçük Menderes River": the points lie 52 km apart
+- Pleiades 857360 and Q996077 "Tirebolu": 2 items name it
+- Pleiades 874362 and Q1021818 "Edremit": 2 items name it
+- Pleiades 658587 and Q1026347 "Samosata": 2 items name it
+- Pleiades 658576 and Q1057961 "Ceyhan River": the points lie 112 km apart
+- Pleiades 628924 and Q1090601 "Anti-Taurus Mountains": the points lie 99 km apart
+- Pleiades 678096 and Q1123749 "Coele-Syria": the points lie 278 km apart
+- Pleiades 844991 and Q1139057 "Cratia": 2 items name it
+- Pleiades 857171 and Q1145293 "Yeşilırmak River": the points lie 89 km apart
+- Pleiades 658457 and Q1190403 "Edessa": 2 items name it
+- Pleiades 658455 and Q1235555 "Doliche": 2 items name it
+- Pleiades 511260 and Q1268444 "Biga River": the points lie 34 km apart
+- Pleiades 658455 and Q1271696 "Dülük": 2 items name it
+- Pleiades 619244 and Q1336601 "Kerkenes": 2 items name it
+- Pleiades 550575 and Q1351474 "Gediz River": the points lie 79 km apart
+- Pleiades 550771 and Q1379299 "Smyrna": 2 items name it
+- Pleiades 844926 and Q1493527 "Gangra": 2 items name it
+- Pleiades 609388 and Q1513790 "Germa": the points lie 30 km apart
+- Pleiades 609290 and Q1566744 "Yazılı": the item is joined to 609570 already
+- Pleiades 648690 and Q1609020 "Lamos (Cilicia)": 2 items name it
+- Pleiades 845041 and Q1899754 "Pompeiopolis": the points lie 63 km apart
+- Pleiades 120469587 and Q1953415 "Munzur Mountains": the points lie 150 km apart
+- Pleiades 874639 and Q2004311 "Batman Brook": the points lie 42 km apart
+- Pleiades 638939 and Q2167586 "Corycus": the points lie 330 km apart
+- Pleiades 648612 and Q2167586 "Corycus": the item is joined to 648611 already
+- Pleiades 550871 and Q2488636 "Karamenderes River": 2 items name it
+- Pleiades 658503 and Q2560421 "Zamantı River": the points lie 93 km apart
+- Pleiades 609548 and Q2720896 "Porsuk River": the points lie 92 km apart
+- Pleiades 857217 and Q3045328 "Kelkit Brook": the points lie 135 km apart
+- Pleiades 874461 and Q3050629 "Elegeia": the points lie 76 km apart
+- Pleiades 511312 and Q3181444 "Simav Brook": the points lie 129 km apart
+- Pleiades 520995 and Q3515347 "Chrysopolis": 2 items name it
+- Pleiades 648701 and Q3566023 "Antiochia ad Pyramum": 2 items name it
+- Pleiades 939417484 and Q3677156 "Sınırtepe": the points lie 267 km apart
+- Pleiades 857122 and Q3734556 "Eupatoria": the points lie 28 km apart
+- Pleiades 599956 and Q4822274 "Salih Ada": 2 items name it
+- Pleiades 511153 and Q4896286 "Apros": 2 items name it
+- Pleiades 629083 and Q4896922 "Çekerek River": the points lie 48 km apart
+- Pleiades 844857 and Q4896971 "Gökırmak River": the points lie 79 km apart
+- Pleiades 305820069 and Q5250167 "Yurtbaşı": the points lie 147 km apart
+- Pleiades 639042 and Q5530413 "Gelemiş": 2 items name it
+- Pleiades 211425282 and Q6047095 "Suadiye": the points lie 80 km apart
+- Pleiades 648690 and Q6482312 "Lamotis": 2 items name it
+- Pleiades 619244 and Q7256680 "Pteria": 2 items name it
+- Pleiades 573504 and Q7321268 "Rhoiteion": the item is joined to 550856 already
+- Pleiades 638755 and Q7399643 "Sahilkılınçlı": 2 items name it
+- Pleiades 857360 and Q7843690 "Tripolis": 2 items name it
+- Pleiades 550937 and Q7878579 "Tmolus": the points lie 32 km apart
+- Pleiades 648623 and Q10832225 "Uzuncaburç": 2 items name it
+- Pleiades 550595 and Q11705096 "Ilium": 2 items name it
+- Pleiades 648701 and Q11934549 "Magarsa": 2 items name it
+- Pleiades 658371 and Q12873376 "Alexandria near Issus": 2 items name it
+- Pleiades 857138 and Q13055247 "Oltu river": the points lie 38 km apart
+- Pleiades 60591 and Q14524112 "Nisibis": the item is joined to 874623 already
+- Pleiades 619104 and Q15106348 "Aktaş": 2 items name it
+- Pleiades 638755 and Q15183441 "Apollonia": 2 items name it
+- Pleiades 658443 and Q15427622 "Commagene": the points lie 85 km apart
+- Pleiades 857024 and Q16330562 "Amisus": 2 items name it
+- Pleiades 599842 and Q17632405 "Uranium (Caria)": the points lie 52 km apart
+- Pleiades 638870 and Q18676664 "Dalaman Brook": the points lie 59 km apart
+- Pleiades 857352 and Q18689526 "Terme River": 2 items name it
+- Pleiades 550871 and Q19309185 "Scamander": 2 items name it
+- Pleiades 648569 and Q20107711 "Ariaramneia": the points lie 37 km apart
+- Pleiades 857285 and Q20108923 "Sidene": 2 items name it
+- Pleiades 511153 and Q20165879 "Aproi": 2 items name it
+- Pleiades 638802 and Q31503188 "Yanartaş Dağı": the points lie 78 km apart
+- Pleiades 619153 and Q56301989 "Ecobriga": 2 items name it
+- Pleiades 599573 and Q64161892 "Chrysaoris": the points lie 47 km apart
+- Pleiades 550560 and Q65043983 "Hadrianotherae": 2 items name it
+- Pleiades 648623 and Q65044503 "Diocaesarea": 2 items name it
+- Pleiades 511197 and Q65046390 "Byzapena": 2 items name it
+- Pleiades 511197 and Q65046397 "Sirkanos": 2 items name it
+- Pleiades 501471 and Q65051890 "Koila": 2 items name it
+- Pleiades 638890 and Q65064172 "Callimache": 2 items name it
+- Pleiades 638890 and Q65068391 "Callipolis": 2 items name it
+- Pleiades 599795 and Q65070125 "Melia": 2 items name it
+- Pleiades 550771 and Q65070461 "Naulochon": 2 items name it
+- Pleiades 844879 and Q65088749 "Bithynium": 2 items name it
+- Pleiades 638928 and Q65122835 "Kodroula": 2 items name it
+- Pleiades 639029 and Q65122848 "Ouerbe": 2 items name it
+- Pleiades 648548 and Q66336728 "Antiochia ad Sarum": 2 items name it
+- Pleiades 648665 and Q79584937 "Kaystros": 2 items name it
+- Pleiades 609342 and Q85746800 "Beudos": 2 items name it
+- Pleiades 648802 and Q85776685 "Limnae": the points lie 80 km apart
+- Pleiades 648789 and Q97225940 "Gözlükule": 2 items name it
+- Pleiades 609342 and Q111503898 "Palaeobeudus": 2 items name it
+- Pleiades 648665 and Q111526683 "Cestrus": 2 items name it
+- Pleiades 638928 and Q111530777 "Codrula": 2 items name it
+- Pleiades 639029 and Q111530880 "Verbe": 2 items name it
+- Pleiades 501471 and Q111536656 "Coela": 2 items name it
+- Pleiades 619104 and Q117442987 "Andabalis": 2 items name it
+- Pleiades 550560 and Q124834979 "Hadrianoutherai": 2 items name it
+- Pleiades 857285 and Q128996554 "Polemonium": 2 items name it
+- Pleiades 599612 and Q130100981 "Arsinoia": 2 items name it
+- Pleiades 599956 and Q131231463 "Taramptos": 2 items name it
+- Pleiades 619153 and Q132400022 "Ecobrogis": 2 items name it
+- Pleiades 648647 and Q132559332 "Iconium": 2 items name it
+- Pleiades 511254 and Q135746901 "Eribolon": the item is joined to 511253 already
+- al-Thurayya ISHBILIYYA_059W374N_R_ANDA and Q116158888 "Ishbiliya": the item answers to a second place of the list
+- al-Thurayya ISHBILIYYA_059W374N_S_ANDA and Q116158888 "Ishbiliya": the item answers to a second place of the list
+- al-Thurayya MARDIN_407E373N_S_AQUR and Q131293 "Mardin Province", Q188022 "Mardin": 2 places answer
+- al-Thurayya ISBAHAN_516E326N_S_JIBA and Q42053 "Isfahan": the item answers to a second place of the list
+- al-Thurayya ISBAHAN_516E326N_R_JIBA and Q42053 "Isfahan": the item answers to a second place of the list
+- al-Thurayya TUS_594E364N_S_KHUR and Q681427 "Tus": the item answers to a second place of the list
+- al-Thurayya TUS_594E364N_R_KHUR and Q681427 "Tus": the item answers to a second place of the list
+- al-Thurayya MARW_621E376N_S_KHUR and Q193325 "Merv": the item answers to a second place of the list
+- al-Thurayya MARW_621E376N_R_KHUR and Q193325 "Merv": the item answers to a second place of the list
+- al-Thurayya HARA_621E343N_S_KHUR and Q45313 "Herat": the item answers to a second place of the list
+- al-Thurayya HARA_621E343N_R_KHUR and Q45313 "Herat": the item answers to a second place of the list
+
+## Places of Pleiades with the name of a place within 3 km: neither joined nor written
+
+- Pleiades 501436 "Ide" and `place/ide`
+- Pleiades 511184 "‘Beodizo’" and `place/beodizo`
+- Pleiades 511188 "‘Bitenas’" and `place/bitenas`
+- Pleiades 511201 "‘Callum’" and `place/callum`
+- Pleiades 511267 "Helge/Caesarea Germanice" and `place/germanicopolis`
+- Pleiades 511271 "Heraion (Teichos)" and `place/heraion`
+- Pleiades 511274 "Hermoton/Hermaion" and `place/hermoton`
+- Pleiades 511333 "Neapolis/Herakleia" and `place/neapolis`
+- Pleiades 511334 "Neon Teichos" and `place/neonteichos`
+- Pleiades 511409 "Sarkotyle" and `place/inegol`
+- Pleiades 511428 "‘Tarpodizo’" and `place/tarpodizo`
+- Pleiades 511448 "‘Tipaso’" and `place/tipaso`
+- Pleiades 511449 "Tiristasis/Tyrodiza" and `place/tyrodiza`
+- Pleiades 511458 "‘Urisio’" and `place/urisio`
+- Pleiades 520963 "Argyronion" and `place/argyronion`
+- Pleiades 520987 "Chalcaea" and `place/chalcaea`
+- Pleiades 521041 "Iasonion/Daphne" and `place/iasonion`
+- Pleiades 521051 "Kalos Agros" and `place/kalos-agros`
+- Pleiades 521087 "Moukaporis" and `place/moukaporis`
+- Pleiades 521095 "Neapolis/Comarodes?" and `place/neapolis-istanbul`
+- Pleiades 521108 "Parabolos" and `place/parabolos`
+- Pleiades 521109 "Paulines" and `place/paulines`
+- Pleiades 521113 "Pharmakia/Therapeia" and `place/pharmakia`
+- Pleiades 521116 "Phiela/Phiale" and `place/phiela`
+- Pleiades 521120 "Phosphorus" and `place/phosphorus`
+- Pleiades 521126 "Potamonion" and `place/potamonion`
+- Pleiades 521129 "Proochthoi/Brochthoi" and `place/proochthoi`
+- Pleiades 521134 "Rhebas" and `place/rhebas`
+- Pleiades 523972 "Aianteion" and `place/aianteion`
+- Pleiades 523976 "Choiragria" and `place/choiragria`
+- Pleiades 523977 "Delphin/Karandas" and `place/delphin`
+- Pleiades 523979 "Hierion" and `place/hierion`
+- Pleiades 550444 "Apollonis" and `place/apollonis`
+- Pleiades 550450 "Argiza" and `place/argiza`
+- Pleiades 550499 "*Choria" and `place/choria`
+- Pleiades 550588 "Hyrkanis" and `place/hyrcanis`
+- Pleiades 550688 "*Lasnedda?" and `place/lasnedda`
+- Pleiades 550839 "Polichne" and `place/polichne`
+- Pleiades 599574 "Chrysaoris" and `place/chrysaoris`
+- Pleiades 599595 "Dioshieron" and `place/dios-hieron`
+- Pleiades 599696 "*Kasara" and `place/kasara`
+- Pleiades 599723 "Koraia" and `place/koraia`
+- Pleiades 599738 "*Kymnissa" and `place/kymnissa`
+- Pleiades 599853 "*Panamara" and `place/panamara`
+- Pleiades 599984 "*Tlos/Gelos" and `place/tlos-ancient-city`
+- Pleiades 609295 "Akroenos/[Akroinos]" and `place/akroinos`
+- Pleiades 609301 "Altıntaş" and `place/altintas`
+- Pleiades 609336 "Bagis" and `place/bagis`
+- Pleiades 609367 "Dorylaion" and `place/eskisehir`
+- Pleiades 609370 "Eibeos" and `place/eibos`
+- Pleiades 609371 "Eiokome" and `place/eiokome`
+- Pleiades 609471 "Metropolis" and `place/metropolis-ancient-city`
+- Pleiades 609493 "Panasion" and `place/panasion`
+- Pleiades 609533 "Spaleia" and `place/sivrihisar-district`
+- Pleiades 609536 "Sülümenli" and `place/sulumenli`
+- Pleiades 609540 "Tabala" and `place/tabala`
+- Pleiades 619145 "Corniaspa" and `place/corniaspa`
+- Pleiades 619183 "Keçikalesi" and `place/kecikalesi`
+- Pleiades 628917 "Ablastha" and `place/elbistan`
+- Pleiades 628935 "Armaxa" and `place/armaxa`
+- Pleiades 628955 "Chosomachon" and `place/cemisgezek`
+- Pleiades 629005 "Kemaliye" and `place/kemaliye`
+- Pleiades 629092 "Taranta" and `place/darende-district`
+- Pleiades 629097 "Tomarza" and `place/tomarza`
+- Pleiades 629105 "Zara" and `place/zara`
+- Pleiades 638840 "Fele" and `place/fele`
+- Pleiades 638866 "Idyros?" and `place/idyros`
+- Pleiades 638886 "Kagrai" and `place/kagrai`
+- Pleiades 638913 "*Keraia" and `place/keraia`
+- Pleiades 638934 "*Korba" and `place/korba`
+- Pleiades 638951 "Kynosarion" and `place/kynosarion`
+- Pleiades 638997 "*Mistea/*Klaudiokaisareia" and `place/mistea`
+- Pleiades 639002 "Moron Hydor" and `place/moron-hydor`
+- Pleiades 639059 "*Pisarissos" and `place/pisarissos`
+- Pleiades 639089 "Salda" and `place/salda`
+- Pleiades 639114 "*Solyma?" and `place/solyma`
+- Pleiades 639152 "Tripolis ad Maeandrum/Apollonia ad Maeandrum/Antoniopolis" and `place/tripolis`
+- Pleiades 648568 "Ardistama" and `place/ardistama`
+- Pleiades 648572 "Artanada" and `place/artanada`
+- Pleiades 648671 "Kilistra" and `place/lystra`
+- Pleiades 648672 "Kiphisos" and `place/kiphisos`
+- Pleiades 648705 "Marassa" and `place/marassa`
+- Pleiades 648715 "Myous?/Myanda?" and `place/myus-ancient-city`
+- Pleiades 648749 "Pseudokorasion?" and `place/pseudokorasion`
+- Pleiades 648767 "Sbide" and `place/sbide`
+- Pleiades 658380 "Antigonia" and `place/antigonia`
+- Pleiades 658405 "Batnae/Markopolis" and `place/suruc`
+- Pleiades 658412 "Birtha" and `place/birecik`
+- Pleiades 658543 "Nastae" and `place/harmanli`
+- Pleiades 658555 "‘Octacuscum’" and `place/besni`
+- Pleiades 658568 "Perre" and `place/perrhe`
+- Pleiades 658610 "Tardequeia" and `place/tardequeia`
+- Pleiades 844915 "Embolos" and `place/embolos`
+- Pleiades 844917 "*Ergobrotis" and `place/ergobrotis`
+- Pleiades 844988 "*Kobara" and `place/kobara`
+- Pleiades 857028 "Andrapa/Neapolis/Neoklaudiopolis" and `place/neoclaudiopolis`
+- Pleiades 857105 "Dazimon" and `place/tokat`
+- Pleiades 857132 "Garzoubanthon/Orgibate" and `place/garzoubanthon`
+- Pleiades 857169 "Ibora" and `place/ibora`
+- Pleiades 857194 "Koloneia" and `place/koloneia`
+- Pleiades 857200 "Kotyora" and `place/ordu`
+- Pleiades 857322 "Sinoria/Baiberdon" and `place/bayburt`
+- Pleiades 857381 "Zaliches/Leontopolis" and `place/zaliches`
+- Pleiades 874296 "Ad flumen Tigrim" and `place/cizre`
+- Pleiades 874322 "Ani" and `place/kemah`
+- Pleiades 874409 "Calata" and `place/ahlat`
+- Pleiades 874568 "Lucus Basaro" and `place/tercan`
+- Pleiades 874573 "Maipa/Martyropolis/Ioustinianopolis" and `place/silvan`
+- Pleiades 874588 "Marde/Margdis" and `place/mardin-province`
+- Pleiades 874698 "Sinara" and `place/askale`
+- Pleiades 874779 "Tordan" and `place/tordan`
+- Pleiades 874800 "Zernaki tepe" and `place/zernaki-tepe`
+- Pleiades 25078867 "Arslantepe (Melid)" and `place/arslantepe`
+- Pleiades 91764390 "Yukarı Anzaf" and `place/yukari-anzaf`
+- Pleiades 193878353 "Kizkapanli" and `place/kizkapanli`
+- Pleiades 241187292 "İşhan" and `place/ishan`
+- Pleiades 279761117 "Nevalı Çori" and `place/nevali-cori`
+- Pleiades 311985510 "Palu" and `place/palu`
+- Pleiades 350639157 "Haçilar" and `place/hacilar-mound`
+- Pleiades 404687440 "Til-Bašerê" and `place/turbessel`
+- Pleiades 540461818 "Mavişehir Archaic Necropolis" and `place/panormus`
+- Pleiades 558465760 "Saranta Ekklēsiai" and `place/kirklareli`
+- Pleiades 722596019 "Ayanis" and `place/ayanis`
+- Pleiades 785959742 "Nerik" and `place/nerik`
+
+## Places abroad without the fact "country"
+
+- Q1218 "Jerusalem": its item names 2 countries
+- Q1861 "Bangkok": its item names 2 countries
+- Q3392 "Nile": its item names 7 countries
+- Q7835 "Crimea": its item names 2 countries
+- Q8493 "Amu Darya": its item names 4 countries
+- Q15878 "Normandy": its item names 3 countries
+- Q18869 "Caucasus": its item names no country
+- Q23334 "Abkhazia": its item names 2 countries
+- Q23522 "Balkans": its item names no country
+- Q23792 "Palestine": its item names 3 countries
+- Q27381 "North Africa": its item names 8 countries
+- Q32047 "Illyria": its item names no country
+- Q38060 "Gaul": its item names 7 countries
+- Q40811 "Sukhumi": its item names 2 countries
+- Q132646 "Bactria": its item names 4 countries
+- Q139125 "Zabulistan": its item names no country
+- Q158491 "Feodosiia": its item names 2 countries
+- Q158604 "Bakhchysarai": its item names 2 countries
+- Q182647 "Khwarazm": its item names 2 countries
+- Q182660 "Dobruja": its item names 2 countries
+- Q183431 "Orestis": its item names no country
+- Q200173 "South Caucasus": its item names 3 countries
+- Q206760 "Kyrenia": its item names 2 countries
+- Q211318 "Bichvinta": its item names 2 countries
+- Q431382 "Cana": its item names 2 countries
+- Q639912 "Istria": its item names 3 countries
+- Q644636 "Cyprus": its item names 3 countries
+- Q658893 "Italica": its item names 2 countries
+- Q927670 "Falacrine": its item names 2 countries
+- Q994263 "Novo Brdo": its item names 2 countries
+- Q1147883 "Ruthenia": its item names no country
+- Q1194737 "Ekallatum": its item names no country
+- Q1302772 "Ptolemais Hermiou": its item names 2 countries
+- Q1324444 "Thagaste": its item names 2 countries
+- Q1530625 "Turkish Croatia": its item names no country
+- Q2352322 "Khorasan": its item names no country
+- Q2802461 "ancient Syria": its item names no country
+- Q3034733 "Kazanci, Gacko": its item names 2 countries
+- Q3557909 "Tremetousia": its item names 2 countries
+- Q4120832 "Königsberg": its item names no country
+- Q4420718 "Syracuse": its item names 2 countries
+- Q4807166 "Askeia": its item names 2 countries
+- Q6432451 "Kornokipos": its item names 2 countries
+- Q13415123 "Syria": its item names no country
+- Q105044299 "Baskama": its item names no country
+- Q5684 "Babylon": its item names 2 countries
+- Q23725 "Byzantium": its item names no country
+- Q48214 "Near East": its item names 5 countries
+- Q81483 "Levant": its item names no country
+- Q103251 "Macedonia": its item names no country
+- Q130212 "Székesfehérvár": its item names 2 countries
+- Q213274 "Old City of Jerusalem": its item names 2 countries
+- Q237614 "Nimrud": its item names 2 countries
+- Q280782 "Irenopolis": its item names 2 countries
+- Q547910 "Stabiae": its item names 3 countries
+- Q559336 "Ottoman Hungary": its item names no country
+- Q942917 "Janjevo": its item names 2 countries
+- Q1136681 "Seleucia": its item names 4 countries
+- Q1303676 "Sophene": its item names 2 countries
+- Q2557254 "Gugark": its item names no country
+- Q2918334 "Ijzim": its item names no country
+- Q3228826 "Prusa": its item names no country
+- Q3813866 "Rshtunik": its item names 2 countries
+- Q4160326 "Sis": its item names no country
+- Q4318512 "Nig": its item names 2 countries
+- Q5243305 "Dayr al-Qassi": its item names 2 countries
+- Q5285024 "Diyar Bakr": its item names no country
+- Q11931162 "Laodicea": its item names 6 countries
+- Q11931176 "Larisa in Syria": its item names 2 countries
+- Q13583148 "Syunik": its item names no country
+- Q15427622 "Commagene": its item names no country
+- Q17043605 "Persian Iraq": its item names 4 countries
+- Q25528561 "Qurṭubah": its item names no country
+- Q27088966 "Amasia": its item names 2 countries
+
+## Places whose item names no country
+
+- Q18869 "Caucasus"
+- Q23522 "Balkans"
+- Q32047 "Illyria"
+- Q139125 "Zabulistan"
+- Q183431 "Orestis"
+- Q1147883 "Ruthenia"
+- Q1194737 "Ekallatum"
+- Q1530625 "Turkish Croatia"
+- Q2802461 "ancient Syria"
+- Q13415123 "Syria"
+- Q105044299 "Baskama"
+- Q81483 "Levant"
+- Q559336 "Ottoman Hungary"
+- Q5285024 "Diyar Bakr"
+- Q15427622 "Commagene"
+
+## Labels from another language than English
+
+- Q390897: "Şabireşu" (tr)
+- Q1216892: "Nenašša" (tr)
+- Q6963675: "Hetabinê" (tr)
+- Q11905687: "Anquiale" (tr)
+- Q11953365: "Tukhana" (tr)
+- Q11954189: "Valarshakert" (tr)
+- Q16387956: "Haykaşen" (tr)
+- Q30894743: "Ozizala" (tr)
+- Q131902112: "Kotyora" (tr)
+- Q133236001: "Kaletepe, Kestel" (tr)
+- Q133236008: "Yukarı Anzaf" (tr)
+- Q135582619: "Tarihi Tarsus Evleri" (tr)
+- Q137126771: "Neapolis (Doyran)" (tr)
+- Q137201324: "Küçük Damal" (tr)
+- Q139419430: "Kagrai" (tr)
+- Q139421473: "Burgos" (tr)
+- Q139421632: "Seka Arkeolojik Alanı (İzmit)" (tr)
+- Q139421951: "Hofi ve Zarova Tepe Üstü Yerleşimi" (tr)
+- Q139421955: "Sisan Harabeleri ve Tapınağı" (tr)
+- Q139421958: "Fittin Harabeleri" (tr)
+- Q139423619: "Kimistene Antik Kenti (Eskipazar)" (tr)
+- Q139427004: "Lifos" (tr)
+- Q139427839: "Marassa" (tr)
+- Q139428170: "Spistra" (tr)
+- Q139428585: "Stephanos" (tr)
+- Q139428599: "Kotanna" (tr)
+- Q139428600: "Kibyra Minor" (tr)
+- Q139428638: "Telebehi" (tr)
+- Q139429416: "Korba" (tr)
+- Q139430231: "Sebastapolis" (tr)
+- Q139430438: "Paleo Perkote" (tr)
+- Q139430708: "Paleor" (tr)
+- Q139430785: "Ege Gübre Yerleşimi" (tr)
+- Q139431202: "Daskyleion ad Mare" (tr)
+- Q139431286: "Arnabanda" (tr)
+- Q139431289: "Batı Asarcık" (tr)
+- Q139431291: "Doğu Asarcık" (tr)
+- Q139431828: "Pladasa" (tr)
+- Q139431939: "Maximianopolis" (tr)
+- Q139431962: "Naula" (tr)
+- Q139432081: "Zernaki Tepe" (tr)
+- Q139432156: "Höyüktepe Antik Yerleşimi" (tr)
+- Q139432213: "Çiftekaya Tepe" (tr)
+- Q139432223: "Tirebolu" (tr)
+- Q139432343: "Neapolis" (tr)
+- Q139432355: "Kasparyanda" (tr)
+- Q139432602: "Kapıcıkada" (tr)
+- Q139432606: "Erine" (tr)
+- Q139432615: "Thysannos" (tr)
+- Q139432672: "Tharsa" (tr)
+- Q139432741: "Elbessos" (tr)
+- Q139432771: "Magydus" (tr)
+- Q139433328: "Kocagedik" (tr)
+- Q139433330: "Belos" (tr)
+- Q139433332: "Gagai" (tr)
+- Q139433335: "Yukarı Olympos" (tr)
+- Q139433364: "Digde" (tr)
+- Q139433379: "Dakibyza" (tr)
+- Q139433396: "Bargasa" (tr)
+- Q139433411: "Bagis" (tr)
+- Q139433420: "Attaleia" (tr)
+- Q139433429: "Anineta" (tr)
+- Q139433431: "Bonita" (tr)
+- Q139433433: "Almoura" (tr)
+- Q139433448: "Artamia" (tr)
+- Q139433450: "Arkadiopolis" (tr)
+- Q139433465: "Krozos" (tr)
+- Q139433466: "Akroinos" (tr)
+- Q139433468: "Aigospotamoi" (tr)
+- Q139433470: "Airai" (tr)
+- Q139433477: "Aianteion" (tr)
+- Q139433482: "Agria" (tr)
+- Q139433484: "Aetos" (tr)
+- Q139433519: "Poğla" (tr)
+- Q139433686: "Arkonnesos" (tr)
+- Q139433710: "Kaklık Mevkii Arkeolojik Alanı (Karacasu)" (tr)
+- Q139433763: "Trapezapolis" (tr)
+- Q139433764: "Pyrra" (tr)
+- Q139433824: "Plarasa" (tr)
+- Q139433902: "Karamattepe" (tr)
+- Q139435359: "Asartepe (Altıntaş)" (tr)
+- Q139436186: "Şuhut" (tr)
+- Q139437072: "Sbide" (tr)
+- Q139437152: "Lystra" (tr)
+- Q139437155: "Telandros" (tr)
+- Q139437159: "Kasara" (tr)
+- Q139437346: "Alahan" (tr)
+
+## Labels from a published spelling, because the item has none in Latin letters
+
+- Q16387094 "Gourter": spelling as at Wikidata (fr)
+- Q20108209 "Hiéropolis de Cilicie": spelling as at Wikidata (fr)
+- Q116755834 "Efkéré": spelling as at Wikidata (fr)
+
+## Places without a published name in Latin letters
+
+- 19: they are listed in places-without-a-label.md
+
+## Aliases that are left out, for a person
+
+- 9298 in all; the first 200:
+- Q60 "New York City": the en alias "NYC" is not like a label
+- Q60 "New York City": the en alias "NY" is not like a label
+- Q60 "New York City": the en alias "N.Y." is no plain name
+- Q60 "New York City": the en alias "N.Y.C." is no plain name
+- Q60 "New York City": the en alias "N. Y. C." is no plain name
+- Q60 "New York City": the en alias "N. Y." is no plain name
+- Q60 "New York City": the en alias "Big Apple" is not like a label
+- Q60 "New York City": the en alias "New York, New York" is not like a label
+- Q60 "New York City": the en alias "the five boroughs" is not like a label
+- Q60 "New York City": the en alias "NY City" is not like a label
+- Q60 "New York City": the en alias "New York City, New York" is no plain name
+- Q60 "New York City": the en alias "New York, NY" is not like a label
+- Q60 "New York City": the en alias "New York City, NY" is not like a label
+- Q60 "New York City": the en alias "Capital of the World" is not like a label
+- Q60 "New York City": the en alias "New York City (NYC)" is not like a label
+- Q60 "New York City": the en alias "Center of the Universe" is not like a label
+- Q60 "New York City": the en alias "New York City, USA" is not like a label
+- Q60 "New York City": the en alias "New York City, United States of America" is no plain name
+- Q60 "New York City": the en alias "New York, New York, USA" is no plain name
+- Q60 "New York City": the en alias "New York (NY)" is not like a label
+- Q60 "New York City": the en alias "New York, N.Y." is no plain name
+- Q60 "New York City": the en alias "NY, NY" is not like a label
+- Q60 "New York City": the en alias "New York City, United States" is no plain name
+- Q60 "New York City": the en alias "N. Y., N. Y." is no plain name
+- Q60 "New York City": the en alias "New York City, New York, United States" is no plain name
+- Q60 "New York City": the en alias "Empire City" is not like a label
+- Q60 "New York City": the ku alias "Bajarê Nû York" is not like a label
+- Q60 "New York City": the ar alias "نيورك" is not like a label
+- Q60 "New York City": the el alias "Νέα Υόρκη, Νέα Υόρκη" is not like a label
+- Q60 "New York City": the el alias "Νέα Υόρκη, ΝΥ" is not like a label
+- Q60 "New York City": the el alias "Μεγάλο Μήλο" is not like a label
+- Q60 "New York City": the el alias "Πόλη της Νέας Υόρκης" is not like a label
+- Q60 "New York City": the he alias "התפוח הגדול" is not like a label
+- Q60 "New York City": the he alias "ניו יורק סיטי" is not like a label
+- Q61 "Washington, D.C.": the en alias "US-DC" is not like a label
+- Q61 "Washington, D.C.": the en alias "D.C." is no plain name
+- Q61 "Washington, D.C.": the en alias "D. C." is no plain name
+- Q61 "Washington, D.C.": the en alias "DC" is not like a label
+- Q61 "Washington, D.C.": the en alias "WDC" is not like a label
+- Q61 "Washington, D.C.": the en alias "District of Columbia" is not like a label
+- Q61 "Washington, D.C.": the en alias "D.C. Washington" is not like a label
+- Q61 "Washington, D.C.": the en alias "The District" is not like a label
+- Q61 "Washington, D.C.": the en alias "City of Washington, D.C." is no plain name
+- Q61 "Washington, D.C.": the en alias "Washington City, D.C." is no plain name
+- Q61 "Washington, D.C.": the en alias "Nation's Capital (D.C.)" is not like a label
+- Q61 "Washington, D.C.": the en alias "Federal City (D.C.)" is not like a label
+- Q61 "Washington, D.C.": the tr alias "Vaşington" is not like a label
+- Q61 "Washington, D.C.": the tr alias "Kolumbiya Bölgesi" is not like a label
+- Q61 "Washington, D.C.": the el alias "Ουάσινγκτον, Π.Κ." is no plain name
+- Q61 "Washington, D.C.": the el alias "Ουάσινγκτον Π.Κ." is no plain name
+- Q61 "Washington, D.C.": the el alias "Ουάσινγκτον, Περιφέρεια της Κολούμπια" is not like a label
+- Q61 "Washington, D.C.": the el alias "Περιφέρεια της Κολόυμπια" is not like a label
+- Q61 "Washington, D.C.": the el alias "Π.Κ." is no plain name
+- Q61 "Washington, D.C.": the el alias "Ουάσινγκτον, η Περιφέρεια" is not like a label
+- Q62 "San Francisco": the en alias "San Francisco, California" is not like a label
+- Q62 "San Francisco": the en alias "The City by the Bay" is no plain name
+- Q62 "San Francisco": the en alias "SF" is not like a label
+- Q62 "San Francisco": the en alias "SFO" is not like a label
+- Q62 "San Francisco": the en alias "The Golden City" is not like a label
+- Q62 "San Francisco": the en alias "Paris of the West" is not like a label
+- Q62 "San Francisco": the en alias "Baghdad by the Bay" is not like a label
+- Q62 "San Francisco": the en alias "San Francisco County" is not like a label
+- Q62 "San Francisco": the en alias "San Francisco County, California" is not like a label
+- Q62 "San Francisco": the en alias "San Fran" is not like a label
+- Q62 "San Francisco": the en alias "Frisco" is not like a label
+- Q62 "San Francisco": the en alias "City and County of San Francisco" is no plain name
+- Q62 "San Francisco": the en alias "San Francisco, CA" is not like a label
+- Q62 "San Francisco": the en alias "San Francisco, Calif." is no plain name
+- Q62 "San Francisco": the tr alias "San Francisco, Kaliforniya" is not like a label
+- Q62 "San Francisco": the ar alias "مقاطعة سان فرانسيسكو، كاليفورنيا" is not like a label
+- Q62 "San Francisco": the ar alias "مقاطعه سان فرانسيسكو، كاليفورنيا" is not like a label
+- Q62 "San Francisco": the el alias "Σαν Φραν" is not like a label
+- Q62 "San Francisco": the el alias "Η χρυσή πόλη" is not like a label
+- Q62 "San Francisco": the el alias "Άγιος Φραγκίσκος" is not like a label
+- Q62 "San Francisco": the he alias "סאן פרנסיסקו" is not like a label
+- Q65 "Los Angeles": the en alias "LA" is not like a label
+- Q65 "Los Angeles": the en alias "L.A." is no plain name
+- Q65 "Los Angeles": the en alias "Pink City" is not like a label
+- Q65 "Los Angeles": the en alias "The town of Our Lady the Queen of the Angels of the Little Portion" is no plain name
+- Q65 "Los Angeles": the en alias "La La Land" is not like a label
+- Q65 "Los Angeles": the en alias "Tinsel Town" is not like a label
+- Q65 "Los Angeles": the en alias "City of Angels" is not like a label
+- Q65 "Los Angeles": the en alias "LA, California" is not like a label
+- Q65 "Los Angeles": the en alias "Double Dubuque" is not like a label
+- Q65 "Los Angeles": the en alias "Los Angeles, CA" is not like a label
+- Q65 "Los Angeles": the tr alias "Los Angeles, Kaliforniya" is not like a label
+- Q65 "Los Angeles": the ar alias "لوس انجيلوس" is not like a label
+- Q65 "Los Angeles": the ar alias "لوس أنجلس" is not like a label
+- Q65 "Los Angeles": the ar alias "إل آي" is not like a label
+- Q65 "Los Angeles": the hyw alias "Լոս Անճըլըս" is not like a label
+- Q70 "Bern": the en alias "city of Bern" is not like a label
+- Q70 "Bern": the ar alias "بيرن" is not like a label
+- Q71 "Geneva": the en alias "Geneva GE" is not like a label
+- Q71 "Geneva": the en alias "Genf" is not like a label
+- Q71 "Geneva": the tr alias "Genf" is not like a label
+- Q71 "Geneva": the tr alias "Ville de Genève" is not like a label
+- Q71 "Geneva": the tr alias "Stadt Genf" is not like a label
+- Q71 "Geneva": the tr alias "Cité de Calvin" is not like a label
+- Q71 "Geneva": the tr alias "GE" is not like a label
+- Q71 "Geneva": the tr alias "Ginevra" is not like a label
+- Q72 "Zurich": the en alias "ZH" is not like a label
+- Q72 "Zurich": the en alias "City of Zurich" is not like a label
+- Q72 "Zurich": the en alias "Stadt Zürich" is not like a label
+- Q72 "Zurich": the en alias "Zurich, Switzerland" is not like a label
+- Q72 "Zurich": the tr alias "Stadt Zürich" is not like a label
+- Q72 "Zurich": the tr alias "Ville de Zurich" is not like a label
+- Q72 "Zurich": the tr alias "Turicum" is not like a label
+- Q72 "Zurich": the tr alias "Zurigo" is not like a label
+- Q78 "Basel": the en alias "Bâle" is not like a label
+- Q78 "Basel": the en alias "Basel BS" is not like a label
+- Q78 "Basel": the tr alias "Basel BS" is not like a label
+- Q78 "Basel": the ar alias "باسل" is not like a label
+- Q78 "Basel": the he alias "באזל" is not like a label
+- Q84 "London": the en alias "London, UK" is not like a label
+- Q84 "London": the en alias "London, United Kingdom" is not like a label
+- Q84 "London": the en alias "London, England" is not like a label
+- Q84 "London": the en alias "London UK" is not like a label
+- Q84 "London": the en alias "London U.K." is no plain name
+- Q84 "London": the en alias "Londinium" is not like a label
+- Q84 "London": the en alias "Loñ" is not like a label
+- Q84 "London": the en alias "Lundenwic" is not like a label
+- Q84 "London": the en alias "Londiniensium" is not like a label
+- Q84 "London": the en alias "Augusta" is not like a label
+- Q84 "London": the en alias "Trinovantum" is not like a label
+- Q84 "London": the en alias "Kaerlud" is not like a label
+- Q84 "London": the en alias "Karelundein" is not like a label
+- Q84 "London": the en alias "Big Smoke" is not like a label
+- Q84 "London": the en alias "the Big Smoke" is not like a label
+- Q84 "London": the en alias "Lundenburh" is not like a label
+- Q84 "London": the en alias "Lundenburgh" is not like a label
+- Q84 "London": the en alias "Loniniensi" is not like a label
+- Q84 "London": the en alias "Lon." is no plain name
+- Q84 "London": the en alias "Loñ." is no plain name
+- Q84 "London": the en alias "Lond." is no plain name
+- Q84 "London": the en alias "LDN" is not like a label
+- Q85 "Cairo": the en alias "Cairo, Egypt" is not like a label
+- Q85 "Cairo": the ar alias "قاهرة المعز" is not like a label
+- Q85 "Cairo": the ar alias "مدينة الالف مئذنة" is not like a label
+- Q87 "Alexandria": the en alias "Mediterranean's Bride" is not like a label
+- Q87 "Alexandria": the en alias "Pearl of the Mediterranean" is not like a label
+- Q87 "Alexandria": the en alias "Alexandria, Egypt" is not like a label
+- Q87 "Alexandria": the ar alias "عروس البحر الأبيض المتوسط" is not like a label
+- Q87 "Alexandria": the grc alias "Ἀλεξάνδρεια ἡ πρός Αἴγυπτον" is not like a label
+- Q87 "Alexandria": the hyw alias "Ալ–Իսքանդարիա" is not like a label
+- Q90 "Paris": the en alias "City of Light" is not like a label
+- Q90 "Paris": the en alias "City of Love" is not like a label
+- Q90 "Paris": the en alias "Lutetia" is not like a label
+- Q90 "Paris": the grc alias "Λουκοτοκία" is not like a label
+- Q90 "Paris": the grc alias "Λουκετία" is not like a label
+- Q90 "Paris": the grc alias "Λευκοτοκία" is not like a label
+- Q90 "Paris": the grc alias "Παρίσιοι" is not like a label
+- Q90 "Paris": the grc alias "Λευκετία Παρισίων" is not like a label
+- Q90 "Paris": the el alias "Πόλη του φωτός" is not like a label
+- Q90 "Paris": the he alias "פריס" is not like a label
+- Q100 "Boston": the en alias "Boston, Massachusetts" is not like a label
+- Q100 "Boston": the en alias "Beantown" is not like a label
+- Q100 "Boston": the en alias "The Cradle of Liberty" is not like a label
+- Q100 "Boston": the en alias "The Hub" is not like a label
+- Q100 "Boston": the en alias "The Cradle of Modern America" is no plain name
+- Q100 "Boston": the en alias "The Athens of America" is not like a label
+- Q100 "Boston": the en alias "The Walking City" is not like a label
+- Q100 "Boston": the en alias "The Hub of the Universe" is no plain name
+- Q100 "Boston": the en alias "Boston, MA" is not like a label
+- Q100 "Boston": the en alias "Boston, Mass." is no plain name
+- Q100 "Boston": the en alias "Puritan City" is not like a label
+- Q100 "Boston": the en alias "Boston (MA)" is not like a label
+- Q100 "Boston": the en alias "The hub of the universe" is no plain name
+- Q100 "Boston": the en alias "City of Boston" is not like a label
+- Q100 "Boston": the en alias "Boston, USA" is not like a label
+- Q100 "Boston": the en alias "Capital of Massachusetts" is not like a label
+- Q100 "Boston": the en alias "Bean Town" is not like a label
+- Q100 "Boston": the en alias "Boston, United States" is not like a label
+- Q100 "Boston": the en alias "Boston, Massachusetts, United States" is not like a label
+- Q100 "Boston": the en alias "Boston, Massachusetts, US" is not like a label
+- Q100 "Boston": the en alias "Boston, Massachusetts, United States of America" is no plain name
+- Q100 "Boston": the en alias "Boston MA, United States" is not like a label
+- Q100 "Boston": the en alias "Boston, Mass" is not like a label
+- Q100 "Boston": the ar alias "بُسْطُنُ" is not like a label
+- Q100 "Boston": the el alias "Βοστώνη, Μασαχουσέτη" is not like a label
+- Q100 "Boston": the el alias "Η Αθήνα της Αμερικής" is not like a label
+- Q220 "Rome": the en alias "The Eternal City" is not like a label
+- Q220 "Rome": the en alias "Rome, Italy" is not like a label
+- Q220 "Rome": the en alias "City of Seven Hills" is not like a label
+- Q220 "Rome": the en alias "Eternal City" is not like a label
+- Q220 "Rome": the en alias "The City of Marble" is not like a label
+- Q220 "Rome": the en alias "City of Marble" is not like a label
+- Q220 "Rome": the en alias "The Capital of the World" is no plain name
+- Q220 "Rome": the en alias "Capital of the World" is not like a label
+- Q220 "Rome": the ar alias "رومية" is not like a label
+- Q220 "Rome": the ar alias "رومة" is not like a label
+- Q239 "Brussels": the en alias "Brussel" is not like a label
+- Q239 "Brussels": the en alias "Bruxelles" is not like a label
+- Q239 "Brussels": the en alias "Brussels City" is not like a label
+- Q239 "Brussels": the en alias "Brussels (municipality)" is not like a label
+- Q239 "Brussels": the en alias "City of Brussels" is not like a label
+- Q239 "Brussels": the tr alias "Brussel-stad" is not like a label
+- Q239 "Brussels": the tr alias "Stadt Brüssel" is not like a label
+- Q239 "Brussels": the tr alias "Ville de Bruxelles" is not like a label
+- Q239 "Brussels": the tr alias "Stad Brussel" is not like a label
+- Q239 "Brussels": the el alias "Πόλη των Βρυξελλών" is not like a label
+
+## Dates that are left out, for a person
+
+- Q220 "Rome": founded in -753
+- Q617 "Padua": founded in -1183
+- Q1218 "Jerusalem": founded in -4000
+- Q1524 "Athens": founded in -7000
+- Q1903 "Catania": founded in -729
+- Q1953 "Yerevan": founded in -782
+- Q3579 "Tripoli": founded in -601
+- Q3766 "Damascus": founded in -2000
+- Q5690 "Sparta": founded in -900
+- Q5753 "Samarkand": founded in -800
+- Q6343 "Carthage": founded in -814
+- Q8471 "Reggio Calabria": founded in -800
+- Q13498 "Taranto": founded in -706
+- Q13666 "Messina": founded in -800
+- Q13670 "Syracuse": founded in -733
+- Q29962 "Asyut": founded in -3100
+- Q35484 "Medina": founded in -900
+- Q41183 "Aleppo": founded in -5000
+- Q43332 "Pompeii": founded in -600
+- Q47492 "Gaza City": founded in -1500
+- Q60956 "Ashkelon": founded in -950
+- Q82070 "Tyre": founded in -2750
+- Q101583 "Thebes": founded in -3200
+- Q126084 "Acre": founded in -1500
+- Q131301 "Homs": founded in -2000
+- Q158491 "Feodosiia": founded in -600
+- Q168518 "Uruk": founded in -3200
+- Q173532 "Byblos": founded in -8000
+- Q180773 "Susa": founded in -4000
+- Q194165 "Irbid": founded in -1400
+- Q200200 "Assur": founded in -2500
+- Q230104 "Nakhchivan": founded in -1500
+- Q253208 "Dur-Sharrukin": founded in -706
+- Q430776 "Nazareth": founded in -2200
+- Q748832 "Chios": founded in -900
+- Q906661 "Panticapaeum": founded in -600
+- Q1309687 "Singidunum": founded in -6000
+- Q1317936 "Mesembria": founded in -600
+- Q1363688 "Ancient Corinth": founded in -900
+- Q2586542 "Nokalakevi": founded in -1000
+- Q2608946 "Eleutheropolis": founded in -1000
+- Q3429952 "Rhegion": founded in -723
+- Q4420718 "Syracuse": founded in -735
+- Q13580795 "Samos": founded in -1100
+- Q16963755 "Aigai": founded in -750
+- Q18287233 "ancient Roma": founded in -753
+- Q5684 "Babylon": founded in -2200
+- Q18986 "Pergamon": founded in -800
+- Q22647 "Troy": founded in -3000
+- Q23725 "Byzantium": founded in -667
+- Q38545 "Adana": founded in -6000
+- Q43048 "Rhodes": founded in -1600
+- Q47611 "Ephesus": founded in -1000
+- Q79857 "Konya": founded in -700
+- Q142819 "Priene": founded in -1000
+- Q169460 "Miletus": founded in -1100
+- Q191504 "Leptis Magna": founded in -700
+- Q213274 "Old City of Jerusalem": founded in -1001
+- Q233121 "Patara": founded in -800
+- Q237614 "Nimrud": founded in -1300
+- Q283680 "Carchemish": founded in -1321
+- Q326339 "Üsküdar": founded in -675
+- Q337381 "Chalcedon": founded in -680
+- Q595329 "Phaselis": founded in -700
+- Q690575 "Knidos": founded in -1100
+- Q719815 "Perge": founded in -1000
+- Q794830 "Aşıklı Höyük": founded in -8200
+- Q908860 "Hacılar Mound": founded in -7040
+- Q926426 "Kozan": founded in -3000
+- Q1012797 "Ostia Antica": founded in -700
+- Q1039186 "Zincirli Höyük": founded in -3000
+- Q1068171 "Tarḫuntašša": founded in -1295
+- Q1142488 "Colophon": founded in -1100
+- Q1151606 "Nevalı Çori": founded in -8400
+- Q4810504 "Astacus in Bithynia": founded in -712
+- Q5843680 "Halicarnassus": founded in -1100
+
+## Must not miss: the items of the list without a place record
+
+- 20 of 1000
+- Q497321 "Linosa": outside the country, and no record names it
+- Q736072 "Taksim Square": is a monument
+- Q744406 "Library of Celsus": is a monument
+- Q620593 "Göreme National Park": is a monument
+- Q135779 "House of the Virgin Mary": is a monument
+- Q1419157 "Sümela Monastery": is a monument
+- Q529923 "Yazılıkaya": is a monument
+- Q1007550 "Irakleia": outside the country, and no record names it
+- Q573852 "Uluburun shipwreck": is a monument
+- Q6026101 "Gaziantep Castle": is a monument
+- Q706215 "Artaxata": is a monument
+- Q1640233 "Temple of Augustus in Ankara": is a monument
+- Q3187042 "Van Fortress": is a monument
+- Q81593 "Alanya Castle": is a monument
+- Q1934034 "Telendos": outside the country, and no record names it
+- Q6092391 "Edirne Palace": is a monument
+- Q1477613 "Rumkale": is a monument
+- Q657272 "Tell Bi'a": outside the country, and no record names it
+- Q799921 "Bagras": is a monument
+- Q950952 "Dardanos": is a monument
+
+## Places already in a selected list
+
+- Q107401: place/sivas
+- Q6487: place/antalya
+- Q79857: place/konya

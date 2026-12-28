@@ -192,7 +192,7 @@
  "tl.map.line": "The places of one level. Down goes to the older level, Up to the newer one.",
  "tl.map.still": "The levels stand one under the other. The number at a point is the number of its places in the list below the drawing; places that lie close together share one point. No border is drawn.",
  "tl.map.words": "Drawing of the land with its coasts and rivers, and the places of the level {0} as numbered points. The list below names them.",
- "tl.map.words.all": "Drawing of the land with its coasts and rivers, and the places of the museum as numbered points. The list below names them.",
+ "tl.map.words.all": "Map of selected places with numbered points. The list below names them. The full list is available from All places, A to Z.",
  "tl.map.none": "No place with a known position is recorded for this level.",
  "tl.ties.line": "Choose two records. The museum looks for the shortest way between them.",
  "tl.ties.from.label": "From",

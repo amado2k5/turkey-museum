@@ -68,9 +68,9 @@
   --focus-on-accent: #11171C;
 }
 html {
-  --face-reading: "Spectral", "Spectral Fallback", "Spectral Fallback 2", serif;
-  --face-interface: "Commissioner", "Commissioner Fallback", sans-serif;
-  --face-arabic: "Vazirmatn", "Turkey Layers Sign", "Spectral", "Vazirmatn Fallback", sans-serif;
+  --face-reading: "Spectral", "Noto Serif", "Spectral Fallback", "Spectral Fallback 2", serif;
+  --face-interface: "Commissioner", "Noto Serif", "Commissioner Fallback", sans-serif;
+  --face-arabic: "Vazirmatn", "Mirza", "Turkey Layers Sign", "Spectral", "Vazirmatn Fallback", sans-serif;
   --face-greek: "Noto Serif", "Spectral", serif;
   --step-less: 0.8333rem;
   --step-0: 1rem;

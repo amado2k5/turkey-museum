@@ -1,0 +1,208 @@
+{
+ "v": 1,
+ "floor": "A",
+ "max_records": 8000,
+ "expect": {
+  "records": 4901,
+  "within": 0.15
+ },
+ "nature_wikipedias": 5,
+ "pleiades_only": true,
+ "join_km": {
+  "pleiades": 25,
+  "thurayya": 10,
+  "same_name": 3
+ },
+ "units": null,
+ "name_languages": {
+  "en": [
+   "Latn"
+  ],
+  "tr": [
+   "Latn"
+  ],
+  "ku": [
+   "Latn"
+  ],
+  "diq": [
+   "Latn"
+  ],
+  "lad": [
+   "Latn"
+  ],
+  "lzz": [
+   "Latn"
+  ],
+  "ar": [
+   "Arab"
+  ],
+  "ota": [
+   "Arab"
+  ],
+  "grc": [
+   "Grek"
+  ],
+  "el": [
+   "Grek"
+  ],
+  "hy": [
+   "Armn"
+  ],
+  "hyw": [
+   "Armn"
+  ],
+  "he": [
+   "Hebr"
+  ],
+  "hbo": [
+   "Hebr"
+  ],
+  "syc": [
+   "Syrc"
+  ],
+  "hit": [
+   "Xsux"
+  ],
+  "akk": [
+   "Xsux"
+  ],
+  "hlu": [
+   "Hluw"
+  ],
+  "xld": [
+   "Lydi"
+  ],
+  "xlc": [
+   "Lyci"
+  ],
+  "xcr": [
+   "Cari"
+  ],
+  "xpg": [
+   "Grek"
+  ],
+  "otk": [
+   "Orkh"
+  ]
+ },
+ "hold_types": [],
+ "keep": [
+  [
+   "Q22647",
+   "Troy",
+   "ancient Homeric-era city in northwest Asia Minor; it is known as the setting for the Greek myth of the Trojan war"
+  ],
+  [
+   "Q47611",
+   "Ephesus",
+   "ancient Greek city in Anatolia"
+  ],
+  [
+   "Q142819",
+   "Priene",
+   "ancient city of Ionia, in modern-day Turkey"
+  ],
+  [
+   "Q169460",
+   "Miletus",
+   "ancient city of Ionia, in modern-day Turkey"
+  ],
+  [
+   "Q283680",
+   "Carchemish",
+   "ancient city in Turkey / Syria"
+  ],
+  [
+   "Q302511",
+   "Heraclea Pontica",
+   "ancient city of Bithynia in modern-day Turkey"
+  ],
+  [
+   "Q428732",
+   "Phocaea",
+   "ancient city of Ionia, in modern-day Turkey"
+  ],
+  [
+   "Q542854",
+   "Gordion",
+   "capital city of ancient Phrygia"
+  ],
+  [
+   "Q595329",
+   "Phaselis",
+   "Greek and Roman city on the coast of ancient Lycia; ruins north of the modern town Tekirova in the Kemer district of Antalya Province in Turkey"
+  ],
+  [
+   "Q703480",
+   "Letoon",
+   "Ancient Lycian city and part of UNESCO World Heritage site in Turkey"
+  ],
+  [
+   "Q723091",
+   "Erythrae",
+   "ruined city of the Ionian League in present day Izmir, Turkey"
+  ],
+  [
+   "Q656954",
+   "Soli",
+   "ancient city of Cilicia in modern-day Turkey"
+  ],
+  [
+   "Q1142488",
+   "Colophon",
+   "ancient city of Ionia, in modern-day Turkey"
+  ],
+  [
+   "Q1328958",
+   "Derinkuyu underground city",
+   "ancient city in Turkey"
+  ],
+  [
+   "Q1379299",
+   "Smyrna",
+   "ancient Greek city, located in present day İzmir, Turkey"
+  ],
+  [
+   "Q1423615",
+   "Tyana",
+   "ancient city of Cappadocia in modern-day Turkey"
+  ],
+  [
+   "Q558861",
+   "Alacahöyük",
+   "ancient Hittite site in northern Turkey"
+  ],
+  [
+   "Q1151606",
+   "Nevalı Çori",
+   "Early Neolithic settlement and archaeological site"
+  ],
+  [
+   "Q1360503",
+   "Issus",
+   "archeological site in Turkey"
+  ],
+  [
+   "Q1729026",
+   "Karatepe",
+   "archeological site in Turkey"
+  ],
+  [
+   "Q5996986",
+   "Karahan Tepe",
+   "archeological site in Turkey"
+  ],
+  [
+   "Q404513",
+   "Aegospotami",
+   "river in Turkey"
+  ],
+  [
+   "Q1018537",
+   "Ulukışla",
+   "district of Niğde, Turkey"
+  ]
+ ],
+ "leave_out": [],
+ "contested": []
+}

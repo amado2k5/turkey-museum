@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "turkey",
- "rev": "3dad5987d6204a51",
+ "rev": "bc6dea6c1c8c850c",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,12 +11,12 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 184,
- "nodes": 54,
- "relationships": 45,
+ "records": 6218,
+ "nodes": 6088,
+ "relationships": 3905,
  "used_percent": {
-  "nodes": 0.03,
-  "relationships": 0.01
+  "nodes": 3.04,
+  "relationships": 0.98
  },
  "labels": {
   "Event": 4,
@@ -25,7 +25,7 @@
   "Monument": 2,
   "Object": 5,
   "Person": 5,
-  "Place": 5,
+  "Place": 6039,
   "State": 2,
   "Topic": 3
  },
@@ -38,9 +38,10 @@
   "HAD_PARTICIPANT": 1,
   "HELD_BY": 5,
   "IN_REIGN_OF": 2,
-  "LOCATED_IN": 2,
+  "LOCATED_IN": 3671,
   "MADE_IN": 1,
   "MINTED_AT": 2,
+  "PART_OF": 191,
   "RELATED_TO": 4,
   "RULER_OF": 6,
   "SUCCESSOR_OF": 1,
@@ -55,8 +56,8 @@
   },
   {
    "name": "towns and other places",
-   "records": 5,
-   "loaded": 5,
+   "records": 6039,
+   "loaded": 6039,
    "left_out": 0
   },
   {
@@ -83,7 +84,7 @@
   "relationships": 2
  },
  "properties": {
-  "in_area": 20,
+  "in_area": 3687,
   "in_period": 23
  }
 }
