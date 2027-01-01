@@ -301,6 +301,16 @@
    "terms": "Official document: a law of the Republic, which article 31 of Law no. 5846 of 1951 leaves free to copy"
   },
   {
+   "id": "source/law-5846",
+   "kind": "document",
+   "label": "Law no. 5846 of 1951 on intellectual and artistic works",
+   "desc": "Article 31 of the Turkish law sets out the uses of published laws and other official texts.",
+   "lic": "official",
+   "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.5846.pdf",
+   "publisher": "Republic of Turkey, legislation information system",
+   "terms": "Official document: a law of the Republic, which article 31 of Law no. 5846 of 1951 leaves free to copy"
+  },
+  {
    "id": "source/nutuk",
    "kind": "book",
    "label": "Mustafa Kemal Atatürk, Nutuk (speech of 1927)",
